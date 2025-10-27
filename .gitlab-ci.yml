@@ -1,0 +1,53 @@
+image: python:3.12-slim
+
+stages:
+  - lint
+  - test
+#  - build
+
+before_script:
+  - python --version
+  - pip install -r requirements.txt
+
+######### lint #########
+linting:
+  stage: lint
+  before_script:
+    - pip install pylint
+  script:
+    - pylint ./code
+  only:
+    - merge_requests
+    - main
+
+######### test #########
+testing:
+  stage: test
+  before_script:
+    - pip install pytest
+  script:
+    - pytest --junitxml=pytest-results.xml
+  artifacts:
+    when: always
+    paths:
+      - pytest-results.xml
+  only:
+    - merge_requests
+    - main
+
+
+######### build #########
+#build_image:
+#  stage: build
+#  image: docker:latest
+#  services:
+#    - docker:dind
+#  variables:
+#    DOCKER_DRIVER: overlay2
+#  before_script:
+#    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
+#  script:
+#    - docker build -t "$CI_REGISTRY_IMAGE:latest" .
+#    - docker push "$CI_REGISTRY_IMAGE:latest"
+
+
