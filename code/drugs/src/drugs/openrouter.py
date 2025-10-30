@@ -1,0 +1,307 @@
+"""
+OpenRouter client with token and cost tracking
+"""
+import os
+import json
+import requests
+import aiohttp
+import tiktoken
+from collections import defaultdict
+from typing import Dict, Any, Optional
+
+
+
+class OpenRouterConfig:
+    __slots__ = ("url", "apikey")
+    """
+    OpenRouter configuration
+    """
+    def __init__(self):
+        # set base url
+        self.url = "https://openrouter.ai/api/v1"
+
+        # Get openrouter api key
+        if not os.environ.get("OPENROUTER_API_KEY"):
+            raise ValueError("[ ERROR ] OPENROUTER_API_KEY is not set")
+        
+        apikey = os.environ.get("OPENROUTER_API_KEY")
+        if not self._validate_keyformat(apikey):
+            raise ValueError("[ ERROR ] Invalid API KEY format")
+        self.apikey = apikey
+    
+    @staticmethod
+    def _validate_keyformat(apikey: str) -> bool:
+        """
+        Validate openrouter api key
+
+        Args:
+            apikey (str): API key string
+
+        Return:
+            (bool): False if format is invalid
+        """
+        if not apikey or len(apikey) < 20:
+            return False
+        if not apikey.startswith("sk-or-"):
+            print("[ WARNING ] API key doesn't match expected OpenRouter format")
+        return True
+
+
+def usagedict() -> dict:
+    """
+    Tokens usage dict
+    """
+    return {
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+    }
+
+
+def get_price_info(models_info: list[dict]) -> dict:
+    """
+    Extract price info from models info
+
+    Args:
+        models_info (list[dict]): list of dict(s) with models info
+
+    Return:
+        (dict): dict with model name as a key and dict with pricing info as values
+    """
+    res = dict()
+    for single_info in models_info:
+        res[single_info["id"]] = {
+            "is_free": single_info.get("pricing", {}).get("is_free", False),
+            "prompt_price": float(single_info.get("pricing", {}).get("prompt", 0.0)),
+            "completion_price": float(single_info.get("pricing", {}).get("completion", 0.0)),
+        }
+    return res
+
+
+class Usage:
+    """
+    Usage
+    """
+    def __init__(self, models_info: list[dict]):
+        """
+        Usage initialization
+
+        Args:
+            models_info (list[dict]): info about models from openrouter api
+        """
+        self.reset()
+        self.pricing_info = get_price_info(models_info)
+
+    def reset(self):
+        """
+        Reset usage
+        """
+        self.usage = defaultdict(usagedict)
+
+    @staticmethod
+    def calculate_cost(n_prompt_tokens: int, n_completion_tokens: int, pricing_info: dict) -> float:
+        """
+        Calculate cost
+
+        Args:
+            n_prompt_tokens (int): n-prompt tokens
+            n_completion_tokens (int): n-completion tokens
+            pricing_info (dict): pricing info 
+
+        Return:
+            (float): cost of tokens
+        """
+        if pricing_info.get("is_free"):
+            return 0.0
+        prompt_cost = n_prompt_tokens * pricing_info.get("prompt_price", 0.0)
+        completion_cost = n_completion_tokens * pricing_info.get("completion_price", 0.0)
+        return prompt_cost + completion_cost
+
+    @staticmethod
+    def count_tokens(text: str, model_name: str):
+        """
+        Count tokens
+
+        Args:
+            text (str): text to evaluate
+            model_name (str): model name in format: "anthropic/sonnet-4"
+        """
+        default_tokenizer = "cl100k_base"
+        if not model_name:
+            encoding = tiktoken.get_encoding(default_tokenizer)
+        else:
+            try:
+                model_name = model_name.split("/")[-1]
+                encoding = tiktoken.encoding_for_model(model_name)
+            except KeyError:
+                encoding = tiktoken.get_encoding(default_tokenizer)
+        # text -> tokens
+        tokens = encoding.encode(text)
+        return len(tokens)
+
+    def usage_cost(self):
+        """
+        Calculate usage cost
+        """
+        costs = 0.0
+        for model_name in self.usage:
+            costs += self.calculate_cost(
+                self.usage[model_name]["prompt_tokens"],
+                self.usage[model_name]["completion_tokens"],
+                self.princing_info[model_name]
+            )
+        return costs
+
+    def update_cost(self, n_prompt_tokens: int, n_completions_tokens: int, model_name: str):
+        """
+        Update cost
+
+        Args:
+            n_prompt_tokens (int): n-prompt tokens
+            n_completion_tokens (int): n-completion tokens
+            model_name (str): model name
+        """
+        self.usage[model_name]["prompt_tokens"] += n_prompt_tokens
+        self.usage[model_name]["completion_tokens"] += n_completions_tokens
+
+
+
+
+class OpenRouter:
+    """
+    OpenRouter
+    """
+    def __init__(self):
+        """
+        OpenRouter client with:
+        - model listing
+        - token counting
+        - cost calculation
+        - session usage accumulation
+        - async prompt sending
+        """
+        self.cfg = OpenRouterConfig()
+        self.info = None
+        self.info = self._models_info()
+        self.usage = Usage(self.info)
+
+    def _models_info(self) -> dict:
+        """
+        Get models info from openrouter REST API
+
+        Return:
+            (dict): dictionary with models info from REST API
+        """
+        if not self.info:
+            url = f"{self.cfg.url}/models"
+            response = requests.get(
+                url,
+                headers={
+                    "Authorization": f"Bearer {self.cfg.apikey}",
+                    "Content-Type": "application/json",
+                },
+            )
+            if response.status_code == 200:
+                self.info = response.json()["data"]
+            else:
+                raise Exception(f"[ ERROR ] Error fetching models info: {response.status_code}")
+        return self.info
+
+    def get_model_info(self, model_name: str) -> dict:
+        """
+        Get info about single model
+
+        Args:
+            model_name (str): model name
+
+        Return:
+            (dict|None): dictionary with model info or None if model is not available
+        """
+        models = self._models_info()
+        for model in models:
+            if model["id"] == model_name:
+                return model
+            return None
+
+    async def send(
+        self,
+        prompt: Optional[str],
+        model: str,
+        temperature: float = 0.7,
+        system: Optional[str] = None,
+        extra_params: Optional[Dict[str, Any]] = None
+    ) -> dict:
+        """
+        Send prompt/messages asynchronously to OpenRouter and returns structured result.
+
+        Args:
+            prompt (str): prompt
+            model (str): model name
+            temperature (float): temperature (default: 0.7)
+            system (str): system prompt
+            extra_params (dict): extra params for payload
+
+        Returns:
+            (dict): dict with:
+                - text - model output
+                - usage - per-request token
+                - cost - per-usage cost
+        """
+        # prepare messages and payload
+        messages = []
+        if system:
+            messages.append({"role": "system", "content": system})
+        if prompt:
+            messages.append({"role": "user", "content": prompt})
+
+        if not messages:
+            raise ValueError("[ ERROR ] Either `prompt` or `system` must be provided to send a request")
+
+        payload = {
+            "model": model,
+            "messages": messages,
+            "temperature": temperature,
+        }
+
+        if extra_params:
+            payload.update(extra_params)
+
+        # async request to openrouter
+        async with aiohttp.ClientSession() as session:
+            async with session.post(
+                f"{self.cfg.url}/chat/completions",
+                headers={
+                    "Authorization": f"Bearer {self.cfg.apikey}",
+                    "Content-Type": "application/json",
+                },
+                json=payload,
+            ) as r:
+                if r.status != 200:
+                    text = await r.text()
+                    raise RuntimeError(f"HTTP {r.status}: {text}")
+                resp = await r.json()
+
+        if "choices" not in resp:
+            raise RuntimeError(f"[ ERROR ] Openrouter error: {resp}")
+
+        text = resp["choices"][0]["message"]["content"]
+
+        # token usage
+        usage = resp.get("usage", {})
+        n_prompt_tokens = usage.get("prompt_tokens", 0)
+        n_completion_tokens = usage.get("completion_tokens", 0)
+        n_total_tokens = usage.get("total_tokens", n_prompt_tokens + n_completion_tokens)
+
+        self.usage.update_cost(n_prompt_tokens, n_completion_tokens, model)
+        query_cost = self.usage.calculate_cost(n_prompt_tokens, n_completion_tokens, self.usage.pricing_info[model])
+
+        return {
+            "text" : text,
+            "usage": {
+                "prompt_tokens": n_prompt_tokens,
+                "completion_tokens": n_completion_tokens,
+                "total_tokens": n_total_tokens
+            },
+            "cost": query_cost
+        }
+
+
