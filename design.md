@@ -1,0 +1,52 @@
+# Projekt
+
+# Data index
+
+Dane wejściowe mogą zostać wprowadzone w postaci plików PDF lub TXT/markdown
+
+Procesy:
+- budowa indexu z danych przygotowanych wstępnie przez klienta
+- dodanie danych do istniejącego indexu
+
+
+
+## PDF do markdown
+
+Konwertowanie PDF'ów do dokumnetów markdown zachodzić może na dwa sposoby:
+- zastosowanie pakietu `PyPDF2`
+- zastosowanie modelu językowego (datalab-to/marker)[https://replicate.com/datalab-to/marker]
+
+Z modelami może być tylko taki problem, że niektóre mogą niewspierać języka polskiego.
+
+```mermaid
+flowchart TD
+    PDF-->PDFExtractor
+    PDFExtractor-->Markdown
+```
+
+## Podział na funkcjonalne sekcje
+
+Tekst pozyskany z PDF'a lub pliku TXT przechodzi następnie przez fazę podziału na sekcje, 
+które będą zawierały spójne informacje np. skład, dawkowanie, przechowywanie, etc.
+
+Model automatycznie podzieli dokument na sekcje z których będzie w stanie wyciągnąć informacje.
+
+Output:
+```
+{
+    "drug_name": ...,
+    "section_name": ...,
+    "section_content": ...
+}
+```
+
+## Embeding sekcji
+
+`section_name: section_content`
+
+## Zapis w bazie danych:
+
+- drug_name
+- section_name
+- section_content
+- embeding - LLM
