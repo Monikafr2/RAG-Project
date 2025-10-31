@@ -13,7 +13,8 @@ Procesy:
 ## PDF do markdown
 
 Konwertowanie PDF'ów do dokumnetów markdown zachodzić może na dwa sposoby:
-- zastosowanie pakietu `PyPDF2`
+- zastosowanie pakietu `PyPDF2` - pakiet nie radzi sobie z polskimi znakami oraz tabelami [ **ODRZUCONE** ]
+- zastosowanie pakietu `PyMuPDF` oraz pakietu `camelot` - połączenie tych dwóch rozwiązań pozwala na w miarę sensowne konwertowanie PDF'ów do markdownów z zachowaniem jako takiej struktury [ **ZAIMPLEMENTOWANE** ]
 - zastosowanie modelu językowego (datalab-to/marker)[https://replicate.com/datalab-to/marker]
 
 Z modelami może być tylko taki problem, że niektóre mogą niewspierać języka polskiego.
@@ -22,6 +23,8 @@ Z modelami może być tylko taki problem, że niektóre mogą niewspierać języ
 flowchart TD
     PDF-->PDFExtractor
     PDFExtractor-->Markdown
+    Markdown-->LLM
+    LLM-->Sections
 ```
 
 ## Podział na funkcjonalne sekcje
