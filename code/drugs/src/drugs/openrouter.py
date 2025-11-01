@@ -2,10 +2,13 @@
 OpenRouter client with token and cost tracking
 """
 import os
-import json
+from asyncio import timeout
+
 import requests
 import aiohttp
+import asyncio
 import tiktoken
+import random
 from collections import defaultdict
 from typing import Dict, Any, Optional
 
@@ -228,7 +231,11 @@ class OpenRouter:
         model: str,
         temperature: float = 0.7,
         system: Optional[str] = None,
-        extra_params: Optional[Dict[str, Any]] = None
+        extra_params: Optional[Dict[str, Any]] = None,
+        max_retries: int = 5,
+        initial_backoff: float = 1.0,
+        max_backoff: float = 10.0,
+        timeout = 90
     ) -> dict:
         """
         Send prompt/messages asynchronously to OpenRouter and returns structured result.
@@ -265,23 +272,53 @@ class OpenRouter:
         if extra_params:
             payload.update(extra_params)
 
-        # async request to openrouter
-        async with aiohttp.ClientSession() as session:
-            async with session.post(
-                f"{self.cfg.url}/chat/completions",
-                headers={
-                    "Authorization": f"Bearer {self.cfg.apikey}",
-                    "Content-Type": "application/json",
-                },
-                json=payload,
-            ) as r:
-                if r.status != 200:
-                    text = await r.text()
-                    raise RuntimeError(f"HTTP {r.status}: {text}")
-                resp = await r.json()
+        url = f"{self.cfg.url}/chat/completions"
+        headers = {
+            "Authorization": f"Bearer {self.cfg.apikey}",
+            "Content-Type": "application/json",
+        }
 
+        # async request to openrouter with retry
+        for attempt in range(1, max_retries + 1):
+            try:
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(
+                       url,
+                        headers=headers,
+                        json=payload,
+                        timeout = timeout
+                    ) as r:
+                        if r.status == 200:
+                            resp = await r.json()
+                            break
+                        elif r.status in {429, 500, 502, 503, 504}:
+                            wait_time = min(max_backoff, initial_backoff * 2 ** (attempt - 1))
+                            jitter = random.uniform(0, 0.5)
+                            print(f"[ WARNING ] OpenRouter transient error {r.status}, retrying in {wait_time + jitter:.1f}s...")
+                            await asyncio.sleep(wait_time + jitter)
+                            continue
+                        else:
+                            text = await r.text()
+                            raise RuntimeError(f"[ ERROR ] Non-retryable API error {r.status}: {text}")
+
+            except (aiohttp.ClientConnectionError, aiohttp.ClientPayloadError, asyncio.TimeoutError) as e:
+                wait_time = min(max_backoff, initial_backoff * 2 ** (attempt - 1))
+                print(f"[ WARNING ] Network error ({e}), retrying in {wait_time:.1f}s... (attempt {attempt}/{max_retries})")
+                await asyncio.sleep(wait_time + random.uniform(0, 0.3))
+                continue
+
+            except Exception as e:
+                print(f"[ WARNING ] Unexpected error during send(): {type(e).__name__} - {e}")
+                if attempt == max_retries:
+                    raise
+                await asyncio.sleep(1)
+                continue
+        else:
+            raise RuntimeError(f"[ ERROR ] Failed to reach OpenRouter API after {max_retries} attempts")
+
+        # response validation
         if "choices" not in resp:
-            raise RuntimeError(f"[ ERROR ] Openrouter error: {resp}")
+            raise RuntimeError(f"[ ERROR ] Invalid Openrouter response: {resp}")
 
         text = resp["choices"][0]["message"]["content"]
 
