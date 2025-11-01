@@ -341,4 +341,105 @@ class OpenRouter:
             "cost": query_cost
         }
 
+    async def embed(
+        self,
+        text: str,
+        model: str = "openai/text-embedding-3-large",
+        max_retries: int = 5,
+        initial_backoff: float = 1.0,
+        max_backoff: float = 10.0,
+        timeout=90
+    ) -> dict:
+        """
+        Get embeddings from OpenRouter with retry and exponential backoff.
 
+        Args:
+            text (str): Input text to embed.
+            model (str): Embedding model name (default: text-embedding-3-large)
+            max_retries (int):
+            initial_backoff (float):
+            max_backoff (float):
+
+        Returns:
+            dict: {
+                "embedding": list[float],
+                "usage": {
+                    "prompt_tokens": int,
+                    "total_tokens": int
+                }
+            }
+        """
+
+        url = f"{self.cfg.url}/embeddings"
+        headers = {
+            "Authorization": f"Bearer {self.cfg.apikey}",
+            "Content-Type": "application/json",
+        }
+        payload = {
+            "model": model,
+            "input": text
+        }
+
+        for attempt in range(1, max_retries + 1):
+            try:
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, headers=headers, json=payload, timeout=timeout) as resp:
+                        if resp.status == 200:
+                            data = await resp.json()
+                            if "data" not in data or not data["data"]:
+                                raise RuntimeError(f"[ ERROR ] Invalid embedding response: {data}")
+
+                            embedding = data["data"][0]["embedding"]
+                            usage_info = data.get("usage", {})
+
+                            n_prompt_tokens = usage_info.get("prompt_tokens", 0)
+                            n_total_tokens = usage_info.get("total_tokens", n_prompt_tokens)
+
+                            # Track usage cost
+                            self.usage.update_cost(
+                                n_prompt_tokens,
+                                0,  # embeddings don't have completion tokens
+                                model,
+                            )
+                            cost = self.usage.calculate_cost(
+                                n_prompt_tokens,
+                                0,
+                                self.usage.pricing_info[model]
+                            )
+
+                            return {
+                                "embedding": embedding,
+                                "usage": {
+                                    "prompt_tokens": n_prompt_tokens,
+                                    "total_tokens": n_total_tokens,
+                                },
+                                "cost": cost,
+                            }
+
+                        elif resp.status in {429, 500, 502, 503, 504}:
+                            wait_time = min(max_backoff, initial_backoff * 2 ** (attempt - 1))
+                            jitter = random.uniform(0, 0.5)
+                            print(f"[ WARNING ] Embedding transient error {resp.status}, retrying in {wait_time + jitter:.1f}s...")
+                            await asyncio.sleep(wait_time + jitter)
+                            continue
+
+                        else:
+                            text_error = await resp.text()
+                            print(f"[ ERROR ] Non-retryable API error {resp.status}: {text_error}")
+                            return {"embedding": None, "usage": {}, "cost": 0.0}
+
+            except (aiohttp.ClientConnectionError, aiohttp.ClientPayloadError, asyncio.TimeoutError) as e:
+                wait_time = min(max_backoff, initial_backoff * 2 ** (attempt - 1))
+                print(f"[ WARNING ]️ Network error ({e}), retrying in {wait_time:.1f}s... (attempt {attempt}/{max_retries})")
+                await asyncio.sleep(wait_time + random.uniform(0, 0.3))
+                continue
+
+            except Exception as e:
+                print(f"[ ERROR ] Unexpected error during embed(): {type(e).__name__} - {e}")
+                if attempt == max_retries:
+                    raise
+                await asyncio.sleep(1)
+                continue
+
+        print(f"[ ERROR ] Failed to fetch embedding after {max_retries} attempts for text: {text[:60]!r}")
+        return {"embedding": None, "usage": {}, "cost": 0.0}
