@@ -60,6 +60,7 @@ Output:
 flowchart TD
     PDF-->Markdown
     Markdown-->SplitSections
+    SplitSections-->OpenRouter
     SplitSections-->Sections
     Sections-->ChromaDB
     Query-->ChromaDB
