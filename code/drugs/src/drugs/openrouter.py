@@ -235,7 +235,7 @@ class OpenRouter:
         max_retries: int = 5,
         initial_backoff: float = 1.0,
         max_backoff: float = 10.0,
-        timeout = 90
+        timeout: int = 90
     ) -> dict:
         """
         Send prompt/messages asynchronously to OpenRouter and returns structured result.
@@ -246,6 +246,10 @@ class OpenRouter:
             temperature (float): temperature (default: 0.7)
             system (str): system prompt
             extra_params (dict): extra params for payload
+            max_retries (int): max retries
+            initial_backoff (float): initial backoff
+            max_backoff (float): max backoff
+            timeout (int): timeout
 
         Returns:
             (dict): dict with:
@@ -348,7 +352,7 @@ class OpenRouter:
         max_retries: int = 5,
         initial_backoff: float = 1.0,
         max_backoff: float = 10.0,
-        timeout=90
+        timeout: int = 90
     ) -> dict:
         """
         Get embeddings from OpenRouter with retry and exponential backoff.
@@ -356,9 +360,10 @@ class OpenRouter:
         Args:
             text (str): Input text to embed.
             model (str): Embedding model name (default: text-embedding-3-large)
-            max_retries (int):
-            initial_backoff (float):
-            max_backoff (float):
+            max_retries (int): max retries
+            initial_backoff (float): initial backoff
+            max_backoff (float): max backoff
+            timeout (int): timeout
 
         Returns:
             dict: {
@@ -443,3 +448,4 @@ class OpenRouter:
 
         print(f"[ ERROR ] Failed to fetch embedding after {max_retries} attempts for text: {text[:60]!r}")
         return {"embedding": None, "usage": {}, "cost": 0.0}
+
