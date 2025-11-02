@@ -53,3 +53,15 @@ Output:
 - section_name
 - section_content
 - embeding - LLM
+
+# Koncept
+
+```mermaid
+flowchart TD
+    PDF-->Markdown
+    Markdown-->SplitSections
+    SplitSections-->Sections
+    Sections-->ChromaDB
+    Query-->ChromaDB
+    ChromaDB-->OpenRouter
+```
