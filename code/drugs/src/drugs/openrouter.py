@@ -150,7 +150,7 @@ class Usage:
             costs += self.calculate_cost(
                 self.usage[model_name]["prompt_tokens"],
                 self.usage[model_name]["completion_tokens"],
-                self.princing_info[model_name]
+                self.pricing_info[model_name]
             )
         return costs
 
