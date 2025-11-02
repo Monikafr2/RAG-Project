@@ -58,15 +58,17 @@ Output:
 
 ```mermaid
 flowchart TD
-    PDF-->Markdown
+    PDF(["CHPL - PDF"])-->Markdown
     Markdown-->SplitSections
     SplitSections-->OpenRouter
-    SplitSections-->Sections
+    SplitSections-->Sections(["Sections"])
+    SplitSections-->Gemini25[["google/gemini-2.5-flash"]]
     Sections-->ChromaDB
+    ChromaDB-->OpenAIEmbed[["openai/text-embedding-3-large"]]
     Query-->ChromaDB
     ChromaDB-->Results
     ChromaDB-->OpenRouter
-    Results-->ValidationFilter
+    Results(["Raw results"])-->ValidationFilter
     ValidationFilter-->OpenRouter
-    ValidationFilter-->FinalResult
+    ValidationFilter-->FinalResult(["Results"])
 ```
