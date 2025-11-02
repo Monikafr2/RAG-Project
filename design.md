@@ -64,5 +64,9 @@ flowchart TD
     SplitSections-->Sections
     Sections-->ChromaDB
     Query-->ChromaDB
+    ChromaDB-->Results
     ChromaDB-->OpenRouter
+    Results-->ValidationFilter
+    ValidationFilter-->OpenRouter
+    ValidationFilter-->FinalResult
 ```
