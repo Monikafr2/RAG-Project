@@ -29,7 +29,7 @@ def pdf_to_markdown_with_tables(pdf_path: str, output_path: str = None, separate
         raise FileNotFoundError(f"[ ERROR ] Input file not found")
     if not pdf_path.endswith(("pdf", "PDF")):
         raise ValueError(f"[ ERROR ] Unsupported input file format - supporting only pdf files")
-    if output_path and not os.path.isdir(output):
+    if output_path and not os.path.isdir(output_path):
         raise ValueError(f"[ ERROR ] Output path is not a directory")   
 
     # read pdf
