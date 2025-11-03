@@ -4,7 +4,7 @@ ChromaDB - OpenRouter integration
 import asyncio
 import chromadb
 from chromadb.config import Settings
-from openrouter import OpenRouter
+from .openrouter import OpenRouter
 from typing import List, Dict, Any, Optional
 import os
 
