@@ -14,6 +14,24 @@ with open("drugsearcher_logo.png", "rb") as f:
 
 encoded = base64.b64encode(data).decode()
 
+@st.dialog("AI Act")
+def ai_act():
+    st.write("Ostrzeżenie...")
+
+    if st.button("Rozumiem"):
+        st.session_state.dialog_shown = True
+        st.rerun()
+
+
+# Sprawdzenie, czy dialog już był pokazany
+if "dialog_shown" not in st.session_state:
+    st.session_state.dialog_shown = False
+
+# Pokazanie dialogu tylko raz
+if not st.session_state.dialog_shown:
+    ai_act()
+
+
 _, col2, _ = st.columns(3)
 
 with col2:
@@ -35,10 +53,14 @@ tab_search, tab_data, tab_upload, tab_config = st.tabs(
     ]
 )
 
+
+
+
 with tab_search:
     st.markdown(
         "Zadaj pytanie dotyczące **Charakterystyki Produktu Leczniczego..**."
     )
+    st.markdown("Ostrzeżenie...")
     query = st.text_input("Pytanie:", key ="query_input")
 
     if st.button("Zapytaj..."):
