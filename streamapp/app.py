@@ -81,7 +81,7 @@ with tab_search:
 with tab_data:
     st.markdown("Dane żródłowe...")
     try:
-        for file in os.listdir("../data"):
+        for file in os.listdir("/app/data"):
             st.markdown(f"- {file}")
     except:
         st.markdown("Pliki źródłowe tymczasowo niedostępne...")
