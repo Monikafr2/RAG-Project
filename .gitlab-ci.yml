@@ -5,12 +5,13 @@ stages:
 variables:
   IMAGE_TAG: $CI_REGISTRY_IMAGE:$CI_COMMIT_REF_SLUG
   LATEST_TAG: $CI_REGISTRY_IMAGE:latest
-  DEPLOY_DIR: /home/$DEPLOY_USER/streamlit_app
+  DEPLOY_DIR: /storage/$DEPLOY_USER/streamlit_app
 
 # 🏗️ BUILD STAGE
 build:
   stage: build
   image: docker:24.0.5
+  when: manual
   services:
     - docker:dind
   script:
@@ -37,8 +38,8 @@ deploy:
   script:
     - |
       echo "🔐 Setting up SSH..."
+      echo "Visible variables:"; env
       set -eo pipefail
-
       mkdir -p ~/.ssh
 
       # decode the key (if you store base64); otherwise use SSH_PRIVATE_KEY directly
