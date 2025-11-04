@@ -12,6 +12,7 @@ COPY streamapp/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy the app source
+COPY streamapp/drugsearcher_logo.png .
 COPY . .
 
 RUN pip install --no-cache-dir ./code/drugs
