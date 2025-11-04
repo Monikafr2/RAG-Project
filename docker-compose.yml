@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  streamlit:
+    image: registry.gitlab.com/data_science_in_medicine/drugs:latest
+    container_name: streamlit_app
+    ports:
+      - "40126:8504"
+    restart: always
+
