@@ -1,53 +1,65 @@
-image: python:3.12-slim
-
 stages:
-  - lint
-  - test
-#  - build
+  - build
+  - deploy
 
-before_script:
-  - python --version
-  - pip install -r requirements.txt
+variables:
+  IMAGE_TAG: $CI_REGISTRY_IMAGE:$CI_COMMIT_REF_SLUG
+  LATEST_TAG: $CI_REGISTRY_IMAGE:latest
+  DEPLOY_DIR: /home/$DEPLOY_USER/streamlit_app
 
-######### lint #########
-linting:
-  stage: lint
-  before_script:
-    - pip install pylint
+# 🏗️ BUILD STAGE
+build:
+  stage: build
+  image: docker:24.0.5
+  services:
+    - docker:dind
   script:
-    - pylint ./code
+    - echo "🔑 Logging into GitLab Container Registry..."
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+    - echo "🏗️ Building Docker image..."
+    - docker build -t $IMAGE_TAG -t $LATEST_TAG .
+    - echo "⬆️ Pushing image..."
+    - docker push $IMAGE_TAG
+    - docker push $LATEST_TAG
   only:
-    - merge_requests
-    - main
+    - branches
+  except:
+    - tags
 
-######### test #########
-testing:
-  stage: test
+# 🚀 DEPLOY STAGE (MANUAL)
+deploy:
+  stage: deploy
+  image: alpine:latest
+  when: manual
+  allow_failure: false
   before_script:
-    - pip install pytest
+    - apk add --no-cache openssh bash
   script:
-    - pytest --junitxml=pytest-results.xml
-  artifacts:
-    when: always
-    paths:
-      - pytest-results.xml
+    - echo "🔐 Setting up SSH..."
+    - mkdir -p ~/.ssh
+    - echo cat "$SSH_PRIVATE_KEY_B64" | base64 -d > ~/.ssh/id_ed25519
+    - chmod 600 ~/.ssh/id_ed25519
+    - ssh-keyscan -H $DEPLOY_HOST >> ~/.ssh/known_hosts
+
+    # Copy docker-compose.yml to remote server
+    - echo "📦 Copying docker-compose.yml..."
+    - scp docker-compose.yml $DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_DIR/docker-compose.yml
+
+    # Deploy the selected image version
+    - |
+      echo "🚀 Deploying $IMAGE_TAG to $DEPLOY_HOST ..."
+      ssh $DEPLOY_USER@$DEPLOY_HOST bash -c "'
+        export CI_REGISTRY=$CI_REGISTRY
+        export CI_REGISTRY_IMAGE=$CI_REGISTRY_IMAGE
+        docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+        cd $DEPLOY_DIR
+        sed -i \"s|image: .*|image: $IMAGE_TAG|\" docker-compose.yml
+        docker compose pull
+        docker compose down
+        docker compose up -d
+      '"
   only:
-    - merge_requests
-    - main
-
-
-######### build #########
-#build_image:
-#  stage: build
-#  image: docker:latest
-#  services:
-#    - docker:dind
-#  variables:
-#    DOCKER_DRIVER: overlay2
-#  before_script:
-#    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
-#  script:
-#    - docker build -t "$CI_REGISTRY_IMAGE:latest" .
-#    - docker push "$CI_REGISTRY_IMAGE:latest"
-
+    - branches
+  except:
+    - tags
 
