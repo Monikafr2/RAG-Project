@@ -27,7 +27,6 @@ build:
     - tags
 
 # 🚀 DEPLOY STAGE (MANUAL)
-# 🚀 DEPLOY STAGE (MANUAL)
 deploy:
   stage: deploy
   image: alpine:latest
@@ -36,30 +35,41 @@ deploy:
   before_script:
     - apk add --no-cache openssh bash coreutils
   script:
-    - echo "🔐 Setting up SSH..."
-    - mkdir -p ~/.ssh
-    - echo "$SSH_PRIVATE_KEY_B64" | base64 -d > ~/.ssh/id_ed25519
-    - chmod 600 ~/.ssh/id_ed25519
-
-    # Extract host and port
-    - DEPLOY_PORT=$(echo "$DEPLOY_HOST" | awk -F':' '{print $2 ? $2 : 22}')
-    - DEPLOY_HOSTNAME=$(echo "$DEPLOY_HOST" | awk -F':' '{print $1}')
-    - echo "📡 Host: $DEPLOY_HOSTNAME  Port: $DEPLOY_PORT"
-
-    # Add host fingerprint
-    - ssh-keyscan -p $DEPLOY_PORT -H $DEPLOY_HOSTNAME >> ~/.ssh/known_hosts
-
-    # Copy docker-compose.yml to remote server
-    - echo "📦 Copying docker-compose.yml..."
-    - scp -P $DEPLOY_PORT docker-compose.yml $DEPLOY_USER@$DEPLOY_HOSTNAME:$DEPLOY_DIR/docker-compose.yml
-
-    # Deploy the selected image version
     - |
+      echo "🔐 Setting up SSH..."
+      set -euo pipefail
+
+      mkdir -p ~/.ssh
+
+      # decode the key (if you store base64); otherwise use SSH_PRIVATE_KEY directly
+      echo "$SSH_PRIVATE_KEY_B64" | base64 -d > ~/.ssh/id_ed25519
+      chmod 600 ~/.ssh/id_ed25519
+
+      # Determine hostname and port from DEPLOY_HOST (format: hostname OR hostname:port)
+      if [[ "$DEPLOY_HOST" == *:* ]]; then
+        DEPLOY_HOSTNAME="${DEPLOY_HOST%%:*}"
+        DEPLOY_PORT="${DEPLOY_HOST##*:}"
+      else
+        DEPLOY_HOSTNAME="$DEPLOY_HOST"
+        DEPLOY_PORT=22
+      fi
+
+      echo "📡 Host: $DEPLOY_HOSTNAME  Port: $DEPLOY_PORT"
+
+      # Add host key (use -p for custom port)
+      ssh-keyscan -p "$DEPLOY_PORT" -H "$DEPLOY_HOSTNAME" >> ~/.ssh/known_hosts
+
+      # Copy docker-compose.yml using the correct port flag (-P for scp)
+      echo "📦 Copying docker-compose.yml..."
+      scp -P "$DEPLOY_PORT" docker-compose.yml "$DEPLOY_USER@$DEPLOY_HOSTNAME:$DEPLOY_DIR/docker-compose.yml"
+
+      # Deploy
       echo "🚀 Deploying $IMAGE_TAG to $DEPLOY_HOSTNAME:$DEPLOY_PORT ..."
-      ssh -p $DEPLOY_PORT $DEPLOY_USER@$DEPLOY_HOSTNAME bash -c "'
+      ssh -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOSTNAME" bash -lc "'
+        set -euo pipefail
         export CI_REGISTRY=$CI_REGISTRY
         export CI_REGISTRY_IMAGE=$CI_REGISTRY_IMAGE
-        docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+        docker login -u \"$CI_REGISTRY_USER\" -p \"$CI_REGISTRY_PASSWORD\" $CI_REGISTRY
         cd $DEPLOY_DIR
         sed -i \"s|image: .*|image: $IMAGE_TAG|\" docker-compose.yml
         docker compose pull
