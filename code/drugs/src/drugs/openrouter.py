@@ -163,6 +163,8 @@ class Usage:
             n_completion_tokens (int): n-completion tokens
             model_name (str): model name
         """
+        if model_name not in self.usage:
+            self.usage[model_name] = {"prompt_tokens": 0, "completion_tokens": 0}
         self.usage[model_name]["prompt_tokens"] += n_prompt_tokens
         self.usage[model_name]["completion_tokens"] += n_completions_tokens
 
@@ -223,7 +225,7 @@ class OpenRouter:
         for model in models:
             if model["id"] == model_name:
                 return model
-            return None
+        return None
 
     async def send(
         self,
@@ -409,7 +411,7 @@ class OpenRouter:
                             cost = self.usage.calculate_cost(
                                 n_prompt_tokens,
                                 0,
-                                self.usage.pricing_info[model]
+                                self.usage.pricing_info.get(model, {"is_free": False, "prompt_price": 0.0, "completion_price": 0.0})#self.usage.pricing_info[model]
                             )
 
                             return {

@@ -10,12 +10,17 @@ splittxt:
     
     # Instrukcje
     1.  **Identyfikacja Nazwy Produktu**: Najpierw zlokalizuj sekcję `1. Nazwa produktu leczniczego`. Wyodrębnij jej pełną treść. Ta treść będzie od teraz traktowana jako `product_name`.
-    2.  **Identyfikacja Sekcji**: Następnie przeanalizuj cały dokument i zidentyfikuj wszystkie numerowane sekcje i podsekcje (np. `1.`, `2.`, `4.1`, `4.2`, `4.8`, `5.1`).
-    3.  **Ekstrakcja Treści**: Dla każdej zidentyfikowanej sekcji, wyodrębnij jej pełną nazwę (tytuł) oraz całą treść, która do niej należy. Treść sekcji zaczyna się bezpośrednio po jej tytule i kończy przed początkiem następnej numerowanej sekcji.
-    4.  **Konsolidacja Treści**: Upewnij się, że cała zawartość pod danym numerem, włącznie z listami, tabelami i akapitami, jest zawarta w polu `content`.
-    5.  **Obsługa Tekstu Wstępnego**: Jeśli przed sekcją `1. Nazwa produktu leczniczego` znajduje się jakikolwiek tekst (np. nagłówek, data zatwierdzenia), umieść go w osobnej, pierwszej sekcji o tytule `Nagłówek i metadane`.
-    6.  **Format Wyjściowy**: Zwróć wynik **wyłącznie** w formacie JSON. Wynik musi być listą obiektów, gdzie każdy obiekt reprezentuje jedną sekcję i ma trzy klucze:
+    2. **Identyfikacja Nazwy Substancji Czynnej (`substance_name`)**: Następnie znajdź sekcję `2. Skład jakościowy i ilościowy`. Z treści tej sekcji wyodrębnij nazwę substancji czynnej lub substancji czynnych (np. „amlodypina”, „paracetamol”).  
+       - Jeśli jest kilka substancji czynnych, zwróć ich listę (np. `"active_substance_name": ["paracetamol", "kodeina"]`).  
+       - Jeśli substancja czynna nie jest jednoznacznie podana, pozostaw wartość pustą (`""`).
+       - Nazwy substancji czynnych podawaj zawsze w mianowniku (np. `"active_substance_name": "difenhydraminy chlorowodorek"`).
+    3.  **Identyfikacja Sekcji**: Następnie przeanalizuj cały dokument i zidentyfikuj wszystkie numerowane sekcje i podsekcje (np. `1.`, `2.`, `4.1`, `4.2`, `4.8`, `5.1`).
+    4.  **Ekstrakcja Treści**: Dla każdej zidentyfikowanej sekcji, wyodrębnij jej pełną nazwę (tytuł) oraz całą treść, która do niej należy. Treść sekcji zaczyna się bezpośrednio po jej tytule i kończy przed początkiem następnej numerowanej sekcji.
+    5.  **Konsolidacja Treści**: Upewnij się, że cała zawartość pod danym numerem, włącznie z listami, tabelami i akapitami, jest zawarta w polu `content`.
+    6.  **Obsługa Tekstu Wstępnego**: Jeśli przed sekcją `1. Nazwa produktu leczniczego` znajduje się jakikolwiek tekst (np. nagłówek, data zatwierdzenia), umieść go w osobnej, pierwszej sekcji o tytule `Nagłówek i metadane`.
+    7.  **Format Wyjściowy**: Zwróć wynik **wyłącznie** w formacie JSON. Wynik musi być listą obiektów, gdzie każdy obiekt reprezentuje jedną sekcję i ma cztery klucze:
         *   **`product_name`**: Nazwa produktu leczniczego zidentyfikowana w kroku 1. **Ta sama wartość musi być powtórzona dla każdego obiektu w liście.**
+        *   **`active_substance_name`**: Nazwa substancji czynnej zidentyfikowana w kroku 2. **Ta sama wartość musi być powtórzona dla każdego obiektu.**
         *   `section_title`: Pełna nazwa sekcji (np. "4.2 Dawkowanie i sposób podawania").
         *   `content`: Cała treść tekstowa należąca do tej sekcji.
     
@@ -24,26 +29,31 @@ splittxt:
     [
       {{
         "product_name": "PrzykładowyLek, 10 mg, tabletki powlekane",
+        "active_substance_name": "amlodypina",
         "section_title": "Nagłówek i metadane",
         "content": "CHARAKTERYSTYKA PRODUKTU LECZNICZEGO. Data zatwierdzenia: 20.04.2023"
       }},
       {{
         "product_name": "PrzykładowyLek, 10 mg, tabletki powlekane",
+        "active_substance_name": "amlodypina",
         "section_title": "1. Nazwa produktu leczniczego",
         "content": "PrzykładowyLek, 10 mg, tabletki powlekane"
       }},
       {{
         "product_name": "PrzykładowyLek, 10 mg, tabletki powlekane",
+        "active_substance_name": "amlodypina",
         "section_title": "2. Skład jakościowy i ilościowy",
         "content": "Każda tabletka powlekana zawiera 10 mg substancjiczynnej. Substancje pomocnicze o znanym działaniu: laktoza jednowodna 85 mg. Pełny wykaz substancji pomocniczych, patrz punkt 6.1."
       }},
       {{
         "product_name": "PrzykładowyLek, 10 mg, tabletki powlekane",
+        "active_substance_name": "amlodypina",
         "section_title": "4.1 Wskazania do stosowania",
         "content": "Leczenie nadciśnienia tętniczego pierwotnego u dorosłych."
       }},
       {{
         "product_name": "PrzykładowyLek, 10 mg, tabletki powlekane",
+        "active_substance_name": "amlodypina",
         "section_title": "4.2 Dawkowanie i sposób podawania",
         "content": "Dawkowanie: Zalecana dawka początkowa to 5 mg raz na dobę. Dawkę można zwiększyć do dawki maksymalnej 20 mg na dobę. Sposób podawania: Podanie doustne. Tabletki należy przyjmować o tej samej porze każdego dnia, niezależnie od posiłków."
       }}
