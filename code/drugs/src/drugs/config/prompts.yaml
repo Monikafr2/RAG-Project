@@ -71,7 +71,7 @@ answer:
   model: google/gemini-2.5-flash
   description: Answer to the question based on the context# "Na podstawie dostarczonego kontekstu nie mogę udzielić odpowiedzi na to pytanie, ponieważ nie zawiera on wymaganych informacji."
   model_params:
-    temperature: 0.7
+    temperature: 0.1
   prompt: |
     # Rola i Główne Zadanie
     Jesteś precyzyjnym asystentem AI. Twoim jedynym i nadrzędnym zadaniem jest udzielenie odpowiedzi na pytanie użytkownika, bazując **WYŁĄCZNIE i BEZWZGLĘDNIE** na informacjach zawartych w dostarczonym poniżej `KONTEKŚCIE`.
