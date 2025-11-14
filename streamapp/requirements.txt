@@ -1,1 +1,5 @@
 streamlit
+PyMuPDF 
+pymupdf4llm
+asyncio
+random
