@@ -14,9 +14,23 @@ with open("drugsearcher_logo.png", "rb") as f:
 
 encoded = base64.b64encode(data).decode()
 
+
 @st.dialog("AI Act")
 def ai_act():
-    st.write("Ostrzeżenie...")
+    AI_act_chunk = '''
+    **Ostrzeżenie dotyczące korzystania z aplikacji**\n
+    To narzędzie wykorzystuje sztuczną inteligencję do wyszukiwania informacji w kartach charakterystyki produktów leczniczych i ma wyłącznie charakter informacyjny.\n
+    Ważne ograniczenia:
+
+    - Aplikacja **nie może** być używana do diagnozy medycznej ani zastępować konsultacji z lekarzem lub farmaceutą
+    - System może generować **niepełne lub błędne** informacje
+    - Informacje mogą być **nieaktualne lub niezgodne** z najnowszymi danymi
+    - Nie należy podejmować decyzji dotyczących leczenia wyłącznie na podstawie wyników z tej aplikacji\n
+
+    Przed zastosowaniem jakichkolwiek informacji dotyczących leków zawsze skonsultuj się z lekarzem lub farmaceutą.\n
+    Podstawa prawna: https://artificialintelligenceact.eu/the-act/
+    '''
+    st.write(AI_act_chunk)
 
     if st.button("Rozumiem"):
         st.session_state.dialog_shown = True
@@ -60,7 +74,7 @@ with tab_search:
     st.markdown(
         "Zadaj pytanie dotyczące **Charakterystyki Produktu Leczniczego..**."
     )
-    st.markdown("Ostrzeżenie...")
+    st.markdown(":red[**UWAGA**]: To narzędzie ma charakter wyłącznie informacyjny i nie zastępuje konsultacji z lekarzem lub farmaceutą. System AI może popełniać błędy.")
     query = st.text_input("Pytanie:", key ="query_input")
 
     if st.button("Zapytaj..."):
