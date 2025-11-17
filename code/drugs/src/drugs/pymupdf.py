@@ -7,7 +7,7 @@ import re
 import fitz
 import camelot
 from tqdm import tqdm
-import pymupdf4llm as pymupdf
+import pymupdf4llm
 import pathlib
 import llama_index.core
 
@@ -59,7 +59,7 @@ def pymupdf_to_markdown_with_tables(pdf_path: str,
     #tables = camelot.read_pdf(pdf_path, pages='all')
     # convert to markdown
     
-    result_md = pymupdf.to_markdown(pdf_path, 
+    result_md = pymupdf4llm.to_markdown(pdf_path, 
                                     ignore_code=ignore_code, 
                                     extract_words=extract_words,
                                     table_strategy=table_strategy)
@@ -106,7 +106,7 @@ def pymupdf_to_llama(pdf_path: str,
     if output_path and not os.path.isdir(output_path):
         raise ValueError(f"[ ERROR ] Output path is not a directory")   
 
-    llama_reader = pymupdf.LlamaMarkdownReader()
+    llama_reader = pymupdf4llm.LlamaMarkdownReader()
     # This returns a *list* of Document objects
     docs = llama_reader.load_data(pdf_path)
 
