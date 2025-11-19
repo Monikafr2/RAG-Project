@@ -96,15 +96,18 @@ with tab_search:
 
 with tab_data:
     st.markdown("Dane żródłowe:")
+    # TODO zmigrować do konfigu!!!
+    data_path = os.path.join("/", "app", "data")
     try:
-        file_list = os.listdir(os.path.join("/", "app", "data"))
-        files_dict = {extract_paragraph(os.path.join("/", "app","data", item)): item for item in file_list}
+        file_list = os.listdir(data_path)
+        files_dict = {extract_paragraph(os.path.join(data_path, item)): item for item in file_list}
+        # TODO: None jako default, zeby nieladowal plikow na starcie apki
         option = st.selectbox(
             "Wybierz plik:",
             files_dict.keys(),
         )
         if option is not None:  
-            pdf_url = os.path.join("..", "sample_data", files_dict[option])
+            pdf_url = os.path.join(data_path, files_dict[option])
             display_pdf(pdf_url)
             with open(pdf_url, "rb") as f:
                 st.download_button("Pobierz PDF", f.read(), file_name=files_dict[option])
