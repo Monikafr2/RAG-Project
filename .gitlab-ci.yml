@@ -10,7 +10,7 @@ variables:
 # 🏗️ BUILD STAGE
 build:
   stage: build
-  image: docker:24.0.5
+  image: docker:27
   when: manual
   services:
     - docker:dind
