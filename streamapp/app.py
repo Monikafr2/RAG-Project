@@ -100,7 +100,10 @@ with tab_data:
     data_path = os.path.join("/", "app", "data")
     try:
         file_list = os.listdir(data_path)
-        files_dict = {extract_paragraph(os.path.join(data_path, item)): item for item in file_list}
+        # TODO: redesign it cannot re-parse all files every time!!!
+        # Example: - parse only once and store results in sqlite or json!!!
+        # files_dict = {extract_paragraph(os.path.join(data_path, item)): item for item in file_list}
+        files_dict = {item: item for item in file_list}
         option = st.selectbox(
             "Wybierz plik:",
             files_dict.keys(),
