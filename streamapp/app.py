@@ -101,10 +101,10 @@ with tab_data:
     try:
         file_list = os.listdir(data_path)
         files_dict = {extract_paragraph(os.path.join(data_path, item)): item for item in file_list}
-        # TODO: None jako default, zeby nieladowal plikow na starcie apki
         option = st.selectbox(
             "Wybierz plik:",
             files_dict.keys(),
+            index = None
         )
         if option is not None:  
             pdf_url = os.path.join(data_path, files_dict[option])
