@@ -1,6 +1,8 @@
+
 import streamlit as st
 import base64
 import os
+from file_helper import extract_paragraph, display_pdf
 
 
 st.set_page_config(
@@ -93,12 +95,23 @@ with tab_search:
             st.warning("Pytanie wpisać proszę :)")
 
 with tab_data:
-    st.markdown("Dane żródłowe...")
+    st.markdown("Dane żródłowe:")
     try:
-        for file in os.listdir("/app/data"):
-            st.markdown(f"- {file}")
-    except:
-        st.markdown("Pliki źródłowe tymczasowo niedostępne...")
+        file_list = os.listdir("../sample_data")
+        files_dict = {extract_paragraph(os.path.join("..","sample_data", item)): item for item in file_list}
+        option = st.selectbox(
+            "Wybierz plik:",
+            files_dict.keys(),
+        )
+        if option is not None:  
+            pdf_url = os.path.join("..", "sample_data", files_dict[option])
+            display_pdf(pdf_url)
+            with open(pdf_url, "rb") as f:
+                st.download_button("Pobierz PDF", f.read(), file_name=files_dict[option])
+
+    except Exception as e:
+        st.error(f"Błąd: {e}")
+    
 
 with tab_upload:
     st.markdown("Załaduj pliki")
