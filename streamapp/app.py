@@ -97,8 +97,8 @@ with tab_search:
 with tab_data:
     st.markdown("Dane żródłowe:")
     try:
-        file_list = os.listdir("../sample_data")
-        files_dict = {extract_paragraph(os.path.join("..","sample_data", item)): item for item in file_list}
+        file_list = os.listdir(os.path.join("/", "app", "data"))
+        files_dict = {extract_paragraph(os.path.join("/", "app","data", item)): item for item in file_list}
         option = st.selectbox(
             "Wybierz plik:",
             files_dict.keys(),
