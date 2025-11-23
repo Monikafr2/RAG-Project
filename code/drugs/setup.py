@@ -35,6 +35,8 @@ setup(
     python_requires='>=3.8',
     install_requires=[
         'PyMuPDF>=1.23.0',  # fitz
+        'pymupdf-layout>=0.1.0',  # pymupdf.layout
+        'pymupdf4llm>=0.0.8',  # pymupdf4llm
         'camelot-py[cv]>=0.11.0',
         'tqdm>=4.66.0',
         'chromadb>=0.4.0',
@@ -42,6 +44,7 @@ setup(
         'aiohttp>=3.9.0',
         'tiktoken>=0.5.0',
         'PyYAML>=6.0',
+        'llama-index-core>=0.9.0',  # llama_index.core
     ],
     extras_require={
         'dev': [
