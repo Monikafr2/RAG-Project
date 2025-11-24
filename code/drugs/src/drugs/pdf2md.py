@@ -7,6 +7,7 @@ import re
 
 import pymupdf.layout
 import pymupdf4llm
+from pymupdf4llm.helpers import utils
 
 from tqdm import tqdm
 
@@ -31,9 +32,33 @@ def pdf2md(pdf_path: str, output_path: str = None)-> (str, str):
         raise ValueError(f"[ ERROR ] Unsupported input file format - supporting only pdf files")
     if output_path and not os.path.isdir(output_path):
         raise ValueError(f"[ ERROR ] Output path is not a directory")   
+    
+    original_clean_tables = utils.clean_tables
 
-    doc = pymupdf.open(pdf_path)
-    result_md = pymupdf4llm.to_markdown(doc, header=False, footer=False)
+   
+    def safe_clean_tables(page, blocks):
+        """
+        Safe wrapper around original clean_tables function.
+
+        Args:
+            page (Page): Page object
+            blocks (list): List of blocks
+
+        Returns:
+            list: List of blocks
+        """
+        try:
+            return original_clean_tables(page, blocks)
+        except Exception as e:
+            print(f"[ WARNING ] clean_tables skipped on page {page.number}: {e}")
+            return
+    
+    utils.clean_tables = safe_clean_tables
+    try:
+        doc = pymupdf.open(pdf_path)
+        result_md = pymupdf4llm.to_markdown(doc, header=False, footer=False)
+    finally:
+        utils.clean_tables = original_clean_tables
     
     # save to markdown
     if output_path:
@@ -46,4 +71,3 @@ def pdf2md(pdf_path: str, output_path: str = None)-> (str, str):
             f.write(result_md)
 
     return (result_md, output_path)
-
