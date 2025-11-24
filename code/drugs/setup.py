@@ -34,9 +34,9 @@ setup(
     package_dir={'': 'src'},
     python_requires='>=3.8',
     install_requires=[
-        'PyMuPDF>=1.23.0',  # fitz
+        'PyMuPDF>=1.26.0',  # fitz
         'pymupdf-layout>=0.1.0',  # pymupdf.layout
-        'pymupdf4llm>=0.0.8',  # pymupdf4llm
+        'pymupdf4llm>=0.2.2',  # pymupdf4llm
         'camelot-py[cv]>=0.11.0',
         'tqdm>=4.66.0',
         'chromadb>=0.4.0',
