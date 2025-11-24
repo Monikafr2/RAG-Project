@@ -68,7 +68,7 @@ setup(
     ],
     entry_points={
         'console_scripts': [
-            # Add any CLI commands here if needed
+            'drugs=drugs.cli:main',
         ],
     },
 )

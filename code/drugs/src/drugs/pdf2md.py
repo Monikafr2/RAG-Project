@@ -33,7 +33,7 @@ def pdf2md(pdf_path: str, output_path: str = None)-> (str, str):
         raise ValueError(f"[ ERROR ] Output path is not a directory")   
 
     doc = pymupdf.open(pdf_path)
-    md = pymupdf4llm.to_markdown(doc, header=False, footer=False)
+    result_md = pymupdf4llm.to_markdown(doc, header=False, footer=False)
     
     # save to markdown
     if output_path:
@@ -46,5 +46,4 @@ def pdf2md(pdf_path: str, output_path: str = None)-> (str, str):
             f.write(result_md)
 
     return (result_md, output_path)
-
 
