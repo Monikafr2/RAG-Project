@@ -20,11 +20,17 @@ def mod(monkeypatch):
     pymupdf = types.ModuleType("pymupdf")
     pymupdf.layout = types.ModuleType("pymupdf.layout")
     pymupdf4llm = types.ModuleType("pymupdf4llm")
+    pymupdf4llm.helpers = types.ModuleType("pymupdf4llm.helpers")
+    
+    class DummyUtils:
+        pass
+    pymupdf4llm.helpers.utils = DummyUtils()
 
     # Inject them into sys.modules so 'import pymupdf.layout' and 'import pymupdf4llm' work
     monkeypatch.setitem(sys.modules, "pymupdf", pymupdf)
     monkeypatch.setitem(sys.modules, "pymupdf.layout", pymupdf.layout)
     monkeypatch.setitem(sys.modules, "pymupdf4llm", pymupdf4llm)
+    monkeypatch.setitem(sys.modules, "pymupdf4llm.helpers", pymupdf4llm.helpers)
 
     # Import the target module after stubbing dependencies
     module = importlib.import_module("drugs.pdf2md")
