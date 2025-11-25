@@ -1,0 +1,993 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Towards a more general drug target interaction prediction model using transfer learning</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2023">2023</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Derwin</forename><surname>Suhartono</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Muhammad</forename><forename type="middle">Rizki Nur</forename><surname>Majiid</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Alif</forename><forename type="middle">Tri</forename><surname>Handoyo</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pandu</forename><surname>Wicaksono</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Henry</forename><surname>Lucky</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Computer Science Department</orgName>
+								<orgName type="department" key="dep2">School of Computer Science</orgName>
+								<orgName type="institution">Bina Nusantara University</orgName>
+								<address>
+									<postCode>11480</postCode>
+									<settlement>Jakarta</settlement>
+									<country key="ID">Indonesia</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Towards a more general drug target interaction prediction model using transfer learning</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Procedia Computer Science</title>
+						<title level="j" type="abbrev">Procedia Computer Science</title>
+						<idno type="ISSN">1877-0509</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">216</biblScope>
+							<biblScope unit="page" from="370" to="376"/>
+							<date type="published" when="2023" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">FCBEEDE7F781F182315AEA71BC8D2A43</idno>
+					<idno type="DOI">10.1016/j.procs.2022.12.148</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>drug-target interaction</term>
+					<term>transfer learning</term>
+					<term>drug discovery</term>
+					<term>deep learning</term>
+					<term>SMILES drug-target interaction</term>
+					<term>transfer learning</term>
+					<term>drug discovery</term>
+					<term>deep learning</term>
+					<term>SMILES</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>The topic of Drug-Target Interaction (DTI) topic has emerged nowadays since the COVID-19 outbreaks.</s><s>DTI is one of the stages of finding a new cure for a recent disease.</s><s>It determines whether a chemical compound would affect a particular protein, known as binding affinity.</s><s>Recently, significant efforts have been devoted to artificial intelligence (AI) powered DTI.</s><s>However, the use of transfer learning in DTI has not been explored extensively.</s><s>This paper aims to make a more general DTI model by investigating DTI prediction method using Transfer learning.</s><s>Three popular models will be tested and observed: CNN, RNN, and Transformer.</s><s>Those models combined in several scenarios involving two extensive public datasets on DTI (BindingDB and DAVIS) to find the most optimum architecture.</s><s>In our finding, combining the CNN model and BindingDB as the source data became the most recommended pre-trained model for real DTI cases.</s><s>This conclusion was proved with the 6% AUPRC increase after fine-tuning the BindingDB pre-trained model to DAVIS dataset than without pre-training the model first.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Identifying drug interactions and the target drug (protein) is the most crucial in drug discovery.</s><s>The main goal of drug discovery is to find safe and effective drugs to cure diseases <ref type="bibr" target="#b0">[1]</ref>.</s><s>All drug development processes, from target</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Identifying drug interactions and the target drug (protein) is the most crucial in drug discovery.</s><s>The main goal of drug discovery is to find safe and effective drugs to cure diseases <ref type="bibr" target="#b0">[1]</ref>.</s><s>All drug development processes, from target identification to clinical trials, are costly and time-consuming at each stage.</s><s>Drug Target Interaction (DTI) helps describe the level of attachment of drug compounds to target proteins <ref type="bibr" target="#b1">[2]</ref>.</s><s>Due to the high cost of the experiment, it is necessary to develop a suitable computational tool that can accurately detect interactions between drug compounds and target proteins.</s></p><p><s>Recently, significant efforts have been devoted to artificial intelligence (AI) powered DTI, enabling cost-effective development strategies in academia and the pharmaceutical industry.</s><s>Leveraging deep neural networks can provide an advantage in understanding complex biological spatial contexts.</s><s>Due to the remarkable success of deep learning in computer vision, speech recognition, and Natural Language Processing (NLP), deep learning models are also widely used for DTI prediction.</s><s>In predicting DTI, there are at least two main parts to do, namely encoding methods and DTI prediction methods <ref type="bibr" target="#b2">[3]</ref>.</s><s>The encoding method will label the input data with a character-based dictionary.</s><s>Like in DeepDTA <ref type="bibr" target="#b3">[4]</ref>, with a dictionary like {'C':1,'H':2,'N':3,...,'=':63}, drugs with sequences like 'CN=C=O' are labeled as [1 3 63 1 63 5] using the simplified molecular input line entry system (SMILES).</s><s>Models using SMILES can be used to predict chemical reactions.</s><s>DTI prediction methods are seen as binary classification problem <ref type="bibr" target="#b0">[1]</ref>.</s><s>This approach uses a binary dataset with labels of ones and zeros for known and unknown interactions.</s></p><p><s>Several learning-based algorithms have been developed to predict drug-target interactions, such as KronRLS <ref type="bibr" target="#b4">[5]</ref> to predict DTI based on chemical structure and protein sequences and SimBoost <ref type="bibr" target="#b5">[6]</ref> to predict drug-target binding affinities.</s><s>When it comes to DTI modeling, the most frequently used prediction method <ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b8">[8]</ref><ref type="bibr" target="#b9">[9]</ref><ref type="bibr" target="#b10">[10]</ref>, is by using 1D descriptors for each drug and target.</s><s>However, just like most tasks in deep learning, the task of DTI sometimes is treated as benchmarking with specific datasets and researchers are competing to get higher accuracies in the scoreboard.</s><s>This can be misleading, as the model, which is trained with specific dataset, may not be able to perform well in real life testing as different datasets can have different characteristics.</s><s>For the model to be able to perform well in real life testing, it needs to be more general in nature.</s></p><p><s>Due to the ability of deep learning to learn features automatically, several deep learning methods are starting to be applied to DTI, such as transfer learning methods.</s><s>Transfer learning is a method to use a model that has been trained on a data to other data that is different but still in the same clump <ref type="bibr" target="#b0">[1]</ref>.</s><s>Thus, this method will lead the model to be more general.</s><s>Recently, transfer learning methods have attracted attention in the field of bioinformatics.</s><s>Parts of this research include degeneration of biological systems <ref type="bibr" target="#b11">[11]</ref>, single-cell Ribonucleic Acid (RNA) sequencing <ref type="bibr" target="#b12">[12]</ref>, drug sensitivity prediction <ref type="bibr" target="#b13">[13]</ref>, and patient response estimation <ref type="bibr" target="#b14">[14]</ref>.</s><s>In drug discovery, transfer learning is applied mainly in three aspects: molecular property and activity prediction (including DTI), molecule generation, and structurebased virtual screening <ref type="bibr" target="#b15">[15]</ref>.</s><s>Transfer learning is an essential method in machine learning development to solve the fundamental problem of the lack of data for training <ref type="bibr" target="#b15">[15]</ref>.</s><s>For example, molecular generative models typically pretrain the model on a large dataset, such as Chemical European Molecular Biology (ChEMBL) <ref type="bibr" target="#b16">[16]</ref>, and then train the model on a specific target dataset using smaller data to generate a particular functional molecule.</s><s>Then the second model was initialized with the parameters obtained from the first model <ref type="bibr" target="#b17">[17]</ref>.</s><s>Transfer learning can fix data lack problems by fine-tuning pre-trained models that have been trained previously using large datasets <ref type="bibr" target="#b17">[17]</ref>.</s></p><p><s>The model used for DTI prediction can be combined with the transfer learning method.</s><s>Bonggun et al. <ref type="bibr" target="#b18">[18]</ref> imported a molecular representation model learned from the PubChem database <ref type="bibr" target="#b19">[19]</ref> and applied it to the DTI model to improve performance.</s><s>Transfer learning methods also can be used in the de novo stage <ref type="bibr" target="#b20">[20]</ref>.</s><s>However, building and evaluating deep learning models to make predictions requires programming skills and an in-depth understanding of chemical drugs.</s><s>Therefore, integrating data preparation with modeling becomes more difficult <ref type="bibr" target="#b21">[21]</ref>.</s><s>It is for this reason that many data scientists prefer to use specialized frameworks because of the ease with which they develop models.</s><s>One of the frameworks is DeepPurpose <ref type="bibr" target="#b22">[22]</ref>.</s></p><p><s>To make a more general DTI model, in this paper we investigate DTI prediction method using Transfer learning.</s><s>Transfer learning concepts can formulate the binary DTI problem in a more realistic situation.</s><s>Even in the drug discovery process (especially when designing new drugs/proteins), some known interactions are insufficient to create a good model.</s><s>Therefore, transferring knowledge from the related source dataset to the target dataset would be helpful.</s><s>We use publicly available datasets for our experiment, namely BindingDB <ref type="bibr" target="#b1">[2]</ref> and DAVIS <ref type="bibr" target="#b2">[3]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Method</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Dataset</head><p><s>In this paper, we use two datasets, BindingDB <ref type="bibr" target="#b1">[2]</ref> and DAVIS <ref type="bibr" target="#b2">[3]</ref>.</s><s>BindingDB is a publicly available dataset containing measured binding affinities focusing on drug and target (protein) interactions.</s><s>The DAVIS dataset is fully populated with the observed binding affinities for all 68 drugs and 442 target pairs as measured by Kd (kinase dissociation constant) values.</s><s>Both datasets use SMILES as their drug representation, which is easier to process, since SMILES representation is string.</s><s>To make the transfer learning easier, we binarize the datasets using default threshold from DeepPurpose framework <ref type="bibr" target="#b22">[22]</ref>, resulting in two labels for each drug-target pair: "1" or "0".</s><s>A "1" label means that the drug-target pair has strong interaction, which means that the drug could significantly change the protein.</s><s>Meanwhile, the "0" label means that the drug-target pair has weak interaction, which means there will be no significant change to the protein.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Experiment setting</head><p><s>In this paper There are two commonly used transfer learning approaches: (1) the develop model approach and (2) the pre-trained model approach.</s><s>The developed model approach consists of four stages as seen in Fig. <ref type="figure" target="#fig_0">1</ref>.</s><s>The first step is selecting the source model; this stage determines the model architecture and datasets with an enormous number that can be used as source datasets.</s><s>The second step is developing the source model; at this stage, the predetermined architecture is trained using the source dataset until the model can perform well with the data.</s><s>The next step is reusing the model; this stage continues the model's training process using a dataset that will be used as a parameter for evaluating the model's performance.</s><s>Model tuning, this last stage aims to get the best evaluation results by adjusting the values of the hyperparameters.</s></p><p><s>While in the pre-trained model approach, only three stages are carried out.</s><s>The stage omitted from this approach is the stage of developing the source model because, in selecting the source model, the chosen architecture is a pretrained model.</s><s>Pre-trained model is an architectural model that already stores the weight values from the training results using a public dataset.</s><s>In addition, the stages of reusing and tuning the model are the same as the developed model approach 23 .</s><s>This study uses a developed model approach because it wants to determine the source dataset manually.</s><s>In this case, two datasets will be used: BindingDB and DAVIS.</s><s>The two datasets will alternately be tested as a source dataset and a fine-tuning dataset.</s><s>The models are built using a combination of Convolutional Neural Network (CNN), Convolutional Neural Network -Recurrent Neural Network (CNN-RNN), and Transformers using DeepPurpose framework <ref type="bibr" target="#b22">[22]</ref>.</s><s>Table <ref type="table" target="#tab_0">1</ref> contains details of the combination of experiments that will be carried out.</s><s>Experiments that do not have a source dataset do not apply transfer learning, which we call the direct training method.</s><s>All experiments were trained for 100 epochs with a learning rate and batch sizes of 0.001 and 256, respectively.</s></p><p><s>The value of the hyperparameters itself follows the best results from previous studies 4 .</s><s>Each dataset will be divided into three sets; 70% as the training set, 10% as the validation set, and 20% for the testing set.</s><s>Area Under Precision-Recall Curve (AUPRC) was chosen as the evaluation metric because most of the DTI classification cases use this metric <ref type="bibr" target="#b3">[4]</ref>.</s></p><p><s>AUPRC is the percentage of the area under the curve between the precision and recall axes.</s><s>Precision and recall are metrics that are often used in classification cases because they can reduce evaluation problems in imbalanced data.</s></p><p><s>In addition, Area Under Receiver-Operating Curve (AUROC) is also used for comparison.</s><s>The AUROC is calculated as the area under the Receiver Operating Characteristic (ROC) curve.</s><s>A ROC curve shows the trade-off between True Positive Rate (TPR) and False Positive Rate (FPR) across different decision thresholds.</s><s>Each dataset will be observed eight times with various scenarios.</s><s>So, in total, there will be 16 trials summarized in Table <ref type="table" target="#tab_0">1</ref>.</s><s>All the observations already covered the combinations of three popular models: Transformer, CNN, and RNN.</s><s>The drug and target (protein) data in every scenario will be processed with separate models using the ensemble method.</s><s>All trials served in the table will already have been fine-tuned.</s></p><formula xml:id="formula_0">1 ✓ ✓ ✓ 2 ✓ ✓ ✓ 3 ✓ ✓ ✓ 4 ✓ ✓ ✓ 5 ✓ ✓ ✓ 6 ✓ ✓ ✓ 7 ✓ ✓ ✓ 8 ✓ ✓ ✓ 9 ✓ ✓ ✓ ✓ 10 ✓ ✓ ✓ ✓ 11 ✓ ✓ ✓ ✓ 12 ✓ ✓ ✓ ✓ 13 ✓ ✓ ✓ ✓ 14 ✓ ✓ ✓ ✓ 15 ✓ ✓ ✓ ✓ 16 ✓ ✓ ✓ ✓</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and Discussion</head><p><s>In this section, we present our experiment results and discuss them further, starting from all results that are gained from experiment mentioned in section 2. The results that are gained using direct training method are shown in Fig. <ref type="figure" target="#fig_1">2</ref>. Overall, the models work better on BindingDB dataset than DAVIS dataset.</s><s>Surprisingly, the best performing model for BindingDB is the CNN-CNN with AUROC of 95.3% and AUPRC of 88.37%, meanwhile the models with Transformer have lower performance scores.</s><s>As for DAVIS, CNN-CNN also has the best performance score.</s><s>However, there is a big gap between AUROC and AUPRC (AUROC of 93.95% and AUPRC of 59.52%), which indicates the imbalance level of the dataset is extremely high and the model could not solve the imbalance problem, especially for the Transformer models with almost 60% gap.</s><s>Fig. <ref type="figure" target="#fig_2">3</ref> shows the results from the transfer learning method.</s><s>On the left side, the results from pre-training the models on DAVIS dataset, then fine-tuning them on BindingDB dataset are shown.</s><s>In comparison to the results from direct training on BindingDB dataset, we can see almost no difference in performance, indicating that the transfer learning method failed to increase the performance for this case.</s><s>On the contrary, the right side of Fig. <ref type="figure" target="#fig_2">3</ref>, which is the results from pre-training the models on BindingDB dataset, then fine-tuning them on DAVIS dataset, shows increment on both AUROC and AUPRC for all models, especially the Transformer CNN-RNN.</s><s>This difference on performance increment shows that DAVIS is not a good dataset to be used as source dataset, as it is imbalanced.</s><s>Instead, BindingDB can be a good source dataset as it increases the performance for the models that are fine-tuned with DAVIS.</s></p><p><s>For more thorough discussion, we also present the results in three aspects: (1) the models, (2) the datasets, and (3) the transfer learning method.</s><s>The comparison between the models used to see the best performing model.</s><s>Table <ref type="table" target="#tab_1">2</ref> summarizes the experimental results of each model with the average AUPRC and time cost.</s><s>The best score was obtained with a CNN decoder for both the drug and the target.</s><s>The use of Transformer as a decoder does not seem to meet expectations, even the average AUPRC does not reach 50%.</s><s>This proves that the use of an encoder designed specifically for sequential data does not seem to be so important in this case.</s><s>Table <ref type="table" target="#tab_2">3</ref> compares the mean AUPRC and time costs of the trials using each of the data.</s><s>The AUPRC value of the model trained and tested using BindingDB far outperforms the model using DAVIS data.</s><s>This may be due to BindingDB's much larger amount of data, allowing deep learning models to learn more effectively.</s><s>Another possible factor is the high false positive rate generated by the DAVIS-trained model, given that the AUPRC is very sensitive to this.</s><s>The large size of the BindingDB dataset also underlies the reason why the average training time is up to 2.5 times longer than DAVIS.</s><s>The core experiment of this research is to investigate further the transfer learning method for DTI.</s><s>Table <ref type="table" target="#tab_3">4</ref> contains the average AUPRC results from experiments that use transfer learning and those that do not.</s><s>In the experiment using BindingDB as the target dataset, the application of transfer learning from DAVIS did not seem to succeed in increasing the AUPRC value in the test data.</s><s>In contrast to the DAVIS target dataset, the use of BindingDB as the source dataset succeeded in increasing the AUPRC by up to 6%.</s><s>This result indicates that BindingDB could act better as source dataset than DAVIS.</s><s>We hypothesize that the amount of data in BindingDB is larger than DAVIS, thus make it a better option to be a source dataset.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusion</head><p><s>There are some interesting findings in this study.</s><s>The first is CNN's performance, which consistently outperforms decoders using CNN-RNN and Transformers, which have been known to be effective in dealing with sequential data.</s><s>Of course, these findings need to be explored further to find the cause.</s><s>The second is that the performance of the model trained using DAVIS is very far from expectations, in contrast to BindingDB which produces a high AUPRC and AUROC value.</s><s>Even pre-trained models with DAVIS dataset produce slightly lower AUPRC than non-pre-trained models that are directly trained on BindingDB.</s><s>This case may be caused by the high imbalance in the dataset.</s><s>Therefore, it can be concluded that the implementation of transfer learning results in better model performance in this DTI case when the source dataset is good.</s><s>BindingDB is good enough to be used as a source dataset, this is proven in this study by consistently improving model performance compared to non-pre-trained models.</s><s>For future works, we can explore on more datasets to be used as source dataset and finetuning dataset, also more model variations.</s><s>We can also explore how to make an imbalanced dataset like DAVIS to be a better source dataset.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Transfer Learning Steps with Develop Model Approach</s></p></div></figDesc><graphic coords="3,38.70,443.60,447.97,78.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Results of direct training on BindingDB (left); Results of direct training on DAVIS (right)</s></p></div></figDesc><graphic coords="4,37.85,530.28,222.24,130.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Results of transfer learning with DAVIS as source dataset and BindingDB as Fine-tuning dataset (left); Results of transfer learning with BindingDB as source dataset and DAVIS as Fine-tuning dataset (right)</s></p></div></figDesc><graphic coords="5,38.70,168.25,224.51,132.95" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc><div><p><s>Experimental Scenarios of Datasets and Encoders Combination</s></p></div></figDesc><table><row><cell>No</cell><cell>Source Dataset BindingDB DAVIS</cell><cell>Fine-tuning Dataset BindingDB DAVIS</cell><cell>Drug Encoder CNN CNN-RNN</cell><cell>Target Encoder Transformer CNN</cell><cell>CNN-RNN</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 .</head><label>2</label><figDesc><div><p><s>Model Comparison</s></p></div></figDesc><table><row><cell>Drug Encoder</cell><cell>Target Encoder</cell><cell>Average AUPRC</cell><cell>Average AUROC</cell></row><row><cell>CNN</cell><cell>CNN</cell><cell>76.06%</cell><cell>94.87%</cell></row><row><cell>CNN-RNN</cell><cell>CNN-RNN</cell><cell>72.57%</cell><cell>93.92%</cell></row><row><cell>Transformer</cell><cell>CNN</cell><cell>45.32%</cell><cell>80.82%</cell></row><row><cell>Transformer</cell><cell>CNN-RNN</cell><cell>44.04%</cell><cell>78.38%</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3 .</head><label>3</label><figDesc><div><p><s>Dataset Comparison</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Average AUPRC</cell><cell>Average AUROC</cell></row><row><cell>BindingDB</cell><cell>81.43%</cell><cell>91.33%</cell></row><row><cell>DAVIS</cell><cell>34.75%</cell><cell>80.75%</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4 .</head><label>4</label><figDesc><div><p><s>Transfer Learning Comparison</s></p></div></figDesc><table><row><cell>Source Dataset</cell><cell>Target Dataset</cell><cell>Average AUPRC</cell><cell>Average AUROC</cell></row><row><cell>None</cell><cell>BindingDB</cell><cell>81.43%</cell><cell>91.33%</cell></row><row><cell>DAVIS</cell><cell>BindingDB</cell><cell>81.08%</cell><cell>91.28%</cell></row><row><cell>None</cell><cell>DAVIS</cell><cell>34.75%</cell><cell>80.75%</cell></row><row><cell>BindingDB</cell><cell>DAVIS</cell><cell>40.72%</cell><cell>84.62%</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p><s>Suhartono et al / Procedia Computer Science 00 (2020) 000-000</s></p></note>
+		</body>
+		<back>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<monogr>
+		<title level="m" type="main">Computational prediction of drug-target interactions using chemogenomic approaches: an empirical survey. Brief Bioinform [Internet]</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ezzat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Kwoh</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bby002</idno>
+		<ptr target="https://doi.org/10.1093/bib/bby002" />
+		<imprint>
+			<date type="published" when="2019-07-19">2019 Jul 19</date>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1337" to="1357" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">BindingDB: a web-accessible database of experimentally determined protein-ligand binding affinities</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Jorissen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Gilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="98" to="201" />
+			<date type="published" when="2007-01">2007 Jan</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Comprehensive analysis of kinase inhibitor selectivity</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Hunt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Herrgard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ciceri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Wodicka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pallares</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1046" to="1051" />
+			<date type="published" when="2011-10">2011 Oct</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">DeepDTA: deep drug-target binding affinity prediction</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Öztürk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Özgür</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ozkirimli</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/bty593</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/bty593" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="821" to="829" />
+			<date type="published" when="2018-09-01">2018 Sep 1</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Toward more realistic drug-target interaction predictions</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Pahikkala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Airola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pietilä</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shakyawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Szwajda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbu010</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbu010" />
+	</analytic>
+	<monogr>
+		<title level="j">Brief Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="325" to="337" />
+			<date type="published" when="2015-03-01">2015 Mar 1</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">SimBoost: a read-across approach for predicting drug-target binding affinities using gradient boosting machines</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Heidemeyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cherkasov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ester</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13321-017-0209-z</idno>
+		<ptr target="https://doi.org/10.1186/s13321-017-0209-z" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cheminform</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">24</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Polypharmacology modelling using proteochemometrics (PCM): Recent methodological developments, applications to target families, and future prospects</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cortés-Ciriano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">U</forename><surname>Ain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Subramanian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">B</forename><surname>Lenselink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Méndez-Lucio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Ijzerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="s">Suhartono et al / Procedia Computer Science</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="0" to="000" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">MedChemComm</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Distributed representations ofwords and phrases and their compositionality</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mikolov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Sutskever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Corrado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dean</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Deep-Learning-Based Drug-Target Interaction Prediction</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Niu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Proteome Res</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Are 2D fingerprints still valuable for drug discovery?</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Sresht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Mathiowetz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Wei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys Chem Chem Phys</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A Transfer Learning Approach for Predictive Modeling of Degenerate Biological Systems</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baydogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Wang</forename><forename type="middle">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.1080/00401706.2015.1044117</idno>
+		<ptr target="https://doi.org/10.1080/00401706.2015.1044117" />
+	</analytic>
+	<monogr>
+		<title level="j">Technometrics</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="362" to="373" />
+			<date type="published" when="2015-07-03">2015 Jul 3</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Using transfer learning from prior reference knowledge to improve the clustering of single-cell RNA-Seq data</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mieth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jrf</forename><surname>Hockley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Görnitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mmc</forename><surname>Vidovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gutteridge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">20353</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Transfer Learning Approaches to Improve Drug Sensitivity Prediction in Multiple Myeloma Patients</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Turki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jtl</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Access</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="7381" to="7393" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">PRECISE: a domain adaptation approach to transfer predictors of drug response from pre-clinical models to tumors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mourragui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Loog</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Van De Wiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mjt</forename><surname>Reinders</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lfa</forename><surname>Wessels</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btz372</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btz372" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="510" to="519" />
+			<date type="published" when="2019-07-15">2019 Jul 15</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A Survey on Transfer Learning -{IEEE} Xplore Document</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans Knowl Data Eng</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1345" to="1359" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The ChEMBL database in 2017</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gaulton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hersey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nowotka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Bento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chambers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mendez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="945" to="954" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Transfer Learning for Drug Discovery</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Ouyang</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.9b02147</idno>
+		<ptr target="https://doi.org/10.1021/acs.jmedchem.9b02147" />
+	</analytic>
+	<monogr>
+		<title level="j">J Med Chem</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<biblScope unit="page" from="8683" to="8694" />
+			<date type="published" when="2020-08-27">2020 Aug 27</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<monogr>
+		<title level="m" type="main">Self-Attention Based Molecule Representation for Predicting Drug-Target Interaction</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ho</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">PubChem substance and compound databases</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Thiessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Bolton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gindulyte</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1202" to="1213" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Direct steering of de novo molecular generation with descriptor conditional recurrent neural networks</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Kotsias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Arús-Pous</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Engkvist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tyrchan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Bjerrum</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s42256-020-0174-5</idno>
+		<ptr target="https://doi.org/10.1038/s42256-020-0174-5" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Mach Intell</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="254" to="265" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Analyzing Learned Molecular Representations for Property Prediction</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jin</forename><forename type="middle">W</forename><surname>Coley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Eiden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Chem Inf Model</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">DeepPurpose: a deep learning library for drug-target interaction prediction</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Glass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zitnik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btaa1005</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btaa1005" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">22-23</biblScope>
+			<biblScope unit="page" from="5545" to="5547" />
+			<date type="published" when="2020-12-01">2020 Dec 1</date>
+		</imprint>
+	</monogr>
+	<note>Internet</note>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<monogr>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Olivas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jdm</forename><surname>Guerrero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Martinez</forename><surname>Sober</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Magdalena</forename><surname>Benedito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Serrano</forename><surname>López</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename></persName>
+		</author>
+		<title level="m">Handbook of research on machine learning applications and trends: Algorithms, methods, and techniques. Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods, and Techniques</title>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

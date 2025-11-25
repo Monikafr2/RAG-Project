@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Domain alignment method based on masked variational autoencoder for predicting patient anticancer drug response</title>
+				<funder ref="#_JhDY8TC #_xtSfwWa">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-03-14">14 March 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Wei</forename><surname>Dai</surname></persName>
+							<email>daiwei@kust.edu.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Technology Application Key Lab of Yunnan Province</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gong</forename><surname>Chen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wei</forename><surname>Peng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Technology Application Key Lab of Yunnan Province</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chuyue</forename><surname>Chen</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Xiaodong</forename><surname>Fu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Technology Application Key Lab of Yunnan Province</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Li</forename><surname>Liu</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Lijun</forename><surname>Liu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Technology Application Key Lab of Yunnan Province</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ning</forename><surname>Yu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Technology Application Key Lab of Yunnan Province</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Computing Sciences</orgName>
+								<orgName type="institution" key="instit1">State University of New York</orgName>
+								<orgName type="institution" key="instit2">The College at Brockport</orgName>
+								<address>
+									<addrLine>350 New Campus Drive</addrLine>
+									<postCode>14422</postCode>
+									<settlement>Brockport</settlement>
+									<region>NY</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="department">Faculty of Information Engineering and Automation</orgName>
+								<orgName type="institution">Kunming University of Science and Technology</orgName>
+								<address>
+									<postCode>650050</postCode>
+									<settlement>Kunming</settlement>
+									<region>China</region>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Domain alignment method based on masked variational autoencoder for predicting patient anticancer drug response</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Methods</title>
+						<title level="j" type="abbrev">Methods</title>
+						<idno type="ISSN">1046-2023</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">238</biblScope>
+							<biblScope unit="page" from="61" to="73"/>
+							<date type="published" when="2025-03-14">14 March 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">5C3C8102BF9D3171FB4A9221D393F0BC</idno>
+					<idno type="DOI">10.1016/j.ymeth.2025.03.012</idno>
+					<note type="submission">Received 19 August 2024; Received in revised form 3 February 2025; Accepted 14 March 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Patients&apos; response to anticancer drugs Transfer learning Domain alignment Mask predictor</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Predicting the patient's response to anticancer drugs is essential in personalized treatment plans.</s><s>However, due to significant distribution differences between cell line data and patient data, models trained well on cell line data may perform poorly on patient anticancer drug response predictions.</s><s>Some existing methods use transfer learning strategies to implement domain feature alignment between cell lines and patient data and leverage knowledge from cell lines to predict patient anticancer drug responses.</s><s>This study proposes a domain alignment method based on masked variational autoencoders, MVAEDA, to predict patient anticancer drug responses.</s><s>The model constructs multiple variational autoencoders (VAEs) and mask predictors to extract specific and domaininvariant features of cell lines and patients.</s><s>Then, it masks and reconstructs the gene expression matrix, using generative adversarial training to learn domain-invariant features from the cell line and patient domains.</s><s>These domain-invariant features are then used to train a classifier.</s><s>Finally, the final trained model predicts the anticancer drug response in the target domain.</s><s>Our model is experimentally evaluated on the clinical dataset and the preclinical dataset.</s><s>The results show that our method performs better than other state-of-the-art methods.</s></p><p><s>☆ This article is part of a special issue entitled: 'Natural language processing -YMETH' published in Methods.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Cancer remains a leading cause of death worldwide despite advancements in diagnosis and treatment.</s><s>Individual patient responses to anticancer drugs vary significantly due to cancer heterogeneity, highlighting the need for personalized therapy.</s><s>Hence, accurate drug response prediction can optimize treatment outcomes, minimize side effects, and reduce unnecessary costs.</s><s>Recently, large-scale drug screening projects like the Cancer Cell Line Encyclopedia (CCLE) <ref type="bibr" target="#b0">[1]</ref> and the Genomics of Drug Sensitivity in Cancer (GDSC) <ref type="bibr" target="#b1">[2]</ref> have generated valuable cell line-drug response datasets for developing computational models to predict anticancer drug response.</s><s>Although patient gene expression data are richly recorded.</s><s>The distribution gap between cell line and patient data hinders the effectiveness of models trained solely on cell lines.</s><s>Previous works like DeepDSC <ref type="bibr" target="#b2">[3]</ref>, DeepCDR <ref type="bibr" target="#b3">[4]</ref>, DIPK <ref type="bibr" target="#b4">[5]</ref>, VAE-XGBoost <ref type="bibr" target="#b5">[6]</ref>, MOFGCN <ref type="bibr" target="#b6">[7]</ref> and NIHGCN <ref type="bibr" target="#b7">[8]</ref> have made significant strides in predicting drug response in cell lines using various approaches.</s><s>DeepDSC employs autoencoders and Morgan fingerprints, DeepCDR and DIPK combine multi-omics features, VAE-XGBoost uses variational autoencoders and XGBoost, and MOFGCN and NIHGCN utilize heterogeneous graph convolution.</s><s>Despite their success on cell lines, these models often struggle to generalize to patient data, such as The Cancer Genome Atlas (TCGA).</s></p><p><s>Transfer learning <ref type="bibr" target="#b8">[9]</ref> can effectively solve the above problems.</s><s>Its core idea is to apply the knowledge learned in the source domain to the target domain for downstream tasks, so that the model can adapt to the environment of the target domain and improve the model performance.</s><s>When predicting the response of patients to anticancer drugs, transfer learning regards cancer cell line data as the source domain and clinical cancer patient data as the target domain.</s><s>A variety of transfer learningbased methods for predicting drug response have been proposed, which can be roughly divided into two categories.</s><s>One is the model-based approach, which consists of two stages: the first stage is to pre-train the model using source domain data, and the second stage is to fine-tune the pre-trained model using labeled target domain data.</s><s>For example, <ref type="bibr">Ma et al.</ref> proposed TCPR <ref type="bibr" target="#b9">[10]</ref>, which is a small sample learning model that is first trained on a large-scale cell line dataset and then finetuned using a labeled patient dataset to make it suitable for predicting patients' anticancer drug responses.</s><s>However, this type of method still requires labeled target domain data.</s><s>Another class of methods is domain-alignment based methods, which do not require labeled target domain data.</s><s>It maps the source domain data and the target domain data into the same latent space and trains the model using some constraints, including MMD (maximum mean distribution difference) <ref type="bibr" target="#b10">[11,</ref><ref type="bibr" target="#b11">12]</ref>, covariance difference <ref type="bibr" target="#b12">[13]</ref>, and generative adversarial methods <ref type="bibr" target="#b13">[14]</ref>.</s><s>This type of method can not only effectively reduce the difference between the source domain and the target domain, but also achieve feature adaptation between the two domains.</s><s>For example, Chen and Ma et al. <ref type="bibr" target="#b10">[11]</ref> mapped cell line data and clinical sample data into a latent space and used MMD loss to keep the feature distribution of the source domain and the target domain consistent, obtaining effective feature representation to improve model performance.</s><s>ADAE <ref type="bibr" target="#b14">[15]</ref> introduces an adversarial model to remove the confusing information learned from the autoencoder, thereby obtaining more effective information and features in the source and target domains for downstream tasks.</s><s>He and Wu et al. proposed CODE-AE <ref type="bibr" target="#b11">[12]</ref>, which constructs three autoencoders and an adversarial module to extract shared and private features of the target and source domains, and then uses the shared features for downstream tasks.</s><s>Here, the 'private feature' refers to the domain-specific features.</s></p><p><s>Traditional autoencoders (AEs) compress input data into a lowdimensional latent representation through an encoder, and then reconstruct it back to the original input data through a decoder.</s><s>However, Traditional autoencoders (AEs) often overlook the feature distribution of the data during encoding.</s><s>The variational autoencoders (VAE) <ref type="bibr" target="#b15">[16]</ref> can solve this problem well.</s><s>VAE is a generative model that combines autoencoders' encoding ability and the variational inference principle.</s><s>During the encoding process, the input data is mapped to a probability distribution, and the decoder samples from this distribution to generate data to reconstruct the original input data.</s><s>Its goal is to minimize the reconstruction error and maximize the similarity between the latent distribution and the prior distribution (achieved through KL divergence).</s><s>By encoding it into a probability distribution and introducing a regularization term (KL divergence), the model considers the feature distribution of the data, effectively encoding the source domain data into features that approximate the target domain.</s><s>This approach alleviates distribution differences between the source domain and the target domain during transfer learning.</s></p><p><s>Masked Language Modeling (MLM) Pretraining is a popular pretraining method in large language models (LLMs).</s><s>It trains the model by randomly masking some words in the input sequence and using the context to predict the masked content.</s><s>The low-dimensional embedding obtained in this way can effectively capture the contextual relationship and semantic features, thereby improving the model's understanding and prediction ability of language structure, for example, BERT proposed by Devlin Jacob et al. <ref type="bibr" target="#b16">[17]</ref>.</s><s>Similar strategies are also applied to single-cell clustering.</s><s>For example, scMAE <ref type="bibr" target="#b17">[18]</ref> designs a masked autoencoder model to predict the masked gene expression data.</s><s>Finally, it effectively learns cell low-dimensional representations and improves the performance of downstream task models.</s></p><p><s>Based on the above factors and inspirations, we propose a new domain-alignment method based on masked variational autoencoders, MVAEDA, to predict patients' anticancer drug response.</s><s>It is shown in Fig. <ref type="figure" target="#fig_0">1</ref>.</s><s>First, we construct three variational autoencoders (VAE) and mask predictor modules to extract shared features (domain-invariant features) and private features of the source and target domains, maximize the difference between their shared and private features through the orthogonality constraints between them, and utilize a generative adversarial approach to align the feature distributions between the source and target domains.</s><s>Finally, we will train a classifier using the domain-invariant features of the source domain and predict patients' anticancer drug response with the trained model.</s><s>We apply this model for samples from the clinical dataset of The Cancer Genome Atlas (TCGA) and the preclinical data of breast cancer patient-derived xenograft (PDX)-derived tumor cell (PDTC) to predict anticancer drug response.</s><s>The results show that our method performs excellently compared with other state-of-the-art methods.</s><s>In summary, compared with previous methods, our contributions are as the follows:</s></p><p><s>MVAEDA leverages variational autoencoders (VAEs) combined with a novel mask strategy to learn domain-invariant feature representations.</s><s>A dedicated mask predictor guides the model to learn domain-invariant features by effectively encoding source and target domain data.</s></p><p><s>MVAEDA constructs three distinct variational autoencoders (VAEs) to capture shared (domain-invariant) features, as well as private features specific to the source and target domains.</s><s>This multi-VAE architecture facilitates a more robust handling of data uncertainty and promotes a smoother, more structured latent space.</s></p><p><s>Extensive experiments were conducted to evaluate the effectiveness of the MVAEDA model on a clinical dataset from The Cancer Genome Atlas (TCGA) and a preclinical dataset from Patient-Derived Tumor Cell (PDTC).</s><s>The results demonstrate that MVAEDA outperforms state-ofthe-art algorithms for the majority of tested drugs.</s><s>Furthermore, integrating features extracted by MVAEDA with DeepDCR and DeepDSC models significantly improves their performance, validating the effectiveness of our feature extraction method.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Material</head><p><s>We utilized gene expression profiles from cell lines and tumor tissue samples in a previous research <ref type="bibr" target="#b11">[12]</ref>, including 1,305 cancer cell line samples from the Cancer Cell Line Encyclopedia (CCLE) database <ref type="bibr" target="#b0">[1]</ref> and 9,808 tumor tissue samples from The Cancer Genome Atlas (TCGA) <ref type="bibr" target="#b18">[19]</ref>.</s><s>We focused on the top 1000 genes with the highest unique expressions from cancer cell lines and tumor tissue samples respectively according to <ref type="bibr" target="#b19">[20]</ref>, and combined the two gene sets to obtain a total of 1426 genes.</s><s>Therefore, both patients and cell lines only focus on the gene expression values of these 1426 genes.</s><s>The test datasets were the clinical dataset of The Cancer Genome Atlas (TCGA) and the preclinical data of breast cancer patient-derived xenograft (PDX)-derived tumor cell (PDTC) <ref type="bibr" target="#b20">[21]</ref>.</s><s>To label patient samples in TCGA from <ref type="bibr" target="#b11">[12]</ref>, we defined sensitivity based on "new tumor event days after treatment.".</s><s>The TCGA data set includes five drugs: cisplatin (Cis), 5-fluorouracil (Fu), gemcitabine (Gem), sorafenib (Sor) and temozolomide (Tem).</s><s>For PDTC, we selected 50 drugs with known protein targets and for which cell line response data were available in GDSC.</s><s>The median AUC value across all drugs in PDTC was used as the classification threshold to construct a binary label for the drug response of the PDTC samples.</s><s>The number of labeled samples for the five drugs in TCGA and some drugs in PDTC are shown in Table <ref type="table" target="#tab_0">1</ref> and <ref type="table" target="#tab_1">Table 2</ref>, respectively.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Method</head><p><s>Our MVAEDA model involves two key steps to predict patients' anticancer drug responses (see Fig. <ref type="figure" target="#fig_0">1</ref>):Step 1: Domain-invariant feature extraction; Step 2: Patient drug sensitivity classifier training and prediction.</s><s>At the first step, three Variational Autoencoders (VAEs) are employed to encode shared and specific features for samples in the source and target domains.</s><s>Masking and reconstructing techniques are utilized to facilitate this feature learning process.</s><s>A WGAN-GP architecture is employed to align shared features between the source and target domains.This step involves minimizing three loss functions: reconstruction loss, orthogonality loss, and the generative-adversarial loss of the WGAN-GP.</s><s>At the second step, the domain-invariant features learned in the first step are utilized as input for a classifier to predict patients' anticancer drug responses.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Domain-invariant feature extraction</head><p><s>We regard cell line gene expression data X s = { x</s></p><formula xml:id="formula_0">(i) s }N s i=1 ∈ R Ns×1426 and patient gene expression data X t = { x (i) t</formula><p><s>}N t i=1 ∈ R Nt×1426 as source and target domain data, respectively, where N s = 1305 and N t = 9808 represent the number of cell line and patient data samples used in pretraining.</s><s>We use these data to pre-train VAE to extract domaininvariant features.</s></p><p><s>We mask the gene expression matrices to introduce variability and perturbations, thereby obtaining the cell-line-masked gene expression matrix X M s and the patient-masked gene expression matrix X M t .</s><s>The progress involves three steps: (1) Gene expression values within each gene are randomly shuffled in both the source and target domains.</s><s><ref type="bibr" target="#b1">(2)</ref> Use Bernoulli distribution to generate the mask matrix M = {M s , M t } in the source and target domains, respectively.</s><s>The mask matrix is the same size as the gene expression matrix, determining which gene expression values are modified.</s><s>A value of 1 indicates modification, while 0 leaves the value unchanged.</s><s>(3) Obtain the masked gene expression matrix</s></p><formula xml:id="formula_1">X M = { X M s , X M t }</formula><p><s>by applying element-wise operations.</s><s>The calculation can be expressed as:</s></p><formula xml:id="formula_2">X M ij = X ij • ( 1 -M ij ) + X ʹ ij • M ij (1)</formula><p><s>where X ij represents the element in the i-th row and j-th column of the original gene expression matrix X = {X s ,X t }, X ʹ ij denotes the element in the i-th row and j-th column of the randomly permuted gene expression matrix, X M ij represents the element in the i-th row and j-th column of the masked gene expression matrix.</s></p><p><s>Next, we built three variational autoencoders: VAE source , VAE target , and VAE shared , which respectively input the cell line and patient masked gene expression matrix to extract private cell line features Z sp , the private patient feature Z tp , the domain-invariant features shared by cell  lines Z ss and the patients Z ts .</s><s>The formula for the variational autoencoders is as follows:</s></p><formula xml:id="formula_3">⎧ ⎨ ⎩ μ = RELU ( X M W μ1 + b μ1 ) W μ2 + b μ2 σ 2 = RELU ( X M W σ1 + b σ1 ) W σ2 + b σ2 Z = μ + σ 2 ⊙ ∊ (2) where W μ1 , W σ1 ∈ R 1426×128 和 W μ2 , W σ2 ∈ R 128×32 , X M represents X M s or X M</formula><p><s>t , μ represents the mean, σ 2 denotes the variance, ∊ represents Gaussian noise, and 32-dimensional features Z represents Z sp or Z tp or Z ss or Z ts .</s></p><p><s>We utilize the learned latent features to reconstruct the gene expression matrix.</s><s>The reconstruction process involves four components: source domain private reconstruction, source domain shared reconstruction, target domain private reconstruction and target domain shared reconstruction.</s><s>Source domain private reconstruction uses the source domain private features from the source domain mask gene matrix to reconstruct the original gene expression matrix of the source domain.</s><s>Source domain shared reconstruction uses the shared features from the source domain mask gene matrix to reconstruct the original gene expression matrix of the source domain.</s><s>Target domain private reconstruction utilizes the target domain private features from the target domain mask gene matrix to reconstruct the original gene expression matrix of the target domain.</s><s>Target domain shared reconstruction employs the shared features from the target domain mask gene matrix to reconstruct the original gene expression matrix of the target domain.</s></p><p><s>Take source domain private reconstruction for example, this process involves two steps: (1) The mask predictor uses the latent embedding information Z sp obtained from VAE source to predict whether the input X M s is masked and obtains the predicted mask matrix Msp The mask predictor is implemented using the following formula:</s></p><formula xml:id="formula_4">M = F(Z, W)<label>(3)</label></formula><p><s>where</s></p><formula xml:id="formula_5">F = { F sp , F tp , F s } .</formula><p><s>is the mask predictor, implemented using the linear layer, and the weights are</s></p><formula xml:id="formula_6">W * = { W sp , W tp , W s } . Z = { Z sp , Z tp , Z ss , Z ts }</formula><p><s>. Therefore, different mask predictors are constructed according to the different inputs Z to generate four mask matrices M = { Msp , Mtp , Mss , Mts } of cell line private features, patient private features, cell line domain-invariant features, and patient domain-invariant features.</s><s>There are two mask predictors for cell line and patient private features respectively, and one mask predictor shared by cell line and patient domain-invariant features.</s><s>The model uses the cross entropy loss between the predicted mask matrix M and the true mask matrix M to calculate the mask estimation loss.</s></p><formula xml:id="formula_7">L d mask = - ∑ ij M (ij) d log ( M(ij) d )<label>(4)</label></formula><p><s>where d = { s p , s s , t p , t s } represents the private features and shared features from the source domain and the target domain, M</s></p><p><s>d and</s></p><formula xml:id="formula_9">M(ij) d</formula><p><s>represents the element at the i-th row and j-th column of the input mask matrix M and predicted mask matrix M of the corresponding domain.</s><s>Specially, we use the following cross entropy loss to train mask predictor of the source domain private features:</s></p><formula xml:id="formula_10">L sp-mask = - ∑ ij M (ij) s log ( M(ij) sp )<label>(5)</label></formula><p><s>The predicted mask matrix M and the potential embedding feature Z are concatenated and input into the decoder to reconstruct the original gene expression.</s><s>The formula is as follows:</s></p><formula xml:id="formula_11">xd = Decoder( Md ⊗ Z d )<label>(6)</label></formula><p><s>where ⊕ represents concatenation.</s><s>Decoder is a two-layer fully connected decoder.</s><s>Because there are invariant features and shared features in the source domain and the target domain as well as the corresponding mask prediction matrix, four reconstructed gene expression matrices are output.</s><s>Then the model calculates the reconstruction loss of these four gene expression matrices respectively to optimize the model.</s></p><p><s>In the reconstruction loss, we also assign different weights to masked and unmasked genes.</s><s>Taking the source domain private features as an example, the weighted mean square error (MSE) loss function used for reconstruction is as follows:</s></p><formula xml:id="formula_12">L sp-MSE = 1 N s ∑ ij ψ (ij) s ⃒ ⃒ ⃒X (ij) s -X(ij) sp ⃒ ⃒ ⃒ 2 (7)</formula><p><s>where X(ij) sp represents the element of the i-th row and j-th column of the predicted matrix of the source domain private reconstruction, which is calculated by the source domain private feature information Z sp and the corresponding prediction mask matrix M(ij) sp (see Formula ( <ref type="formula" target="#formula_14">8</ref>)).</s><s>The</s></p><formula xml:id="formula_13">weight ψ (ij)</formula><p><s>s is given by Formula 9, which is calculated based on the mask matrix M (ij) s and the hyperparameter λ (λ = 0.75).</s><s>The parameter λ determines the importance of the masked samples.</s></p><formula xml:id="formula_14">X(i ) sp = Decoder ( Z i sp ⊕ M(i ) sp )<label>(8)</label></formula><formula xml:id="formula_15">ψ (ij) s = M (ij) s ⋅λ + ( 1 -M (ij) s ) ⋅(1 -λ)<label>(9)</label></formula><p><s>Hence, the total loss of the source domain private reconstruction is expressed as:</s></p><formula xml:id="formula_16">L sp-recon = (1 -α)L sp-MSE + αL sp-mask + βKL ( μ, σ 2 ) (10)</formula><p><s>where L sp -MSE and L sp-mask represent the mask-weighted mean square error (MSE) loss and mask estimation loss of source domain private reconstruction, respectively.</s><s>KL(μ, σ 2 ) = 1 2 ( -logσ 2 +μ 2 +σ 2 -1), represents the KL divergence of the source domain private autoencoder.</s></p><p><s>α and β are balancing hyperparameters, set to 0.7 and 0.1, respectively.</s></p><p><s>We use a similar approach to calculate private and shared reconstruction losses in both the source and target domains.</s><s>Notably, the shared reconstructions in the source and target domains utilize the same encoder, mask predictor and decoder.</s><s>The total loss for gene expression matrix reconstruction is then determined:</s></p><formula xml:id="formula_17">L recon = L sp-recon + L ss-recon + L tp-recon + L ts-recon<label>(11)</label></formula><p><s>Additionally, an orthogonality loss is adopted to maximize the difference between the extracted private and shared features:</s></p><formula xml:id="formula_18">L ortho = 1 n ⎧ ⎨ ⎩ [( Z sp ‖Z sp ‖ 2 ) T Z ss ‖Z ss ‖ 2 ]2 + [( Z tp ‖Z tp ‖ 2 ) T Z ts ‖Z ts ‖ 2 ]2 ⎫ ⎬ ⎭<label>(12)</label></formula><p><s>Finally, we adopt the WGAN-GP generative adversarial network architecture <ref type="bibr" target="#b21">[22]</ref> to train our model and align the shared features between the source and target domains.</s><s>This architecture involves a discriminator network (D) that introduces an additional objective constraint equation to encourage domain-invariant features of cell lines and patients generated by the shared autoencoders.</s></p><formula xml:id="formula_19">L adv : ⎧ ⎪ ⎪ ⎪ ⎪ ⎨ ⎪ ⎪ ⎪ ⎪ ⎩ L critic = 1 N t ∑ ij D ( Z (ij) t ) - 1 N s ∑ ij D ( Z (ij) s ) + γ ( ‖∇ZD ( Z) ‖ 2 -1 ) 2 L gen = - 1 N t ∑ ij D ( Z (ij) t )<label>(13)</label></formula><p><s>where Z</s></p><formula xml:id="formula_20">(ij) t = Z (ij) ts ⊕ Z (ij) tp and Z (ij) s = Z (ij) ss ⊕ Z (ij</formula><p><s>) sp , ‖⋅‖ denotes the L2 norm, γ is set to 10, and Z = ηZ s + (1 -η)Z t , where η is sampled from the standard normal distribution U(0,1).</s><s>Summary, Algorithm lists the W. Dai et al.</s><s>Methods 238 (2025) 61-73</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Patient drug sensitivity classifier training</head><p><s>In this stage, we use the domain-invariant features of the source domain to train a classifier C to predict the patient's anticancer drug response.</s><s>The classifier C consists of two linear layers, a batch normalization layer, a RELU activation function layer and a sigmoid layer.</s></p><p><s>The training loss is as follows:</s></p><formula xml:id="formula_21">L classifier = - 1 N s-train ∑ N s-train i=1 y i logσ ( C ( Z (i) ss )) +(1-y i )log [ 1-σ ( C ( Z (i) ss ))]<label>(14)</label></formula><p><s>Where Z (i) ss represents the i-th sample in Z ss (domain-invariant features of the source domain), N s-train is the number of training samples of the source domain data, σ(⋅) is the sigmoid function, and y i represents the true label corresponding to the source domain data.</s><s>Finally, we input the domain-invariant features of the patients into classifier C and use the trained classifier C to predict the patients' anticancer drug response.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Experiment</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Baseline and Experimental Setup</head><p><s>To access the performance of our model in predicting patients' anticancer drug responses, we conduct a comprehensive comparison with state-of-the-art transfer learning-based methods.</s><s>These methods include Codeae-adv <ref type="bibr" target="#b11">[12]</ref>, Codeae-mmd <ref type="bibr" target="#b11">[12]</ref>, ADAE <ref type="bibr" target="#b14">[15]</ref>, DAE <ref type="bibr" target="#b22">[23]</ref>, DSN-MMD <ref type="bibr" target="#b23">[24]</ref>, DSN-DANN <ref type="bibr" target="#b23">[24]</ref>, SCAD <ref type="bibr" target="#b24">[25]</ref> and scDEAL <ref type="bibr" target="#b10">[11]</ref>.</s><s>In addition, we compare our method with recent anticancer drug response prediction methods on cell line datasets, such as DeepCDR <ref type="bibr" target="#b3">[4]</ref> and DeepDSC <ref type="bibr" target="#b2">[3]</ref>.</s><s>Since the two methods lack a cross-domain feature fitting training process, we used the cell line and patient domain-invariant features learned by the model as input of the model to comprehensively evaluate the effectiveness of the learned domain-invariant features.</s><s>The two modified input feature models are denoted as DeepCDR + F and DeepDSC + F, respectively.</s></p><p><s>We employed a rigorous evaluation process to train MVAEDA and assess its performance.</s><s>Our MVAEDA model involves two key steps to predict patients' anticancer drug responses (see Fig. <ref type="figure" target="#fig_0">1</ref>): Step 1: Domaininvariant feature extraction; Step 2: Patient drug sensitivity classifier training and prediction.</s><s>In the first step, we train a model to encode domain-invarient features from source and target domain data.</s><s>We utilized 1305 cancer cell line samples from the CCLE as the source domain training set and 9808 tumor tissue samples from TCGA as the target domain training set.</s><s>To generate validation sets, we first filtered the CCLE data, removing disease categories with fewer than two samples.</s><s>Stratified sampling by disease category was then performed on both the filtered CCLE data and the TCGA data.</s><s>10 % of the CCLE samples (134 cell lines) were allocated to the source domain validation set, and an equal number of TCGA samples, stratified by disease category, formed the target domain validation set.</s><s>Model training employed an early stopping strategy, terminating training if the validation loss did not decrease for 50 epochs.</s><s>In the second step, we train classifier for each drug under five fold cross-validation.</s><s>The recorrsponding cell-line response data and the domain-invarient features learned in the first step serve as input.</s><s>Patient data from the target domain is test set.</s><s>For each drug, the cell-line response data was divided into five subsets, with four subsets for training the classifier and one subset for validation.</s><s>The classifier with the highest performance in the validation set was selected to test patient response prediction.</s><s>The entire process was repeated ten times and the final results were obtained by averaging the evaluation metrics across these ten independent runs of five-fold cross-validation.</s><s>Seven common evalation metrics, AUC, AUPRC F1, MCC, ACC, Precision, and Recall, were used to evaluation the performance of each method.</s></p><p><s>For hyperparameter tuning, during domain-invariant feature  Early stopping with a patience of 20 epochs was implemented to prevent overfitting.</s><s>We utilized grid search and cosine annealing to determine optimal learning rates from {0.01 and 0.001}.</s><s>Parameters for other transfer learning-based methods were set according to recommendations from Codeae <ref type="bibr" target="#b9">[10]</ref>, SCAD <ref type="bibr" target="#b24">[25]</ref> and scDEAL <ref type="bibr" target="#b10">[11]</ref>, ensuring consistency with previous research.</s><s>For the anticancer drug prediction method on the cell line dataset, the parameters were set according to those mentioned in the original article.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Experimental results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.1.">Drug response prediction based on clinical TCGA dataset</head><p><s>We evaluated MVAEDA's performance on the TCGA dataset for five selected drugs.</s><s>Table <ref type="table" target="#tab_3">3</ref> presents the AUC, AUPRC, F1, MCC, ACC, Precision, and Recall values for each method.</s><s>MVAEDA achieved the highest AUC and AUPRC on Sor (Sorafenib), Gem (Gemcitabine), and Fu (Fluorouracil).</s><s>Although its performance on Cis (Cisplatin) was slightly lower, MVAEDA still demonstrated robust results.</s><s>The highest ACC was achieved on Sor and Tem (Temozolomide), while the highest MCC and Precision were obtained on Sor, Tem, and Gem.</s><s>Notably, MVAEDA outperformed other methods in the average AUC, AUPRC, MCC, ACC, and Precision across all five drugs.</s><s>Compared to the next best approach for each average metric, MVAEDA achieved improvements of 4.915 %, 6.407 %, 10.165 %, 4.842 %, and 6.715 %, respectively, demonstrating the model's superior ability to distinguish samples and predict positive classes accurately.</s><s>However, due to the choice of the classification threshold (set to 0.5 in this study), the model's predictions for the positive class were relatively conservative, leading to slightly lower Recall and F1 scores.</s><s>Nevertheless, MVAEDA's higher MCC further validates its excellent overall performance in predicting both positive and negative classes.</s><s>Additionally, the domain-invariant features extracted by MVAEDA enhanced the performance of DeepCDR and DeepDSC, demonstrating the effectiveness of our method in capturing domaininvariant features.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.2.">Prediction of drug response from preclinical PDTC data</head><p><s>We assessed MVAEDA's performance on the PDTC dataset, predicting responses to 50 drugs.</s><s>Each drug was treated as a separate task, following the approach in Codeae <ref type="bibr" target="#b9">[10]</ref>.</s><s>Fig. <ref type="figure" target="#fig_2">2</ref> illustrates the individual drug performance, while Table <ref type="table" target="#tab_5">4</ref> shows the average AUC, AUPRC, F1, MCC, ACC, Precision, and Recall values for all drugs in the PDTC dataset.</s><s>Compared with other methods, MVAEDA achieved the highest average AUC, AUPRC, MCC, ACC, and Precision.</s><s>Similar to the TCGA dataset results, the classification threshold (set to 0.5) led to relatively conservative predictions for the positive class, resulting in lower Recall and F1 scores.</s><s>Despite this, MVAEDA's higher MCC further validates its robust overall prediction performance across positive and negative samples.</s><s>Furthermore, replacing the raw gene expression profiles with the</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.4.">Parameter analysis</head><p><s>We conducted a parameter analysis on the model's masking rate,  parameters α and λ in the loss function calculation, as well as the learning rate, to investigate the impact of different parameters on the model's performance.</s><s>These analyses were all performed on the TCGA dataset.</s><s>Table <ref type="table">6</ref> shows that a low masking rate may fail to effectively learn complex features and contextual relationships, while a high masking rate may result in insufficient information in the input, making it difficult for the model to capture contextual information or reconstruct the complete content, thereby reducing the model's performance.</s></p><p><s>Based on this analysis, we set the masking rate to 40 %.</s></p><p><s>Table 7 indicates that overly emphasizing either predicting masked positions or reconstruction may decrease the model's performance.</s><s>When α = 0.7, the highest values across all average metrics are achieved.</s><s>Therefore, we set α = 0.7.</s><s>Table 8 indicates that lower or higher weights lead to a decline in model performance.</s><s>Lower weights may result in insufficient learning signals for masked samples, preventing the model from fully utilizing the information of the masked samples.</s><s>Higher weights, on the other hand, may cause the model to overly focus on the masked samples, leading to a deviation from the overall data distribution.</s><s>Therefore, we set λ = 0.75.</s><s>In Table <ref type="table" target="#tab_9">9</ref>, the "Lr" column contains two numbers: the first represents the learning rate during non-adversarial training, and the second represents the learning rate during adversarial training.</s><s>The results show that when the learning rates are set to (0.001, 0.001), the average AUC, AUPRC, F1, MCC, ACC, and Precision achieve their highest values, while Recall achieves the second-highest value.</s><s>Therefore, we set the learning rates to (0.001, 0.001).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.5.">UMAP visualization</head><p><s>We employed UMAP tool to visualize and cluster drugs and cell-lines based on embeddings generated by MVAEDA.</s><s>For each drug in TCGA dataset, we map both cell lines and patients based on their initial and domain-invariant feature learned by MVAEDA.</s><s>For each drug, Fig. <ref type="figure" target="#fig_3">3</ref> (1) illustrates the distribution of the original data, with green dots representing CCLE samples and orange dots representing TCGA samples.</s><s>The clear separation between these points highlights the distribution differences between the two domains in their original feature space.</s><s>Fig. <ref type="figure" target="#fig_3">3</ref> (2) displays the domain-invariant features of cell lines and patient samples generated by our model, demonstrating significant overlap between the two domains.</s><s>This indicates that the generated embeddings effectively reduced the distribution differences between the two domains.</s><s>Furthermore, we used k-means clustering to group the cell lines or patients based on their original or domain-invariant features.</s><s>Fig. <ref type="figure" target="#fig_3">3</ref> (3-6) shows how cell lines or patients can be divided into two groups, representing sensitivity and resistance to drugs, based on their original or domain-invariant features.</s><s>We also calculated clustering evaluation metrics, including the Silhouette Coefficient (SC), Davies-Bouldin Index (DBI), and Normalized Mutual Information (NMI).</s><s>Table <ref type="table" target="#tab_0">10</ref> demonstrates that the embedded features effectively grouped the cell line data and patient data into two clusters, achieving both compactness within clusters and separability between them.</s><s>This suggests the domaininvariant features' ability to distinguish between sensitive and resistant group to a certain extent.</s><s>Overall, the results indicate that the model possesses discrimination capability.</s><s>However, the performance may be limited by the lack of joint training between the classifier and feature extractor.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p><s>This work introduces MVAEDA, a novel method for predicting anticancer drug response in patients based on masked variational autoencoders.</s><s>Unlike traditional transfer learning methods, MVAEDA employs variational autoencoders (VAEs) and a mask strategy with a mask predictor to learn domain-invariant latent representations.</s><s>We evaluate it on a selected dataset from the clinical TCGA dataset and the preclinical PDTC dataset.</s><s>For most drugs, its AUC, AUPRC, MCC, ACC and Precision values are higher than other existing methods.</s><s>In addition, we input the features extracted by our method into DeepDCR and DeepDSC, which can effectively improve the performance of the model, indicating the effectiveness of our feature extraction.</s><s>Finally, we show through ablation experiments that our mask strategy and the use of variational autoencoder (VAE) help improve model performance.</s><s>However, our model still needs to be improved.</s><s>The features of drugs can effectively distinguish different drugs.</s><s>The fusion of drug features may better represent the patient's response to different drugs, and a good downstream task design can effectively improve the performance of the model.</s><s>Therefore, in the future, we will consider improving the model by reasonably adding drug features and designing good downstream tasks.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 10</head><p><s>Clustering results of drug cell line data and patient data: original and learned features.</s></p><p><s>Drug Cell Patient Sihouette DBI NMI Sihouette DBI NMI Cis Initial features 0.20081 1.78684 0.07254 0.14360 2.15607 0.15205 Learned embeddings 0.77217 0.58945 0.05119 0.75154 0.56652 0.17871 Sor Initial features 0.19925 1.79596 0.12494 0.28761 1.38829 0.15961 Learned embeddings 0.62739 1.96519 0.07518 0.53468 0.82861 0.11724 Tem Initial features 0.20008 1.79592 0.13782 0.24457 1.59293 0.06863 Learned embeddings 0.56075 1.82806 0.03579 0.27834 1.77332 0.03028 Gem Initial features 0.20083 1.78696 0.06374 0.29373 1.87504 0.00777 Learned embeddings 0.45870 1.14313 0.00782 0.24769 1.29075 0.01283 Fu Initial features 0.20101 1.78787 0.09966 0.09211 2.36416 0.01535 Learned embeddings 0.17191 2.09089 0.04991 0.18268 1.33097 0.13141</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1. workflow of MVAEDA.</s><s>(a) MVAEDA input data.</s><s>MVAEDA input includes cell line gene expression matrix and patient gene expression matrix.</s><s>(b) Domaininvariant feature extraction.</s><s>Mask the data and extract it using a shared encoder.</s><s>(c) Classifier training and prediction.</s><s>Use the trained model to predict patient anticancer drug response.</s></p></div></figDesc><graphic coords="2,93.66,55.41,408.00,311.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc><div><p><s>extraction, we used a cosine annealing learning rate of 0.001 and early stopping with a patience of 50 and 20 epochs for models with and without generative adversarial training, respectively.</s><s>And grid search was performed on the training epochs to store models at different pretraining epochs.</s><s>The training epochs without adversarial training were set as (0, 100, 300), while the training epochs with adversarial training were set as (100, 200, 300, 500, 750, 1000, 1500, 2000, 2500, 3000).</s><s>For the classifier training phase, we set the same training epochs as those used during the adversarial training in the domain-invariant feature extraction step.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Comparison of the prediction performance of each method on the PDTC dataset.</s><s>Comparison of the predicted AUC (a) and AUPRC (b) values for the response prediction of each method for each drug in the PDTC 50 drug dataset.</s></p></div></figDesc><graphic coords="7,42.12,55.41,511.06,448.70" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. UMAP visualization results.</s><s>(1) represents the distribution of the original data; (2) represents the distribution of domain-invariant features learned by MVAEDA.</s><s>(3-6) represent the initial features and learned embedding features of the drug's cell line data, the initial features and learned embedding features of the drug's patient data.</s></p></div></figDesc><graphic coords="11,383.56,510.05,79.11,59.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>TCGA drug sensitivity and resistance sample size.</s></p></div></figDesc><table><row><cell>Drugs</cell><cell>CCLE</cell><cell></cell><cell>TCGA</cell><cell></cell></row><row><cell></cell><cell>resistant</cell><cell>sensitive</cell><cell>resistant</cell><cell>sensitive</cell></row><row><cell>Cisplatin</cell><cell>299</cell><cell>369</cell><cell>20</cell><cell>20</cell></row><row><cell>5-fluorouracil</cell><cell>342</cell><cell>325</cell><cell>11</cell><cell>10</cell></row><row><cell>Gemcitabine</cell><cell>334</cell><cell>343</cell><cell>23</cell><cell>23</cell></row><row><cell>Sorafenib</cell><cell>278</cell><cell>326</cell><cell>13</cell><cell>13</cell></row><row><cell>Temozolomid</cell><cell>282</cell><cell>378</cell><cell>23</cell><cell>23</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>PDTC partial drug sensitivity and resistance sample size.</s></p></div></figDesc><table><row><cell>W. Dai et al.</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Drugs</cell><cell>CCLE</cell><cell></cell><cell>TCGA</cell><cell></cell></row><row><cell></cell><cell>resistant</cell><cell>sensitive</cell><cell>resistant</cell><cell>sensitive</cell></row><row><cell>Wee1 Inhibitor</cell><cell>329</cell><cell>335</cell><cell>10</cell><cell>10</cell></row><row><cell>GW441756</cell><cell>363</cell><cell>292</cell><cell>10</cell><cell>10</cell></row><row><cell>Motesanib</cell><cell>368</cell><cell>285</cell><cell>10</cell><cell>10</cell></row><row><cell>Camptothecin</cell><cell>263</cell><cell>324</cell><cell>10</cell><cell>10</cell></row><row><cell>Gefitinib</cell><cell>369</cell><cell>297</cell><cell>10</cell><cell>10</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 3</head><label>3</label><figDesc><div><p><s>Comparison evaluation metric values of TCGA drug.</s><s>Source Domain Xs, Target Domain Xt, batch size b, pretrain epoch ep, GAN epoch eg, number of steps per encoders update ng 2: Output: Source domain Shared Feature Zs s and Target domain shared Feature Zt s 3: for epoch = 1 to ep do Calculate the loss L recon , L ortho 8: Update VAEsource, VAEtarget, VAE shared , Decoder mask with L recon + L ortho</s></p></div></figDesc><table><row><cell>W. Dai et al.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="2">Methods 238 (2025) 61-73</cell></row><row><cell>Metric</cell><cell>Algorithm</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell>AUC</cell><cell>Codeae_adv</cell><cell>0.60400</cell><cell>0.55148</cell><cell>0.72817</cell><cell>0.52968</cell><cell>0.63273</cell><cell>0.60921</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.56150</cell><cell>0.58935</cell><cell>0.70170</cell><cell>0.49603</cell><cell>0.69091</cell><cell>0.60790</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.76850</cell><cell>0.59468</cell><cell>0.69414</cell><cell>0.52590</cell><cell>0.60636</cell><cell>0.63792</cell></row><row><cell></cell><cell>DAE</cell><cell>0.55350</cell><cell>0.51598</cell><cell>0.68960</cell><cell>0.47335</cell><cell>0.60909</cell><cell>0.56830</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.64300</cell><cell>0.49704</cell><cell>0.70208</cell><cell>0.49187</cell><cell>0.62546</cell><cell>0.59189</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.56600</cell><cell>0.65917</cell><cell>0.72817</cell><cell>0.48355</cell><cell>0.63818</cell><cell>0.61501</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.49563</cell><cell>0.45888</cell><cell>0.61028</cell><cell>0.44303</cell><cell>0.48727</cell><cell>0.49902</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.56893</cell><cell>0.65568</cell><cell>0.59136</cell><cell>0.49151</cell><cell>0.55973</cell><cell>0.57344</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.53802</cell><cell>0.47296</cell><cell>0.58287</cell><cell>0.50136</cell><cell>0.45973</cell><cell>0.51099</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.54521</cell><cell>0.69506</cell><cell>0.61858</cell><cell>0.53322</cell><cell>0.60273</cell><cell>0.59896</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.48300</cell><cell>0.38364</cell><cell>0.46314</cell><cell>0.39290</cell><cell>0.62609</cell><cell>0.46975</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.37200</cell><cell>0.42249</cell><cell>0.65785</cell><cell>0.38110</cell><cell>0.52364</cell><cell>0.47142</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.68945</cell><cell>0.72379</cell><cell>0.70210</cell><cell>0.60491</cell><cell>0.71509</cell><cell>0.68707</cell></row><row><cell>AUPRC</cell><cell>Codeae_adv</cell><cell>0.63006</cell><cell>0.61815</cell><cell>0.76191</cell><cell>0.53082</cell><cell>0.66825</cell><cell>0.64184</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.54004</cell><cell>0.62229</cell><cell>0.70386</cell><cell>0.51939</cell><cell>0.65570</cell><cell>0.60826</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.73151</cell><cell>0.61657</cell><cell>0.68886</cell><cell>0.52540</cell><cell>0.55945</cell><cell>0.62436</cell></row><row><cell></cell><cell>DAE</cell><cell>0.59010</cell><cell>0.57810</cell><cell>0.71073</cell><cell>0.46473</cell><cell>0.63400</cell><cell>0.59553</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.64836</cell><cell>0.60163</cell><cell>0.73793</cell><cell>0.49206</cell><cell>0.53634</cell><cell>0.60326</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.56590</cell><cell>0.68058</cell><cell>0.75656</cell><cell>0.51690</cell><cell>0.56250</cell><cell>0.61649</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.55191</cell><cell>0.55741</cell><cell>0.63662</cell><cell>0.48177</cell><cell>0.52085</cell><cell>0.54971</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.60517</cell><cell>0.71529</cell><cell>0.61967</cell><cell>0.53357</cell><cell>0.58605</cell><cell>0.61195</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.57275</cell><cell>0.55600</cell><cell>0.62571</cell><cell>0.51837</cell><cell>0.49988</cell><cell>0.55454</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.59464</cell><cell>0.74287</cell><cell>0.64852</cell><cell>0.56267</cell><cell>0.60318</cell><cell>0.63038</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.49247</cell><cell>0.43659</cell><cell>0.49675</cell><cell>0.48422</cell><cell>0.58280</cell><cell>0.49857</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.47414</cell><cell>0.56389</cell><cell>0.65100</cell><cell>0.43555</cell><cell>0.57873</cell><cell>0.54066</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.71989</cell><cell>0.75527</cell><cell>0.71416</cell><cell>0.60987</cell><cell>0.73035</cell><cell>0.70591</cell></row><row><cell>F1</cell><cell>Codeae_adv</cell><cell>0.20971</cell><cell>0.55556</cell><cell>0.65437</cell><cell>0.41284</cell><cell>0.35148</cell><cell>0.43679</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.68410</cell><cell>0.63196</cell><cell>0.68726</cell><cell>0.24866</cell><cell>0.48667</cell><cell>0.54773</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.34113</cell><cell>0.40000</cell><cell>0.65490</cell><cell>0.14247</cell><cell>0.03333</cell><cell>0.31437</cell></row><row><cell></cell><cell>DAE</cell><cell>0.65670</cell><cell>0.63461</cell><cell>0.66667</cell><cell>0.28295</cell><cell>0.48465</cell><cell>0.54512</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.68770</cell><cell>0.50571</cell><cell>0.65273</cell><cell>0.32953</cell><cell>0.54643</cell><cell>0.54442</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.66737</cell><cell>0.59415</cell><cell>0.66862</cell><cell>0.35753</cell><cell>0.61283</cell><cell>0.58010</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.48317</cell><cell>0.53307</cell><cell>0.64143</cell><cell>0.40885</cell><cell>0.41913</cell><cell>0.49713</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.56789</cell><cell>0.58454</cell><cell>0.61450</cell><cell>0.39318</cell><cell>0.50544</cell><cell>0.53311</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.40410</cell><cell>0.43158</cell><cell>0.50694</cell><cell>0.26102</cell><cell>0.28574</cell><cell>0.37788</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.43159</cell><cell>0.48773</cell><cell>0.48849</cell><cell>0.37644</cell><cell>0.33604</cell><cell>0.42406</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.59604</cell><cell>0.27812</cell><cell>0.26019</cell><cell>0.49579</cell><cell>0.66886</cell><cell>0.45980</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.34777</cell><cell>0.55556</cell><cell>0.65484</cell><cell>0.10106</cell><cell>0.06970</cell><cell>0.34579</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.47924</cell><cell>0.55155</cell><cell>0.61436</cell><cell>0.17278</cell><cell>0.38334</cell><cell>0.44025</cell></row><row><cell>ACC</cell><cell>Codeae_adv</cell><cell>0.53000</cell><cell>0.38462</cell><cell>0.50870</cell><cell>0.52174</cell><cell>0.55238</cell><cell>0.49949</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.57000</cell><cell>0.52308</cell><cell>0.56957</cell><cell>0.46957</cell><cell>0.61905</cell><cell>0.55025</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.52000</cell><cell>0.50000</cell><cell>0.48696</cell><cell>0.48261</cell><cell>0.52381</cell><cell>0.50268</cell></row><row><cell></cell><cell>DAE</cell><cell>0.53000</cell><cell>0.46923</cell><cell>0.50000</cell><cell>0.46522</cell><cell>0.51429</cell><cell>0.49575</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.63500</cell><cell>0.35385</cell><cell>0.49130</cell><cell>0.44348</cell><cell>0.60952</cell><cell>0.50663</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.57500</cell><cell>0.49231</cell><cell>0.50435</cell><cell>0.49130</cell><cell>0.56191</cell><cell>0.52497</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.49550</cell><cell>0.44231</cell><cell>0.52478</cell><cell>0.46804</cell><cell>0.49524</cell><cell>0.48517</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.50550</cell><cell>0.51923</cell><cell>0.50391</cell><cell>0.49478</cell><cell>0.52000</cell><cell>0.50868</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.52075</cell><cell>0.49423</cell><cell>0.55609</cell><cell>0.49370</cell><cell>0.49429</cell><cell>0.51181</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.49950</cell><cell>0.50385</cell><cell>0.50848</cell><cell>0.50283</cell><cell>0.50286</cell><cell>0.50350</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.48500</cell><cell>0.45714</cell><cell>0.45652</cell><cell>0.33077</cell><cell>0.51304</cell><cell>0.44849</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.46000</cell><cell>0.38462</cell><cell>0.49565</cell><cell>0.46087</cell><cell>0.53333</cell><cell>0.46689</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.59250</cell><cell>0.63077</cell><cell>0.64217</cell><cell>0.51174</cell><cell>0.61619</cell><cell>0.59867</cell></row><row><cell>MCC</cell><cell>Codeae_adv</cell><cell>0.13942</cell><cell>-0.36116</cell><cell>-0.00769</cell><cell>0.03033</cell><cell>0.12452</cell><cell>-0.01491</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.19781</cell><cell>0.04497</cell><cell>0.18307</cell><cell>-0.08223</cell><cell>0.24493</cell><cell>0.11771</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.10993</cell><cell>0.00000</cell><cell>-0.08940</cell><cell>-0.06090</cell><cell>0.00309</cell><cell>-0.00746</cell></row><row><cell></cell><cell>DAE</cell><cell>0.08091</cell><cell>-0.13774</cell><cell>0.00000</cell><cell>-0.11523</cell><cell>0.03420</cell><cell>-0.02757</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.28530</cell><cell>-0.37870</cell><cell>-0.05963</cell><cell>-0.12631</cell><cell>0.23713</cell><cell>-0.00844</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.17612</cell><cell>-0.10145</cell><cell>0.02981</cell><cell>-0.02435</cell><cell>0.14881</cell><cell>0.04579</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.00021</cell><cell>-0.14266</cell><cell>0.05990</cell><cell>-0.07133</cell><cell>-0.01285</cell><cell>-0.03335</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.01475</cell><cell>0.04679</cell><cell>0.01206</cell><cell>-0.01780</cell><cell>0.06266</cell><cell>0.02369</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.06050</cell><cell>-0.01700</cell><cell>0.12877</cell><cell>-0.03613</cell><cell>-0.04088</cell><cell>0.01905</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.00324</cell><cell>0.01038</cell><cell>0.01991</cell><cell>0.01101</cell><cell>0.00682</cell><cell>0.01027</cell></row><row><cell></cell><cell>SCAD</cell><cell>-0.04128</cell><cell>-0.11603</cell><cell>-0.10171</cell><cell>-0.44993</cell><cell>0.03584</cell><cell>-0.13462</cell></row><row><cell></cell><cell>scDEAL</cell><cell>-0.09035</cell><cell>-0.36116</cell><cell>-0.04202</cell><cell>-0.13156</cell><cell>0.05000</cell><cell>-0.11502</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.22814</cell><cell>0.29291</cell><cell>0.29498</cell><cell>0.03906</cell><cell>0.24172</cell><cell>0.21936</cell></row><row><cell>Recall</cell><cell>Codeae_adv</cell><cell>0.16000</cell><cell>0.76923</cell><cell>0.93044</cell><cell>0.38261</cell><cell>0.36000</cell><cell>0.52046</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.93000</cell><cell>0.81539</cell><cell>0.93913</cell><cell>0.18261</cell><cell>0.38000</cell><cell>0.64943</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.44000</cell><cell>0.60000</cell><cell>0.97391</cell><cell>0.08696</cell><cell>0.02000</cell><cell>0.42417</cell></row><row><cell></cell><cell>DAE</cell><cell>0.90000</cell><cell>0.92308</cell><cell>1.00000</cell><cell>0.29565</cell><cell>0.52000</cell><cell>0.72775</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.80000</cell><cell>0.66154</cell><cell>0.95652</cell><cell>0.28696</cell><cell>0.66000</cell><cell>0.67300</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.85000</cell><cell>0.80000</cell><cell>1.00000</cell><cell>0.30435</cell><cell>0.74000</cell><cell>0.73887</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.65250</cell><cell>0.66692</cell><cell>0.8600</cell><cell>0.43696</cell><cell>0.47300</cell><cell>0.61788</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.81750</cell><cell>0.81615</cell><cell>0.90044</cell><cell>0.54739</cell><cell>0.66400</cell><cell>0.74910</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.46200</cell><cell>0.46615</cell><cell>0.52087</cell><cell>0.22826</cell><cell>0.29600</cell><cell>0.39466</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>(continued on next page)</cell></row></table><note><p><s>Algorithm Domain-Invariant Feature Extraction 1: Input: 9: end for 10: end for 11: for epoch = 1 to eg do 12: for t = 1 to</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 3</head><label>3</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Algorithm</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.63450</cell><cell>0.72308</cell><cell>0.70478</cell><cell>0.54913</cell><cell>0.51400</cell><cell>0.62510</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.76000</cell><cell>0.22000</cell><cell>0.19130</cell><cell>0.66154</cell><cell>0.98261</cell><cell>0.56309</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.35000</cell><cell>0.76923</cell><cell>0.95652</cell><cell>0.06087</cell><cell>0.04000</cell><cell>0.43532</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.46400</cell><cell>0.50462</cell><cell>0.59565</cell><cell>0.17913</cell><cell>0.32600</cell><cell>0.41388</cell></row><row><cell>Precision</cell><cell>Codeae_adv</cell><cell>0.85526</cell><cell>0.43478</cell><cell>0.50587</cell><cell>0.48374</cell><cell>0.75585</cell><cell>0.60710</cell></row><row><cell></cell><cell>Codeae_mmd</cell><cell>0.54161</cell><cell>0.51796</cell><cell>0.54375</cell><cell>0.40762</cell><cell>0.68000</cell><cell>0.53819</cell></row><row><cell></cell><cell>ADAE</cell><cell>0.80000</cell><cell>0.70000</cell><cell>0.49333</cell><cell>0.40333</cell><cell>0.90000</cell><cell>0.65933</cell></row><row><cell></cell><cell>DAE</cell><cell>0.51801</cell><cell>0.48367</cell><cell>0.50000</cell><cell>0.39540</cell><cell>0.51191</cell><cell>0.48180</cell></row><row><cell></cell><cell>DSN-MMD</cell><cell>0.61204</cell><cell>0.40975</cell><cell>0.49556</cell><cell>0.39813</cell><cell>0.67240</cell><cell>0.51758</cell></row><row><cell></cell><cell>DSN-DANN</cell><cell>0.55039</cell><cell>0.54400</cell><cell>0.50222</cell><cell>0.46764</cell><cell>0.55810</cell><cell>0.52447</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.57639</cell><cell>0.46841</cell><cell>0.51872</cell><cell>0.46152</cell><cell>0.50131</cell><cell>0.50527</cell></row><row><cell></cell><cell>DeepCDR + F</cell><cell>0.54654</cell><cell>0.57500</cell><cell>0.51608</cell><cell>0.62004</cell><cell>0.57461</cell><cell>0.56645</cell></row><row><cell></cell><cell>DeepDSC</cell><cell>0.64912</cell><cell>0.55248</cell><cell>0.60670</cell><cell>0.44282</cell><cell>0.55843</cell><cell>0.56191</cell></row><row><cell></cell><cell>DeepDSC + F</cell><cell>0.66735</cell><cell>0.63898</cell><cell>0.62433</cell><cell>0.70041</cell><cell>0.73126</cell><cell>0.67247</cell></row><row><cell></cell><cell>SCAD</cell><cell>0.49137</cell><cell>0.38952</cell><cell>0.40965</cell><cell>0.39678</cell><cell>0.50708</cell><cell>0.43888</cell></row><row><cell></cell><cell>scDEAL</cell><cell>0.42540</cell><cell>0.43478</cell><cell>0.49788</cell><cell>0.30000</cell><cell>0.90000</cell><cell>0.51161</cell></row><row><cell></cell><cell>MVAEDA</cell><cell>0.72714</cell><cell>0.74439</cell><cell>0.66958</cell><cell>0.74587</cell><cell>0.81112</cell><cell>0.73962</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 4</head><label>4</label><figDesc><div><p><s>Average evaluation metric of each method in PDTC dataset.</s></p></div></figDesc><table><row><cell>Method</cell><cell>Mean</cell><cell>AUC</cell><cell>Mean</cell><cell>AUPRC</cell><cell>Mean</cell><cell>F1</cell><cell>Mean</cell><cell>ACC</cell><cell>Mean</cell><cell>MCC</cell><cell>Mean</cell><cell>Precision</cell><cell>Mean</cell><cell>Recall</cell></row><row><cell></cell><cell>AUC</cell><cell>Rank</cell><cell>AUPRC</cell><cell>Rank</cell><cell>F1</cell><cell>Rank</cell><cell>ACC</cell><cell>Rank</cell><cell>MCC</cell><cell>Rank</cell><cell>Precision</cell><cell>Rank</cell><cell>Recall</cell><cell>Rank</cell></row><row><cell>Code-adv</cell><cell>0.59729</cell><cell>5.32</cell><cell>0.60630</cell><cell>6.56</cell><cell>0.46205</cell><cell>4.66</cell><cell>0.54263</cell><cell>5.54</cell><cell>0.09075</cell><cell>5.78</cell><cell>0.60026</cell><cell>7.48</cell><cell>0.47389</cell><cell>5.56</cell></row><row><cell>Code-mmd</cell><cell>0.54215</cell><cell>7.46</cell><cell>0.55758</cell><cell>8.68</cell><cell>0.44983</cell><cell>5.16</cell><cell>0.52143</cell><cell>6.34</cell><cell>0.04616</cell><cell>6.84</cell><cell>0.55037</cell><cell>8.98</cell><cell>0.47546</cell><cell>5.78</cell></row><row><cell>ADAE</cell><cell>0.64276</cell><cell>4.2</cell><cell>0.64369</cell><cell>5.2</cell><cell>0.37910</cell><cell>7.12</cell><cell>0.53358</cell><cell>5.7</cell><cell>0.07701</cell><cell>5.9</cell><cell>0.70613</cell><cell>5.18</cell><cell>0.44357</cell><cell>7.06</cell></row><row><cell>DAE</cell><cell>0.49185</cell><cell>9.8</cell><cell>0.53002</cell><cell>10.36</cell><cell>0.35386</cell><cell>8.28</cell><cell>0.47778</cell><cell>9.36</cell><cell>-0.04550</cell><cell>9.58</cell><cell>0.56863</cell><cell>8.94</cell><cell>0.39167</cell><cell>8.22</cell></row><row><cell>DSN-MMD</cell><cell>0.52764</cell><cell>7.88</cell><cell>0.54011</cell><cell>9.3</cell><cell>0.46338</cell><cell>4.76</cell><cell>0.51180</cell><cell>7.44</cell><cell>0.03214</cell><cell>7.42</cell><cell>0.54675</cell><cell>9.4</cell><cell>0.49509</cell><cell>5.26</cell></row><row><cell>DSN-DANN</cell><cell>0.54686</cell><cell>6.88</cell><cell>0.55789</cell><cell>8.4</cell><cell>0.43617</cell><cell>5.2</cell><cell>0.51895</cell><cell>6.36</cell><cell>0.04720</cell><cell>6.7</cell><cell>0.58255</cell><cell>8.2</cell><cell>0.45464</cell><cell>6.1</cell></row><row><cell>DeepCDR</cell><cell>0.44357</cell><cell>11.72</cell><cell>0.52684</cell><cell>9.9</cell><cell>0.34229</cell><cell>9.1</cell><cell>0.47006</cell><cell>10.88</cell><cell>-0.06560</cell><cell>10.92</cell><cell>0.55237</cell><cell>9.22</cell><cell>0.40662</cell><cell>7.98</cell></row><row><cell>DeepCDR</cell><cell>0.54547</cell><cell>8.1</cell><cell>0.60402</cell><cell>6.88</cell><cell>0.37116</cell><cell>7.6</cell><cell>0.51040</cell><cell>7.26</cell><cell>0.03031</cell><cell>7.18</cell><cell>0.67680</cell><cell>5.78</cell><cell>0.49885</cell><cell>5.6</cell></row><row><cell>+ F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>DeepDSC</cell><cell>0.43800</cell><cell>11.94</cell><cell>0.52092</cell><cell>10.5</cell><cell>0.28073</cell><cell>10.94</cell><cell>0.46861</cell><cell>10.92</cell><cell>-0.07590</cell><cell>11.1</cell><cell>0.52694</cell><cell>10.1</cell><cell>0.27566</cell><cell>11.08</cell></row><row><cell>DeepDSC</cell><cell>0.57494</cell><cell>6.56</cell><cell>0.62736</cell><cell>5.74</cell><cell>0.32271</cell><cell>9.26</cell><cell>0.50204</cell><cell>7.98</cell><cell>0.00920</cell><cell>7.92</cell><cell>0.73517</cell><cell>4.18</cell><cell>0.47113</cell><cell>6.06</cell></row><row><cell>+ F</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>SCAD</cell><cell>0.41661</cell><cell>11.88</cell><cell>0.49720</cell><cell>11.56</cell><cell>0.42048</cell><cell>6.4</cell><cell>0.42947</cell><cell>11.52</cell><cell>-0.14359</cell><cell>11.62</cell><cell>0.41923</cell><cell>12.82</cell><cell>0.43530</cell><cell>6.84</cell></row><row><cell>scDEAL</cell><cell>0.51596</cell><cell>8.82</cell><cell>0.58387</cell><cell>7.4</cell><cell>0.39979</cell><cell>6.72</cell><cell>0.50588</cell><cell>7.82</cell><cell>0.01892</cell><cell>7.7</cell><cell>0.55923</cell><cell>9.18</cell><cell>0.45834</cell><cell>6.88</cell></row><row><cell>MVAEDA</cell><cell>0.70974</cell><cell>2.2</cell><cell>0.72441</cell><cell>2.42</cell><cell>0.32369</cell><cell>9.68</cell><cell>0.57617</cell><cell>2.94</cell><cell>0.17353</cell><cell>3.04</cell><cell>0.77795</cell><cell>2.98</cell><cell>0.28154</cell><cell>10.72</cell></row><row><cell>w/o</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>mask</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>MVAEDA</cell><cell>0.71519</cell><cell>2.16</cell><cell>0.72968</cell><cell>2.1</cell><cell>0.29811</cell><cell>10.04</cell><cell>0.57012</cell><cell>3.22</cell><cell>0.16144</cell><cell>3.2</cell><cell>0.80979</cell><cell>2.46</cell><cell>0.27169</cell><cell>10.72</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_6"><head>Table 5</head><label>5</label><figDesc><div><p><s>Results of ablation experiments.</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Algorithm</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell>AUC</cell><cell>MVAEDA</cell><cell>0.68945</cell><cell>0.72379</cell><cell>0.70210</cell><cell>0.60491</cell><cell>0.71509</cell><cell>0.68707</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.65745</cell><cell>0.66923</cell><cell>0.70707</cell><cell>0.62458</cell><cell>0.70927</cell><cell>0.67352</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.60400</cell><cell>0.55148</cell><cell>0.72817</cell><cell>0.52968</cell><cell>0.63273</cell><cell>0.60921</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.71975</cell><cell>0.66544</cell><cell>0.67229</cell><cell>0.62514</cell><cell>0.67345</cell><cell>0.67122</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.68765</cell><cell>0.66746</cell><cell>0.70060</cell><cell>0.65501</cell><cell>0.67691</cell><cell>0.67753</cell></row><row><cell>AUPRC</cell><cell>MVAEDA</cell><cell>0.71989</cell><cell>0.75527</cell><cell>0.71416</cell><cell>0.60987</cell><cell>0.73035</cell><cell>0.70591</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.65781</cell><cell>0.67663</cell><cell>0.70730</cell><cell>0.61872</cell><cell>0.73372</cell><cell>0.67884</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.63006</cell><cell>0.61815</cell><cell>0.76191</cell><cell>0.53082</cell><cell>0.66825</cell><cell>0.64184</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.74207</cell><cell>0.67189</cell><cell>0.63986</cell><cell>0.62203</cell><cell>0.68779</cell><cell>0.67273</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.70036</cell><cell>0.71473</cell><cell>0.69888</cell><cell>0.64970</cell><cell>0.69439</cell><cell>0.69161</cell></row><row><cell>F1</cell><cell>MVAEDA</cell><cell>0.47924</cell><cell>0.55155</cell><cell>0.61436</cell><cell>0.17278</cell><cell>0.38334</cell><cell>0.44025</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.46313</cell><cell>0.41957</cell><cell>0.60530</cell><cell>0.20427</cell><cell>0.43419</cell><cell>0.42529</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.20971</cell><cell>0.55556</cell><cell>0.65437</cell><cell>0.41284</cell><cell>0.35148</cell><cell>0.43679</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.29055</cell><cell>0.20944</cell><cell>0.22786</cell><cell>0.16337</cell><cell>0.26044</cell><cell>0.23033</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.49591</cell><cell>0.47616</cell><cell>0.61197</cell><cell>0.22795</cell><cell>0.31271</cell><cell>0.42494</cell></row><row><cell>ACC</cell><cell>MVAEDA</cell><cell>0.59250</cell><cell>0.63077</cell><cell>0.64217</cell><cell>0.51174</cell><cell>0.61619</cell><cell>0.59867</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.58450</cell><cell>0.57923</cell><cell>0.63826</cell><cell>0.52261</cell><cell>0.62762</cell><cell>0.59044</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.53000</cell><cell>0.38462</cell><cell>0.50870</cell><cell>0.52174</cell><cell>0.55238</cell><cell>0.49949</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.57350</cell><cell>0.54000</cell><cell>0.54435</cell><cell>0.51652</cell><cell>0.55238</cell><cell>0.54535</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.61250</cell><cell>0.61154</cell><cell>0.63522</cell><cell>0.53348</cell><cell>0.58571</cell><cell>0.59569</cell></row><row><cell>MCC</cell><cell>MVAEDA</cell><cell>0.22814</cell><cell>0.29291</cell><cell>0.29498</cell><cell>0.03906</cell><cell>0.24172</cell><cell>0.21936</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.18215</cell><cell>0.17425</cell><cell>0.28405</cell><cell>0.05885</cell><cell>0.29074</cell><cell>0.19801</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.13942</cell><cell>-0.36116</cell><cell>-0.00769</cell><cell>0.03033</cell><cell>0.12452</cell><cell>-0.01491</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.18024</cell><cell>0.08553</cell><cell>0.11311</cell><cell>0.04120</cell><cell>0.10457</cell><cell>0.10493</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.24971</cell><cell>0.26365</cell><cell>0.27784</cell><cell>0.08795</cell><cell>0.19053</cell><cell>0.21394</cell></row><row><cell>Recall</cell><cell>MVAEDA</cell><cell>0.46400</cell><cell>0.50462</cell><cell>0.59565</cell><cell>0.17913</cell><cell>0.32600</cell><cell>0.41388</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.43700</cell><cell>0.36615</cell><cell>0.57739</cell><cell>0.18000</cell><cell>0.35800</cell><cell>0.38371</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.16000</cell><cell>0.76923</cell><cell>0.93044</cell><cell>0.38261</cell><cell>0.36000</cell><cell>0.52046</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.22400</cell><cell>0.22308</cell><cell>0.23652</cell><cell>0.16522</cell><cell>0.26000</cell><cell>0.22176</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.41900</cell><cell>0.39231</cell><cell>0.59130</cell><cell>0.17652</cell><cell>0.24400</cell><cell>0.36463</cell></row><row><cell>Precision</cell><cell>MVAEDA</cell><cell>0.72714</cell><cell>0.74439</cell><cell>0.66958</cell><cell>0.74587</cell><cell>0.81112</cell><cell>0.73962</cell></row><row><cell></cell><cell>MVAEDA w/o mask</cell><cell>0.64759</cell><cell>0.66471</cell><cell>0.66224</cell><cell>0.72455</cell><cell>0.80112</cell><cell>0.70004</cell></row><row><cell></cell><cell>Codeae_adv</cell><cell>0.85526</cell><cell>0.43478</cell><cell>0.50587</cell><cell>0.48374</cell><cell>0.75585</cell><cell>0.60710</cell></row><row><cell></cell><cell>MVAEDA w/o adv</cell><cell>0.85996</cell><cell>0.83575</cell><cell>0.84476</cell><cell>0.81651</cell><cell>0.77731</cell><cell>0.82686</cell></row><row><cell></cell><cell>MVAEDA w/o ortho</cell><cell>0.71834</cell><cell>0.74127</cell><cell>0.65638</cell><cell>0.71962</cell><cell>0.82231</cell><cell>0.73159</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_7"><head>Table 7</head><label>7</label><figDesc><div><p><s>Experimental Results for Different α Parameters.</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Parameter</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell>AUC</cell><cell>α ¼ 0.7</cell><cell>0.68945</cell><cell>0.72379</cell><cell>0.70210</cell><cell>0.60491</cell><cell>0.71509</cell><cell>0.68707</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.66005</cell><cell>0.71752</cell><cell>0.70068</cell><cell>0.60730</cell><cell>0.68564</cell><cell>0.67424</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.65125</cell><cell>0.72675</cell><cell>0.69051</cell><cell>0.60448</cell><cell>0.71018</cell><cell>0.67663</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.6838</cell><cell>0.71124</cell><cell>0.70034</cell><cell>0.60739</cell><cell>0.71018</cell><cell>0.68259</cell></row><row><cell>AUPRC</cell><cell>α ¼ 0.7</cell><cell>0.71989</cell><cell>0.75527</cell><cell>0.71416</cell><cell>0.60987</cell><cell>0.73035</cell><cell>0.70591</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.67687</cell><cell>0.74137</cell><cell>0.70783</cell><cell>0.60545</cell><cell>0.68098</cell><cell>0.68250</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.66579</cell><cell>0.73866</cell><cell>0.68518</cell><cell>0.60006</cell><cell>0.72555</cell><cell>0.68305</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.71491</cell><cell>0.74248</cell><cell>0.70721</cell><cell>0.60808</cell><cell>0.71776</cell><cell>0.69809</cell></row><row><cell>F1</cell><cell>α ¼ 0.7</cell><cell>0.47924</cell><cell>0.55155</cell><cell>0.61436</cell><cell>0.17278</cell><cell>0.38334</cell><cell>0.44025</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.43220</cell><cell>0.54045</cell><cell>0.59369</cell><cell>0.23234</cell><cell>0.29015</cell><cell>0.41777</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.42773</cell><cell>0.50704</cell><cell>0.54507</cell><cell>0.21903</cell><cell>0.40605</cell><cell>0.42098</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.48556</cell><cell>0.57061</cell><cell>0.61536</cell><cell>0.13688</cell><cell>0.33873</cell><cell>0.42943</cell></row><row><cell>ACC</cell><cell>α ¼ 0.7</cell><cell>0.59250</cell><cell>0.63077</cell><cell>0.64217</cell><cell>0.51174</cell><cell>0.61619</cell><cell>0.59867</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.59000</cell><cell>0.62692</cell><cell>0.63435</cell><cell>0.51391</cell><cell>0.57524</cell><cell>0.58808</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.57750</cell><cell>0.62077</cell><cell>0.62130</cell><cell>0.51783</cell><cell>0.60095</cell><cell>0.58767</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.58750</cell><cell>0.64154</cell><cell>0.62087</cell><cell>0.51044</cell><cell>0.57905</cell><cell>0.58788</cell></row><row><cell>MCC</cell><cell>α ¼ 0.7</cell><cell>0.22814</cell><cell>0.29291</cell><cell>0.29498</cell><cell>0.03906</cell><cell>0.24172</cell><cell>0.21936</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.21310</cell><cell>0.26800</cell><cell>0.27928</cell><cell>0.04487</cell><cell>0.15371</cell><cell>0.19179</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.17654</cell><cell>0.27080</cell><cell>0.25574</cell><cell>0.04497</cell><cell>0.23414</cell><cell>0.19644</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.20282</cell><cell>0.31054</cell><cell>0.25413</cell><cell>0.02966</cell><cell>0.17193</cell><cell>0.19382</cell></row><row><cell>Recall</cell><cell>α ¼ 0.7</cell><cell>0.46400</cell><cell>0.50462</cell><cell>0.59565</cell><cell>0.17913</cell><cell>0.32600</cell><cell>0.41388</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.36000</cell><cell>0.50769</cell><cell>0.56522</cell><cell>0.25217</cell><cell>0.25200</cell><cell>0.38742</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.39500</cell><cell>0.44615</cell><cell>0.52261</cell><cell>0.23044</cell><cell>0.39400</cell><cell>0.39764</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.46300</cell><cell>0.49231</cell><cell>0.63304</cell><cell>0.10261</cell><cell>0.33400</cell><cell>0.40499</cell></row><row><cell>Precision</cell><cell>α ¼ 0.7</cell><cell>0.72714</cell><cell>0.74439</cell><cell>0.66958</cell><cell>0.74587</cell><cell>0.81112</cell><cell>0.73962</cell></row><row><cell></cell><cell>α = 0.5</cell><cell>0.68307</cell><cell>0.73230</cell><cell>0.67638</cell><cell>0.69527</cell><cell>0.76050</cell><cell>0.70950</cell></row><row><cell></cell><cell>α = 0.6</cell><cell>0.68404</cell><cell>0.71728</cell><cell>0.66623</cell><cell>0.63018</cell><cell>0.79636</cell><cell>0.69882</cell></row><row><cell></cell><cell>α = 0.8</cell><cell>0.68900</cell><cell>0.73294</cell><cell>0.63442</cell><cell>0.69355</cell><cell>0.78648</cell><cell>0.70728</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_8"><head>Table 8</head><label>8</label><figDesc><div><p><s>Experimental Results for Different λ Parameters.</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Parameter</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell>AUC</cell><cell>λ ¼ 0.75</cell><cell>0.68945</cell><cell>0.72379</cell><cell>0.70210</cell><cell>0.60491</cell><cell>0.71509</cell><cell>0.68707</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.68945</cell><cell>0.71260</cell><cell>0.70098</cell><cell>0.60979</cell><cell>0.70400</cell><cell>0.68337</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.66115</cell><cell>0.71065</cell><cell>0.70106</cell><cell>0.60000</cell><cell>0.72127</cell><cell>0.67883</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.68640</cell><cell>0.72379</cell><cell>0.69565</cell><cell>0.61021</cell><cell>0.69982</cell><cell>0.68317</cell></row><row><cell>AUPRC</cell><cell>λ ¼ 0.75</cell><cell>0.71989</cell><cell>0.75527</cell><cell>0.71416</cell><cell>0.60987</cell><cell>0.73035</cell><cell>0.70591</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.69264</cell><cell>0.73256</cell><cell>0.69904</cell><cell>0.59351</cell><cell>0.72690</cell><cell>0.68893</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.67213</cell><cell>0.75777</cell><cell>0.70407</cell><cell>0.59296</cell><cell>0.72263</cell><cell>0.68991</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.70010</cell><cell>0.75562</cell><cell>0.71324</cell><cell>0.61172</cell><cell>0.69049</cell><cell>0.69423</cell></row><row><cell>F1</cell><cell>λ ¼ 0.75</cell><cell>0.47924</cell><cell>0.55155</cell><cell>0.61436</cell><cell>0.17278</cell><cell>0.38334</cell><cell>0.44025</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.46369</cell><cell>0.46537</cell><cell>0.56997</cell><cell>0.23530</cell><cell>0.28163</cell><cell>0.40319</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.39162</cell><cell>0.56102</cell><cell>0.63216</cell><cell>0.16534</cell><cell>0.30707</cell><cell>0.41144</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.41710</cell><cell>0.52762</cell><cell>0.61090</cell><cell>0.25949</cell><cell>0.33259</cell><cell>0.42954</cell></row><row><cell>ACC</cell><cell>λ ¼ 0.75</cell><cell>0.59250</cell><cell>0.63077</cell><cell>0.64217</cell><cell>0.51174</cell><cell>0.61619</cell><cell>0.59867</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.60600</cell><cell>0.60000</cell><cell>0.62391</cell><cell>0.52087</cell><cell>0.58095</cell><cell>0.58635</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.57100</cell><cell>0.63769</cell><cell>0.64522</cell><cell>0.51087</cell><cell>0.57905</cell><cell>0.58877</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.59100</cell><cell>0.62308</cell><cell>0.63609</cell><cell>0.52957</cell><cell>0.58571</cell><cell>0.59309</cell></row><row><cell>MCC</cell><cell>λ ¼ 0.75</cell><cell>0.22814</cell><cell>0.29291</cell><cell>0.29498</cell><cell>0.03906</cell><cell>0.24172</cell><cell>0.21936</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.23562</cell><cell>0.23066</cell><cell>0.26276</cell><cell>0.04724</cell><cell>0.17235</cell><cell>0.18973</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.17148</cell><cell>0.29624</cell><cell>0.29953</cell><cell>0.02716</cell><cell>0.18789</cell><cell>0.19646</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.22584</cell><cell>0.26617</cell><cell>0.28529</cell><cell>0.06781</cell><cell>0.18170</cell><cell>0.20536</cell></row><row><cell>Recall</cell><cell>λ ¼ 0.75</cell><cell>0.46400</cell><cell>0.50462</cell><cell>0.59565</cell><cell>0.17913</cell><cell>0.32600</cell><cell>0.41388</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.41200</cell><cell>0.40923</cell><cell>0.55304</cell><cell>0.24435</cell><cell>0.23200</cell><cell>0.37012</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.34600</cell><cell>0.51538</cell><cell>0.63130</cell><cell>0.17043</cell><cell>0.27200</cell><cell>0.38702</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.33300</cell><cell>0.48154</cell><cell>0.59304</cell><cell>0.25304</cell><cell>0.29600</cell><cell>0.39133</cell></row><row><cell>Precision</cell><cell>λ ¼ 0.75</cell><cell>0.72714</cell><cell>0.74439</cell><cell>0.66958</cell><cell>0.74587</cell><cell>0.81112</cell><cell>0.73962</cell></row><row><cell></cell><cell>λ = 0.65</cell><cell>0.69611</cell><cell>0.70967</cell><cell>0.67320</cell><cell>0.61587</cell><cell>0.83953</cell><cell>0.70688</cell></row><row><cell></cell><cell>λ = 0.70</cell><cell>0.68226</cell><cell>0.73772</cell><cell>0.66328</cell><cell>0.70368</cell><cell>0.82436</cell><cell>0.72226</cell></row><row><cell></cell><cell>λ = 0.8</cell><cell>0.74579</cell><cell>0.72337</cell><cell>0.66282</cell><cell>0.69656</cell><cell>0.78605</cell><cell>0.72292</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_9"><head>Table 9</head><label>9</label><figDesc><div><p><s>Experimental Results for Different Learning Rates.</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Lr</cell><cell>Cis</cell><cell>Sor</cell><cell>Tem</cell><cell>Gem</cell><cell>Fu</cell><cell>Mean</cell></row><row><cell>AUC</cell><cell>0.001,0.001</cell><cell>0.68945</cell><cell>0.72379</cell><cell>0.70210</cell><cell>0.60491</cell><cell>0.71509</cell><cell>0.68707</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.69955</cell><cell>0.63207</cell><cell>0.66824</cell><cell>0.64760</cell><cell>0.70600</cell><cell>0.67069</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.71260</cell><cell>0.67030</cell><cell>0.69543</cell><cell>0.60410</cell><cell>0.69182</cell><cell>0.67485</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.65355</cell><cell>0.58651</cell><cell>0.68318</cell><cell>0.61898</cell><cell>0.68236</cell><cell>0.64492</cell></row><row><cell>AUPRC</cell><cell>0.001,0.001</cell><cell>0.71989</cell><cell>0.75527</cell><cell>0.71416</cell><cell>0.60987</cell><cell>0.73035</cell><cell>0.70591</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.70599</cell><cell>0.64443</cell><cell>0.65682</cell><cell>0.63108</cell><cell>0.70800</cell><cell>0.66926</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.72601</cell><cell>0.67776</cell><cell>0.69473</cell><cell>0.62028</cell><cell>0.71346</cell><cell>0.68645</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.67018</cell><cell>0.62215</cell><cell>0.67806</cell><cell>0.59238</cell><cell>0.68787</cell><cell>0.65013</cell></row><row><cell>F1</cell><cell>0.001,0.001</cell><cell>0.47924</cell><cell>0.55155</cell><cell>0.61436</cell><cell>0.17278</cell><cell>0.38334</cell><cell>0.44025</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.29184</cell><cell>0.23960</cell><cell>0.35431</cell><cell>0.22623</cell><cell>0.27565</cell><cell>0.27753</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.57188</cell><cell>0.43488</cell><cell>0.60112</cell><cell>0.23014</cell><cell>0.27277</cell><cell>0.42216</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.37040</cell><cell>0.30783</cell><cell>0.49326</cell><cell>0.17507</cell><cell>0.23571</cell><cell>0.31646</cell></row><row><cell>ACC</cell><cell>0.001,0.001</cell><cell>0.59250</cell><cell>0.63077</cell><cell>0.64217</cell><cell>0.51174</cell><cell>0.61619</cell><cell>0.59867</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.56300</cell><cell>0.51462</cell><cell>0.56609</cell><cell>0.52870</cell><cell>0.56667</cell><cell>0.54781</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.63650</cell><cell>0.59462</cell><cell>0.63739</cell><cell>0.52696</cell><cell>0.57714</cell><cell>0.59452</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.57250</cell><cell>0.53308</cell><cell>0.60478</cell><cell>0.51174</cell><cell>0.55810</cell><cell>0.55604</cell></row><row><cell>MCC</cell><cell>0.001,0.001</cell><cell>0.22814</cell><cell>0.29291</cell><cell>0.29498</cell><cell>0.03906</cell><cell>0.24172</cell><cell>0.21936</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.13358</cell><cell>0.03524</cell><cell>0.14494</cell><cell>0.07690</cell><cell>0.13591</cell><cell>0.10531</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.30108</cell><cell>0.22377</cell><cell>0.28267</cell><cell>0.08754</cell><cell>0.16181</cell><cell>0.21138</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.18258</cell><cell>0.08130</cell><cell>0.22832</cell><cell>0.01512</cell><cell>0.10948</cell><cell>0.12336</cell></row><row><cell>Recall</cell><cell>0.001,0.001</cell><cell>0.46400</cell><cell>0.50462</cell><cell>0.59565</cell><cell>0.17913</cell><cell>0.32600</cell><cell>0.41388</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.26300</cell><cell>0.30000</cell><cell>0.33652</cell><cell>0.24261</cell><cell>0.28400</cell><cell>0.28523</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.55300</cell><cell>0.36923</cell><cell>0.58696</cell><cell>0.20870</cell><cell>0.25800</cell><cell>0.39518</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.32100</cell><cell>0.26615</cell><cell>0.44000</cell><cell>0.14783</cell><cell>0.21200</cell><cell>0.27740</cell></row><row><cell>Precision</cell><cell>0.001,0.001</cell><cell>0.72714</cell><cell>0.74439</cell><cell>0.66958</cell><cell>0.74587</cell><cell>0.81112</cell><cell>0.73962</cell></row><row><cell></cell><cell>0.001,0.0001</cell><cell>0.78529</cell><cell>0.79538</cell><cell>0.75173</cell><cell>0.74499</cell><cell>0.81499</cell><cell>0.77848</cell></row><row><cell></cell><cell>0.0001,0.001</cell><cell>0.71546</cell><cell>0.72707</cell><cell>0.66364</cell><cell>0.74835</cell><cell>0.81981</cell><cell>0.73486</cell></row><row><cell></cell><cell>0.0001,0.0001</cell><cell>0.75445</cell><cell>0.65060</cell><cell>0.67531</cell><cell>0.63791</cell><cell>0.77086</cell><cell>0.69783</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgment</head><p><s>This work is supported in part by the <rs type="funder">National Natural Science Foundation of China</rs> under grant No.<rs type="grantNumber">62472202</rs>, No.<rs type="grantNumber">61972185</rs> and <rs type="programName">Yunnan Ten Thousand Talents Plan young</rs>.</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_JhDY8TC">
+					<idno type="grant-number">62472202</idno>
+				</org>
+				<org type="funding" xml:id="_xtSfwWa">
+					<idno type="grant-number">61972185</idno>
+					<orgName type="program" subtype="full">Yunnan Ten Thousand Talents Plan young</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Availability and implementation.</head><p><s>The data and source code are available at: <ref type="url" target="https://github.com/">https://github.com/</ref></s><s>weiba/MVAEDA</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p><s>Data will be made available on request.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>domain-invariant features extracted by MVAEDA significantly improved the performance of DeepCDR and DeepDSC.</s><s>The use of our masking strategy also enhanced the performance, with average AUC, AUPRC, and Precision improving by 0.545 %, 0.527 %, and 3.184 %, respectively, compared to MVAEDA without masking.</s><s>These results demonstrate the exceptional capability of MVAEDA in predicting patient responses to anticancer drugs in the PDTC dataset.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.3.">Ablation Experiment results</head><p><s>To assess the impact of our masking strategy, VAE, adversarial training and orthogonal loss, we conducted ablation experiments on the TCGA dataset.</s><s>The results in Table <ref type="table">5</ref> indicate that all these components positively contribute to the performance.</s><s>Removing the masking strategy (MVAEDA w/o mask) resulted in a decrease in all average metrics compared to the complete model.</s><s>Specifically, the average AUC decreased by 1.355 %, the average AUPRC by 2.707 %, the average F1 by 1.496 %, the average ACC by 0.823 %, the average MCC by 2.135 %,</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Barretina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Caponigro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Stransky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Venkatesan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Margolin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Garraway</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11003</idno>
+		<ptr target="https://doi.org/10.1038/nature11003" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="issue">7391</biblScope>
+			<biblScope unit="page" from="603" to="607" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Genomics of Drug Sensitivity in Cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lightfoot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gks1111</idno>
+		<ptr target="https://doi.org/10.1093/nar/gks1111" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="955" to="D961" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">DeepDSC: A Deep Learning Method to Predict Drug Sensitivity of Cancer Cell Lines</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">X</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2019.2919581</idno>
+		<ptr target="https://doi.org/10.1109/TCBB" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Trans. Comput. Biol. Bioinf</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="575" to="582" />
+			<date type="published" when="2019">2021. 2019.2919581</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">DeepCDR: a hybrid graph convolutional network for predicting cancer drug response</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btaa822</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btaa822" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">Supplement_2</biblScope>
+			<biblScope unit="page" from="911" to="918" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Improving drug response prediction via integrating gene relationships with deep learning</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Qiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yao</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbae153</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbae153" />
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="2024" to="e153" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Predicting chemotherapy response using a variational autoencoder approach</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Ramsey</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12859-021-04339-6</idno>
+		<idno>12859-021-04339-6</idno>
+		<ptr target="https://doi.org/10.1186/s" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinf</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1" to="22" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Predicting drug response based on multi-omics fusion and graph convolution</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JBHI.2021.3102186</idno>
+		<ptr target="https://doi.org/10.1109/JBHI.2021.3102186" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE J. Biomed. Health Inform</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1384" to="1393" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Predicting cancer drug response using parallel heterogeneous graph convolutional networks with neighborhood interactions</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btac574</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btac574" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="4546" to="4553" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">A comprehensive survey on transfer learning</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Qi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Duan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Xi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>He</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JPROC.2020.3004555</idno>
+		<ptr target="https://doi.org/10.1109/JPROC.2020.3004555" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc. IEEE</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="43" to="76" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Fewshot learning creates predictive models of drug response that translate from highthroughput screens to individual patients</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Fong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Bakkenist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mourragui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ideker</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s43018-020-00169-2</idno>
+		<ptr target="https://doi.org/10.1038/s43018-020-00169-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Cancer</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="233" to="244" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Deep transfer learning of cancer drug responses by integrating bulk and single-cell RNA-seq data</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">E</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Ma</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-022-34277-7</idno>
+		<ptr target="https://doi.org/10.1038/s41467-022-34277-7" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">6494</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A context-aware deconfounding autoencoder for robust prediction of personalized clinical drug response from cell-line compound screening</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xie</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s42256-022-00541-0</idno>
+		<idno>42256-022-00541-0</idno>
+		<ptr target="https://doi.org/10.1038/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="879" to="892" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Out-ofdistribution generalization from labelled and unlabelled gene expression data for drug response prediction</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sharifi-Noghabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Harjandi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Zolotareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Collins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ester</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s42256-021-00408-w</idno>
+		<ptr target="https://doi.org/10.1038/s42256-021-00408-w" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="962" to="972" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">TUGDA: task uncertainty guided domain adaptation for robust generalization of cancer drug response prediction from in vitro to in vivo settings</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Peres Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Suphavilai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nagarajan</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btab299</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btab299" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">Supplement_1</biblScope>
+			<biblScope unit="page" from="76" to="83" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Adversarial deconfounding autoencoder for learning robust gene expression embeddings</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Dincer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Janizek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btaa796</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btaa796" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">Supplement_2</biblScope>
+			<biblScope unit="page" from="573" to="582" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<monogr>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Kingma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Welling</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1312.6114</idno>
+		<idno type="arXiv">arXiv:1312.6114</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.1312.6114" />
+		<title level="m">Auto-encoding variational bayes</title>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Bert: Pre-training of deep bidirectional transformers for language understanding</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Devlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Toutanova</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1810.04805</idno>
+		<idno type="arXiv">arXiv:1810.04805</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.1810.04805" />
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">scMAE: a masked autoencoder for single-cell RNA-seq clustering</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btae020</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btae020" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+		</imprint>
+	</monogr>
+	<note>2024) btae020</note>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Evaluating the molecule-based prediction of clinical drug responses in cancer</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btw344</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btw344" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="2891" to="2895" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Leveraging TCGA gene expression data to build predictive models for cancer drug response</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Clayton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Pujol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Qiu</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12859-020-03690-4</idno>
+		<ptr target="https://doi.org/10.1186/s12859-020-03690-4" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinf</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A biobank of breast cancer explants with preserved intra-tumor heterogeneity to screen anticancer compounds</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bruna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">M</forename><surname>Rueda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Greenwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Batra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Callari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Batra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Caldas</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cell.2016.08.041</idno>
+		<ptr target="https://doi.org/10.1016/j.cell.2016.08.041" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="260" to="274" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Wasserstein generative adversarial networks</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arjovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chintala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bottou</surname></persName>
+		</author>
+		<idno>PMLR</idno>
+	</analytic>
+	<monogr>
+		<title level="m">International conference on machine learning</title>
+		<imprint>
+			<date type="published" when="2017-07">2017, July</date>
+			<biblScope unit="page" from="214" to="223" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Extracting and composing robust features with denoising autoencoders</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vincent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Larochelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bengio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Manzagol</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/1390156.1390294</idno>
+		<ptr target="https://doi.org/10.1145/1390156.1390294" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 25th international conference on Machine learning</title>
+		<meeting>the 25th international conference on Machine learning</meeting>
+		<imprint>
+			<date type="published" when="2008-07">2008, July</date>
+			<biblScope unit="page" from="1096" to="1103" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Domain separation networks</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bousmalis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Trigeorgis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Silberman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Krishnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Erhan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in neural information processing systems</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page">29</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Enabling Single-Cell Drug Response Annotations from Bulk RNA-Seq Using SCAD</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Wong</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/advs.202204113</idno>
+		<ptr target="https://doi.org/10.1002/advs.202204113" />
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Sci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">2204113</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

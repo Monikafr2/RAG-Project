@@ -1,0 +1,2341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Machine Learning (ML)-driven quantitative structure-pharmacokinetic relationship (QSPKR) modeling of the tissue-to-plasma partition coefficient (Kp) of drugs across different tissues</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-07-31">31 July 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Souvik</forename><surname>Pore</surname></persName>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Kunal</forename><surname>Roy</surname></persName>
+							<email>kunalroy_in@yahoo.com</email>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Pharmaceutical Technology</orgName>
+								<orgName type="laboratory">Drug Theoretics and Cheminformatics Laboratory</orgName>
+								<orgName type="institution">Jadavpur University</orgName>
+								<address>
+									<addrLine>188 Raja S C Mullick Road</addrLine>
+									<postCode>700032</postCode>
+									<settlement>Kolkata</settlement>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department">ScienceDirect Artificial Intelligence Chemistry</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Machine Learning (ML)-driven quantitative structure-pharmacokinetic relationship (QSPKR) modeling of the tissue-to-plasma partition coefficient (Kp) of drugs across different tissues</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Artificial Intelligence Chemistry</title>
+						<title level="j" type="abbrev">Artificial Intelligence Chemistry</title>
+						<idno type="ISSN">2949-7477</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">3</biblScope>
+							<biblScope unit="issue">2</biblScope>
+							<biblScope unit="page">100093</biblScope>
+							<date type="published" when="2025-07-31">31 July 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">4F7C0D3763D5D243FB23E2622D7E7A2D</idno>
+					<idno type="DOI">10.1016/j.aichem.2025.100093</idno>
+					<note type="submission">Received 30 May 2025; Received in revised form 13 July 2025; Accepted 30 July 2025 Arti cial Intelligence Chemistry 3 (2025) 100093</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Tissue-to-plasma partition coefficient (Kp) Machine Learning (ML) Quantitative structure-pharmacokinetic relationship (QSPKR)</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>In drug discovery, estimating the drug candidate's pharmacokinetic (PK) parameters is crucial for determining its safety and efficacy within the body.</s><s>The tissue-to-plasma partition coefficient (Kp) indicates how a drug partitions within a tissue, potentially leading to tissue-specific activity or toxicity.</s><s>Therefore, determining K p values for a drug is essential for its safety assessment.</s><s>However, only a limited number of such studies are available.</s><s>Here, we developed machine learning (ML)-driven quantitative structure-pharmacokinetic relationship (QSPKR) models to predict the K p values for drugs across 11 different tissues.</s><s>Initially, we developed models to predict K p values for drugs with missing K p values for specific tissues within the dataset solely based on the structural and physicochemical properties of the drugs.</s><s>Subsequently, another set of models was developed using both structural and physicochemical properties and the K p values from other tissues.</s><s>In this case, predicted values from the initial models were also incorporated where experimental K p values were unavailable.</s><s>These models demonstrate significant improvement in predictability (Q 2 F1 = 0.79-0.95,</s><s>Q 2 F2 = 0.78-0.95)</s><s>for a drug compared to the initial models.</s><s>Here, we conducted a screening using a true external dataset from the SIDER database.</s><s>This analysis indicates that compounds with higher tissue partitioning are more likely to exhibit toxicity to that specific tissue.</s><s>Finally, a Python-based tool (<ref type="url" target="https://sites.google.com/jadavpuruniversity.in/dtc-lab-software/home/kp-calculator">https://sites.google.com/jadavpuruniversity.in/dtc-lab-software/home/kp-calc  ulator</ref>) was created to predict K p values for drugs in different tissues.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>The discovery of a new drug molecule involves identifying a novel molecule with the desired properties for treating a disease.</s><s><ref type="bibr" target="#b0">[1]</ref> Pharmacokinetic (PK) parameters are pivotal factors that influence the selection of a molecule for clinical trials.</s><s>Generally, PK parameters encompass Absorption, Distribution, Metabolism, and Elimination, collectively referred to as ADME.</s><s><ref type="bibr" target="#b1">[2]</ref> The PK of a drug is a multifaceted process that depends on multiple factors, including the physicochemical properties of the drug, blood flow rate, tissue permeability, the volume of various tissues, the affinity of tissues for a particular molecule, and tissue composition.</s><s><ref type="bibr" target="#b2">[3]</ref> A significant number of molecules do not succeed in becoming good therapeutic agents due to their suboptimal PK properties.</s><s><ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5]</ref> Therefore, a comprehensive understanding of the PK parameters associated with a drug is essential in the drug discovery and development process, as these parameters directly affect the efficacy and safety of the drug.</s><s>That is why a thorough PK profiling is essential to ensure that a drug achieves its target site at an optimal concentration for the desired duration, thereby minimizing potential toxic effects while maximizing therapeutic benefits.</s><s><ref type="bibr" target="#b5">[6]</ref> Characterizing and predicting PK parameters are crucial for both pharmaceutical industries and academics.</s><s>Early prediction of PK parameters during drug discovery is vital, as it aids in discarding molecules with undesirable properties, thereby reducing costs and resource consumption.</s><s><ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8]</ref> In the last few years, physiologically based pharmacokinetic (PBPK) modeling has been employed to predict a drug's PK parameters.</s><s>This modeling expedites the drug discovery and development process while minimizing the costs associated with necessary in vivo and in vitro experiments.</s><s><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref> PBPK models utilize differential equations that simulate the physiological conditions a drug encounters in the body, capturing the PK processes.</s><s>Multiple physiological and biochemical parameters are considered in these models to construct a multi-compartment model, with each compartment representing one or more bodily organs.</s><s><ref type="bibr" target="#b10">[11,</ref><ref type="bibr" target="#b11">12]</ref> The tissue-to-plasma partition coefficient (K p ) is one of the important pharmacokinetic (PK) parameters, as it describes the distribution of drugs within specific tissues from systemic circulation under steadystate conditions.</s><s><ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b13">14]</ref> It is defined as the ratio of a drug's concentration in a tissue to plasma at equilibrium.</s><s><ref type="bibr" target="#b14">[15]</ref> Essentially, it represents the amount of drug transferred to or retained in that tissue.</s><s>The extent of transfer depends on tissue partitioning and the drug's affinity for tissue composition, plasma proteins, and blood cells.</s><s><ref type="bibr" target="#b15">[16]</ref> Because tissue composition varies throughout the body, K p values are tissue-specific.</s><s>Traditionally, K p values were determined through in vivo experimentation.</s><s>While in vivo studies provide accurate K p values, conducting these experiments requires a significant number of animals and resources for sample processing and analysis.</s><s><ref type="bibr" target="#b16">[17]</ref> Determining K p involves measuring concentrations in both tissue and plasma; however, obtaining tissue concentration is considerably challenging.</s><s>Additionally, routine data collection and analysis of numerous chemicals make this process costly, time-consuming, and resource-intensive.</s><s><ref type="bibr" target="#b17">[18]</ref> Therefore, developing new methods, such as in-silico modeling, for predicting K p from more readily accessible parameters is crucial.</s><s>Three main methods have been applied to predict a drug's K p value: (i) the tissue-composition-based (TCB) algorithm, developed using tissue-specific parameters and the drug's physicochemical properties, <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b19">20]</ref> (ii) the correlation-based algorithm, which utilizes compound-specific and in-vivo information, <ref type="bibr" target="#b20">[21]</ref> and (iii) machine learning (ML) based non-linear algorithms.</s><s><ref type="bibr" target="#b15">[16]</ref> In recent years, the modeling of pharmacokinetic (PK) parameters has become a crucial alternative to experimental procedures due to the increasing computational power and resources available.</s><s>Advanced modeling algorithms have been developed and implemented to predict PK parameters effectively.</s><s><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref> Various machine learning (ML) algorithms have been employed to create models predicting PK parameters such as volume of distribution, clearance, and plasma protein binding.</s><s><ref type="bibr" target="#b25">[26]</ref> This study focuses on developing ML-based quantitative structure-pharmacokinetic relationship (QSPKR) models to predict the Kp values of drugs across different tissues.</s><s>ML, a branch of artificial intelligence (AI), is trained on previous data to enhance performance in future tasks.</s><s><ref type="bibr" target="#b26">[27,</ref><ref type="bibr" target="#b27">28]</ref> Different ML algorithms cater to various problem types and can be classified into three major groups: supervised, unsupervised, and reinforcement learning.</s><s><ref type="bibr" target="#b28">[29]</ref> Supervised ML algorithms are trained using labeled data, while unsupervised algorithms operate on unlabeled data.</s><s><ref type="bibr" target="#b26">[27]</ref> The reinforcement learning method employs feedback-based learning, where a learning agent receives rewards or penalties based on task performance.</s><s><ref type="bibr" target="#b29">[30]</ref> Additionally, ML can adopt a semi-supervised approach, training on a mix of labeled and unlabeled data.</s><s><ref type="bibr" target="#b30">[31]</ref> Currently, ML methods have transitioned from purely theoretical constructs to practical applications.</s><s>Although ML techniques effectively tackle complex tasks, they face several challenges, including the need for large amounts of high-quality data, the complexity of algorithms, and difficulties in interpreting results.</s><s><ref type="bibr" target="#b31">[32]</ref> On the other hand, the QSPKR is a statistical method that quantitatively correlates chemical structures with their pharmacokinetic properties.</s><s><ref type="bibr" target="#b32">[33]</ref> It is analogous to the quantitative structure-activity relationship (QSAR), which correlates chemical structures with activity rather than the PK parameters of the chemicals.</s><s><ref type="bibr" target="#b33">[34]</ref> The QSPKR method can also be viewed as a supervised ML algorithm since it relies on labeled training data.</s><s>In this method, various models are developed by analyzing significant amounts of data and subsequently used to predict PK parameters for unknown chemicals.</s></p><p><s>Previously, various attempts have been made to model drugs' tissueto-plasma partition coefficient (Kp) values.</s><s><ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref> Graham et al. have shown that in silico models obtained from the literature can accurately predict the K p values of drugs in different tissues in rats.</s><s><ref type="bibr" target="#b16">[17]</ref> Mayumi et al. developed a PBPK model for predicting K p values using the in vitro distribution volume at steady state (V ss, in vitro ), with V ss, in vitro data derived from protein binding data in rats.</s><s><ref type="bibr" target="#b34">[35]</ref> Another PBPK model was created by Yun et al. to predict K p values of drugs using a decision tree-based classification algorithm.</s><s><ref type="bibr" target="#b15">[16]</ref> Handa et al. reported two distinct in silico models for predicting K p values of drugs.</s><s>In the first study, the authors introduced a 2D-QSAR model, developing random forest-based predictive models using physicochemical properties alongside in vitro experimental data.</s><s><ref type="bibr" target="#b35">[36]</ref> In the second study, they utilized a similar modeling approach, developing ML models using various experimental parameters.</s><s><ref type="bibr" target="#b36">[37]</ref> Y. E. Yun and A. N. Edginton developed a regression model employing a multiple stepwise regression method for predicting K p values of drugs, with the rat volume of distribution at steady state (V ss ) as an explanatory variable alongside other physicochemical parameters.</s><s><ref type="bibr" target="#b37">[38]</ref> In the present study, we have developed various machine learning (ML) based quantitative structure-pharmacokinetic relationship (QSPKR) models for predicting the tissue-to-plasma partition coefficient (K p ) of pharmaceuticals.</s><s>Initially, the models were constructed utilizing only the structural and physicochemical properties of the drugs, demonstrating high quality and predictive capability for the target variable.</s><s>The predictivity of these models was subsequently enhanced by integrating K p values from other tissues as an explanatory variable.</s><s>In both cases, linear models like ridge regression and linear support vector machine show better results compared to the non-linear models like random forest.</s><s>Here, we have also performed a screening utilizing an external dataset collected from the SIDER database, which indicates that the compounds with higher tissue partitioning are more prone to show toxicity to that particular tissue.</s><s>Finally, we created a Python-based tool to facilitate predicting K p values for drugs when experimental data are unavailable.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Data collection</head><p><s>The experimental data for this work were collected from the previous study of Handa et al. <ref type="bibr" target="#b36">[37]</ref> The collected data contain the tissue-to-plasma partition coefficient (K p ) for various drugs across different body tissues, along with SMILES strings of the drugs.</s><s>A total of 119 drug compounds were collected, which have K p values for the total 11 tissues, like the brain, kidney, lungs, etc.</s><s>However, most of the data points do not have K p values for all the tissues.</s><s>Among the collected 119 compounds, 69 compounds have a K p value for adipose tissue, 42 compounds have a K p value for bone, 89 compounds have a K p value for brain, 66 compounds have a K p value for gut, 94 compounds have a K p value for heart, 92 compounds have a K p value for kidney, 85 compounds have a K p value for liver, 93 compounds have a K p value for lung, 104 compounds have a K p value for muscle, 64 compounds have a K p value for skin, and 34 compounds have a K p value for spleen.</s><s>Initially, we used these data separately for model development, and later, data from other tissues were also incorporated for the model construction.</s><s>The details regarding the collected data are presented in Table <ref type="table">S1</ref> of Supplementary Material 2 (SM2).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Molecular structure generation and energy minimization</head><p><s>The collected SMILES strings of the drugs were used to generate the molecular structure using Marvin Sketch software (<ref type="url" target="https://chemaxon.com/marvin">https://chemaxon.  com/marvin</ref>).</s><s>The transformations, like the addition of explicit hydrogen, aromatic conversion, and 3D cleaning, were performed during the molecular structure generation, which was then saved in.mol file format.</s></p><p><s>The generated molecular structures were subjected to energy minimization, which is essential for calculating 3D descriptors.</s><s>The collected data includes various stereoisomers, such as the R and S forms of a drug.</s><s>To conduct modeling without excluding these compounds, we utilized 3D descriptors along with other types of descriptors.</s><s>The Merck Molecular 2 (MM2) force field was used for energy minimization, using the ChemDraw 3D software (<ref type="url" target="https://revvitysignals.com/products/research/chemdraw">https://revvitysignals.com/products/research  /chemdraw</ref>).</s><s>The energy-minimized molecular structures were also saved in a.mol file, which was then merged into a single.sdf</s><s>file using OpenBabel software.</s><s><ref type="bibr" target="#b38">[39]</ref> This .sdf</s><s>file was then used to calculate the molecular descriptors.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Descriptor calculation and data preprocessing</head><p><s>Molecular descriptors are the numerical representation of a molecule, which helps to encode the structural fragment or physicochemical properties.</s><s><ref type="bibr" target="#b39">[40]</ref> However, not all information contained within the molecule, but partly, can be extracted from the experimental procedure.</s><s>In recent times, more focus has been given to the theoretical approaches to encode molecular information.</s><s>The encoded molecular information present in the descriptors is used to establish a quantitative relationship between molecular structure and biological activity.</s><s><ref type="bibr" target="#b40">[41]</ref> The descriptors can be classified into different groups, like 0D to 7D, based on their dimensionality.</s><s>With the increase of dimensionality, the computational complexity also increases, which makes the descriptor calculation process more computationally exhaustive and less reproducible.</s><s><ref type="bibr" target="#b33">[34]</ref> In this study, we have used alvaDesc software for the calculation of the molecular descriptor.</s><s><ref type="bibr" target="#b41">[42]</ref> The energy-minimized file was used as input for the computation of descriptors.</s><s>Here, a total of 5799 descriptors of different classes were calculated initially.</s></p><p><s>The descriptor matrix contains noise, such as missing values, string values, and inter-correlated descriptors, that must be removed before modeling; otherwise, it may affect the model's performance.</s><s>We have removed the descriptors that contain a missing value, a string value, descriptors with low variance, and descriptors with high intercorrelation value.</s><s>Here, we have used a 0.1 variance cutoff and a 0.9 inter-correlation cutoff for the removal of the descriptors, using the tool DataPreTreatmentGUI (available from: <ref type="url" target="https://teqip.jdvu.ac.in/QSAR_Tools/">https://teqip.jdvu.ac.in/QS  AR_Tools/</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Dataset division</head><p><s>In the QSPKR modelling, a model needs to be statistically evaluated properly to determine its further application.</s><s>An external set is required to evaluate a QSPKR model, but an external set is not always available to evaluate a model.</s><s>In such a situation, the original collected dataset is divided into two parts, the training set and the test set, where the training set is used to construct the model, and the test set is used to validate the model.</s><s><ref type="bibr" target="#b42">[43]</ref> The division is carried out in such a manner that both the training and test sets should exhibit a similar type of distribution in the chemical space, and there should be a significant amount of similarity between them.</s><s><ref type="bibr" target="#b43">[44]</ref> The training-test division can occur in various ratios (the most common divisions are 7:3, 3:1, and 4:1), depending on the number of data points in the dataset.</s><s>A smaller amount of data in the training set can restrict the training process of the model, potentially resulting in unreliable predictions for unknown chemicals.</s><s>Conversely, a smaller amount of data in the test set can constrain the validation process.</s><s><ref type="bibr" target="#b44">[45]</ref> In this study, division was carried out in a 4:1 ratio using three distinct methods with varying seeding techniques.</s><s>The methods employed for division were Kennard-Stone (KS), <ref type="bibr" target="#b45">[46]</ref> Euclidean Distance-based (ED), and the activity-sorted (AS) method, where the first two approaches divided the data sets based on the descriptor matrix, while the last method utilized the response variable for dataset division.</s><s><ref type="bibr" target="#b33">[34]</ref> The optimal division was then chosen based on various validation metrics calculated from the test sets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Feature selection</head><p><s>The feature selection step involves choosing a subset of the input features that can accurately define the chemical space of the current dataset.</s><s>The calculated descriptor matrix contains various types of noise and redundant information that must be removed before model development; otherwise, it may negatively impact model performance.</s><s>In this study, we employed multi-layered feature selection algorithms to extract the key features for model construction.</s><s>We utilized stepwise multiple linear regression (SMLR), <ref type="bibr" target="#b46">[47]</ref> genetic algorithms (GA), <ref type="bibr" target="#b47">[48]</ref> and best subset selection (BSS) to reduce the feature space.</s><s>The initial feature pool is reduced by the SMLR and GA method, and features obtained from these methods were used as input for the BSS method.</s><s>The BSS method tries to develop the model with every possible combination of the input features, which makes this process computationally exhaustive when the number of features is increased.</s><s>So, to avoid this problem initially, we used the SMLR and GA methods to reduce the number of features.</s><s>In the SMLR method, MLR models were developed by sequentially adding or removing features based on the "stepping criteria" (F).</s><s>The F-value is used to decide on the inclusion or removal of features; in this study, we used F to enter = 4.0 and F to remove = 3.9 for performing SMLR.</s><s><ref type="bibr" target="#b33">[34]</ref> The underlying principle of the GA method was derived from biological evolution, where, under certain environmental conditions, the species (feature) with the highest fitness score is selected for the next generation.</s><s><ref type="bibr" target="#b47">[48]</ref> Roger and Hopfinger first introduced this method to develop QSAR models.</s><s><ref type="bibr" target="#b48">[49]</ref></s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">QSPKR model development</head><p><s>Once the optimal subset of features was found, the models were then trained using different types of ML algorithms.</s><s>In this study, we have developed ML-based QSPKR models using eight different types of regression-based supervised ML algorithms.</s><s>The developed models are random forest (RF), <ref type="bibr" target="#b49">[50]</ref> gradient boost (GB), <ref type="bibr" target="#b50">[51]</ref> adaboost (ADB), <ref type="bibr" target="#b51">[52]</ref> extreme gradient boost (XGB), <ref type="bibr" target="#b52">[53]</ref> support vector machine (SVM) (or nonlinear SVM), <ref type="bibr" target="#b54">[54]</ref> linear support vector machine (LSVM), <ref type="bibr" target="#b54">[54]</ref> ridge regression (RR), <ref type="bibr" target="#b55">[55]</ref> and partial least squares (PLS) <ref type="bibr" target="#b56">[56]</ref>.</s><s>We employed these modelling approaches because they are the most commonly used modeling approaches in scientific research.</s><s>Here, Deep learning (DL) algorithms were not considered for modelling, as these require a large amount of high-quality data to develop reliable models.</s><s><ref type="bibr" target="#b57">[57]</ref> The RF, GB, ADB, and XGB are tree-based ensemble learning methods that use multiple decision trees (DTs) to generate the final predictions.</s><s>RF is an ensemble learning approach where multiple DT models are built in parallel and trained on bootstrap datasets generated from the original dataset.</s><s><ref type="bibr" target="#b49">[50]</ref> The GB and ADB models are also ensemble learning methods, but they construct DT models sequentially rather than in parallel, with each DT correcting its predecessor.</s><s>The GB algorithm works by fitting the residual error produced by the previous DT to the current DT.</s><s><ref type="bibr" target="#b50">[51]</ref> Conversely, the ADB model assigns more weight to training instances that were mispredicted by its predecessor.</s><s><ref type="bibr" target="#b51">[52]</ref> XGB is an extended version of the GB algorithm that enhances performance in terms of modeling speed and predictive accuracy.</s><s><ref type="bibr" target="#b52">[53]</ref> The SVM is a supervised machine learning algorithm used for both classification and regression tasks.</s><s>Its main principle is to identify a decision boundary that effectively separates data points of different classes within an n-dimensional feature space.</s><s>SVMs can be divided into two types: linear and nonlinear.</s><s>Linear SVMs are used when data points can be separated by a linear decision boundary or hyperplane.</s><s>Nonlinear SVMs (or simply SVMs) are applied when a linear boundary cannot separate the classes, using different kernel functions to project data points into an n-dimensional feature space.</s><s><ref type="bibr" target="#b54">[54]</ref> The RR is a regularized version of linear regression that reduces overfitting by adding a penalty term to the objective function during training.</s><s><ref type="bibr" target="#b55">[55]</ref> The PLS is a variation of multiple linear regression (MLR), used for modeling collinear, correlated, and noisy data.</s><s><ref type="bibr" target="#b56">[56]</ref> Here, the model development and validation were performed using standardized training and test sets, where standardization was performed using the mean and standard deviation of the training set, using the formula shown in Eq. 1.</s></p><formula xml:id="formula_0">X ʹ = X -μ σ (1)</formula><p><s>In this context, X′ and X represent standardized and non-standardized descriptor/response values, respectively, while μ and σ denote the mean and standard deviation of the corresponding column of the training set.</s></p><p><s>In this study, we initially developed models for all the tissue-toplasma partition coefficients separately, using only structural and physicochemical descriptors.</s><s>Then, the developed models were further refined using the Kp from the other tissue as an explanatory variable.</s><s>All the models were developed with optimized hyperparameter settings, where optimization was performed by 5-fold cross-validation with "neg_mean_absolute_error" as an objective function.</s><s>The model development and optimization were performed using different functions of the Python-based module scikit-learn.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Statistical evaluation of the developed models</head><p><s>As mentioned above, a QSPKR model must be properly evaluated to determine its further application.</s><s>In this study, we have calculated three distinct types of metrics: quality, internal, and external validation metrics, for assessing the developed models.</s><s>The quality of a developed model is indicated by metrics such as the determination coefficient (R²), Mean Absolute Error of the training set (MAE train ), and Root Mean Squared Error of Calibration (RMSEC), which are computed solely from the training set.</s><s>The R² metric can take any value below 1, with a threshold of 0.6 making it an acceptable model.</s><s>The model's quality improves as the R² value approaches 1.</s><s>The error metrics (MAE train and RMSEC) do not have specific threshold values but should be as small as possible.</s><s><ref type="bibr" target="#b42">[43]</ref> Internal validation metrics are calculated using the training sets to assess the model's robustness and goodness of fit.</s><s>We have calculated two metrics for internal validation: the leave-one-out correlation coefficient (Q 2 LOO ) and the leave-one-out mean absolute error (MAE LOO ).</s><s>The metric Q 2  LOO can also take a value below 1, requiring a threshold of 0.5 for an acceptable model, while MAE LOO should be a minimum.</s><s>The predictivity of a model towards unknown chemicals is evaluated through external validation metrics calculated using the test set.</s><s>The external validation metrics include predictive R² (Q² F1 ), <ref type="bibr" target="#b58">[58]</ref> Q² F2 , <ref type="bibr" target="#b59">[59]</ref> Mean Absolute Error of the test set (MAE test ), and Root Mean Squared Error of Prediction (RMSEP).</s><s>The required threshold for Q² F1 and Q² F2 is 0.5 for a model to be considered good predictive, while MAE test and RMSEP should also be as small as possible.</s><s><ref type="bibr" target="#b33">[34]</ref> The aforementioned metrics are represented mathematically from Eqs. 2 to 10. <ref type="formula">5</ref>) <ref type="formula">8</ref>)</s></p><formula xml:id="formula_1">R 2 = 1 - ∑ (Y obs(training) -Y calc(training) ) 2 ∑ (Y obs(training) -Y obs(training) ) 2<label>(2)</label></formula><formula xml:id="formula_2">MAE training = ∑ ⃒ ⃒ Y obs(training) -Y calc(training) ⃒ ⃒ n training (3) RMSEC = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ∑ (Y obs(training) -Y calc(training) ) 2 n training √ (4) Q 2 LOO = 1 - ∑ (Y obs(training) -Y loo predicted(training) ) 2 ∑ (Y obs(training) -Y obs(training) ) 2 (</formula><formula xml:id="formula_3">MAE LOO = ∑ ⃒ ⃒ Y obs(training) -Y loo predicted(training) ⃒ ⃒ n training (6) Q 2 F1 = 1 - ∑ (Y obs(test) -Y pred(test) ) 2 ∑ (Y obs(test) -Y obs(training) ) 2 (7) Q 2 F2 = 1 - ∑ (Y obs(test) -Y pred(test) ) 2 ∑ (Y obs(test) -Y obs(test) ) 2 (</formula><formula xml:id="formula_4">MAE test = ∑ ⃒ ⃒ Y obs(test) -Y pred(test) ⃒ ⃒ n test (9) RMSEP = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ∑ (Y obs(test) -Y pred(test) ) 2 n test √<label>(10)</label></formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.8.">SHAP feature importance analysis</head><p><s>In this study, we analyzed feature importance using the SHAP (SHapley Additive exPlanation) method.</s><s><ref type="bibr" target="#b60">[60]</ref> The relative importance of the modeled features is determined by the Shapley value, developed by Lloyd Shapley based on the concept of fair distribution in cooperative game theory.</s><s><ref type="bibr" target="#b61">[61]</ref> The Shapley value represents the mean marginal contribution, which is the difference in predicting a model obtained by including a feature versus excluding that feature.</s><s><ref type="bibr" target="#b62">[62]</ref> SHAP feature importance can be accessed in two ways: locally (compound-specific) and globally (overall importance, calculated by taking the absolute mean of the local importance).</s><s>Here, we calculated the importance of the global SHAP feature, represented in the form of a summary plot.</s><s>In the summary plot, features are arranged along the Y-axis based on their importance (with the feature at the top having the highest importance), while the X-axis displays SHAP values for each feature across all data points.</s><s><ref type="bibr" target="#b21">[22,</ref><ref type="bibr" target="#b63">63,</ref><ref type="bibr" target="#b64">64]</ref></s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.9.">Applicability domain analysis</head><p><s>According to the third principle of the Organization for Economic Cooperation and Development (OECD) regarding QSAR modelling, a developed QSAR model should have a defined applicability domain (AD) to determine its generalizability.</s><s>The AD of a QSAR model is a chemical space defined by the training set, indicating the limitations of the model in terms of structural and response domains.</s><s><ref type="bibr" target="#b65">[65]</ref> A developed QSAR model generally covers a limited chemical space defined by its training set.</s><s>If an unknown chemical falls within the AD of the developed model, we can only say that the molecule could satisfy the scope of the developed model and that the prediction made by the model is reliable.</s><s>Conversely, if a molecule falls outside the AD, then the prediction may not be reliable.</s><s><ref type="bibr" target="#b66">[66]</ref> In this study, we employed the leverage approach to determine the AD of the developed models.</s><s>In this method, the leverage (h) value of a compound is obtained from the diagonal elements of the HAT matrix (H) (Equations 11 and 12).</s><s>If a compound has a leverage (h) value higher than the threshold (h*) value (Eq.</s><s>13), it is considered an outside-AD compound; otherwise, it is considered an inside-AD compound.</s><s><ref type="bibr" target="#b67">[67]</ref> For the training set compounds:</s></p><formula xml:id="formula_5">H tr = X tr (X tr T X tr ) -1 X tr T (11)</formula><p><s>For the test set compounds:</s></p><formula xml:id="formula_6">H te = X te (X tr T X tr ) -1 X te T (12) h * = 3(p + 1) n (13)</formula><p><s>Here, X tr = descriptor matrix of the training set, X te = descriptor matrix of the test set, p = number of descriptors, and n = number of compounds.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.10.">Screening of the true external set</head><p><s>In this study, the developed final models were also used to screen true external datasets.</s><s>We used the SIDER ('Side Effect Resource', htt p://sideeffects.embl.de)</s><s>database for this purpose.</s><s>[68] SIDER is a database of drugs and adverse drug reactions (ADRs) that is freely accessible for research.</s><s>We obtained this data through the OCHEM database (<ref type="url" target="https://ochem.eu/home/show.do">https://ochem.eu/home/show.do</ref>).</s><s>We collected data across eight categories: Skin and Subcutaneous Tissue Disorders, Renal and Urinary Disorders, Musculoskeletal or Tissue Disorders, Hepatobiliary Disorders, Cardiac Disorders, Nervous System Disorders, Gastrointestinal Disorders, and Respiratory Disorders.</s><s>The dataset includes 3025 data points for respiratory disorders, while the other categories have a total of 1427 data points.</s><s>Data curation was performed using KNIME software to remove salts, mixtures, ions, and inorganic compounds via the KNIME chemical workflow (available at: <ref type="url" target="https://teqip.jdvu.ac.in/QSAR_Tools/">https://teqip.jdvu.ac.in/  QSAR_Tools/</ref>).</s><s>We followed the same cheminformatics workflow: Marvin Sketch for structure generation, ChemDraw 3D for energy minimization, and alvaDesc for descriptor calculation.</s><s>Some data points yielded string values during descriptor calculation and were removed, resulting in a total of 2455 respiratory disorder data points and 1208 for the other categories.</s><s>Our final models were used to predict the compounds, and the AD status was verified using the leverage method.</s><s>All details about the data are presented in Table <ref type="table" target="#tab_2">S2</ref> of Supplementary Material 2 (SM2).</s></p><p><s>The complete workflow of this study is represented in Fig. <ref type="figure" target="#fig_1">1</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and discussion</head><p><s>In this study, we focused on the development of various ML-based QSPKR models aimed at predicting the tissue-to-plasma partition coefficient (K p ) across distinct tissues.</s><s>Here, initially, we have developed multiple ML models utilizing properties derived only from the molecular structure of the drugs.</s><s>Then, to enhance the accuracy and predictive power of these models, we subsequently incorporated K p values from the other tissues as independent variables, along with the structural and physicochemical properties of the drugs.</s><s>This process allowed us to refine the models further, improving their predictive performance in estimating tissue distribution of the drugs.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Machine Learning model development</head><p><s>In this study, we initially developed ML models using structural and physicochemical descriptors calculated with alvaDesc software.</s><s>The models were developed separately for eleven different tissues.</s><s>The datasets for modeling were divided into training and test sets through various rational dataset division methods, with the training sets utilized for model construction and the test sets for model validation.</s><s>The optimal training-test division was chosen based on external validation metrics.</s><s>For all datasets, the division employed a 4:1 ratio, and in most instances, the methods based on Euclidean Distance (ED) and Activity Sorted (AS) yielded the best performance.</s><s>Since the modeled dataset included different stereoisomers, distinct 3D descriptors were computed to encode these properties.</s><s>As molecules must be optimized prior to calculating the 3D descriptors, we optimized the molecules using the MM2 force field.</s><s>Initially, 5773 descriptors were calculated, which were then reduced to a modelable feature space using various feature selection techniques such as SMLR, GA, and BSS.</s></p><p><s>The eight types of ML models were developed for each dataset using the most significant descriptors identified through various feature selection techniques.</s><s>Prior to model development, the datasets were scaled using the mean and standard deviation of the corresponding training sets.</s><s>The best-performing models for each dataset, along with their optimized hyperparameter settings, are presented in Table <ref type="table">1</ref>.</s><s>These results demonstrate the quality of the models, as well as their internal and external validation.</s><s>As shown in the table, linear models, specifically Ridge Regression (RR) and Linear Support Vector Regression (LSVR), yielded the best performance across all datasets (models consisting of physicochemical descriptors only).</s><s>Each model achieved a quality metric, R 2 , greater than 0. One-Out cross-validation metric Q 2  LOO ranged from 0.76 to 0.94, while the external validation metrics Q 2 F1 (ranging from 0.71 to 0.93) and Q 2</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>F2</head><p><s>(ranging from 0.70 to 0.92) further reflect the predictability of the models.</s><s>Here, all the ML models were developed with optimized hyperparameter settings, where optimization was conducted using the GridSearchCV function from Scikit-learn, employing negative mean absolute error as the objective function along with five-fold cross-validation.</s><s>Here, we have generated scatter plots (Figure <ref type="figure" target="#fig_1">S1</ref> of Supplementary Material 1) for all the developed models by plotting observed K p along the X-axis and predicted K p along the Y-axis.</s><s>From this plot, we can see that all the models show a good positive correlation between observed and predicted K p values.</s><s>We have also generated a validation curve (Figure <ref type="figure">S2</ref> of Supplementary Material 1) for all the datasets to represent the optimal hyperparameter selection for the developed models.</s></p><p><s>The developed models were further refined by incorporating K p values from other tissues as explanatory variables.</s><s>To utilize K p values from other tissues, we employed predicted values when experimental values were unavailable.</s><s>Here, previously modeled descriptors, along with K p values from other tissues, were used as input for BSS feature selection to identify the most significant features for model development.</s><s>Similarly, eight different types of ML models were developed with scaled training and test sets.</s><s>The results of these models are also presented in Table <ref type="table">1</ref>.</s><s>The findings indicate a significant improvement in model performance regarding predictability, achieved with the same or fewer features.</s><s>For most models, the R 2 values remain nearly unchanged, but the external validation metrics, Q 2 F1 (ranging from 0.79 to 0.95) and Q 2 F2 (ranging from 0.78 to 0.95), show considerable improvement.</s><s>Furthermore, linear models, specifically RR, LSVR, and partial least squares (PLS), demonstrated superior performance compared to other models.</s><s>The scatter plots (Fig. <ref type="figure">2</ref>) for this case were also generated, showing a good positive linear correlation between the observed and predicted Kp values.</s><s>Furthermore, models were developed with optimized hyperparameter settings, and the optimal hyperparameter selection is illustrated by the validation curve shown in Fig. <ref type="figure" target="#fig_2">3</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Feature importance analysis</head><p><s>In this study, we conducted a feature importance analysis using the SHapley Additive Explanations (SHAP) method to determine the relative importance of the modeled features with respect to the response parameters of the corresponding data sets.</s><s>The feature importance is based solely on the training sets of the final model, which include both types of descriptors (physicochemical and K p values from other tissues).</s><s>In this context, SHAP feature importance is presented as a summary plot, where SHAP values for each observation are plotted along the X-axis, and features are organized along the Y-axis according to their importance (with the feature at the top indicating the highest importance).</s><s>The SHAP summary plots for all the developed models are represented in Figs.</s><s>4a to 4d and Figure <ref type="figure" target="#fig_2">S3a</ref> to S3g of Supplementary Material 1 (SM1).</s><s>Here, Table <ref type="table" target="#tab_1">2</ref> provides a comprehensive exploration of how structural and physicochemical descriptors influence the response parameters.</s></p><p><s>From Table <ref type="table" target="#tab_1">2</ref>, we can observe that fifty distinct 2D and 3D structural and physicochemical descriptors were found to be significant for modeling the K p .</s><s>Most of the 2D descriptors belong to the categories of 2D atom pair, atom type E-state descriptors, and constitutional indices.</s><s>Various drug-like indices, such as Depressant-80 (adipose), Psychotic-80 (brain and lung), and Neoplastic-50 (muscle), were identified as significant for model development.</s><s>All of these drug-like indices exhibit a positive contribution to the specified target variable.</s><s>The 3D descriptors, such as pharmacophore descriptors (CATS2D and CATS3D) and 3D-MoRSE descriptors, demonstrate higher significance for model development.</s></p><p><s>Here, the performance of all developed models was significantly enhanced by incorporating the K p values from other tissues.</s><s>The</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 1</head><p><s>Results for the developed machine learning models, using structural and physicochemical properties.</s><s>a</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tissue</head><p><s>Division method n train n test Descriptor Type Algorithm n des R 2 MAE train RMSEC Q 2 LOO MAE LOO Q 2 F1 Q 2 F2 MAE test RMSEP Hyperparameters Adipose AS-4 56 13 Physicochemical RR 8 0.89 0.24 0.32 0.86 0.29 0.71 0.70 0.34 0.45 alpha= 1.0 Physicochemical + K p from other tissues RR 8 0.89 0.24 0.33 0.85 0.29 0.79 0.78 0.30 0.39 alpha= 5.0 Bone AS-1 34 8 Physicochemical LSVR 5 0.83 0.27 0.41 0.76 0.36 0.79 0.76 0.46 0.51 C= 2.0 Physicochemical + K p from other tissues LSVR 5 0.87 0.26 0.36 0.81 0.34 0.85 0.83 0.35 0.43 C= 1.0 Brain ED-4 72 17 Physicochemical RR 11 0.89 0.24 0.32 0.84 0.29 0.81 0.80 0.34 0.46 alpha= 1.0 Physicochemical + K p from other tissues LSVR 11 0.89 0.21 0.32 0.87 0.27 0.82 0.82 0.34 0.44 C= 2.0 Gut ED-1 53 13 Physicochemical RR 9 0.92 0.23 0.28 0.88 0.27 0.93 0.92 0.22 0.26 alpha= 5.0 Physicochemical + K p from other tissues RR 7 0.91 0.22 0.29 0.88 0.26 0.95 0.94 0.20 0.22 alpha= 1.0 Heart ED-3 76 18 Physicochemical RR 10 0.88 0.28 0.35 0.84 0.33 0.91 0.90 0.26 0.29 alpha= 1.0 Physicochemical + K p from other tissues RR 7 0.92 0.22 0.28 0.89 0.24 0.95 0.95 0.16 0.21 alpha= 1.0 Kidney ED-2 74 18 Physicochemical RR 11 0.88 0.27 0.34 0.84 0.32 0.82 0.81 0.43 0.56 alpha= 0.5 Physicochemical + K p from other tissues RR 8 0.87 0.27 0.35 0.84 0.30 0.91 0.91 0.25 0.39 alpha= 5.0 Liver AS-1 68 17 Physicochemical LSVR 12 0.85 0.24 0.38 0.81 0.32 0.81 0.81 0.34 0.43 C= 1.0 Physicochemical + K p from other tissues LSVR 11 0.85 0.24 0.38 0.81 0.30 0.90 0.90 0.23 0.31 C= 3.0 Lung ED-3 75 18 Physicochemical RR 10 0.93 0.19 0.26 0.91 0.21 0.90 0.90 0.25 0.33 alpha= 5.0 Physicochemical + K p from other tissues RR 7 0.95 0.18 0.23 0.94 0.19 0.94 0.94 0.20 0.27 alpha= 5.0 Muscle KS 84 20 Physicochemical RR 9 0.85 0.31 0.39 0.79 0.36 0.82 0.77 0.34 0.46 alpha= 1.0 Physicochemical + K p from other tissues RR 7 0.88 0.26 0.35 0.85 0.29 0.91 0.89 0.23 0.32 alpha= 1.0 Skin AS-1 52 12 Physicochemical RR 8 0.85 0.29 0.38 0.79 0.34 0.72 0.70 0.35 0.55 alpha= 0.5 Physicochemical + K p from other tissues RR 6 0.90 0.23 0.31 0.86 0.27 0.94 0.94 0.17 0.25 alpha= 0.5 Spleen AS-3 28 6 Physicochemical LSVR 5 0.95 0.14 0.22 0.94 0.17 0.89 0.87 0.22 0.26 C= 2.0 Physicochemical + K p from other tissues PLS 4 0.96 0.15 0.19 0.95 0.18 0.89 0.87 0.23 0.26 LVs= 2 a RR = Ridge Regression, LSVR = Linear Support Vector Regression, PLS = Partial Least Squares, AS = Activity Sorted, ED = Euclidean Distance, KS = Kennard Stone, n train = number of compounds in the training set, n test = number of compounds in the test set, n des = number of descriptors.</s></p><p><s>direction of contribution (positive or negative, based on the SHAP summary plot) of the K p values from other tissues to the target tissue is also illustrated in a heatmap-like plot (Figure <ref type="figure" target="#fig_3">S4</ref> of Supplementary Material 1).</s><s>Most of the K p values indicate a positive contribution to the target tissue.</s><s>The K p values of the heart, liver, and lung appear in most models, whereas the K p values of the spleen are not present in any of the models.</s><s>The impact of the K p values from other tissues on the target tissue is discussed below:</s></p><p><s>Heart: The heart is found to be influential in most of the developed models, showing a positive contribution to the target tissues like bone, brain, kidney, lung, muscle, and spleen.</s><s>The positive contribution can be explained based on the dynamic distribution of the drug to the body, which makes the drug available for partitioning in the other tissues.</s><s>However, high cardiac Kp (indicating significant drug retention in heart tissue) may reduce systemic drug availability, indirectly lowering exposure to the other tissues.</s></p><p><s>Liver: The liver K p values positively contribute to the K p value of the adipose, gut, heart, kidney, and skin, which may be attributed to different interconnected PK, metabolic, and inflammatory mechanisms.</s><s>A higher liver K p value reduces the plasma drug concentration by metabolizing the drug.</s><s>This reduction in plasma concentration increases the apparent K p values in other tissues (tissue concentration (unchanged)/plasma concentration (decrease)).</s><s>The different disease conditions of the liver (e.g., fatty liver) release pro-inflammatory cytokines, which may enhance the tissue permeability or transporter expression, promoting drug accumulation in other tissues.</s><s><ref type="bibr" target="#b75">[76,</ref><ref type="bibr" target="#b76">77]</ref> If different Fig. <ref type="figure">2</ref>. Scatter plots for the machine learning models developed using structural and physicochemical descriptors along with tissue-to-plasma partition coefficient (K p ) from other tissues.</s><s>tissues had a similar type of active transporter for a drug, then these tissues could show similar distribution for a drug and be influenced by each other.</s></p><p><s>Brain and Gut: The brain shows a negative influence on the partitioning of a drug in the gut tissue, but the gut positively influences the partitioning of a drug in the brain tissue.</s><s>The gut tissue influences the brain's K p indirectly through enterohepatic circulation, where bileexcreted drug is reabsorbed in the intestine and introduced to the systemic circulation.</s><s><ref type="bibr" target="#b77">[78,</ref><ref type="bibr" target="#b78">79]</ref> Here, the brain's Kp value contributes negatively to the gut's partitioning of a drug by sequestering the drug, reducing systemic availability.</s></p><p><s>Adipose tissue: The adipose tissue positively influences drug partitioning in the skin while negatively impacting partitioning in the kidney.</s><s>The skin contains a significant amount of fat in the subcutaneous layer, and skin-associated adipocytes actively interact with skin cells to maintain skin health.</s><s><ref type="bibr" target="#b79">[80]</ref> The positive influence of adipose tissue on drug partitioning in the skin indicates a greater drug affinity for the lipophilic environment.</s><s>In conditions like obesity, the amount of fat in the subcutaneous layer increases, which enhances drug partitioning in the skin.</s><s><ref type="bibr" target="#b80">[81]</ref> The kidney, being a highly vascular organ, has a low fat content, leading various lipophilic drugs to accumulate in fat-rich tissue.</s><s>The partitioning of a drug in fat-rich organs decreases its availability in systemic circulation and diminishes its partitioning in other tissues.</s></p><p><s>The other organs, like the lungs, skin, bone, muscle, and kidneys, also influence (positively or negatively) the partitioning of a drug in other tissues.</s><s>The tissues that exhibit a similar physiological environment (e.g., water content, protein binding, lipid content) indicate that the factors determining drug partitioning in one tissue may also be relevant to other tissues.</s><s>Therefore, in such situations, these tissues display similar drug distribution properties.</s><s>A drug shows comparable partitioning if it shares similar characteristics (e.g., lipophilicity, perfusion rate) with target tissues.</s><s>However, if a tissue demonstrates distinct composition, then the partitioning of a drug in that particular tissue will increase, while free drug in systemic circulation and partitioning in other tissues will be reduced.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Applicability domain analysis</head><p><s>In this study, we used the leverage approach for the applicability domain (AD) analysis of the final developed models, where leverage values are computed using only the structural domain (descriptor matrix) of the training and test sets.</s><s>The finding of this analysis is represented in the form of a scatter plot, where leverage values are plotted along the Y-axis and compound IDs are plotted along the X-axis.</s><s>The threshold value (h*) is represented by a horizontal line parallel to the Xaxis, indicating that any observation above the line is considered the outside-AD compound.</s><s>The AD plot of the developed models is represented in Figs.</s><s>5a to 5d and Figure <ref type="figure" target="#fig_6">S5a</ref> to S5g of Supplementary Material 1 (SM1).</s><s>From these plots, we can see that only a few number of compounds fall outside of the AD of the developed models.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Screening of the true external set</head><p><s>In this study, we utilized our final selected models to predict the partitioning of various compounds within a particular tissue, collected from the SIDER database.</s><s>The SIDER database provides information on drugs and their associated adverse drug reactions (ADRs).</s><s>The predicted values for these compounds, along with their AD status, are presented in Table <ref type="table" target="#tab_2">S2</ref> of Supplementary Material 2 (SM2).</s><s>A compound that exhibits a higher partitioning in a specific tissue is more likely to cause an adverse effect to that tissue.</s><s>We analyzed the top fifty compounds that exhibited the highest tissue-to-plasma partition coefficients for a particular tissue (within the AD).</s><s>Our findings indicate that, in most cases, the developed models predict that higher partitioning correlates with ADR for that tissue.</s><s>This supports the effectiveness of our models in predicting the behavior of unknown compounds.</s><s>In Table <ref type="table">3</ref>, we present the top four compounds that have the highest predicted partition coefficient values (within the AD) and also demonstrate toxicity for the corresponding tissue.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Comparison with previous studies</head><p><s>Here, we conducted a comparative analysis with the previous studies performed by <ref type="bibr">Handa et al. [36,</ref><ref type="bibr" target="#b36">37]</ref> The previous authors performed two different studies to develop predictive models for the K p of drugs.</s><s>In the first study, they developed 2D-QSAR models using various in vitro parameters (e.g., LogP, fraction of ionization (fi), pKa, f up , and ionization class (acid, base, neutral, etc.)) as well as different structural and physicochemical properties of the drugs.</s><s>In this study, they did not split the dataset; instead, they created models with all the compounds and validated them using the cross-validation technique.</s><s>In the second case, they developed predictive models for the K p values of drugs in various tissues, employing various in vitro parameters alongside the K p of other tissues as explanatory variables.</s><s>In both studies, they utilized different machine learning algorithms for model development.</s><s>Here, we compare these studies with our current research and present the findings in Table <ref type="table" target="#tab_4">4</ref>. From this table, we can see that our models perform better than previously developed models in terms of model quality and predictability.</s><s>Another advantage of our model is that it can predict the K p of a drug without requiring any in vitro parameters.</s><s>Here, prediction is performed by using a drug's structural and physicochemical properties, along with the K p of other organs as explanatory variables.</s><s>If the K p values of the other organs are unavailable, they can be predicted from the initial models.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Development of the software</head><p><s>To enhance user convenience, we have developed a Python-based graphical user interface (<ref type="url" target="https://sites.google.com/jadavpuruniversity.in/dtc-lab-software/home/kp-calculator">https://sites.google.com/jadavpuruniversity.  in/dtc-lab-software/home/kp-calculator</ref>) (Fig. <ref type="figure">6</ref>) for predicting the K p values of drugs.</s><s>This tool is available for free on the DTC Lab website.</s><s>Users need to provide descriptor inputs in an.xlsx file format to make predictions.</s><s>Additionally, the tool includes information about the AD status, indicating the reliability of predictions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusion</head><p><s>The tissue-to-plasma partition coefficient (K p ) is one of the important PK parameters that determine the transferability of a drug within a tissue.</s><s>This PK parameter is also essential for assessing a drug's tissuespecific activity or toxicity.</s><s>The experimental determination of the K p parameter requires a large number of animal experiments, regular sample collection, and analysis, which makes this process resourceintensive.</s><s>Therefore, an alternative approach needs to be developed to determine the K p values of drugs that can be derived from easily accessible parameters.</s><s>In this study, we developed machine learning (ML) -based quantitative structure-pharmacokinetic relationship (QSPKR) models for predicting the tissue-to-plasma partition coefficient of drugs.</s><s>Here, the ML models were developed for eleven different tissues.</s><s>Initially, the models were constructed using the structural and</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 2</head><p><s>Structural and physicochemical descriptors present in the final model.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Descriptor Explanation Class Direction of contribution</head><p><s>Target Tissue</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CATS3D_06_NL</head><p><s>It represents the CATS3D negative lipophilic bin of 06.</s><s>The presence of negative lipophilic groups (O atom of hydroxyl or carboxyl group, etc.) in a molecule can negatively influence the partitioning of a molecule within a tissue.</s><s>The negative lipophilic groups decrease the affinity for the non-polar environment, indicating a higher affinity for water (hydrophilic).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CATS 3D (-) ve Adipose</head><p><s>Depressant-80 This descriptor represents the Ghose-Viswanadhan-Wendoloski antidepressant-like index at 80 %, first proposed by Ghose, Viswanadhan, and Wendoloski in 1999.</s><s><ref type="bibr" target="#b68">[69]</ref> It was developed by analyzing the physicochemical properties of a specific set of drugs-namely, antidepressants.</s><s>Four main properties are considered: lipophilicity (ALOGP), molar refractivity (AMR), molecular weight (MW), and the number of atoms (nAT).</s><s>The term 80 % indicates the percentage of the distribution of these properties calculated from a reference set of known drugs.</s></p><p><s>In other words, researchers analyze a dataset of known drugs and determine the ranges of molecular properties that cover 80 % of those drugs.</s><s>This descriptor helps predict the drug-likeness of a chemical substance with similar physicochemical properties.</s><s>The ranges of the physicochemical properties for the depressant-80 descriptor are: ALOGP, 1.4-4.9;</s><s>AMR, 62-114; MW, 210-380; and nAT, 32-56.</s><s>If a compound falls within all four property ranges, it is said to pass the index at 80 %, indicating a high likelihood of antidepressant-like potential.</s><s><ref type="bibr" target="#b68">[69]</ref> Based on the above discussion, we can conclude that compounds with a Depressant-80 value are likely to exhibit greater lipophilicity, as they share common physicochemical properties with CNS-active drugs.</s><s>This characteristic can enhance tissue partitioning, which is also supported by its positive contribution.</s></p><p><s>Drug-like indices (+) ve</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>C3SP3</head><p><s>It represents the sp3 hybridized carbon atoms attached to three other carbon atoms in the molecule.</s><s>This descriptor affects the partitioning of a drug in the tissue by increasing its lipophilicity.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Topological indices (+) ve</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>HATS8s</head><p><s>The descriptor HATS8s is a GETAWAY (GEometry, Topology, and Atom-Weights AssemblY) descriptor, calculated by the leverage-weighted autocorrelation of molecular graphs.</s><s>The atomic weight and intrinsic state (I-state) are used for its calculation.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GETAWAY descriptors (+) ve</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MDEC-22</head><p><s>This is a molecular distance-edge vector, indicating the molecular distance edge between all secondary carbon atoms present in the molecule.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MDE descriptors (+) ve</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>P_VSA_charge_4</head><p><s>It indicates the amount of van der Waals surface area (VSA) having the partial charges in bin 4.</s><s>This descriptor contributes negatively, as it represents the charge distribution across the molecule, which limits the partition of a molecule within a tissue.</s><s>This descriptor indicates the total charge present in the molecule.</s><s>This is the second most important descriptor for the partitioning of the drugs within lungs and muscle; the least important for the skin tissue.</s><s>This shows a positive contribution to the lung and muscle, while shows a negative contribution to the skin.</s><s>This difference may be attributed to the composition of the tissues: muscle and lung tissue contain less fat and have a higher water content, whereas skin has a higher lipid content.</s><s>physicochemical properties of the drugs, which demonstrated significantly high quality (R 2 = 0.83-0.95) and predictivity (Q 2 F1 = 0.71-0.93 and Q 2 F2 = 0.70-0.92).</s><s>These models were further refined by incorporating K p values from other tissues, as a few organs share similar physiological conditions and are influenced by each other.</s><s>From these models, we found that predictivity (Q 2 F1 = 0.79-0.95</s><s>and Q 2 F2 = 0.78-0.95)</s><s>improved significantly.</s><s>However, the quality (R 2 = 0.85-0.96) of the models remained almost the same, with a similar or lower number of features.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>P_VSA-like descriptors</head><p><s>In this study, we conducted a screening using a true external set obtained from the SIDER database.</s><s>The data we collected includes eight different categories of toxicity information.</s><s>We applied our final selected models to predict the tissue-to-plasma partition coefficient of a particular tissue for these compounds.</s><s>The results indicate that compounds with a greater tendency to partition in a specific tissue also tend to exhibit toxicity within that same tissue.</s><s>Finally, to enhance user convenience, we developed a Python-based graphical user interface for predicting the K p parameter of drugs.</s><s>This tool estimates the K p parameter along with the applicability domain status by simply giving the input of the descriptor matrix.</s><s>The only The preceding discussion indicates that these compounds exhibit lower lipophilicity and larger molecular sizes.</s><s>Consequently, such compounds possess an enhanced potential to partition into peripheral tissues.</s><s>Notably, muscle tissue is characterized by a lower fat content and a higher water content.</s><s><ref type="bibr" target="#b71">[72,</ref><ref type="bibr" target="#b73">74]</ref> As a result, these compounds demonstrate a greater propensity to partition within muscle tissue, which is indicated by their positive contributions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>NsssN</head><p><s>This descriptor indicates the number of atom types of the single bond, single bond, and single bond nitrogen atom.</s><s>The presence of these electronegative atoms renders the molecule hydrophilic.</s><s>Since skin is rich in lipids, such fragments in a molecule decrease its ability to partition into the skin.</s><s>limitation of this tool is that the descriptors must be computed using a different software.</s></p><p><s>This study provides a reliable alternative approach for predicting the K p of a new chemical in a fast and cost-effective manner.</s><s>These findings not only help to avoid unnecessary animal testing but also reduce the time involved in animal experimentation.</s><s>The developed models could be further improved by incorporating new data in the future.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of Competing Interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 3</head><p><s>Top four compounds that show higher partitioning for a particular tissue and also exhibit toxicity for that tissue (SIDER database).</s></p><p><s>Organ Toxicity Top Four Compounds Skin and Subcutaneous Tissue Disorders Atracurium, Mepenzolate, Umeclidinium bromide, Fingolimod hydrochloride Renal and Urinary Disorders Umeclidinium bromide, CHEMBL1201344, Mepenzolate, Ipratropium Musculoskeletal or Tissue Disorder BDBM86425, HMS1361O16, CHEMBL1201344, 9-chloro-5-(4-hydroxyphenyl)-2,3,4,5-tetrahydro-1H-3-benzazepin-3-ium-7,8-diol Hepatobiliary Disorders HMS1361O16, Methylthioninium, Erythromid, Ioxilan Cardiac Disorders Atracurium besylate, Umeclidinium bromide, Doxorubicin, Mepenzolate Nervous System Disorders Cyclobenzaprine, HMS1361O16, Atovaquone, Perhexiline Gastrointestinal Disorders C6V6LNU2YL, Lurasidone, Deferoxamine, Dabigatran etexilate Respiratory Disorders CHEMBL1201344, HMS1361O16, Cetylpyridinium, BDBM86425</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc><div><p><s>Here, Y obs(training) = observed response value of the training set, Y obs(test) = observed response value of the test set, Y calc(training) = calculated response value of the training set, Y pred(test) = predicted response value of the test set, Y obs(training) = mean of the observed response value of the training set, Y obs(test) = mean of the observed response value of the test set, Y loo predicted(training) = leave-one-out predicted value of the training set, n training = number of compound in the training set, n test = number of compound in the test set.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Complete workflow of the present study.</s></p></div></figDesc><graphic coords="5,45.64,55.42,504.00,301.97" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Validation curves of the developed ML models (Physicochemical + Kp from other tissues) for different datasets.</s><s>(a) Validation curve for the ridge regression models.</s><s>(b) Validation curve for the linear support vector machine models (c) Validation curve for the partial least squares model (spleen tissue).</s></p></div></figDesc><graphic coords="8,45.64,55.41,504.00,303.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. SHAP summary plots.</s><s>(a) Summary plot for the Adipose tissue.</s><s>(b) Summary plot for Bone.</s><s>(c) Summary plot for Brain.</s><s>(d) Summary plot for Gut.</s></p></div></figDesc><graphic coords="9,45.64,55.42,504.00,375.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>(</head><figDesc><div><p><s>Shannon Entropy Descriptors of the negative lipophilic component of a molecule.</s><s>This descriptor also shows effects similar to CATS3D_06_NL, which increase hydrophilicity and reduce tissue partitioning.Pharmacophore descriptors (-) ve minssNHIt represents the molecular fragment with the minimum electronic state of a single bond-single bond NH group present in a molecule.</s><s>This is the most important descriptor for the bone tissue, which shows a negative contribution.</s><s>This group may influence the overall polarity of a molecule, which can affect the partitioning between the aqueous plasma compartments and the organic interface of bone tissue.</s><s>The local pH and mineral content in bone may alter the NH group's ionization state, potentially reducing its affinity for bone.<ref type="bibr" target="#b69">[70]</ref></s><s>Atom-type E-state indices (-) ve Bone CATS2D_02_DA It represents the count of the number of pairs of hydrogen bond donor-acceptor atoms that are separated by a topological distance of two bonds.</s><s>The higher value of this descriptor indicates that the molecule has a higher possibility of forming a hydrogen bond with bone matrix, which affects the partitioning of a molecule.</s><s>[71] Pharmacophore descriptors (+) ve DISPm It represents the displacement value weighted by mass.</s><s>Geometrical descriptors (-) ve F05[N-N] It represents the frequency of two nitrogen atoms at a topological distance of five, which contributes positively to the response parameter.</s><s>As the value of this descriptor increases, the number of nitrogen atoms within the molecule also increases, which may help form hydrogen bonds with the mineral surface area of the bone.</s><s>[71] 2D Atom Pairs (+) ve B02[N-O] Presence or absence of nitrogen and oxygen atoms at a topological distance of two.</s><s>The presence of such atoms in a molecule leads to an increase in the polarity of the molecule, which in turn leads to an increase in the hydrophilicity of the molecule and a decrease in the partitioning of the drug within the brain.</s><s>2D Atom Pairs (-) ve Brain CATS2D_04_NL Count the number of pairs of negatively charged-lipophilic atoms that are separated by a topological distance of four bonds.</s><s>This descriptor may decrease the partitioning of a molecule into the brain by increasing its hydrophilicity.</s><s>number of neighbouring aromatic atoms of a molecule's chiral centre (level 1).Chirality descriptors (-) ve Mor02uIt refers to the signal or index number 02 in the MoRSE descriptor series, where u indicates that the descriptor is unweighted.the</s><s>connectivity-like index of order 1 from the edge adjacency matrix, weighted by dipole moment.</s><s>This descriptor has the highest importance towards the response parameters and contributes negatively to it by affecting the polarity of the molecule.</s><s>coefficient sum of the last eigenvector from the Burden matrix, weighted by ionization potential.represents</s><s>the number of hydrogen bond donor-donor pairs in bin 2. This descriptor contributes negatively by increasing the hydrogen bonding probability.CATS 3D (-) vePsychotic-80 It indicates the Ghose-Viswanadhan-Wendoloski antipsychotic-like index at 80 %.</s><s>This descriptor also helps to determine drug-likeliness, similar to the Depressant-80, which is generated by analysing the dataset of antipsychotic drugs.</s><s>The ranges of the physicochemical properties for the Psychotic-80 descriptor are: ALOGP, 2.3-5.2;</s><s>AMR, 85-131; MW, 274-464; Drug-like indices (+) ve Brain, Lung (continued on next page)</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc><div><p><s>the frequency of carbon and sulphur atoms at a topological distance of two. the frequency of carbon and chlorine atoms at a topological distance of six.</s><s>2D Atom Pairs (+) ve CATS2D_04_AN It indicates the count of the number of pairs of hydrogen bond acceptors and negatively charged atoms that are separated by a topological distance of four bonds.</s><s>This descriptor shows positive contribution which may be due to their ability to form hydrogen bonds.</s><s>Pharmacophore descriptors (+) ve Neoplastic-50 This descriptor indicates the Ghose-Viswanadhan-Wendoloski antineoplastic-like index at 50 %.</s><s>It is generated by analysing the dataset of antineoplastic drugs, where 50 % indicates 50 % of the drugs follow a particular range of physicochemical properties.</s><s>Any chemical that falls within this range may also be likely to have similar antineoplastic potential.</s><s>The ranges of the physicochemical properties for the Neoplastic-50 descriptor are: ALOGP, 0.0-3.7;</s><s>AMR, 60-107; MW, 258-388; and nAT, 30-55.</s><s>[69] Drug-like indices (+) ve (continued on next page)</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Applicability domain (AD) plot.</s><s>(a) AD plot for adipose.</s><s>(b) AD plot for bone.</s><s>(c) AD plot for the brain.</s><s>(d) AD plot for gut.</s></p></div></figDesc><graphic coords="12,45.64,234.73,504.00,373.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Kunal Roy :</head><label>Roy</label><figDesc><div><p><s>Writingreview &amp; editing, Supervision, Resources, Project administration, Conceptualization.</s><s>Souvik Pore: Writingoriginal draft, Validation, Software, Investigation, Formal analysis, Data curation.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>R 2 =Fig. 6 .</head><label>26</label><figDesc><div><p><s>Fig.6.</s><s>Graphical user interface.</s></p></div></figDesc><graphic coords="13,135.67,504.52,324.00,217.01" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>[69]tinued )If a compound falls within all four property ranges, it is said to pass the index at 80 %, indicating a high likelihood of antipsychotic-like potential.[69]ThecompoundswithPsychotic-80values</s><s>exhibit greater lipophilicity since they are also similar to CNS-active drugs.Consequently, these compounds have increased partitioning in lipid-rich tissues.SpMin8_Bh(e)This descriptor represents the smallest eigenvalue n. 8 of the Burden matrix, weighted by Sanderson electronegativity.This descriptor represents the presence or absence of carbon and nitrogen atoms at a topological distance of six, which shows positive contribution to the response parameter.This feature highlights two important aspects of molecular structure.First, the presence of large fragments within a molecule enhances its lipophilicity.Second, the inclusion of electronegative atoms gives the molecule a slight polarity.These characteristics help the molecule remain watersoluble while still having an affinity for membranes.the</s><s>number of positively charged nitrogen atoms in a molecule, which can exist as either NH+ or NH2 + in a cyclic ring system or as part of a side chain.</s><s>It is most significant for kidney tissue and the second most significant for spleen tissue.</s><s>In both types of tissue, an increase in this descriptor value correlates with an enhanced partitioning of the compound within the tissue.</s><s>This effect may be attributed to interactions with the extracellular matrix.</s></p></div></figDesc><table><row><cell>Descriptor</cell><cell>Explanation</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 2</head><label>2</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Descriptor</cell><cell>Explanation</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 4</head><label>4</label><figDesc><div><p><s>Comparative analysis between previous studies and current studies.</s></p></div></figDesc><table><row><cell>Tissue</cell><cell>Previous studies</cell><cell></cell><cell>Current studies</cell></row><row><cell></cell><cell>Study 1 [36]</cell><cell>Study 2 [37]</cell><cell></cell></row><row><cell>Adipose</cell><cell>R 2 = 0.67</cell><cell>R 2 = 0.47</cell><cell>R 2 = 0.89</cell></row><row><cell></cell><cell>RMSE = 0.47</cell><cell>RMSE = 0.49</cell><cell>RMSEC = 0.33 Q 2 F1 = 0.79</cell></row><row><cell>Bone</cell><cell>R 2 = 0.36</cell><cell>-</cell><cell>RMSEP = 0.39 R 2 = 0.87</cell></row><row><cell></cell><cell>RMSE = 0.51</cell><cell></cell><cell>RMSEC = 0.36 Q 2 F1 = 0.85</cell></row><row><cell>Brain</cell><cell>R 2 = 0.63</cell><cell>R 2 = 0.52</cell><cell>RMSEP = 0.43 R 2 = 0.89</cell></row><row><cell></cell><cell>RMSE = 0.46</cell><cell>RMSE = 0.50</cell><cell>RMSEC = 0.32 Q 2 F1 = 0.82</cell></row><row><cell>Gut</cell><cell>R 2 = 0.70</cell><cell>R 2 = 0.76</cell><cell>RMSEP = 0.44 R 2 = 0.91</cell></row><row><cell></cell><cell>RMSE = 0.38</cell><cell>RMSE = 0.37</cell><cell>RMSEC = 0.29 Q 2 F1 = 0.95</cell></row><row><cell>Heart</cell><cell>R 2 = 0.68</cell><cell>R 2 = 0.64</cell><cell>RMSEP = 0.22 R 2 = 0.92</cell></row><row><cell></cell><cell>RMSE = 0.33</cell><cell>RMSE = 0.34</cell><cell>RMSEC = 0.28 Q 2 F1 = 0.95</cell></row><row><cell>Kidney</cell><cell>R 2 = 0.68</cell><cell>R 2 = 0.75</cell><cell>RMSEP = 0.21 R 2 = 0.87</cell></row><row><cell></cell><cell>RMSE = 0.34</cell><cell>RMSE = 0.34</cell><cell>RMSEC = 0.35 Q 2 F1 = 0.91</cell></row><row><cell>Liver</cell><cell>R 2 = 0.52</cell><cell>R 2 = 0.52</cell><cell>RMSEP = 0.39 R 2 = 0.85</cell></row><row><cell></cell><cell>RMSE = 0.48</cell><cell>RMSE = 0.46</cell><cell>RMSEC = 0.38 Q 2 F1 = 0.90</cell></row><row><cell>Lungs</cell><cell>R 2 = 0.84</cell><cell></cell><cell>RMSEP = 0.31</cell></row><row><cell></cell><cell>RMSE = 0.36</cell><cell></cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability statement</head><p><s>The structural information of the molecules used for the modelling is available in Supplementary Material 3 (SM3).</s><s>The machine learning modelling tools used in this study are available from the official website of the DTC Lab tool (<ref type="url" target="https://sites.google.com/jadavpuruniversity.in/dtc-lab-software/home/machine-learning-model-development-guis">https://sites.google.com/jadavpuruniversity.in  /dtc-lab-software/home/machine-learning-model-development-guis</ref>).</s><s>The input files for machine learning model development are available in Supplementary Material 2 (SM2).</s><s>The developed prediction tool is available from <ref type="url" target="https://sites.google.com/jadavpuruniversity.in/dtc-lab-software/home/kp-calculator">https://sites.google.com/jadavpuruniversity.  in/dtc-lab-software/home/kp-calculator</ref>.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supporting information</head><p><s>Supplementary data associated with this article can be found in the online version at doi:10.1016/j.aichem.2025.100093.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">An overview of drug discovery and development</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Berdigaliyev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Aljofan</surname></persName>
+		</author>
+		<idno type="DOI">10.4155/FMC-2019-0307</idno>
+		<ptr target="https://doi.org/10.4155/FMC-2019-0307" />
+	</analytic>
+	<monogr>
+		<title level="j">Future Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="939" to="947" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<monogr>
+		<title level="m" type="main">SlauterADME in Drug Discovery. A Comprehensive Guide to Toxicology in Nonclinical Drug Development</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vrbanac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<idno>978-0-12-803620-4.00003-7.2017</idno>
+		<ptr target="https://doi.org/10.1016/B" />
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="39" to="67" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Wallace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Grant</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/9780470921920.EDM024</idno>
+		<ptr target="https://doi.org/10.1002/9780470921920.EDM024" />
+	</analytic>
+	<monogr>
+		<title level="m">General principles of drug distribution</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+			<biblScope unit="page" from="1" to="47" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The use of pharmacokinetic and pharmacodynamic data in the assessment of drug safety in early drug development</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Walker</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/J.1365-2125.2004.02194.X</idno>
+		<ptr target="https://doi.org/10.1111/J.1365-2125.2004.02194.X" />
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Clin. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="601" to="608" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">An analysis of the attrition of drug candidates from four major pharmaceutical companies</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Waring</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Arrowsmith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Leach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Leeson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mandrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Owen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pairaudeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Pennie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Pickett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Wallace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Weir</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrd4609</idno>
+		<ptr target="https://doi.org/10.1038/nrd4609" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="475" to="486" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Pharmacokinetic/ pharmacodynamic-driven drug development</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Gallo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/MSJ.20193</idno>
+		<ptr target="https://doi.org/10.1002/MSJ.20193" />
+	</analytic>
+	<monogr>
+		<title level="j">Mt. Sinai J. Med. A J. Transl. Pers. Med</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="381" to="388" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Recent advances in the prediction of pharmacokinetics properties in drug design studies: a review</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Pantaleão</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">O</forename><surname>Fernandes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Gonçalves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">G</forename><surname>Maltarollo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Honorio</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/CMDC.202100542</idno>
+		<ptr target="https://doi.org/10.1002/CMDC.202100542" />
+	</analytic>
+	<monogr>
+		<title level="j">ChemMedChem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="2022" to="e202100542" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Prediction of human pharmacokinetics from chemical structure: combining mechanistic modeling with machine learning</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gruber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Führer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Menz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Diedam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Göller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schneckener</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.XPHS.2023.10.035</idno>
+		<ptr target="https://doi.org/10.1016/J.XPHS.2023.10.035" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Sci</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="55" to="63" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">PBPK modeling and simulation in drug research and development</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.APSB.2016.04.004</idno>
+		<ptr target="https://doi.org/10.1016/J.APSB.2016.04.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Pharm. Sin. B</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="430" to="440" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Physiologically based pharmacokinetic model (PBPK)&quot; new approach methodology (NAM) in pharmaceuticals and environmental chemical risk assessment</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Deepika</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kumar</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/IJERPH20043473</idno>
+		<ptr target="https://doi.org/10.3390/IJERPH20043473" />
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Environ. Res. Public Health</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">3473</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>The role of</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Basic concepts in physiologically based pharmacokinetic modeling in drug discovery and development</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rowland-Yeo</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/PSP.2013.41</idno>
+		<ptr target="https://doi.org/10.1038/PSP.2013.41" />
+	</analytic>
+	<monogr>
+		<title level="j">CPT Pharmacomet. Syst. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Comparison of In-Vivo and in-Silico methods used for prediction of tissue: plasma partition coefficients in rat</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Graham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Galetin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Aarons</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/J.2042-7158.2011.01429.X</idno>
+		<ptr target="https://doi.org/10.1111/J.2042-7158.2011.01429.X" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="383" to="396" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A priori prediction of Tissue:Plasma partition coefficients of drugs to facilitate the use of Physiologically-Based pharmacokinetic models in drug discovery</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Poulin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Theil</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/(sici)1520-6017(200001)89:1&lt;16::aid-jps3&gt;3.0.co;2-e</idno>
+		<ptr target="https://doi.org/10.1002/(sici)1520-6017" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Sci</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="16" to="35" />
+			<date type="published" when="2000">2000. 200001</date>
+		</imprint>
+	</monogr>
+	<note>&lt;16::aid-jps3&gt;3.0.co;2-e</note>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">General approach for the calculation of tissue to plasma partition coefficients</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Schmitt</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.TIV.2007.09.010</idno>
+		<ptr target="https://doi.org/10.1016/J.TIV.2007.09.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol. Vitr</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="457" to="467" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">In vitro and in vivo evaluation of the Tissue-to-Blood partition coefficient for physiological pharmacokinetic models</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sugiyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Awazu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hanano</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF01062545/METRICS</idno>
+		<ptr target="https://doi.org/10.1007/BF01062545/METRICS" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Biopharm</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="637" to="647" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Development of a decision tree to classify the most accurate Tissue-Specific tissue to plasma partition coefficient algorithm for a given compound</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Yun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Cotton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Edginton</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S10928-013-9342-0/FIGURES/3</idno>
+		<ptr target="https://doi.org/10.1007/S10928-013-9342-0/FIGURES/3" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Comparison of In-Vivo and in-Silico methods used for prediction of tissue: plasma partition coefficients in rat</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Graham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Galetin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Aarons</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/J.2042-7158.2011.01429.X</idno>
+		<ptr target="https://doi.org/10.1111/J.2042-7158.2011.01429.X" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="383" to="396" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Tissue imaging by mass spectrometry: a practical guide for the medicinal chemist</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Talaty</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ACSMEDCHEMLETT.8B00480/ASSET/IMAGES/LARGE/ML-2018-00480F_0001.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/ACSMEDCHEMLETT.8B00480/ASSET/IMAGES/LARGE/ML-2018-00480F_0001.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">ACS Med. Chem. Lett</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="161" to="167" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A priori prediction of Tissue:Plasma partition coefficients of drugs to facilitate the use of Physiologically-Based pharmacokinetic models in drug discovery</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Poulin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Theil</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/(sici)1520-6017(200001)89:1&lt;16::aid-jps3&gt;3.0.co;2-e</idno>
+		<ptr target="https://doi.org/10.1002/(sici)1520-6017" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Sci</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="16" to="35" />
+			<date type="published" when="2000">2000. 200001</date>
+		</imprint>
+	</monogr>
+	<note>&lt;16::aid-jps3&gt;3.0.co;2-e</note>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><surname>Poulin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Schoenlein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F.-P</forename><surname>Theil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hoffmann-La</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1520-6017</idno>
+		<ptr target="https://doi.org/10.1002/1520-6017" />
+		<title level="m">Prediction of Adipose Tissue:Plasma Partition Coef®cients for Structurally Unrelated Drugs</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Reduction and lumping of physiologically based pharmacokinetic models: prediction of the disposition of fentanyl and pethidine in humans by successively simplified models</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Björkman</surname></persName>
+		</author>
+		<idno type="DOI">10.1023/A:1026194618660/METRICS</idno>
+		<ptr target="https://doi.org/10.1023/A:1026194618660/METRICS" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="285" to="307" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Insights into pharmacokinetic properties for exposure chemicals: predictive modelling of human plasma fraction unbound ( f u) and hepatocyte intrinsic clearance (Cl Int) data using machine learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/D4DD00082J</idno>
+		<ptr target="https://doi.org/10.1039/D4DD00082J" />
+	</analytic>
+	<monogr>
+		<title level="j">Digit. Discov</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1852" to="1877" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">An artificial neural network-pharmacokinetic model and its interpretation using shapley additive explanations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ogami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tsuji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Seki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kawano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>To</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Matsumoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hosono</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/PSP4.12643</idno>
+		<ptr target="https://doi.org/10.1002/PSP4.12643" />
+	</analytic>
+	<monogr>
+		<title level="j">CPT Pharmacomet. Syst. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="760" to="768" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Artificial intelligence for compound pharmacokinetics prediction</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Obrezanova</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.SBI.2023.102546</idno>
+		<ptr target="https://doi.org/10.1016/J.SBI.2023.102546" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page">102546</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Machine learning models for human in vivo pharmacokinetic parameters with In-House validation</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Miljković</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Martinsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Obrezanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Williamson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sykes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bender</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Greene</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ACS.MOLPHARMACEUT.1C00718/ASSET/IMAGES/LARGE/MP1C00718_0007.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/ACS.MOLPHARMACEUT.1C00718/ASSET/IMAGES/LARGE/MP1C00718_0007.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="4520" to="4530" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">In silico prediction of human intravenous pharmacokinetic parameters with improved accuracy</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ACS.JCIM.9B00300/ASSET/IMAGES/LARGE/CI9B00300_0009.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/ACS.JCIM.9B00300/ASSET/IMAGES/LARGE/CI9B00300_0009.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="3968" to="3980" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Applications of machine learning in drug discovery and development</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vamathevan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Czodrowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dunham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ferran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Madabhushi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Spitzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhao</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41573-019-0024-5</idno>
+		<ptr target="https://doi.org/10.1038/s41573-019-0024-5" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="463" to="477" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Machine learning in drug discovery: a review</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dhamercherla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Jadav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Babu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Ahsan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S10462-021-10058-4</idno>
+		<ptr target="https://doi.org/10.1007/S10462-021-10058-4" />
+	</analytic>
+	<monogr>
+		<title level="j">Artif. Intell. Rev</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1947" to="1999" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Machine learning methods in drug discovery</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shukla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Ussery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/MOLECULES25225277</idno>
+		<ptr target="https://doi.org/10.3390/MOLECULES25225277" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">22</biblScope>
+			<biblScope unit="page">5277</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Utilizing reinforcement learning for de novo drug design</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gummesson Svensson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tyrchan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Engkvist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Haghir</forename><surname>Chehreghani</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S10994-024-06519-W/FIGURES/22</idno>
+		<ptr target="https://doi.org/10.1007/S10994-024-06519-W/FIGURES/22" />
+	</analytic>
+	<monogr>
+		<title level="j">Mach. Learn</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="4811" to="4843" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Supervised machine learning in drug discovery and development: algorithms, applications, challenges, and prospects</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Obaido</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">D</forename><surname>Mienye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">F</forename><surname>Egbelowo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">D</forename><surname>Emmanuel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ogunleye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ogbuokiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mienye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Aruleba</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.MLWA.2024.100576</idno>
+		<ptr target="https://doi.org/10.1016/J.MLWA.2024.100576" />
+	</analytic>
+	<monogr>
+		<title level="j">Mach. Learn. Appl</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page">100576</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Géron</surname></persName>
+		</author>
+		<title level="m">Hands-on machine learning with Scikit-Learn, keras, and TensorFlow: concepts, tools, and techniques to build intelligent systems</title>
+		<imprint>
+			<publisher>Reilly Media Inc</publisher>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">In silico prediction of human renal clearance of compounds using quantitative Structure-Pharmacokinetic relationship models</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ACS.CHEMRESTOX.9B00447/ASSET/IMAGES/LARGE/TX9B00447_0008.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/ACS.CHEMRESTOX.9B00447/ASSET/IMAGES/LARGE/TX9B00447_0008.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Res. Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="640" to="650" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Understanding the basics of QSAR for applications in pharmaceutical sciences and risk assessment</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Das</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<publisher>Academic press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The novel in vitro method to calculate Tissue-to-Plasma partition coefficient in humans for predicting pharmacokinetic profiles by Physiologically-Based pharmacokinetic model with high predictability</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mayumi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tachibana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ohnishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kanazu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hasegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.XPHS.2020.04.002</idno>
+		<ptr target="https://doi.org/10.1016/J.XPHS.2020.04.002" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Sci</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="2345" to="2355" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Development of a 2D-QSAR model for Tissue-to-Plasma partition coefficient value with high accuracy using machine learning method, minimum required experimental values, and physicochemical descriptors</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Handa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sakamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kageyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Iijima</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S13318-023-00832-W/FIGURES/4</idno>
+		<ptr target="https://doi.org/10.1007/S13318-023-00832-W/FIGURES/4" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Drug Metab. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="341" to="352" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Development of novel methods for QSAR modeling by machine learning repeatedly: a case study on drug distribution to each tissue</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Handa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yoshimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kageyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Iijima</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ACS.JCIM.4C00046/ASSET/IMAGES/LARGE/CI4C00046_0004.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/ACS.JCIM.4C00046/ASSET/IMAGES/LARGE/CI4C00046_0004.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="3662" to="3669" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Correlation-based prediction of tissue-to-plasma partition coefficients using readily available input parameters</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Yun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Edginton</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/00498254.2013.770182</idno>
+		<ptr target="https://doi.org/10.3109/00498254.2013.770182" />
+	</analytic>
+	<monogr>
+		<title level="j">Xenobiotica</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="839" to="852" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Open babel: an open chemical toolbox</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>O'boyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Banck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Morley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Vandermeersch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Hutchison</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1758-2946-3-33/TABLES/2</idno>
+		<ptr target="https://doi.org/10.1186/1758-2946-3-33/TABLES/2" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cheminf</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Molecular descriptors, Chall. Adv</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Consonni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Todeschini</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-4020-9783-6_3</idno>
+		<ptr target="https://doi.org/10.1007/978-1-4020-9783-6_3" />
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="29" to="102" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">On the development and validation of QSAR models</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gramatica</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-62703-059-5_21</idno>
+		<ptr target="https://doi.org/10.1007/978-1-62703-059-5_21" />
+	</analytic>
+	<monogr>
+		<title level="j">Methods Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">930</biblScope>
+			<biblScope unit="page" from="499" to="526" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">AlvaDesc: a tool to calculate and analyze molecular descriptors and fingerprints</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mauri</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-0716-0150-1_32</idno>
+		<ptr target="https://doi.org/10.1007/978-1-0716-0150-1_32" />
+	</analytic>
+	<monogr>
+		<title level="j">Methods Pharmacol. Toxicol</title>
+		<imprint>
+			<biblScope unit="page" from="801" to="820" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Best practices for QSAR model development, validation, and exploitation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tropsha</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/MINF.201000061</idno>
+		<ptr target="https://doi.org/10.1002/MINF.201000061" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Inf</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">6-7</biblScope>
+			<biblScope unit="page" from="476" to="488" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Does rational selection of training and test sets improve the outcome of QSAR modeling?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Harten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Muratov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Golbraikh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tropsha</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/CI300338W/SUPPL_FILE/CI300338W_SI_001.PDF</idno>
+		<ptr target="https://doi.org/10.1021/CI300338W/SUPPL_FILE/CI300338W_SI_001.PDF" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2570" to="2578" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Exploring the impact of size of training sets for the development of predictive QSAR models</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">P</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Leonard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.CHEMOLAB.2007.07.004</idno>
+		<ptr target="https://doi.org/10.1016/J.CHEMOLAB.2007.07.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Chemom. Intell. Lab. Syst</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="31" to="42" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Computer aided design of experiments</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Kennard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stone</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/00401706.1969.10490666</idno>
+		<ptr target="https://doi.org/10.1080/00401706.1969.10490666" />
+	</analytic>
+	<monogr>
+		<title level="j">Technometrics</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="137" to="148" />
+			<date type="published" when="1969">1969</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">software: open access tools to perform QSAR and Nano-QSAR modeling</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ambure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Aher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gajewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Puzyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nanobridges</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/J.CHEMOLAB.2015.07.007</idno>
+		<ptr target="https://doi.org/10.1016/J.CHEMOLAB.2015.07.007" />
+	</analytic>
+	<monogr>
+		<title level="j">Chemom. Intell. Lab. Syst</title>
+		<imprint>
+			<biblScope unit="volume">147</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Hybrid genetic algorithms for feature selection</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">S</forename><surname>Oh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Moon</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TPAMI.2004.105</idno>
+		<ptr target="https://doi.org/10.1109/TPAMI.2004.105" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Pattern Anal. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1424" to="1437" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Application of genetic function approximation to quantitative structure-activity relationships and quantitative Structure-Property relationships</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Hopfinger</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/CI00020A020/ASSET/CI00020A020.FP.PNG_V03</idno>
+		<ptr target="https://doi.org/" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Comput. Sci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="854" to="866" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Random forests</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Breiman</surname></persName>
+		</author>
+		<idno type="DOI">10.1023/A:1010933404324/METRICS</idno>
+		<ptr target="https://doi.org/10.1023/A:1010933404324/METRICS" />
+	</analytic>
+	<monogr>
+		<title level="j">Mach. Learn</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="5" to="32" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">A short introduction to boosting</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Freund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Schapire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Jpn. Soc. Artif. Intell</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="771" to="780" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Experiments with a New Boosting Algorithm</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Freund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Schapire</surname></persName>
+		</author>
+		<ptr target="https://doi.org/https://doi.org/10.1.1.133.1040" />
+	</analytic>
+	<monogr>
+		<title level="m">Proc 13th Int Conf Mach Learn</title>
+		<meeting>13th Int Conf Mach Learn</meeting>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">XGBoost: A Scalable Tree Boosting System</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Guestrin</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/2939672.2939785/SUPPL_FILE/KDD2016_CHEN_BOOSTING_SYSTEM_01-ACM</idno>
+		<ptr target="https://doi.org/10.1145/2939672.2939785/SUPPL_FILE/KDD2016_CHEN_BOOSTING_SYSTEM_01-ACM" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining</title>
+		<meeting>the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining</meeting>
+		<imprint>
+			<date type="published" when="2016-08-17">2016, 13-17-August-2016</date>
+			<biblScope unit="page" from="785" to="794" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Mp4</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<monogr>
+		<title level="m" type="main">Support Vector Machine</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Suthaharan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-4899-7641-3_9</idno>
+		<ptr target="https://doi.org/10.1007/978-1-4899-7641-3_9" />
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>Springer Nature Link</publisher>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="207" to="235" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Ridge regression</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/WICS.14</idno>
+		<ptr target="https://doi.org/10.1002/WICS.14" />
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Stat</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="93" to="100" />
+			<date type="published" when="2009">2009</date>
+			<publisher>Wiley Inter. Rev</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Partial least squares algorithms and methods</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Esposito</forename><surname>Vinzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Russolillo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/WICS.1239</idno>
+		<ptr target="https://doi.org/10.1002/WICS.1239" />
+	</analytic>
+	<monogr>
+		<title level="j">Rev. Comput. Stat</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="19" />
+			<date type="published" when="2013">2013</date>
+			<publisher>Wiley Inter</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">H</forename><surname>Sarker</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S42979-021-00815-1/FIGURES/11</idno>
+		<ptr target="https://doi.org/10.1007/S42979-021-00815-1/FIGURES/11" />
+	</analytic>
+	<monogr>
+		<title level="m">Deep learning: a comprehensive overview on techniques, taxonomy, applications and research directions</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="2021" to="2021" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<title level="a" type="main">QSAR models using a large diverse set of estrogens</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Perkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Blair</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Branham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Dial</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Moland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Sheehan</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/CI000066D/ASSET/IMAGES/LARGE/CI000066DF00005.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/CI000066D/ASSET/IMAGES/LARGE/CI000066DF00005.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Comput. Sci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="186" to="195" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">External validation and prediction employing the predictive squared correlation coefficient -test set activity mean vs training set activity mean</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schüürmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">U</forename><surname>Ebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kühne</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/CI800253U/ASSET/IMAGES/CI-2008-00253U_M013.GIF</idno>
+		<ptr target="https://doi.org/10.1021/CI800253U/ASSET/IMAGES/CI-2008-00253U_M013.GIF" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="2140" to="2145" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<monogr>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Lundberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Allen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-I</forename><surname>Lee</surname></persName>
+		</author>
+		<title level="m">A Unified Approach to Interpreting Model Predictions</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">A value for n-Person games. Contributions to the theory of games II</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Shapley</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/9781400829156-012/HTML</idno>
+		<ptr target="https://doi.org/10.1515/9781400829156-012/HTML" />
+	</analytic>
+	<monogr>
+		<title level="j">Class. Game Theory</title>
+		<imprint>
+			<biblScope unit="page" from="69" to="79" />
+			<date type="published" when="1953">1953</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Interpretation of machine learning models using shapley values: application to compound potency and Multi-Target activity predictions</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rodríguez-Pérez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bajorath</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/S10822-020-00314-0/FIGURES/8</idno>
+		<ptr target="https://doi.org/10.1007/S10822-020-00314-0/FIGURES/8" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Aided Mol. Des</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1013" to="1026" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Machine Learning-Based q-RASPR modeling of power conversion efficiency of organic dyes in Dye-Sensitized solar cells</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Banerjee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/D3SE00457K</idno>
+		<ptr target="https://doi.org/10.1039/D3SE00457K" />
+	</analytic>
+	<monogr>
+		<title level="j">Sustain. Energy Fuels</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="3412" to="3431" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Machine Learning-Based q-RASAR predictions of the bioconcentration factor of organic molecules estimated following the organisation for economic Co-Operation and development guideline 305</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pelloux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chatterjee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Banerjee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.JHAZMAT.2024.135725</idno>
+		<ptr target="https://doi.org/10.1016/J.JHAZMAT.2024.135725" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Hazard. Mater</title>
+		<imprint>
+			<biblScope unit="volume">479</biblScope>
+			<biblScope unit="page">135725</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Comparison of different approaches to define the applicability domain of QSAR models</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sahigara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mansouri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ballabio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mauri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Consonni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Todeschini</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/MOLECULES17054791</idno>
+		<ptr target="https://doi.org/10.3390/MOLECULES17054791" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="4791" to="4810" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b66">
+	<analytic>
+		<title level="a" type="main">On a simple approach for determining applicability domain of QSAR models</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ambure</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.CHEMOLAB.2015.04.013</idno>
+		<ptr target="https://doi.org/10.1016/J.CHEMOLAB.2015.04.013" />
+	</analytic>
+	<monogr>
+		<title level="j">Chemom. Intell. Lab. Syst</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="22" to="29" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Assessment of applicability domain for multivariate Counter-Propagation artificial neural network predictive models by minimum Euclidean distance space analysis: a case study</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Minovski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Š</forename><surname>Župerl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Drgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Novič</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.ACA.2012.11.002</idno>
+		<ptr target="https://doi.org/10.1016/J.ACA.2012.11.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chim. Acta</title>
+		<imprint>
+			<biblScope unit="volume">759</biblScope>
+			<biblScope unit="page" from="28" to="42" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b68">
+	<analytic>
+		<title level="a" type="main">A Knowledge-Based approach in designing combinatorial or medicinal chemistry libraries for drug discovery. 1. a qualitative and quantitative characterization of known drug databases</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Ghose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">N</forename><surname>Viswanadhan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Wendoloski</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/CC9800071/ASSET/IMAGES/LARGE/CC9800071F00005.JPEG</idno>
+		<ptr target="https://doi.org/10.1021/CC9800071/ASSET/IMAGES/LARGE/CC9800071F00005.JPEG" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Comb. Chem</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="55" to="68" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Calcium phosphate-based biomaterials for bone repair</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Hou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zheng</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/JFB13040187</idno>
+		<ptr target="https://doi.org/10.3390/JFB13040187" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Funct. Biomater</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">187</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b70">
+	<analytic>
+		<title level="a" type="main">The composition of bone</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Boskey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Robey</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/9781118453926.CH6</idno>
+		<ptr target="https://doi.org/10.1002/9781118453926.CH6" />
+	</analytic>
+	<monogr>
+		<title level="j">Prim. Metab. Bone Dis. Disord. Miner. Metab. Eighth Ed</title>
+		<imprint>
+			<biblScope unit="page" from="49" to="58" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Human skeletal muscle biochemical diversity</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Tirrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Cook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Carr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Ward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Lieber</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/JEB.069385</idno>
+		<ptr target="https://doi.org/10.1242/JEB.069385" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Biol</title>
+		<imprint>
+			<biblScope unit="volume">215</biblScope>
+			<biblScope unit="issue">15</biblScope>
+			<biblScope unit="page">2551</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Tissue composition</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Duck</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/B978-0-12-222800-1.50013-9</idno>
+		<ptr target="https://doi.org/10.1016/B978-0-12-222800-1.50013-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Prop. Tissues</title>
+		<imprint>
+			<biblScope unit="page" from="319" to="328" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b73">
+	<analytic>
+		<title level="a" type="main">The role of water homeostasis in muscle function and frailty: a review</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lorenzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Serra-Prat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Carlos</forename><surname>Yébenes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.3390/NU11081857</idno>
+		<ptr target="https://doi.org/10.3390/NU11081857" />
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">1857</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Biochemistry of human Skin-our brain on the outside</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Tobin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Soc. Rev</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="52" to="67" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b75">
+	<analytic>
+		<title level="a" type="main">The role of adipose tissue in fatty liver diseases</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Parker</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/J.LIVRES.2018.02.002</idno>
+		<ptr target="https://doi.org/10.1016/J.LIVRES.2018.02.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Liver Res</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="35" to="42" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b76">
+	<analytic>
+		<title level="a" type="main">The interplay between liver and adipose tissue in the onset of liver diseases: exploring the role of vitamin deficiency</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tattoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Mathew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Verrienti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pallotta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Severi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Andreola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Cavallucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Giorgi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Massimi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bencini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fidaleo</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/CELLS13191631</idno>
+		<ptr target="https://doi.org/10.3390/CELLS13191631" />
+	</analytic>
+	<monogr>
+		<title level="j">Cells</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page">1631</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Enterohepatic circulation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Magnusson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Burczynski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Weiss</surname></persName>
+		</author>
+		<idno type="DOI">10.2165/00003088-200241100-00005</idno>
+		<ptr target="https://doi.org/10.2165/00003088-200241100-00005" />
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Pharmacokinet</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="751" to="790" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Influence of enterohepatic recycling on the time course of Brain-to-Blood partitioning of valproic acid in rats</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Padowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Pollack</surname></persName>
+		</author>
+		<idno type="DOI">10.1124/DMD.112.045500</idno>
+		<ptr target="https://doi.org/10.1124/DMD.112.045500" />
+	</analytic>
+	<monogr>
+		<title level="j">Drug Metab. Dispos</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1846" to="1853" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Skin-Associated adipocytes in skin barrier immunity: a mini-review</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lu</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/FIMMU.2023.1116548/BIBTEX</idno>
+		<ptr target="https://doi.org/10.3389/FIMMU.2023.1116548/BIBTEX" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Immunol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">1116548</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b80">
+	<analytic>
+		<title level="a" type="main">The link between obesity and the skin</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Darlenski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Mihaylova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Handjieva-Darlenska</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/FNUT.2022.855573/BIBTEX</idno>
+		<ptr target="https://doi.org/10.3389/FNUT.2022.855573/BIBTEX" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Nutr</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">855573</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

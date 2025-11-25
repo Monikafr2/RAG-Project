@@ -1,0 +1,1615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">De novo design and bioactivity prediction of mitotic kinesin Eg5 inhibitors using MPNN and LSTM-based transfer learning</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-27">27 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Damilola</forename><forename type="middle">Samuel</forename><surname>Bodun</surname></persName>
+							<email>dbodun56@gmail.com</email>
+							<idno type="ORCID">0000-0003-3440-8015</idno>
+							<affiliation key="aff0">
+								<orgName type="institution">Standard Seed Corporation</orgName>
+								<address>
+									<settlement>Smyrna</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Covenant University Bioinformatics Research (CUBRe)</orgName>
+								<orgName type="institution" key="instit2">Covenant University</orgName>
+								<address>
+									<settlement>Ota</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">ChemoInformatics Academy</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Isiaka</forename><forename type="middle">O</forename><surname>Ibrahim</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Engineering Technology</orgName>
+								<orgName type="institution">Arkansas State University</orgName>
+								<address>
+									<settlement>Jonesboro</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mujeebat</forename><surname>Bashiru</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution">ChemoInformatics Academy</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Chemistry</orgName>
+								<orgName type="institution">University of Arkansas at Little Rock</orgName>
+								<address>
+									<settlement>Little Rock</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rachael</forename><forename type="middle">Oluwakamiye</forename><surname>Abolade</surname></persName>
+							<idno type="ORCID">0000-0002-4855-3961</idno>
+							<affiliation key="aff2">
+								<orgName type="institution">ChemoInformatics Academy</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Information Science</orgName>
+								<orgName type="institution">University of Arkansas at Little Rock</orgName>
+								<address>
+									<settlement>Little Rock</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Pharmaceutical Sciences</orgName>
+								<orgName type="institution">University of Arkansas for Medical Sciences</orgName>
+								<address>
+									<settlement>Little Rock</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wilberforce</forename><forename type="middle">K</forename><surname>Ndarawit</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution">ChemoInformatics Academy</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="department">Department of Physical Sciences</orgName>
+								<orgName type="institution">University of Embu</orgName>
+								<address>
+									<settlement>Embu</settlement>
+									<country key="KE">Kenya</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff8">
+								<orgName type="laboratory">Natural Product Chemistry and Computational Drug Discovery Laboratory</orgName>
+								<address>
+									<settlement>Embu</settlement>
+									<country key="KE">Kenya</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Adedoyin</forename><surname>John-Joy Owolade</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Adegbenro</forename><surname>Temitope</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution">ChemoInformatics Academy</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="department">Faculty of Pharmacy</orgName>
+								<orgName type="institution">University of Lagos</orgName>
+								<address>
+									<settlement>Lagos</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ibeh</forename><forename type="middle">John</forename><surname>Somtochukwu</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ezekiel</forename><forename type="middle">Abiola</forename><surname>Olugbogi</surname></persName>
+							<affiliation key="aff11">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution" key="instit1">Babcock University</orgName>
+								<orgName type="institution" key="instit2">Ilishan-Remo</orgName>
+								<address>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Katukoliya</forename><forename type="middle">Gamage Anuththara</forename><surname>Samadhi</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Gbolahan</forename><surname>Oduselu</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Covenant University Bioinformatics Research (CUBRe)</orgName>
+								<orgName type="institution" key="instit2">Covenant University</orgName>
+								<address>
+									<settlement>Ota</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Suliman</forename><surname>Sharif</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution">Standard Seed Corporation</orgName>
+								<address>
+									<settlement>Smyrna</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Damilola</forename><forename type="middle">Alex</forename><surname>Omoboyowa</surname></persName>
+							<affiliation key="aff12">
+								<orgName type="department">Department of Biochemistry</orgName>
+								<orgName type="laboratory">Phytomedicine and Computational Biology Lab</orgName>
+								<orgName type="institution">Adekunle Ajasin University</orgName>
+								<address>
+									<settlement>Akungba-Akoko</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Olayinka</forename><forename type="middle">O</forename><surname>Ajani</surname></persName>
+							<idno type="ORCID">0000-0002-3422-3478</idno>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Covenant University Bioinformatics Research (CUBRe)</orgName>
+								<orgName type="institution" key="instit2">Covenant University</orgName>
+								<address>
+									<settlement>Ota</settlement>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">De novo design and bioactivity prediction of mitotic kinesin Eg5 inhibitors using MPNN and LSTM-based transfer learning</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Computers in Biology and Medicine</title>
+						<title level="j" type="abbrev">Computers in Biology and Medicine</title>
+						<idno type="ISSN">0010-4825</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">195</biblScope>
+							<biblScope unit="page">110672</biblScope>
+							<date type="published" when="2025-06-27">27 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">05A2441DBC534E8F17315419074A7673</idno>
+					<idno type="DOI">10.1016/j.compbiomed.2025.110672</idno>
+					<note type="submission">Received 31 March 2025; Received in revised form 17 May 2025; Accepted 21 June 2025 Computers in Biology and Medicine 195 (2025) 110672</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Long short term memory (LSTM) Mitotic kinesin Eg5 Molecular dynamics simulation Message passing neural network Transfer learning</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Breast cancer, the most commonly diagnosed disease worldwide, has been linked to the overexpression of the kinesin Eg5 protein, a spindle motor protein crucial for the assembly and maintenance of the bipolar spindle during mitosis.</s><s>This makes Eg5 an attractive therapeutic target for tumor treatment.</s><s>To address the urgent need for effective treatments for this life-threatening illness, we utilized generative AI to design novel and potential inhibitors of this protein.</s></p><p><s>In this study, a generative LSTM model was pretrained on SMILES data from ChEMBL and subsequently finetuned using SMILES of compounds with reported activity against the Eg5 protein.</s><s>The fine-tuned model generated valid compounds, which were screened using a machine learning model, drug-likeness filters, molecular docking, and molecular dynamics (MD) simulations conducted over 200 ns.</s></p><p><s>Five novel compounds with better binding affinities to Eg5 compared to the co-crystallized ligand were identified.</s><s>The top compound, Compound 103 (a bioisostere of the co-crystallized ligand), demonstrated a significantly improved binding free energy (-82.68 kcal/mol) compared to the co-crystallized ligand (-76.98 kcal/mol), as determined by MM-GBSA calculations.</s><s>ADMET predictions and MD simulations further confirmed that the top compounds interacted effectively with the target protein and exhibited drug-like properties.</s></p><p><s>This study shows the potential of generative AI to explore our vast chemical space and find promising drug candidates.</s><s>However, further in vitro and in vivo studies are needed to confirm the predicted biological effects of the top compounds.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Breast cancer still ranks among the most common and lethal cancer type globally with over 2.3 million cases reported annually and nearly 685,000 mortalities <ref type="bibr" target="#b0">[1]</ref>.</s><s>Despite significant advancements in both detecting the disease in its early stages and therapeutic interventions, the prognosis for patients diagnosed with aggressive and therapeutic-resistant form of breast cancer remains a problem of medical practice globally, hence necessitating the need to develop a novel and effective therapeutic agent.</s><s>The kinesin spindle protein Eg5, a molecular motor essential for the proper segregation of chromosomes during mitosis, has recently received much attention as a potential anti-cancer drug candidate <ref type="bibr" target="#b1">[2]</ref>.</s><s>Inhibiting Eg5 disrupts mitotic spindle formation, resulting to mitotic arrest and subsequent apoptosis of cancer cells, especially in the rapidly proliferating tumors such as breast cancer <ref type="bibr" target="#b1">[2]</ref>.</s><s>Targeting Eg5 with bioactive molecules holds promise as viable proposition and an effective therapeutic strategy against breast cancer.</s><s>However, discovering potent, selective and bioactive inhibitor for Eg5 remains an intricate and resource intensive endeavor.</s></p><p><s>Traditional drug discovery often involves high-throughput screening of chemical libraries to identify potential molecules that can act as drug candidates.</s><s>However, this process is often costly, time-consuming, and limited by the chemical diversity of the molecule's libraries available <ref type="bibr" target="#b2">[3,</ref><ref type="bibr" target="#b3">4]</ref>.</s><s>Machine learning, particularly deep learning, offers an innovative alternative approach by generating novel chemical structures, exploring a wider chemical space and predicting their bioactivity in-silico, thereby reducing the dependency on extensive wet lab experiments.</s><s>The emergence of long short-term memory (LSTM), recurrent neural networks (RNNs) and transfer learning techniques has enabled rapid generation and evaluation of drug-like molecules, potentially expediting the discovery of valuable therapeutic drug candidates.</s><s>LSTM recurrent neural networks have the capacity to process and generate sequential data, which makes them well-suited for handling molecular representation like simplified molecular input line entry system (SMILES) strings <ref type="bibr" target="#b4">[5]</ref>.</s><s>SMILES notations encode molecules as sequences of characters representing atoms, bonds and molecular structures, hence enabling RNNs with a structured language to learn and manipulate <ref type="bibr" target="#b5">[6]</ref>.</s><s>Therefore, by training the model on large datasets of existing drug-like molecules, generative AI models can learn the "grammar" and rules governing the chemical composition, enabling them to generate novel SMILES strings that could possibly represent plausible molecular structure.</s></p><p><s>In this study, an LSTM-based transfer learning approach was employed to leverage knowledge from ChEMBL dataset (<ref type="url" target="https://www.ebi.ac.uk/chembl/">https://www.  ebi.ac.uk/chembl/</ref>), a comprehensive bioactivity database curated and maintained by the European Bioinformatic Institute (EBI) <ref type="bibr" target="#b6">[7]</ref>.</s><s>The database is designed to keep bioactivity data on small molecules with drug-like features, focusing on the relationship between chemical compounds, molecular targets, and the biological system they interact with <ref type="bibr" target="#b6">[7]</ref>.</s><s>By initially training the LSTM model with ChEMBL database, the model was able to learn the correct structure of SMILES sequences then further training the model using compounds with activity toward Mitotic Kinesin Eg5, made it possible for the model to generate compounds specific for our target protein, a process known as transfer learning or fine tuning.</s><s>These generated molecules were further screened based on their physicochemical properties, and their binding affinities, employing advanced techniques and molecular dynamic simulations.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and method</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Data collection and preprocessing</head><p><s>1,576,904 compounds were collected from the ChEMBL database, a manually curated database of bioactive molecules with drug-like properties.</s><s>This data was imported and preprocessed using the Pandas and RDKit libraries in Python.</s><s>First, salt components were removed from the compounds using the 'SaltRemover' function of RDKit.</s><s>Then, the molecules were standardized using the RDKit MolStandardize module.</s><s>Finally, very large and very small molecules were filtered out by selecting only those with SMILES lengths between 34 and 74 characters.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Long short term memory (LSTM)</head><p><s>A Recurrent Neural Network (RNN) is a type of feedforward neural network designed to process sequential data, such as text and SMILES <ref type="bibr" target="#b7">[8]</ref>.</s><s>It contains feedback loops in its recurrent layers, allowing it to maintain information in "memory" over time.</s><s>However, RNNs face a significant issue known as the vanishing gradient problem, where the gradient of the loss function decays exponentially with time.</s><s>This causes the loss to become so minimal that it has little to no effect on the network's learning.</s><s>Long Short-Term Memory (LSTM) networks, an improved type of RNN, introduce a memory cell along with input and forget gates, which help to address the gradient problems and enable the network to learn longer-term dependencies <ref type="bibr" target="#b8">[9]</ref> (Fig. <ref type="figure">1</ref>).</s><s>We trained an LSTM model using the preprocessed SMILES data from ChEMBL.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Training the LSTM model</head><p><s>In this study, we trained a character-level LSTM.</s><s>To begin, we created a dictionary to map characters to integers, which was then used to encode the preprocessed SMILES strings into numbers, as neural networks only understand numerical input.</s><s>Our neural network consisted of an embedding layer, followed by a single-layer LSTM network, and a fully connected output layer.</s><s>The embedding layer mapped input sequences of size 31 to an embedding space with 256 dimensions.</s><s>The LSTM layer had 512 hidden units, and the network had approximately 2 million trainable parameters.</s><s>Input sequences were processed in batches of 64.</s><s>After the LSTM layer, a fully connected (dense) layer with 31 output features was used, and the output was transformed into probabilities using a Softmax layer during sampling.</s><s>The network was trained using backpropagation through time, with the ADAM optimizer using a learning rate of 0.001 and cross-entropy loss function.</s><s>The PyTorch library was used to implement the model.</s><s>During training, the model's accuracy was tested on the validation dataset for 5000 epochs.</s><s>This model "the prior model" was then sampled to generate 1,000,000 characters.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">FineTuning the model</head><p><s>After the initial training, we confirmed that the "prior model" could generate valid SMILES (i.e., compounds).</s><s>However, to generate molecules specific to a particular target, it was necessary to update the "prior model" weights through retraining.</s></p><p><s>To achieve this, the FASTA sequence of the target protein, Mitotic Kinesin Eg5 (PDB ID -3KEN), was blasted against the ChEMBL database to obtain a list of compounds known to be active against Eg5.</s><s>The data Fig. <ref type="figure">1</ref>.</s><s>An LSTM cell.</s></p><p><s>was then cleaned, duplicates were removed, and it was preprocessed as before.</s><s>This processed data was used to update the weights of the "prior model" by retraining it for 2000 epochs using a reduced learning rate of 0.0005 to help prevent overfitting.</s><s>This smaller step size helps prevent drastic updates to the pretrained weights and facilitates smoother adaptation to the Eg5 data.</s><s>Afterward, the model was sampled to generate 1,000,000 characters.</s><s>Both the smiles generated by the "prior model" and the "fine-tuned model" were evaluated for validity, novelty, and uniqueness after sampling <ref type="bibr" target="#b9">[10]</ref>.</s></p><p><s>Validity evaluates whether the generated SMILES strings are correct, as determined by RDKit's MolFromSmiles function.</s></p><p><s>Novelty assesses whether the generated molecules are new by checking if the SMILES strings are absent from the training dataset.</s></p><p><s>Uniqueness ensures that the novel molecules are distinct by checking for duplicates among them.</s></p><p><s>The unique SMILES (n = 3906) were then saved in a.CSV file for further study.</s></p><p><s>To evaluate the performance of the generative models, the Hamiltonian diversity value was measured <ref type="bibr" target="#b10">[11]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Chemical space analysis</head><p><s>We generated Morgan fingerprints for the compounds produced by the prior model and the fine-tuned model, using a radius of 2 and 2048bit fingerprint vectors.</s><s>The RDKit molecular representations were obtained using RDKit in Python.</s><s>Subsequently, we performed t-Distributed Stochastic Neighbor Embedding (t-SNE) clustering analysis using scikitlearn in Python, reducing the data points from 2048 dimensions to 2 dimensions <ref type="bibr" target="#b11">[12]</ref>.</s><s>Default parameters provided by scikit-learn were used for the t-SNE analysis <ref type="bibr" target="#b12">[13]</ref>.</s><s>The chemical space was visualized through histograms and scatter plots created using the Plotly library.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Virtual screening by machine learning model</head><p><s>Using ChemProp, a directed message-passing neural network model that learns to predict molecular properties directly from the graph structure of molecules-where atoms are represented as nodes and bonds as edges-we created a classification model based on the list of Eg5 inhibitors from ChEMBL <ref type="bibr" target="#b13">[14]</ref>.</s><s>Compounds with pIC50 values less than 6.5 were classified as 0, while those with values higher than 6.5 were classified as 1.</s><s>This dataset was divided into training, test, and validation sets in an 8:1:1 ratio.</s><s>The model was then used to predict the activity of the unique SMILES generated from the fine-tuned model.</s><s>The molecules (n = 1328) predicted to be active (value = 1) were converted to a.CSV file.</s><s>This model was also evaluated with an external validation list of SMILES and classification metrics, accuracy, precision, recall, F1 score and Specificity.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Virtual screening by PAINs</head><p><s>PAINs, or Pan Assay Interference Compounds, are small molecules that can lead to false positives in drug discovery tests <ref type="bibr" target="#b14">[15]</ref>.</s><s>They interfere with various biological assays and often produce non-specific or misleading activity that appears to be genuine pharmacological effects.</s></p><p><s>In this study, we filtered the compounds predicted to be active by using an external list of PAINs to reduce the list of compounds to 963 <ref type="bibr" target="#b15">[16]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.8.">Structure based screening</head><p><s>The target protein, Human Eg5 in complex with S-trityl-L-cysteine (STLC) (PDB ID: 3KEN), was downloaded in PDB format from the Protein Data Bank (PDB) and imported into Maestro software for protein preparation.</s><s>During this process, water molecules were removed, and the protein was minimized and optimized.</s><s>The active site of the protein was then mapped based on the position of the co-crystallized ligand (STLC) using the grid generation module <ref type="bibr" target="#b16">[17]</ref>.</s><s>The list of active compounds (n = 963) identified from the virtual screening using PAINS was converted into.SDF format using DataWarrior software and subsequently imported into Maestro, where it was prepared using the LigPrep module.</s><s>Molecular docking was carried out in a stepwise approach.</s><s>First, Standard Precision (SP) docking was used to quickly screen the large number of compounds (n = 963) and identify those with favorable binding scores.</s><s>Compounds that scored better than -8.0 kcal/mol in SP docking were then redocked using Extra Precision (XP) mode, which uses more advanced scoring functions and thorough sampling to improve accuracy.</s><s>This docking methodology was validated by calculating the RMSD (Root Mean Square Deviation) of the co-crystallized ligand (STLC) between its initial position and the re-docked position.</s><s>Additionally, the correlation between docking scores and the experimental values (pIC50) of the compounds was assessed.</s><s>The co-crystallized ligand (STLC) was used as the reference ligand for this study.</s><s>Later in this study, this docking protocol was later validated by superposing the co-crystallized redocked to its native position and also by correlating the experimental values of sampled molecules reported to have an activity towards Eg5 and the XP docking score (see Supplementary Fig. <ref type="figure" target="#fig_1">2</ref> and Supplementary Fig. <ref type="figure" target="#fig_2">3</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.9.">Estimation of binding energy</head><p><s>The XP docking results showed a correlation between good poses and good scores for the docked complexes.</s><s>However, to assess the potential biological response of these complexes, the free binding energy was calculated using molecular mechanics generalized born surface area (MM-GBSA) with the Prime module of Maestro.</s><s>The top five ranked compounds including the standard drug were selected for this analysis.</s><s>The results of this analysis would give information on the stability of the complex and help to determine if the association between the ligands and the target protein is strong enough to elicit a potential biological response <ref type="bibr" target="#b17">[18]</ref>.</s><s>The free binding energy was calculated with:</s></p><formula xml:id="formula_0">ΔG bind = G complex X - ( G protein + G Ligand )</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.10.">ADMET prediction</head><p><s>The top five compounds as well as the co-crystallized ligand (the standard), were analyzed for their ADMET properties using the ADMETlab (<ref type="url" target="https://admetlab3.scbdd.com/">https://admetlab3.scbdd.com/</ref>).</s><s>and SwissADME (<ref type="url" target="http://www.swissadme.ch/">http:  //www.swissadme.ch/</ref>)</s><s>web servers.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.11.">Molecular dynamics simulation</head><p><s>The top compounds based on their docking scores with the cocrystalized ligand were subjected to a 200 ns molecular dynamics (MD) simulation using the Desmond tool of the Schrodinger.</s><s>The simulation was carried out with an explicit solvent system, and to maintain neutrality, Na+, and Cl-were added at 300ᴼK and 1.01325 bar.</s><s>An orthorhombic box with a 10 × 10 × 10 Å buffer and 0.15 M salt was used to prepare the model for the physiological environment, with the transferable intermolecular potential-4 point (TIP4P) force field.</s><s>After the MD simulation, the trajectories were analyzed for RMSF, RMSD, and protein-ligand contacts using the interaction diagram module of the Desmond-Schrodinger suite.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and discussion</head><p><s>Breast cancer is the most prevalent malignancy among women and a leading cause of cancer-related mortality worldwide.</s><s>To address this challenge, various studies have utilized various drug discovery approaches, including virtual screening of large chemical databases and advanced drug design techniques.</s><s>The human kinesin Eg5, a spindle motor protein, plays a crucial role in the assembly and maintenance of the bipolar spindle during mitosis <ref type="bibr" target="#b18">[19]</ref>.</s><s>Its essential function in cell cycle progression has made it an attractive therapeutic target for halting tumor growth by disrupting mitosis.</s></p><p><s>In recent years, advancements in deep learning, particularly long short-term memory (LSTM) recurrent neural networks (RNN), transformers, and state-space models (SSM), have shaped various domains of artificial intelligence, including natural language processing, time-series prediction, and drug discovery <ref type="bibr" target="#b19">[20]</ref>.</s><s>These architectures have demonstrated remarkable success in modeling sequential data (e.g SMILES), capturing temporal dependencies, and learning complex patterns that were previously unattainable with traditional machine learning approaches.</s></p><p><s>In this study, we leverage one of these techniques to design novel inhibitors for kinesin Eg5, A character-level long short-term memory (LSTM) model was initially trained on the SMILES representations of over 1.8 million compounds sourced from the ChEMBL database.</s><s>This model was subsequently fine-tuned using compounds known to exhibit activity against mitotic kinesin Eg5.</s><s>The fine-tuned model generated novel molecules, which were subjected to a rigorous screening pipeline.</s><s>First, a classification model, built using message passing neural networks (MPNN) implemented via ChemProp, was employed to predict the activity of the generated compounds.</s><s>Next, Pan Assay Interference Compounds (PAINS) filters were applied to eliminate potential off-target molecules.</s><s>Finally, structure-based screening methods were utilized to identify promising candidates with strong potential as novel inhibitors of kinesin Eg5.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Long short term memory (LSTM) model</head><p><s>A prior model was trained with the objective of enabling the model to understand the correct sequence of SMILES strings required to form valid chemical compounds.</s><s>This model underwent training for 5000 epochs, during which a notable reduction in error was observed, as shown in Fig. <ref type="figure" target="#fig_1">2</ref>. To evaluate the model's generative capabilities, it was used to generate 1 million characters which was equivalent to 18,557 SMILES strings.</s><s>Of these, 9404 (50.68 %) were valid SMILES strings.</s></p><p><s>Further analysis revealed 15 duplicate entries, resulting in a high uniqueness of 96.92 %.</s><s>This left 9009 (48.55 %) SMILES strings classified as novel molecules.</s><s>Following this, the model was fine-tuned on a dataset of molecules with known inhibitory activity against Eg5.</s><s>The same evaluation metrics were applied to assess the fine-tuned model's performance.</s><s>Upon generating another 1 million characters, this translated to 21,142 SMILES strings, among which 13,915 (65.82 %) were valid.</s><s>However, 1011 duplicate entries were identified, significantly reducing the uniqueness metric to 35.34 % (Table <ref type="table" target="#tab_0">1</ref>).</s><s>This resulted in 3906 novel molecules.</s></p><p><s>The fine-tuning process led to a marked improvement in the number of generated and valid SMILES strings, which can be attributed to the additional training on Eg5-specific molecules.</s><s>This improvement is also reflected in the more pronounced descent observed in the loss curve across epochs (Fig. <ref type="figure" target="#fig_2">3</ref>).</s><s>However, the high number of duplicates  generated by the fine-tuned model highlights a potential overfitting issue.</s><s>Additionally, this outcome may be influenced by the choice of the scale factor (1.0) or temperature parameter, which controls the randomness of the generated SMILES characters.</s><s>A lower scale factor corresponds to a higher temperature, leading to greater randomness in the outputs, whereas a higher scale factor reduces randomness, making the generation more deterministic <ref type="bibr" target="#b20">[21]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Chemical space visualization</head><p><s>The novel molecules generated by both the prior and fine-tuned models were visualized using a t-SNE plot.</s><s>The plot revealed a clear separation between the random molecules generated by the prior model and the potential inhibitors produced by the fine-tuned model (Fig. <ref type="figure">4</ref>).</s><s>When the novel molecules from the fine-tuned model were compared to Fig. 4. t-SNE plot of the molecules from the prior and finetuned model.</s></p><p><s>known Eg5 inhibitors, there was significant overlap, indicating structural similarity (Fig. <ref type="figure" target="#fig_3">5</ref>).</s><s>This overlap shows the potential of these newly generated compounds as prospective Eg5 inhibitors.</s></p><p><s>Further analysis was performed using grouped bar charts to compare selected 1D-descriptors of the molecules generated by the two models.</s><s>The fine-tuned model produced molecules with key characteristics such as having within 3-4 hydrogen bond acceptors, a higher number of rings, and more aromatic rings compared to the molecules generated by the prior model (Fig. <ref type="figure" target="#fig_4">6</ref>).</s><s>Scatter plots comparing various 1D-descriptors and medicinal chemistry parameters further highlighted the advantages of the fine-tuned model.</s><s>The molecules it generated exhibited a better distribution of QED (Quantitative Estimate of Drug-likeness) values, suggesting an improved drug-likeness profile.</s><s>Additionally, a negative correlation was observed between QED and molecular weight (MW), which aligns with the general observation that smaller molecules often have higher QED scores.</s><s>The analysis also revealed a reduced TPSA (Topological Polar Surface Area) for molecules from the fine-tuned model, a parameter linked to better membrane permeability.</s><s>Furthermore, the synthetic accessibility (SAS) scores of these molecules were concentrated between 3 and 4, indicating moderate ease of synthesis (Fig. <ref type="figure" target="#fig_5">7</ref>).</s><s>The fine-tuned model generated novel compounds with improved properties, making them promising Eg5 inhibitor candidates.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Scaffold diversity and novelty</head><p><s>We analyzed the scaffolds of the generated novel molecules, comparing them to existing Eg5 inhibitors and identifying newly generated scaffolds.</s><s>Four of the top ten scaffolds were shared between the generated molecules and Eg5 inhibitors (Fig. <ref type="figure">8</ref>).</s><s>Additionally, new scaffolds were identified, though some appeared overly complex and potentially challenging to synthesize, this has also been noticed in another study too <ref type="bibr" target="#b9">[10]</ref>.</s></p><p><s>Also using the Hamiltonian diversity, we measured the diversity of the generative models (Prior and Fine Tuned).</s><s>Hamiltonian diversity (HamDiv) is a novel metric that measures molecular diversity by calculating the length of the shortest Hamiltonian circuit in a complete graph <ref type="bibr" target="#b10">[11]</ref>'.</s><s>In this graph, each node represents a molecule, and the weight of each edge is the distance between a pair of molecules.</s><s>Hamiltonian diversity is a more comprehensive and principled approach to measuring molecular diversity compared to existing metrics.</s><s>It addresses the limitations of metrics like Richness and IntDiv by considering both the quantity and dissimilarity of molecules and adhering to the principles of monotonicity and dissimilarity.</s><s>In this study, we employed the greedy approach to calculate HamDiv due to the number of molecules (&gt;1000) generated by both models.</s><s>With a HamDiv value of 5081.98 for the prior model (n = 9009 molecules) indicates the molecular set that is more diverse than that of the fine-tuned model, which has a HamDiv value of 1632.49</s><s>(n = 3906 molecules).</s><s>This means that the molecules generated by the prior model are either more dissimilar to one another or more numerous, resulting in a broader exploration of the chemical space compared to the fine-tuned model.</s><s>This outcome is expected, as the prior model was trained on general ChEMBL molecules, while the fine-tuned model was further trained specifically on Eg5 inhibitors.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Machine learning model</head><p><s>Using ChemProp, a message-passing neural network that represents molecules as graphs with atoms as nodes and bonds as edges, we developed a classification model to predict the bioactivity of compounds against Eg5 <ref type="bibr" target="#b13">[14]</ref>.</s><s>The model was evaluated using standard classification metrics such as accuracy, precision, recall, F1 score, specificity, and ROC-AUC, along with confusion matrices (Fig. <ref type="figure">9</ref> and Table <ref type="table" target="#tab_1">2</ref>) to assess its prediction performance.</s><s>As shown in Table <ref type="table" target="#tab_1">2</ref>, the model achieved consistent accuracy on the training (0.85), test (0.83), and validation (0.80) sets.</s><s>This indicates that the model generalizes well to new data.</s><s>Precision, which tells us how many of the predicted active compounds were actually correct, remained steady on the training and test sets (0.83) but dropped to 0.72 on the validation set.</s><s>This suggests a slight increase in false positives on unseen data.</s><s>In contrast, recall, which measures how well the model identifies actual active compounds, remained high across datasets.</s><s>It was 87 percent for training, 78 percent for test, and 85 percent for validation.</s><s>This is important in virtual screening because missing potential actives (false negatives) can be more risky than identifying some inactive compounds as active.</s><s>The F1 scores, which combine both precision and recall, ranged from 0.78 to 0.85, showing balanced performance.</s><s>Specificity, which reflects the model's ability to correctly classify inactive compounds, ranged from The model was then applied to filter 3906 novel molecules generated from the fine-tuned model, classifying them into 2578 inactives and 1328 actives.</s><s>To validate its performance, the model was tested on an external dataset of known inhibitors and decoys.</s><s>It accurately identified most of the inhibitors, although it struggled with certain natural products reported to inhibit Eg5, such as Terpendole E, Gossypol, and Adociasulfate-2.</s><s>The model also performed well with the decoys, with the exception of Metformin, a known antidiabetic agent (see Supplementary Fig. <ref type="figure">1</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Virtual screening to filter pan-assay interference compounds (PAINs)</head><p><s>The goal of drug discovery is to identify a ligand that binds specifically to a target protein (on-target) while avoiding interactions with unintended protein targets (off-target).</s><s>Achieving selectivity is crucial to minimize side effects and improve therapeutic efficacy.</s><s>However, certain compounds or substructures, known as PAINS (Pan-Assay Interference Compounds), have been reported to interfere with assay results, leading to false-positive or misleading biological activity across unrelated targets and testing methods <ref type="bibr" target="#b21">[22]</ref>.</s><s>PAINS compounds can exhibit promiscuous behavior due to various mechanisms, including chemical aggregation, chelation, singlet oxygen production, fluorescence effects, redox activity, and nonselective reactivity with proteins <ref type="bibr" target="#b22">[23]</ref>.</s><s>To address these issues, we filtered the predicted active compounds in this study to exclude those containing PAINS.</s><s>This reduced the number of compounds to 963.</s><s>By doing so, we increased the likelihood that the potential hits have true on-target activity, minimizing the chances of assay interference or off-target effects.</s><s>We also highlighted the structures and names of the PAINs in some of the compounds we filtered (Fig. <ref type="figure" target="#fig_7">10</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Molecular docking and MMGBSA</head><p><s>Molecular docking is a technique that is used to screen for compounds that can bind to a target protein and can therefore be used as a medication.</s><s>The binding affinity of compounds to a target protein evaluates the stability of that compound when it is bound to the protein, the higher the binding affinity the more chances of success for the compound as a drug.</s><s>The 963 already PAINS-filtered compounds were docked to the target protein in a precision based flow, initially docked using the SP scoring function and finally XP scoring function which we reported with.</s><s>The SP (Standard Precision) scoring function in Glide is designed for fast and accurate screening of large compound libraries, making it suitable for docking tens to hundreds of thousands of ligands efficiently <ref type="bibr" target="#b23">[24]</ref>.</s><s>It uses a softer scoring approach to identify promising ligands quickly, even when the predicted binding poses have minor imperfections.</s><s>While the XP (Extra Precision) scoring function is intended for smaller ligand libraries and offers higher accuracy.</s><s>It uses more thorough sampling and an advanced scoring method that considers detailed molecular interactions such as water displacement, hydrogen bonding, desolvation, entropic effects, and metal-ligand interactions <ref type="bibr" target="#b24">[25]</ref>.</s><s>This helps to better separate active compounds from inactive ones and reduce false positives.</s></p><p><s>The top compounds had XP docking scores which range from -8.332 kcal/mol to -8.839 kcal/mol, all higher than the XP docking score of the co-crystallized ligand, -8.323 kcal/mol (Fig. <ref type="figure" target="#fig_8">11</ref>; Table <ref type="table" target="#tab_2">3</ref>).</s><s>ALA 218, GLY 217, ILE 136, LEU 160, LEU 171, LEU 172, LEU 214, PHE 239, PRO 137, TRP 127, and TYR 211.</s><s>Compound 888 had a docking score of -8.44 kcal/mol, by forming hydrogen bonds with GLY 117.</s><s>It forms hydrophobic bonds with ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU 171, LEU 214, PHE 239, PRO 137, TRP 127, and TYR 211.</s><s>Compound 177 had a docking score of -8.374 kcal/mol, by forming hydrogen bonds with GLU 116 and GLY 117.</s><s>It forms hydrophobic bonds ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU 171, LEU 214, PHE 239, PRO 137, TRP 127, and TYR 211.</s><s>Compound 797 had a docking score of -8.368 kcal/mol, by forming hydrogen bonds with Fig. 9. Confusion matrices and ROC curve plots for the train, test, and validation sets.</s></p><p><s>GLU 116 and GLY 117.</s><s>It forms hydrophobic bonds ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU 214, PHE 239, PRO 137, TRP 127, and TYR 211 (Fig. <ref type="figure" target="#fig_1">12</ref>).</s><s>As a reference, the co-crystallized ligand had a docking score of -8.323 kcal/mol,It formed hydrogen bonds with GLU 116 and GLY 117 and hydrophobic interactions with many of the same residues as the generated compounds, including ALA 133, GLY 217, and LEU 214.</s><s>The generated compounds demonstrated stronger binding affinity due to little differences in chemical structure, which likely enhanced the interaction made.</s></p><p><s>The Molecular Mechanics Generalized Born Surface Area (MM-GBSA) method is a widely used and reliable way to calculate binding free energy <ref type="bibr" target="#b25">[26]</ref>.</s><s>It is more accurate than most traditional scoring methods <ref type="bibr" target="#b26">[27]</ref>.</s><s>In this study, the top ligands showed strong binding, with free energy values lower than -56.8, which indicates good binding strength.</s><s>Among them, Compound 103 stood out as the best, with a binding free energy of -82.68.</s><s>This is better than the co-crystallized ligand (STLC), which had a binding free energy of -76.98.</s><s>The stronger binding energy of Compound 103 suggests it has a better fit and stronger interactions with the receptor.</s><s>Compound 103 stood out with the strongest binding affinity (XP docking score: 8.839 kcal/mol) and the most favorable predicted binding free energy (MM-GBSA: 82.68 kcal/mol), outperforming the reference ligand, STLC (-8.323 kcal/mol and -76.98 kcal/mol, respectively).</s><s>While several top compounds exhibited better docking scores than the reference, only Compound 103 also surpassed it in MM-GBSA binding energy.</s><s>This superior binding profile, combined with its hydrogen bonding interactions provides a clear and quantitative basis for its selection as the lead compound in this study.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.7.">Drug-likeness and ADMET prediction</head><p><s>The key physicochemical properties and drug-likeness of the top compounds were evaluated, with the results summarized in the table below.</s><s>The analysis revealed that the molecular weights of the top compounds, including the co-crystallized ligand, range from 354.14 to 431.19 g/mol-well within the standard acceptable limit of less than 500 g/mol.</s><s>Lipophilicity, which measures a compound's ability to dissolve in lipids or non-polar solvents, plays a crucial role in drug absorption.</s><s>Drugs with optimal lipophilicity can effectively cross the lipidrich cell membranes of the gastrointestinal tract (GIT), enhancing oral absorption <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b28">29]</ref>.</s><s>According to widely accepted criteria such as Lipinski's Rule of Five, a lipophilicity range (log P) of 0-5 is considered optimal for drug-likeness <ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref>.</s><s>The co-crystallized ligand (STLC) exhibits a log P value of 2.91, while the consensus log P values of the top compounds fall within a range of 2.80-4.05.</s><s>These optimal lipophilicity values suggest that the compounds are likely to be efficiently absorbed from the GIT into the systemic circulation, enabling them to exert their therapeutic effects effectively (see Supplementary Table <ref type="table" target="#tab_0">1</ref>).</s></p><p><s>The solubility patterns of the compounds were analyzed using various classification methods.</s><s>According to the Log S (ESOL) classification, all compounds were soluble, except for Compound 69, which was moderately soluble.</s><s>A similar trend was observed with the Ali solubility classification, where Compound 69 and Compound 103 were categorized as moderately soluble.</s><s>The predicted lipophilicity of the compounds supports their potential for good oral absorption, as previously noted.</s><s>All the compounds, including the co-crystallized ligand, demonstrated high gastrointestinal tract (GIT) absorption.</s><s>Regarding blood-brain barrier (BBB) permeability, only Compounds 888 and 177 showed the ability to cross the BBB, indicating a lower likelihood of central nervous system (CNS) toxicity and side effects for the other compounds.</s><s>Furthermore, most compounds, including Compounds 69, 103, 177, 797, and the reference ligand, were identified as substrates for permeability glycoprotein (P-gp).</s><s>P-gp, a key efflux transporter, moves its substrates from intracellular to extracellular spaces, such as the GIT lumen, thereby reducing their potential toxicity.</s><s>These findings provide valuable insights into the pharmacokinetic behavior of the drug candidates, guiding further pharmacological evaluations and potential therapeutic applications <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34]</ref>.</s></p><p><s>Understanding how compounds interact with the cytochrome P450 (CYP) enzyme system is vital for predicting the pharmacokinetics of potential drugs, as these enzymes play a central role in the metabolism and elimination of medications <ref type="bibr" target="#b34">[35]</ref>.</s><s>Inhibition of CYP isoforms can lead to poor drug clearance and drug-induced toxicity, making it essential for potential drug candidates to exhibit minimal inhibitory activity against these enzymes <ref type="bibr" target="#b31">[32]</ref>.</s><s>In this study, compounds 69 and 797 inhibited only one of the five tested CYP isoforms, while the other compounds inhibited no more than three of the five isoforms.</s><s>This suggests that these compounds are likely to be efficiently metabolized by liver enzymes, enabling their effective removal from the body.</s><s>Additionally, all compounds adhered to Lipinski's Rule of Five, demonstrating favorable drug-like properties, with consistent bioavailability values of 0.55.</s><s>To further assess the suitability of these compounds, PAINS (Pan-Assay Interference Compounds) and BRENK alert analyses were conducted, even though initial filtering had already removed PAINS-positive compounds.</s><s>PAINS alerts are used to identify molecular substructures that may produce false-positive results in biological assays, while BRENK alerts detect structural features linked to potential toxicity or metabolic instability <ref type="bibr" target="#b34">[35]</ref>.</s><s>Notably, none of the compounds exhibited PAINS or BRENK alerts, indicating a reduced likelihood of false positives, toxicity, or metabolic instability.</s><s>These findings show the potential of the compounds in this study to serve as potential safe and metabolically stable drug candidates.</s><s>Toxicity prediction of each compound showed that none is predicted to be hematotoxic or carcinogenic.</s><s>The co-ligand and Compound 103 are predicted to be toxic on the liver.</s><s>In contrast, moderate hepatotoxicity was predicted for Compounds 69 and 797, while Compounds 888 and 177 were predicted to cause no drug-induced liver injury (DILI).</s></p><p><s>The QED (Quantitative Estimate of Drug-likeness) value evaluates the drug-likeness of a compound based on eight drug-related properties.</s><s>For our top compounds, all except Compound 103 have QED values greater than 0.5.</s><s>Compound 177 and Compound 888 have QED values of 0.829 and 0.917, respectively, approaching the ideal threshold of 1.</s><s>In addition, none of the compounds have a synthetic accessibility score exceeding 3.597, indicating that they are relatively easy to synthesize <ref type="bibr" target="#b35">[36]</ref>.</s><s>To further demonstrate the feasibility of synthesizing these compounds, we predicted the synthetic route for Compound 103, the top-ranked compound, using the ASKCOS webserver <ref type="bibr" target="#b36">[37]</ref>.</s><s>Supplementary Fig. <ref type="figure" target="#fig_4">6</ref> shows a three-step synthetic route for Compound 103.</s><s>The analysis indicates that all starting materials are commercially available, and each has a history of use as both reactants and products in previous syntheses, thereby supporting the synthetic tractability of this compound.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.8.">Molecular dynamics (MD) simulations</head><p><s>In this study, we ran MD simulations on the top compounds, including the co-crystallized ligand, throughout 200 ns (ns).</s><s>This was carried out to examine the essential functions, underlying principles, and molecular mechanisms of action of the target protein and proteinligand complexes by examining their conformational dynamics <ref type="bibr" target="#b37">[38]</ref>.</s><s>In addition to evaluating the stability and flexibility of the receptor-ligand complexes, this will allow us to determine how well the best-performing ligands bind to the Eg5 protein binding site.</s><s>We used the Root Mean Square Deviations (RMSD), Root Mean Square  Fluctuation (RMSF), and protein-ligand interactions to evaluate the trajectory of the MD simulations.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.8.1.">Root Mean Square Deviation (RMSD)</head><p><s>RMSD is the mean variation in the displacement of a group of atoms with respect to a reference frame.</s><s>It is used to measure the scalar distance for the protein and ligand throughout the trajectory of the simulation <ref type="bibr" target="#b38">[39]</ref>.</s><s>Following the alignment of each protein's frame on the reference frame backbone, the RMSD is computed using the side chains or C alpha <ref type="bibr" target="#b39">[40]</ref>.</s><s>Monitoring the protein's RMSD throughout the simulation can reveal information about the structural conformations.</s><s>It can show if the simulation is equilibrated and whether its fluctuations are within a certain range of thermal averages.</s><s>Changes of 1-3 Å are quite acceptable for very small, globular proteins.</s><s>However, larger alterations than 3 Å indicate that the protein undergoes a substantial conformational change throughout the simulation <ref type="bibr" target="#b35">[36]</ref>.</s></p><p><s>The RSMD of the Eg5 protein is shown on the left y-axes of Fig. <ref type="figure" target="#fig_10">13</ref>, which displays the RSMD plots.</s><s>First, the backbone of the reference frame was used to align all protein frames, and the RMSD was calculated based on the atom selection <ref type="bibr" target="#b40">[41]</ref>.</s><s>The ligand's relative stability in relation to the protein and its binding is shown by the ligand's RSMD on the right y-axis.</s><s>The "Lig fit Prot" displays the ligand's RMSD after the protein-ligand complex was first aligned at the reference's protein backbone, and the ligand-heavy atoms' RSMD was then measured.</s><s>The x-axis shows the overall duration for the simulation in nanoseconds, the stability period, and the fluctuation period.</s></p><p><s>As illustrated, the RMSD of the protein for compound 103 increased from 1.2 Å to approximately 2.2 Å within the first 20 ns; this suggests that the protein remains close to the initial conformation (Supplementary Fig. <ref type="figure">4</ref>).</s><s>From 20 ns to 50 ns, protein RMSD fluctuates and increases until a noticeable peak is seen at 2.8 Å.</s><s>After 50 ns, the RMSD stabilizes around 2.8 Å; this stabilization continued till the period of 180 ns, after which the RMSD increased to 3.2 Å and stabilized throughout the remaining period of the simulation.</s><s>The RMSD values fall within the acceptable range, i.e., from 1.2 Å to 3.2 Å throughout the period of 200ns, with more stabilization phase observed at 2.8 Å   As shown in Supplementary Fig. <ref type="figure">4</ref>, the RMSD of the protein for compound 69 here was an initial significant deviation from the protein's backbone or Cα atoms for the first 75ns.</s><s>After 75ns, a stable equilibration was observed from 3.5 Å to 4.0 Å throughout the remaining period of the simulation.</s><s>This suggests an initial increasing conformational change of the protein, which eventually remains stabilized over time.</s><s>However, the ligand RMSD (compound 69) showed a high fluctuation starting from 0.5 Å and continuously oscillated, reaching a peak at 3.0 Å around 125ns.</s><s>After this, the RMSD decreases and stabilizes around 1.5 Å from 150 ns onwards.</s><s>The ligand RMSD shows a more pronounced fluctuation, which suggests the ligand does not stay bound to the protein.</s></p><p><s>Fig. <ref type="figure" target="#fig_10">13</ref> shows a minimal fluctuation between 1.2 Å and 2.1 Å for the RMSD of the protein for compound 888.</s><s>However, a sharp peak was observed at 2.7 Å around 175ns.</s><s>After the initial fluctuation, which halted around 20ns, the oscillation stabilized until a sharp peak was observed.</s><s>Since the conformational changes observed fall within the range of 1-3 Å, which is acceptable, this suggests the protein RSD is undergoing a minimal conformational change throughout the simulation <ref type="bibr" target="#b41">[42]</ref>.</s><s>The ligand RSMD showed large fluctuations; however, it had minimal deviation, which indicates that the ligand stays unfitted into the protein binding site.</s></p><p><s>As illustrated in Supplementary Fig. <ref type="figure">4</ref>, the RMSD of the protein for compound 177 increased initially from 1.6A to 3.2A for the first 50ns.</s><s>However, a sharp peak was seen at 3.6A, stabilizing at 3.2A at around 100ns until the simulation was completed.</s><s>This suggests a minimal fluctuation and deviation from the throughout the protein's backbone.</s><s>This minimal deviation also indicates minimal conformational change throughout the simulation.</s><s>The ligand RSMD showed increased fluctuation at first, around 75ns, but remained stable at equilibrium throughout the simulation.</s><s>Also, its minimal fluctuation shows a stable binding ability with the binding site of the protein.</s></p><p><s>The RMSD of the protein for compound 797, which increased slightly from 1.2A to 2.4A around 20ns; however remained stable for an extended period, the protein RSMD remained stable around 2.0 A to 2.4A from 50ns to 140ns until a sharp peak was noticeable after 140ns around 3.2A; the RSMD deviated minimally and remained very stable till the end of the simulation (Supplementary Fig. <ref type="figure">4</ref>).</s><s>The results of protein RSMD showed minimal fluctuation, which indicates good protein stability and reduced conformational change.</s><s>The ligand RSMD suggested strong binding; this is due to its relatively constant values between 0.8 Å and 1.8 Å (Fig. <ref type="figure" target="#fig_10">13</ref>).</s><s>Compound 797 demonstrated highly stable binding, showing potential for effective interaction with the protein binding site.</s><s>Regarding the co-crystalized ligand, the protein RMSD initially increased from around 1.6A to approximately 2.4A within the first 25 ns; another further increase was observed at 2.8A, indicating significant conformational changes.</s><s>This is then followed by a stable oscillation from 30ns throughout the entire simulation, suggesting a low fluctuation and high stability.</s><s>The ligand's RMSD increases from around 1.2 Å to approximately 2.4 Å, suggesting early binding.</s><s>However, the ligand remains stable with minimal fluctuations, indicating a consistent binding within the protein's binding site.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fig. 12. 2D interacting plots of docking between (A) Compound 103; (B). Compound 69 (C). Compound 888 (D). Compound 177 (E). Compound 797 (F). Co-crystallized ligand (S-trityl-L-cysteine</head><p><s>) with residues at the binding pocket of EG5.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.8.2.">Root Mean Square Fluctuation (RMSF)</head><p><s>The RMSF is employed as a means to describe the variations in flexibility across residues in relation to the average MD simulation conformation <ref type="bibr" target="#b42">[43]</ref>.</s><s>There is a correlation between RMSF values and the degree of flexibility; the greater the value, the more flexible <ref type="bibr" target="#b43">[44]</ref>.</s><s>Higher values (peaks) indicated the presence of secondary structures like alpha-helices, beta-sheets, and -helices, which indicated structure stability.</s><s>In comparison, lower values showed the presence of twists, loose bonding loops, terminal ends, and loose bonding, indicating structural flexibility <ref type="bibr" target="#b39">[40]</ref>.</s><s>The RMSF of a protein plotted against the atom index is  shown in Fig. <ref type="figure" target="#fig_11">14(a-f</ref>).</s><s>The protein's atom index is shown on the X-axis.</s><s>Every number in the protein sequence represents a distinct atom.</s><s>The RMSF values in Angstroms (Å), a unit of length frequently used to quantify atomic-scale distances, are displayed on the Y axis.</s><s>The fluctuating RMSF values across different atom indices indicate varying degrees of flexibility.</s></p><p><s>Fig. <ref type="figure" target="#fig_11">14</ref> shows the plot of compound 103 with significant peaks in residue indices around 40 and 250.</s><s>These significant peaks suggest that the ligand could adapt to the protein's binding pocket because they show areas involved in binding or unbinding processes <ref type="bibr" target="#b44">[45]</ref>.</s><s>The peaks show relatively high RMSF values, with residue 40 at approximately 4.6 Å and residue 250 at approximately 5.4 Å, indicating highly flexible regions, likely in a loop or unstructured part of the protein.</s><s>However, most of the residues show a moderate level of flexibility with RMSF values ranging from 1.2 to 2.4 Å, which suggests minimal deviation in the positions of these residues when bound with Compound 103.</s><s>The protein in complex with compound 69 exhibited a very high flexible region at residue index 25 with its protein RMSF value above 6.4 Å.</s><s>While this particular region may indicate less stability, the majority of the peaks observed show a moderate level of flexibility with RMSF values ranging from 1.6A to 4.8 Å, which suggests moderate stability.</s><s>On the other hand, the protein in complex with compound 888 showed a significant peak around 4.5 Å at residue index 270, which is slightly lower compared to significant peaks observed in plots of compound 103 and 69.</s><s>This suggests that the decreased flexibility compared to compounds 103 and 69 might indicate better binding stability or reduced structural dynamics in the presence of compound 888 (Fig. <ref type="figure" target="#fig_11">14</ref>).</s></p><p><s>Fig. <ref type="figure" target="#fig_11">14</ref> also illustrates the interaction of the protein in complex with compound 177, which shows a highly flexible region with an RMSF value of 4.8 Å for residue 50.</s><s>However, other peaks were observed around indices 25, 150, and 250.</s><s>Additionally, there were more moderate flexible regions at residue 30, 60, 100, 130, 200, and 300.</s><s>The presence of more moderate flexible regions indicates relatively stable interaction within this region of the protein-ligand complex.</s><s>The fluctuation ranges from 0.6 to 4.8 Å, suggesting a balance between protein flexibility and stability, with moderate flexibility near key functional regions.</s><s>Moreover, the plot of the protein-ligand complex of compound 797 shows a sharp peak at 50 with RMSF values surpassing 5.4 Å.</s><s>This highly flexible region is similarly observed in the plot of compound 69, which indicates less stability in the protein structure.</s><s>The fluctuation ranges from 0.6 to &gt;5.4 Å; a high peak at residue 50 might indicate interaction-induced flexibility, which could influence the binding of compound 797 with the target protein.</s><s>The plot of the co-crystallized ligand showed a similar pattern with compound 797 with a high peak at residue 50; this suggests that the co-crystallized ligand has similar binding compatibility with compound 797.</s><s>Additionally, the flexibility at 50 and 270 indicates these regions might be significant for ligand binding or structural dynamics.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.9.">Protein-ligand contacts</head><p><s>Protein-ligand contacts highlight the interactions between specific amino acid residues and ligands, revealing interactions that help stabilize the ligand within the protein's binding pocket.</s><s>Fig. <ref type="figure">9</ref> shows the amino acid interactions of the Eg5 target protein with the top-ranked compounds (A-E) and the co-crystallized ligand (Compound F).</s><s>The observed interactions include various types, such as water bridges, ionic bonds, hydrogen bonds, and hydrophobic interactions.</s></p><p><s>The histogram in Fig. <ref type="figure" target="#fig_12">15A</ref> shows the active site amino acids (primarily GLU-116, GLY-117, GLU-118, and ARG-221) forming hydrogen bonds with Compound 103.</s><s>In the initial docked pose of Compound 69, hydrogen bonds with residues THR-112, GLY-117, GLU-118, and ARG-221 were significant but shifted to include hydrophobic bonds and water bridges during the simulation.</s><s>For the Eg5-Compound 888 complex, hydrogen bonding interactions with GLY-117 and GLU-118 were less prominent, persisting for less than 30 % of the simulation time.</s><s>In contrast, for Compounds 177 and 797, key residues such as GLU-116, GLY-117, GLU-118, and ARG-221 were observed to interact in both complexes, though the duration of contacts varied.</s><s>Notably, Compound 797 maintained interactions for more than 30 % of the simulation time, indicating stronger and more sustained binding.</s></p><p><s>There are three different kinds of hydrophobic contacts, including pcation, pi-pi, and additional non-specific interactions.</s><s>These interactions take place between an aromatic or aliphatic group on the ligand and a hydrophobic amino acid <ref type="bibr" target="#b45">[46]</ref>.</s><s>Hydrophobic interactions were also observed with residues ARG-119, TRP-117, ALA-133, ILE-136, PRO-137, TYR-111, LEU-214, ALA-218, ALA-219, and ARG-221 in Eg5-Compound 888 complex.</s><s>The plot for Eg5-Compound 888 complex demonstrate dominant hydrophobic interactions amongst other complexes; the prevalence of these interactions suggest that compound 888 is anchored in non-polar regions of the binding site.</s><s>The ligand's persistent binding in the protein's hydrophobic pockets is facilitated by these interactions, which frequently result in higher binding affinities based on frequency.</s><s>Water bridged interactions were also observed with key amino acid residues such as THR 112, GLU 116, GLY 117, GLU 118, and ARG 119 (See Supplementary Fig. <ref type="figure" target="#fig_5">7</ref>).</s><s>Water bridges provide the interaction network flexibility, enabling the ligand to change its shape.</s><s>The histogram in Fig. <ref type="figure" target="#fig_12">15</ref> demonstrates strong ionic interactions in compound 888 and 797; this is likely due to charged functional groups in the ligands.</s><s>Certain subplots such as compounds 103, 69 and 177 have little to no ionic interactions, which suggests that they are dependent on particular residues or circumstances.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusion</head><p><s>In this study, we identified new and promising inhibitors of Mitotic Kinesin Eg5 using an LSTM network to support breast cancer treatment.</s><s>The top compound, Compound 103, is a bioisostere of the co-crystallized ligand, a known Eg5 inhibitor, and showed good predicted binding affinity and free energy.</s><s>However while LSTMs are useful, they have some limitations, especially with the development of newer methods like Transformers and state-space models (SSM).</s><s>In future work, we plan to use these advanced methods, including the updated xLSTM framework, to explore chemical space further and discover even better molecules.</s><s>We also acknowledge the limitation of this study, as it is fully computational.</s><s>We propose further in vitro and in vivo experiments to help validate the biological relevance of the top compounds identified.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc><div><p><s>F1 score = 2 * (Precision * Recall) (Precision + Recall)</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Training and Validation Loss over 5000 epochs for the Prior model.</s></p></div></figDesc><graphic coords="4,77.33,485.41,440.64,240.77" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Training and Validation Loss over 2000 epochs for the fine tuned model.</s></p></div></figDesc><graphic coords="5,77.39,55.43,440.50,236.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. t-SNE plot of the molecules from the finetuned model and current Eg5 inhibitors.</s></p></div></figDesc><graphic coords="6,77.39,484.89,440.50,241.34" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Comparison of the molecules generated via the prior and finetuned model by selected 1D-descriptors.</s></p></div></figDesc><graphic coords="7,77.33,55.45,440.64,505.87" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 7 .</head><label>7</label><figDesc><div><p><s>Fig. 7. Correlation of selected descriptors of the molecules generated via the prior and fine tuned model.</s></p></div></figDesc><graphic coords="8,77.33,55.40,440.64,445.54" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 8 .Fig. 9 .</head><label>89</label><figDesc><div><p><s>Fig. 8. Top 10 most common scaffolds from the fine-tuned model's generated molecules, current Eg5 inhibitors, and newly identified novel scaffolds.</s><s>The prevalence of each scaffold is expressed as a percentage.</s></p></div></figDesc><graphic coords="9,77.39,55.43,440.50,614.74" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 10 .</head><label>10</label><figDesc><div><p><s>Fig. 10.</s><s>PAINs highlighted from compounds filtered out.</s></p></div></figDesc><graphic coords="12,137.08,55.42,321.12,653.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 11 .</head><label>11</label><figDesc><div><p><s>Fig. 11.</s><s>Top five compounds and co-crystallized ligand (STLC) from this study.</s></p></div></figDesc><graphic coords="13,77.39,55.40,440.50,279.94" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><figDesc><div><p><s>between 50ns and 180ns.</s><s>This suggests that the protein reaches a relatively stable conformation with occasional fluctuations.</s><s>The ligand RMSD (Compound 103) ranges from 1.0 Å to 3.0 Å with sharp fluctuations, suggesting unstable binding.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 13 .</head><label>13</label><figDesc><div><p><s>Fig. 13.</s><s>Root Mean Square Deviation (RMSD) plot.</s></p></div></figDesc><graphic coords="15,77.39,55.40,440.50,300.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Fig. 14 .</head><label>14</label><figDesc><div><p><s>Fig. 14.</s><s>Root Mean Square Fluctuation (RMSF) plot.</s></p></div></figDesc><graphic coords="15,77.33,453.50,440.64,272.74" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Fig. 15 .</head><label>15</label><figDesc><div><p><s>Fig. 15.</s><s>Protein-ligands contacts monitored throughout 200 ns simulation run time of Eg5 complex with the lead compounds: (A) Compound 103; (B).</s><s>Compound 69 (C).</s><s>Compound 888 (D).</s><s>Compound 177 (E).</s><s>Compound 797 (F).</s><s>Co-crystallized ligand.</s></p></div></figDesc><graphic coords="16,77.39,463.94,440.50,252.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>Metrics of the generative models.</s></p></div></figDesc><table><row><cell>Metric</cell><cell>Prior Model</cell><cell>Fine Tuned Model</cell></row><row><cell>Total Samples Generated</cell><cell>1,000,000</cell><cell>1,000,000</cell></row><row><cell>Total Generated SMILES</cell><cell>18557</cell><cell>21142</cell></row><row><cell>Valid SMILES</cell><cell>9404</cell><cell>13,915</cell></row><row><cell>Unique Generated SMILES</cell><cell>9114</cell><cell>4917</cell></row><row><cell>Validity (%)</cell><cell>50.68</cell><cell>65.82</cell></row><row><cell>Uniqueness (%)</cell><cell>96.92</cell><cell>35.34</cell></row><row><cell>Novelty (%)</cell><cell>48.5</cell><cell>18.5</cell></row><row><cell>Duplicates Found</cell><cell>15</cell><cell>1011</cell></row><row><cell>Novel Valid SMILES</cell><cell>9009</cell><cell>3906</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>Classification metrics of the machine learning model.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Accuracy</cell><cell>Precision</cell><cell>Recall</cell><cell>F1 Score</cell><cell>Specificity</cell></row><row><cell>Train</cell><cell>0.85</cell><cell>0.83</cell><cell>0.87</cell><cell>0.85</cell><cell>0.83</cell></row><row><cell>Test</cell><cell>0.83</cell><cell>0.83</cell><cell>0.78</cell><cell>0.81</cell><cell>0.86</cell></row><row><cell>Val</cell><cell>0.8</cell><cell>0.72</cell><cell>0.85</cell><cell>0.78</cell><cell>0.77</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc><div><p><s>Molecular docking, MMGBSA scores and interacting amino acid residues of the top five compounds and co-crystallized ligand.</s></p></div></figDesc><table><row><cell>Title</cell><cell>Docking score</cell><cell>MMGBSA dG</cell><cell>Hydrogen</cell><cell>Hydrophobic Interactions</cell><cell>Other Interactions</cell></row><row><cell></cell><cell>(kcal/mol)</cell><cell>Bind</cell><cell>bond</cell><cell></cell><cell></cell></row><row><cell>103</cell><cell>-8.839</cell><cell>-82.68</cell><cell>GLU 116,</cell><cell>ALA 133, ALA 218, ALA 219, GLY 217, ILE 136, LEU</cell><cell>ARG 119, ARG 221, ASP 130, GLU 118,</cell></row><row><cell></cell><cell></cell><cell></cell><cell>GLU 117</cell><cell>160, LEU 214, PRO 137, TRP 127, TYR 211</cell><cell>GLU 215, THR 112, THR 222</cell></row><row><cell>69</cell><cell>-8.827</cell><cell>-67.35</cell><cell>ARG 221,</cell><cell>ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU</cell><cell>ARG 119, ASP 130, GLU 116, GLU 118,</cell></row><row><cell></cell><cell></cell><cell></cell><cell>GLY 117</cell><cell>171, LEU 172, LEU 214, PHE 239, PRO 137, TRP 127,</cell><cell>GLU 215, THR 112</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>TYR 211</cell><cell></cell></row><row><cell>888</cell><cell>-8.440</cell><cell>-65.29</cell><cell>GLY 117</cell><cell>ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU</cell><cell>ARG 119, ARG 221, ASP 130, GLU 116,</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>171, LEU 214, PHE 239, PRO 137, TRP 127, TYR 211</cell><cell>GLU 118, GLU 215, GLY 134, THR 112</cell></row><row><cell>177</cell><cell>-8.374</cell><cell>-56.80</cell><cell>GLU 116,</cell><cell>ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU</cell><cell>ARG 119, ARG 221, ASP 130, GLU 118,</cell></row><row><cell></cell><cell></cell><cell></cell><cell>GLY 117</cell><cell>171, LEU 214, PHE 239, PRO 137, TRP 127, TYR 211</cell><cell>GLU 215, THR 112</cell></row><row><cell>797</cell><cell>-8.368</cell><cell>-75.74</cell><cell>GLU 116,</cell><cell>ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU</cell><cell>ARG 119, ARG 221, ASP 130, GLU 118,</cell></row><row><cell></cell><cell></cell><cell></cell><cell>GLY 117</cell><cell>214, PHE 239, PRO 137, TRP 127, TYR 211</cell><cell>GLU 215, THR 112</cell></row><row><cell>Co-Crystallized Ligand</cell><cell>-8.323</cell><cell>-76.98</cell><cell>ARG 221,</cell><cell>ALA 133, ALA 218, GLY 217, ILE 136, LEU 160, LEU</cell><cell>ARG 119, ASP 130, GLU 116, GLU 118,</cell></row><row><cell>(S-trityl-L-cysteine)</cell><cell></cell><cell></cell><cell>GLY 117</cell><cell>214, PHE 239, PRO 137, TRP 127, TYR 211</cell><cell>GLU 215, THR 112</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p><s>Computers inBiology and Medicine 195 (2025) 110672</s></p></note>
+		</body>
+		<back>
+
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head><p><s>The authors received no funding for this work.</s></p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability statement</head><p><s>The data that support the findings of this study are available from the corresponding author on request.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics statement</head><p><s>Not applicable.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Consent</head><p><s>The authors have nothing to report.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclosure</head><p><s>All authors agree to be accountable for all aspects of the work.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethical Statement</head><p><s>Not applicable.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abbreviations</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MPNN Message Passing Neural Network LSTM Long Short Term Memory</head><p><s>Appendix A. Supplementary data Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.compbiomed.2025.110672">https://doi.  org/10.1016/j.compbiomed.2025.110672</ref>.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ferlay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Laversanne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Soerjomataram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jemal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bray</surname></persName>
+		</author>
+		<idno type="DOI">10.3322/caac.21660</idno>
+		<ptr target="https://doi.org/10.3322/caac.21660" />
+	</analytic>
+	<monogr>
+		<title level="j">CA Cancer J. Clin</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="209" to="249" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Eg5 targeting agents: from new anti-mitotic based inhibitor discovery to cancer therapy and resistance</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Garcia-Saez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Skoufias</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bcp.2020.114364</idno>
+		<ptr target="https://doi.org/10.1016/j.bcp.2020.114364" />
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">184</biblScope>
+			<biblScope unit="page">114364</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">High-throughput screening of natural product and synthetic molecule libraries for antibacterial drug discovery</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Ayon</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/metabo13050625</idno>
+		<ptr target="https://doi.org/10.3390/metabo13050625" />
+	</analytic>
+	<monogr>
+		<title level="j">Metabolites</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>Article 5</note>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A review on applications of computational methods in drug screening and design</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lin</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules25061375</idno>
+		<ptr target="https://doi.org/10.3390/molecules25061375.Article6" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<monogr>
+		<title level="m" type="main">De Novo Molecular Design Using Deep Learning</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nguyen</surname></persName>
+		</author>
+		<idno type="DOI">10.26686/wgtn.25044362</idno>
+		<ptr target="https://doi.org/10.26686/wgtn.25044362" />
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+		<respStmt>
+			<orgName>Open Access Te Herenga Waka-Victoria University of Wellington</orgName>
+		</respStmt>
+	</monogr>
+	<note>Thesis</note>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Performability of deep recurrent neural networks for molecular sequence data</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Kotkondawar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Sutar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Kiwelekar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Wankhede</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Comput Dig Syst</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1317" to="1327" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The ChEMBL database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zdrazil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Felix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hunter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Manners</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Blackshaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Corbett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Veij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ioannidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Lopez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Mosquera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Magarinos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bosc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Arcila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kizilören</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gaulton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Bento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Adasme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Monecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Landrum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Leach</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gkad1004</idno>
+		<ptr target="https://doi.org/10.1093/nar/gkad1004" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1180" to="D1192" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">A review of recurrent neural networks: LSTM cells and network architectures</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Si</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1235" to="1270" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Long short-term memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schmidhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hochreiter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1735" to="1780" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">De novo design and bioactivity prediction of SARS-CoV-2 main protease inhibitors using recurrent neural network-based transfer learning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Santana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Silva-Jr</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC chem</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">8</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Hamiltonian diversity: effectively measuring molecular diversity by shortest hamiltonian circuits</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cheminf</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">94</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Visualizing data using t-SNE</title>
+		<author>
+			<persName><forename type="first">Laurens</forename><surname>Van Der Maaten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Geoffrey</forename><surname>Hinton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mach. Learn. Res</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">11</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Machine learning-based drug repositioning of novel human aromatase inhibitors utilizing molecular docking and molecular dynamic simulation</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Bodun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Abdulwahab</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">I</forename><surname>Adegbenro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">O</forename><surname>Chidinma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Osunnaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">O</forename><surname>Alonge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">O</forename><surname>Diyaolu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Abdulazeez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">O</forename><surname>Abolade</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Biophys. Chem</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="371" to="387" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Chemprop: a machine learning package for chemical property prediction</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Heid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Greenman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Graff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Vermeire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Mcgill</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="9" to="17" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<author>
+			<persName><forename type="first">Jonathan</forename><forename type="middle">B</forename><surname>Baell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Willem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nissink</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Seven year itch: pan-assay interference compounds (PAINS) in 2017□ Utiliuy and Limitltions</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="36" to="44" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Lessons learnt from assembling screening libraries for drug discovery for neglected diseases</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Brenk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schipani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Krasowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">H</forename><surname>Gilbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Frearson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Wyatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ChemMedChem: Chem. Enabling Drug Discover</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="435" to="444" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">QSAR-Based virtual screening of traditional Chinese medicine for the identification of mitotic kinesin Eg5 inhibitors</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Bodun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Omoboyowa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">I</forename><surname>Omotuyi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Olugbogi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Balogun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Ezeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Omirin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page">107865</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Structure-based in silico investigation of antagonists of human ribonucleotide reductase from Annona muricata</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Omoboyowa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Bodun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Saliu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Inform. Med. Unlocked</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page">101225</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Advances in the discovery of kinesin spindle protein (Eg5) inhibitors as antitumor agents</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>El-Nassan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="614" to="631" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<monogr>
+		<title level="m" type="main">A comparison of long short-term memory, convolutional neural network, transformer. Mamba Models for Sentiment Analysis, Doctoral dissertation</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ruan</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+		<respStmt>
+			<orgName>University of Victoria</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Predicting next word using RNN and LSTM cells: stastical language modeling</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Ganai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Khursheed</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Fifth International Conference on Image Information Processing (ICIIP)</title>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2019-11">2019. 2019, November</date>
+			<biblScope unit="page" from="469" to="474" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Feeling nature&apos;s PAINS: natural products, natural product drugs, and pan assay interference compounds (PAINS)</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Baell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nat. Prod</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="616" to="628" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Activity profiles of analog series containing pan assay interference compounds</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gilberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stumpfe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bajorath</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">RSC Adv</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">57</biblScope>
+			<biblScope unit="page" from="35638" to="35647" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Is it reliable to use common molecular docking methods for comparing the binding affinities of enantiomer pairs for their protein target?</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ramírez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Caballero</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Mol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">525</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Extra precision glide: docking and scoring incorporating a model of hydrophobic enclosure for protein-ligand complexes</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Repasky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Frye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Greenwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Halgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Mainz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">21</biblScope>
+			<biblScope unit="page" from="6177" to="6196" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Comparison of MM/GBSA calculations based on explicit and implicit solvent simulations</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Godschalk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Genheden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Söderhjelm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ryde</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Chem. Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="7731" to="7739" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">De novo generation of dual-target ligands for the treatment of SARS-CoV-2 using deep learning, virtual screening, and molecular dynamic simulations</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Humayun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alshammari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Farhan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Q</forename><surname>Wei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomol. Struct. Dyn</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="3019" to="3029" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">In silico exploration of novel EGFR kinase mutant-selective inhibitors using a hybrid computational approach</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A A</forename><surname>Noor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Haq</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A R</forename><surname>Chowdhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tayara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Chong</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/ph17091107</idno>
+		<ptr target="https://doi.org/10.3390/ph17091107" />
+	</analytic>
+	<monogr>
+		<title level="j">Pharmaceuticals</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">1107</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The influence of lipophilicity in drug discovery and design</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Arnott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Planey</surname></persName>
+		</author>
+		<idno type="DOI">10.1517/17460441.2012.714363</idno>
+		<ptr target="https://doi.org/10.1517/17460441.2012.714363" />
+	</analytic>
+	<monogr>
+		<title level="j">Expet Opin. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="863" to="875" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Lipophilicity in drug discovery</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Waring</surname></persName>
+		</author>
+		<idno type="DOI">10.1517/17460441003605098</idno>
+		<ptr target="https://doi.org/10.1517/17460441003605098" />
+	</analytic>
+	<monogr>
+		<title level="j">Expet Opin. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="235" to="248" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Lipinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lombardo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename><surname>Dominy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Feeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Drug Deliv. Rev</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="4" to="17" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Molecular docking and prediction of ADME/druglikeness properties of potentially active antidiabetic compounds isolated from aqueous-methanol extracts of Gymnema sylvestre and Combretum micranthum</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Ononamadu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ibrahim</surname></persName>
+		</author>
+		<idno type="DOI">10.5114/bta.2021.103765</idno>
+		<ptr target="https://doi.org/10.5114/bta.2021.103765" />
+	</analytic>
+	<monogr>
+		<title level="j">BioTechnologia</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="85" to="99" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">New insights about HERG blockade obtained from protein modeling, potential energy mapping, and docking studies</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Farid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Day</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Pearlstein</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bmc.2005.12.032</idno>
+		<ptr target="https://doi.org/10.1016/j.bmc.2005.12.032" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioorg. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="3160" to="3173" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Novel procedure for modeling ligand/receptor induced fit effects</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sherman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Day</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Jacobson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Friesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Farid</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/jm050540c</idno>
+		<ptr target="https://doi.org/10.1021/jm050540c" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="534" to="553" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Michielin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Zoete</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep42717</idno>
+		<ptr target="https://doi.org/10.1038/srep42717" />
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Atom-based 3D-QSAR, molecular docking and molecular dynamics simulation assessment of inhibitors for thyroid hormone receptor α and β</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Misra</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00894-014-2286-5</idno>
+		<ptr target="https://doi.org/10.1007/s00894-014-2286-5" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Model</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">A robotic platform for flow synthesis of organic compounds informed by AI planning</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Coley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Iii</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Lummiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Jaworski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Breen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Schultz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Jensen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">365</biblScope>
+			<biblScope unit="issue">6453</biblScope>
+			<biblScope unit="page">1566</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Padhi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Janežič</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/b978-0-323-90264-9.00026-x</idno>
+		<ptr target="https://doi.org/10.1016/b978-0-323-90264-9.00026-x" />
+		<title level="m">Molecular Dynamics Simulations: Principles, Methods, and Applications in Protein Conformational Dynamics</title>
+		<imprint>
+			<publisher>Elsevier EBooks</publisher>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="page" from="439" to="454" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Molecular docking, simulation and binding free energy analysis of small molecules as PfHT1 inhibitors</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Owoloye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Ligali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">A</forename><surname>Enejoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Musa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">O</forename><surname>Aina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Idowu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Oyebola</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0268269</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0268269" />
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="2022" to="e268269" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">In vitro antitumor activity, molecular dynamics simulation, DFT study, ADME prediction, and Eg5 binding of enastron analogues</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bouzina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">O</forename><surname>Bouone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Sekiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Aissaoui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T.-S</forename><surname>Ouk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Djemel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mansouri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ibrahim-Ouali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Bouslama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N.-E</forename><surname>Aouf</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/d3ra02904b</idno>
+		<ptr target="https://doi.org/10.1039/d3ra02904b" />
+	</analytic>
+	<monogr>
+		<title level="j">RSC Adv</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">28</biblScope>
+			<biblScope unit="page" from="19567" to="19584" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Exploring the stability of ligand binding modes to proteins by molecular dynamics simulations: a cross-docking study</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kokubo</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jcim.7b00412</idno>
+		<ptr target="https://doi.org/10.1021/acs.jcim.7b00412" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2514" to="2522" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Designing and docking studies of aryl bioisosteres of enzalutamide for prostate cancer therapy</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Kumar</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Kumar</forename><surname>Jain</surname></persName>
+		</author>
+		<idno type="DOI">10.58532/V3BECS12P2CH5</idno>
+		<ptr target="https://doi.org/10.58532/V3BECS12P2CH5.Book12" />
+	</analytic>
+	<monogr>
+		<title level="m">Selfypage Developers Pvt Ltd</title>
+		<imprint>
+			<publisher>Iterative International Publishers</publisher>
+			<date type="published" when="2024">2024</date>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="167" to="179" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Molecular docking and molecular dynamics studies on β-lactamases and penicillin binding proteins</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Kumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Anbarasu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramaiah</surname></persName>
+		</author>
+		<idno type="DOI">10.1039/c3mb70537d</idno>
+		<ptr target="https://doi.org/10.1039/c3mb70537d" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Biosyst</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="891" to="900" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Natural inhibitors of HMG-CoA Reductase-An insilico approach through molecular docking and simulation studies</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Suganya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Nandagopal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Anbarasu</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcb.25608</idno>
+		<ptr target="https://doi.org/10.1002/jcb.25608" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="52" to="57" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">An insilico evaluation of different bioactive molecules of tea for their inhibition potency against non structural protein-15 of SARS-CoV-2</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sharma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">K</forename><surname>Bhardwaj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Rajendran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Purohit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kumar</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.foodchem.2020.128933</idno>
+		<ptr target="https://doi.org/10.1016/j.foodchem.2020.128933" />
+	</analytic>
+	<monogr>
+		<title level="j">Food Chem</title>
+		<imprint>
+			<biblScope unit="volume">346</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="128933" to="128933" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">In-silico strategies for probing chloroquine based inhibitors against SARS-CoV-2</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Beura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chetti</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/07391102.2020.1772111</idno>
+		<ptr target="https://doi.org/10.1080/07391102.2020.1772111" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomol. Struct. Dyn</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

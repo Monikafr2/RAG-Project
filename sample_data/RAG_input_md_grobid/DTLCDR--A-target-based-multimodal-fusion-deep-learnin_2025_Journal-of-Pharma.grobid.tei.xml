@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">DTLCDR: A target-based multimodal fusion deep learning framework for cancer drug response prediction</title>
+				<funder ref="#_FKDW7RV">
+					<orgName type="full">Beijing Natural Science Foundation, China</orgName>
+				</funder>
+				<funder ref="#_dvhE6Ez">
+					<orgName type="full">Beijing AI Health Cultivation Project, China</orgName>
+				</funder>
+				<funder ref="#_caRvTeN">
+					<orgName type="full">National Key R&amp;D Program of China</orgName>
+				</funder>
+				<funder ref="#_mEvNT9w">
+					<orgName type="full">National Key Research and Development Program of China</orgName>
+				</funder>
+				<funder ref="#_uW5ckuW">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-04-21">21 April 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Jie</forename><surname>Yu</surname></persName>
+							<idno type="ORCID">0000-0001-5355-1744</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cheng</forename><surname>Shi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yiran</forename><surname>Zhou</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ningfeng</forename><surname>Liu</surname></persName>
+							<idno type="ORCID">0000-0002-2378-7809</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiaolin</forename><surname>Zong</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhenming</forename><surname>Liu</surname></persName>
+							<email>zmliu@bjmu.edu.cn</email>
+							<idno type="ORCID">0000-0002-8993-4015</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Liangren</forename><surname>Zhang</surname></persName>
+							<email>liangren@bjmu.edu.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department">School of Pharmaceutical Sciences</orgName>
+								<orgName type="laboratory">State Key Laboratory of Natural and Biomimetic Drugs</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<postCode>100191</postCode>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">DTLCDR: A target-based multimodal fusion deep learning framework for cancer drug response prediction</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Journal of Pharmaceutical Analysis</title>
+						<title level="j" type="abbrev">Journal of Pharmaceutical Analysis</title>
+						<idno type="ISSN">2095-1779</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<biblScope unit="issue">8</biblScope>
+							<biblScope unit="page">101315</biblScope>
+							<date type="published" when="2025-04-21">21 April 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">FE058244B24CC1BD1A9216D60F97429D</idno>
+					<idno type="DOI">10.1016/j.jpha.2025.101315</idno>
+					<note type="submission">Received 2 December 2024 Received in revised form 27 March 2025 Accepted 16 April 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Personalized medicine Cancer drug response Multimodal fusion Deep learning Drug-target interaction Single-cell language model</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Accurate prediction of drug responses in cancer cell lines (CCLs) and transferable prediction of clinical drug responses using CCLs are two major tasks in personalized medicine.</s><s>Despite the rapid advancements in existing computational methods for preclinical and clinical cancer drug response (CDR) prediction, challenges remain regarding the generalization of new drugs that are unseen in the training set.</s><s>Herein, we propose a multimodal fusion deep learning (DL) model called drug-target and single-cell language based CDR (DTLCDR) to predict preclinical and clinical CDRs.</s><s>The model integrates chemical descriptors, molecular graph representations, predicted protein target profiles of drugs, and cell line expression profiles with general knowledge from single cells.</s><s>Among these features, a well-trained drug-target interaction (DTI) prediction model is used to generate target profiles of drugs, and a pretrained single-cell language model is integrated to provide general genomic knowledge.</s><s>Comparison experiments on the cell line drug sensitivity dataset demonstrated that DTLCDR exhibited improved generalizability and robustness in predicting unseen drugs compared with previous state-of-the-art baseline methods.</s><s>Further ablation studies verified the effectiveness of each component of our model, highlighting the significant contribution of target information to generalizability.</s><s>Subsequently, the ability of DTLCDR to predict novel molecules was validated through in vitro cell experiments, demonstrating its potential for real-world applications.</s><s>Moreover, DTLCDR was transferred to the clinical datasets, demonstrating satisfactory performance in the clinical data, regardless of whether the drugs were included in the cell line dataset.</s><s>Overall, our results suggest that the DTLCDR is a promising tool for personalized drug discovery.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Personalized medicine aims to identify the most suitable therapy for each patient, and is becoming increasingly indispensable in cancer treatment <ref type="bibr" target="#b0">[1]</ref>.</s><s>Due to tumor heterogeneity among patients, individuals with the same type of cancer may show different therapeutic responses to the same treatment <ref type="bibr" target="#b1">[2]</ref>.</s><s>Accurate prediction of the response of each patient to a drug is a major challenge in personalized medicine <ref type="bibr" target="#b2">[3]</ref>.</s><s>As clinical experiments to determine drug responses are both time-consuming and costly, artificial intelligence (AI) has been increasingly applied in recent years to predict the potential responses of patients with cancer to drugs <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5]</ref>.</s><s>Ideally, computational models should be trained using clinical data and then used to predict patient responses.</s><s>However, currently available clinical patient databases (e.g., The Cancer Genome Atlas (TCGA)) do not have enough drug response data for effective training <ref type="bibr" target="#b5">[6]</ref>.</s><s>Alternatively, the availability of large-scale cell line-based drug screening data (e.g., Genomics of Drug Sensitivity in Cancer (GDSC)) enables the development of effective preclinical computational models for predicting anticancer drug responses <ref type="bibr" target="#b6">[7]</ref>.</s></p><p><s>Based on preclinical and clinical drug response data combined with genetic profiles, several studies have applied machine learning (ML) and deep learning (DL) algorithms to develop cancer drug response (CDR) prediction models <ref type="bibr" target="#b7">[8]</ref>.</s><s>These models can be categorized into multi-drug and single-drug models depending on the number of drugs used for training <ref type="bibr" target="#b8">[9]</ref>.</s><s>Preclinical CDR prediction tasks generally utilize multi-drug models that integrate both drug and cell line features as inputs <ref type="bibr" target="#b7">[8]</ref>.</s><s>In contrast, almost all clinical CDR prediction tasks employ single-drug models that utilize only omics data to build individual models for each drug <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b9">10]</ref>.</s></p><p><s>In preclinical CDR prediction research, many efforts have been made to construct integrative frameworks to enhance prediction accuracy, focusing on the effective extraction of drug and cell line features and their combinations for prediction <ref type="bibr" target="#b7">[8]</ref>.</s><s>Various methods have been used for drug feature extraction to obtain improved drug representations <ref type="bibr" target="#b10">[11]</ref>.</s><s>For example, DeepDRA <ref type="bibr" target="#b11">[12]</ref> utilized deep neural networks (DNNs) to extract molecular descriptors and fingerprints, tCNNS <ref type="bibr" target="#b12">[13]</ref> encoded simplified molecular input line entry system (SMILES) string sequences using convolutional neural networks (CNNs).</s><s>DeepCDR <ref type="bibr" target="#b13">[14]</ref> and GraphDRP <ref type="bibr" target="#b14">[15]</ref> leveraged graph neural networks (GNNs) to learn molecular structural information.</s><s>For cell line feature extraction, the complexity and high dimensionality of omics data make effective extraction a challenging task.</s><s>DNN, CNN, and autoencoder (AE) have been widely used to extract features from single-or multi-omics data.</s><s>For example, SWnet <ref type="bibr" target="#b15">[16]</ref> uses a one-dimensional (1D) CNN to extract expression and mutation features, and DeepDSC <ref type="bibr" target="#b16">[17]</ref> applies stacked AE to encode gene expression features.</s><s>Moreover, from the perspective of drug sensitivity mechanisms, molecules interact with their targets and subsequently inhibit or activate targeted pathways, ultimately leading to phenotypic changes in cancer cells <ref type="bibr" target="#b17">[18]</ref>.</s><s>Therefore, in addition to drug and genetic profiles, features derived from pathway information, drug-target data, and protein-protein interactions (PPI) have also been considered in CDR prediction models <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b19">20]</ref>.</s><s>For instance, HiDRA <ref type="bibr" target="#b19">[20]</ref> introduced a hierarchical attention network model to represent biological pathways and their member genes related to drug responses.</s><s>PathDNN <ref type="bibr" target="#b18">[19]</ref> restructures the canonical DNN architecture by introducing a layer of pathway nodes connected to the input gene and drug target nodes.</s><s>Notably, PathDNN only uses the confidence score from Search Tool for Interacting Chemicals (STITCH) as drug-target interactions (DTIs) to represent drug features, which is quite different from other CDR prediction models that rely on drug chemical structure features.</s><s>However, PathDNN can only be used for molecules in the STITCH database.</s><s>Another potential source for cell line features comes from single-cell data <ref type="bibr" target="#b20">[21]</ref>.</s><s>Zhao et al. <ref type="bibr" target="#b21">[22]</ref> developed a largescale cell representation learning model called CellLM based on single-cell RNA sequencing (scRNA-seq) data, which demonstrated enhanced semantic representation of cell line data.</s><s>However, this study mainly focused on single-cell tasks and did not sufficiently address drug response studies in cell lines.</s></p><p><s>For clinical CDR prediction, many alternative methods have been proposed for training from preclinical to clinical, with the main difficulty being effectively bridging the gap between cell lines and clinical data.</s><s>Specifically, these single-drug models are first trained to relate cell line omics to the response to a specific drug and then to estimate the response of patient tumors using clinical omics.</s><s>For example, Huang et al. <ref type="bibr" target="#b22">[23]</ref> systematically evaluated various ML algorithms using GDSC sample training to predict the CDR of TCGA patients, suggesting that tissue guided-least absolute shrinkage and selection operator (TG-LASSO), which employs LASSO regression, outperforms other ML methods.</s><s>Another related study formulated a meta-learning approach called translation of cellular response prediction (TCRP), which was pretrained on cell-lines data and then utilized few-shot learning techniques to tune the general model for the Patient-Derived Tumor Xenograft (PDTX)-derived tumor cells (PDTC) dataset <ref type="bibr" target="#b23">[24]</ref>.</s></p><p><s>Despite significant advancements in CDR prediction models, many challenges remain in achieving accurate predictions.</s><s>Many preclinical CDR models have not been validated for predicting drug responses to unseen drugs and cell lines, and most validated models demonstrate poor prediction performance, especially for unseen drugs <ref type="bibr" target="#b7">[8]</ref>.</s><s>This may be due to the limited number of drugs in the dataset and the small sample size of drugs providing limited structural information, leading to high uncertainty in the predictions.</s><s>A major limitation of current clinical CDR models is that they can only validate drugs shared between clinical and cell line databases and cannot predict drugs outside the cell line datasets <ref type="bibr" target="#b8">[9]</ref>.</s><s>This is because these models were trained independently for each drug in the cell-line datasets and tested with each drug individually in the clinical datasets <ref type="bibr" target="#b24">[25]</ref>.</s><s>Therefore, to address these limitations, we need a model that can not only generalize well to unseen drugs in cell lines, but also demonstrate great accuracy and generalizability in clinical data regardless of whether the drugs are included in the cell line dataset.</s></p><p><s>It is well recognized that drugs interact with multiple targets, and drugs with similar targets often exhibit similar phenotypic effects <ref type="bibr" target="#b25">[26]</ref>.</s><s>Thus, we hypothesized that target information may be a powerful characteristic of drugs in predicting drug responses.</s><s>However, only a few activities are known for each drug on the list of cancer-related targets.</s><s>Therefore, it is necessary to obtain a complete target profile for each drug.</s><s>In addition to target information, inspired by the large-scale pretrained language models single-cell bidirectional encoder representations from transformers (scBERT) <ref type="bibr" target="#b26">[27]</ref> and CellLM <ref type="bibr" target="#b21">[22]</ref>, we propose a model called drug-target and single-cell language based CDR (DTLCDR) to predict preclinical and clinical CDR.</s><s>Specifically, a well-trained DTI model was employed to generate the predicted drug target profiles, and a module based on pretrained scBERT was utilized to transfer knowledge from single cells to cell lines.</s><s>In addition, DTLCDR integrates chemical descriptors, molecular graph representations, and cell line expression profiles.</s><s>We conducted comprehensive evaluations of DTLCDR: i) The comparison experiments demonstrated that DTLCDR exhibits superior generalizability and robustness in predicting unseen drugs compared to other advanced methods.</s><s>ii) The ablation experiments indicated that incorporating predicted drug target profiles and single-cell representations improved the performance of DTLCDR, and the evaluation of variants in other databases further validated the effectiveness of the drug target information.</s><s>iii) In vitro cell assays for drug reproposing demonstrated that DTLCDR achieved an excellent hit rate for predicting and screening new potential anticancer active compounds.</s><s>iv) Evaluation of transferred DTLCDR (DTLACDR) on the clinical datasets PDTC and TCGA demonstrated satisfactory performance.</s><s>Unlike other methods, DTLACDR can be used to predict drugs that are not included in cell line datasets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Model architecture</head><p><s>As shown in Fig. <ref type="figure" target="#fig_0">1A</ref>, our DL framework consists of three components: i) a DTI prediction model that is constructed to generate the complete drug-target profile as a drug feature input for CDR tasks, ii) a CDR model for predicting drug response in cell lines, and iii) transfer of the CDR model to clinical prediction.</s><s>The source code is available at <ref type="url" target="https://github.com/yujie0317/DTLCDR.git">https://github.com/yujie0317/DTLCDR.git</ref>.</s></p><p><s>First, we developed a novel DTI prediction model called graph convolution attention drug-target interaction (GCADTI), which consists of graph convolution networks (GCNs) and CNN for feature extraction, along with an attention module for feature fusion.</s><s>Specifically, GCADTI leverages GCN and CNN to encode drugs and proteins as 2D molecular graphs and 1D protein sequences, respectively.</s><s>A mutual attention network was then applied to generate drug-and protein-related context matrices for each pair.</s><s>We concatenated these matrices and fed them to a fully connected block to predict DTI using binary cross-entropy as a loss function.</s></p><p><s>Second, the DTLCDR implemented in the cell lines consist of two side inputs.</s><s>On the drug side, we used the well-trained GCADTI from the previous step to generate potential activity against cancer-related protein targets for each drug.</s><s>This series of potential activity values forms the input features with the feature dimension equal to the number of proteins.</s><s>Additionally, graph isomorphic networks (GINs) <ref type="bibr" target="#b27">[28]</ref> were used to extract structural information from molecular graphs, and a multilayer perceptron (MLP) was used to extract molecular descriptors.</s><s>On the cell line side, a pretrained model called scBERT was fine-tuned to provide cell line gene expression features with generic knowledge of single cells.</s><s>Additionally, MLP was used to extract gene expression features.</s><s>Subsequently, all the extracted features were concatenated and fed to a fully connected block to predict the CDR using the mean square error (MSE) as the loss function.</s></p><p><s>Finally, through integrating the conditional adversarial neural network (CDAN) <ref type="bibr" target="#b28">[29]</ref> to align cell line genomics with clinical genomics information, we transformed DTLCDR to DTLACDR.</s><s>Additionally, the loss function was modified to transform the regression model into a classification model, which was trained on preclinical CDR data to predict the clinical CDR (Fig. <ref type="figure" target="#fig_0">1A</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.1.">Pretrained scBERT</head><p><s>As illustrated in Fig. <ref type="figure" target="#fig_0">1B</ref>, scBERT is a large-scale deep language model that is pretrained on millions of unlabeled scRNA-seq data points and then transferred to downstream tasks through finetuning <ref type="bibr" target="#b26">[27]</ref>.</s><s>The scBERT embedding includes gene and expression embedding.</s><s>Gene embeddings are derived from Gene2Vec <ref type="bibr" target="#b29">[30]</ref>, which provide unique embeddings for each gene to represent its identity.</s><s>These embeddings can be considered as relative embeddings that capture the semantic similarities between any two genes.</s><s>For expression embeddings, a term-frequency analysis method was applied, in which continuous expression variables were discretized into bins and then converted into 200D vectors.</s><s>Subsequently, expression and gene embeddings were added as inputs and fed into the Performer blocks.</s><s>Through self-supervised pretraining on unlabeled data, the model can learn general deep representations of gene expression patterns and gene-gene interactions, which might enhance cell representation for downstream tasks.</s><s>In this study, we download the scBERT model that pretrained on PanglaoDB (<ref type="url" target="https://github.com/TencentAILabHealthcare/scBERT">https://github.com/TencentAILab  Healthcare/scBERT</ref>) <ref type="bibr" target="#b26">[27]</ref> and then fine-tuned the model on cell line datasets.</s><s>Unlike the single-cell gene expression used during the pre-training stage, the expression embeddings used in the finetuning stage were derived from approximately 600 cancer-related gene expression in cell lines.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.2.">GCADTI for predicting the target profiles of drugs</head><p><s>As shown in Fig. <ref type="figure" target="#fig_0">1C</ref>, the GCADTI model generated potential activity values for the cancer-related protein targets of each drug.</s><s>Each drug is represented as an 810D vector, with each value corresponding to its predicted activity against a specific cancer-related target.</s><s>Subsequently, the drug-target activity profile predicted by GCADTI was fed into a three-layer MLP for feature extraction of target information (Fig. <ref type="figure" target="#fig_0">1A</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.3.">CDAN module</head><p><s>ML models generally perform well on data from a similar distribution but perform worse on data from a different distribution <ref type="bibr" target="#b28">[29]</ref>.</s><s>Because the fundamental challenge in clinical CDR prediction is aligning the distribution between cell-line data and clinical data, CDAN was used to enhance generalization from the preclinical (source domain) to the clinical (target domain).</s><s>As illustrated in Fig. <ref type="figure" target="#fig_0">1A</ref>, the output of the expression-MLP (EXP-MLP) module in the DTLCDR was used as the input for the CDAN module.</s><s>The CDAN module comprises feature extractors G, a classifier C, and a domain discriminator D. The goal of the CDAN is to construct a classifier that performs well in both the source and target domains, whereas the classifier in the CDAN is equivalent to that in DTLCDR.</s></p><p><s>In Fig. <ref type="figure" target="#fig_0">1A</ref>, the source domain data ðx s ; y s Þ and target domain data x t are defined as follows: x s and x t represent the features of preclinical and clinical gene expression, respectively, extracted from the EXP-MLP module in DTLCDR.</s><s>The y s denotes the source domain labels, whereas the target domain label y t remains unseen during the training stage.</s></p><p><s>First, the extractor G extracts features from the source and target domain data: f s ¼ Gðx s Þ and f t ¼ Gðx t Þ. Classifier C then uses feature f s for classification, generates predictions p s ¼ Cðf s Þ, and uses f t to generate predictions p t ¼ Cðf t Þ.</s><s>By taking the outer product of features f and predictions p, the conditional information h is generated: h ¼ f Â p.</s><s>The conditional information h encapsulates the joint information of features and predictions, making it more effective at capturing distribution differences between domains than using features alone.</s><s>The domain discriminator is trained through adversarial learning to align the distributions of the source and target domain data based on the conditional information h.</s><s>The loss function of the domain discriminator D is L d and the final optimization objective is achieved by minimizing the weighted sum of the classification and domain discriminator losses.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Data set and preparation</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.1.">Drug targets</head><p><s>To obtain the target information used for drug features in CDR prediction, 1572 cancer-related targets were collected from a Therapeutic Target Database (TTD).</s><s>Bioactivity data for each target were collected from three publicly available databases: CHEMBL, Bind-ingDB, and TTD.</s><s>Subsequently, the preprocessing followed these protocols: i) data with unit of half maximal inhibitory concentration (IC 50 ) was selected and converted to pIC 50 (pIC 50 ¼ Àlog(IC 50 )) using the negative logarithm of IC 50 ; ii) duplicated molecules were merged based on their canonical SMILES, with the arithmetic mean of pIC 50 retained if the fluctuation was less than 0.3, otherwise dropped; iii) the pIC 50 values were converted into two classes: active (pIC 50 !</s><s>6) and inactive (pIC 50 &lt; 6); and iv) proteins with fewer than 20 bioactive data points were excluded.</s><s>The final merged dataset contained 994,953 drug-protein pairs composed of 978 proteins and 646,452 compounds.</s><s>The number of positive samples was 594,238 and the number of negative samples was 400,715.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.2.">Drug response on cell lines</head><p><s>The two most commonly used drug sensitivity datasets, GDSC and Cancer Cell Line Encyclopedia (CCLE), were used to derive the data.</s><s>Drug-cell line pairs were derived from Genomics of Drug Sensitivity in Cancer version 2 (GDSC2) (<ref type="url" target="https://www.cancerrxgene.org/">https://www.  cancerrxgene.org/</ref>),</s><s>whereas gene expression profiles were obtained from CCLE (<ref type="url" target="https://portals.broadinstitute.org/ccle">https://portals.broadinstitute.org/ccle</ref>).</s><s>Subsequently, preprocessing was performed in two steps: i) remove drugs without PubChem ID and retrieve SMILES from the Pub-Chem database, and ii) cell lines were excluded from the GDSC whose Catalogue of Somatic Mutations in Cancer (COSMIC) IDs were not included in the CCLE.</s><s>A more detailed preprocessing protocol can be found in a previously reported study <ref type="bibr" target="#b30">[31]</ref>.</s><s>The final dataset contained 117,665 drug-cell line pairs with natural logtransformed IC 50 values, comprising 800 cell lines and 175 drugs.</s><s>Owing to the high dimensionality of the expression profiles, we performed variance analysis for feature selection, retaining the top 3000 genes ranked by variance.</s><s>Genes with lower variance were excluded because their expression differences across cell lines were minimal, and were considered insignificant for further analysis.</s><s>The preprocessing methods for the GDSC1 and Cancer Therapeutics Response Portal Version 2 (CTRPv2) databases were similar to those for the GDSC2 <ref type="bibr" target="#b31">[32]</ref>.</s></p><p><s>For clinical CDR prediction, the training set of GDSC responses was categorized into binary labels based on the area under the curve (AUC), with the median AUC value of each drug as the threshold.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.3.">TCGA patients</head><p><s>The TCGA dataset provides various patient-related information such as treatment methods, new tumor events, days after treatment, and survival time <ref type="bibr" target="#b5">[6]</ref>.</s><s>Referring to the data preprocessing approach of the baseline model context-aware deconfounding autoencoder (CODE)-AE in the comparison experiments <ref type="bibr" target="#b9">[10]</ref>, we classified TCGA samples into responders and non-responders based on the number of new tumor event days after treatment, using the median number of days to a new tumor event as the threshold.</s><s>Only patients who received single-drug therapy throughout the treatment duration were included and drugs with more than 20 labeled samples were retained.</s><s>The TCGA dataset also provides the gene expression profiles of patients.</s><s>To align with the training dataset, GDSC, only the overlapping genes between the TCGA and GDSC gene sets were retained, and the top 3000 genes ranked by variance were selected.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.4.">PDTC dataset</head><p><s>PDTC are a dataset of cancer cells derived from patient-derived xenografts (PDX) in breast cancer <ref type="bibr" target="#b32">[33]</ref>.</s><s>The intra-tumoral genomic clonal architecture present in the originating breast cancer was mostly preserved upon serial passaging in xenografts and shortterm cultured PDTCs.</s><s>Drug responses in PDTCs were assessed using a high-throughput platform.</s><s>PDTC responses were categorized into binary labels based on the AUC values with the median AUC value of each drug as the threshold.</s><s>Similar to TCGA, only overlapping genes between the PDTC and GDSC gene sets were retained, and the top 3000 genes ranked by variance were selected (<ref type="url" target="https://doi.org/10.6084/m9.figshare.2069274.v16">https://doi.org/10.6084/m9.figshare.2069274.v16</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and discussion</head><p><s>One strategy of the DTLCDR model is to extract drug features more effectively by integrating target information, thereby enhancing its generalization capability.</s><s>The mechanisms of action of drugs are usually complex and multi-targeted, but the drug-target profiles obtained from bioactivity experiments are incomplete.</s><s>Using sparse matrices as drug-target profiles introduces considerable erroneous information, thus we plan to train a high-accuracy DTI prediction model to generate potential target activity profiles to provide drug features for CDR tasks.</s><s>Another strategy of the DTLCDR is to attempt to enhance cell representation by integrating a pretrained language model that has learned general scRNA-seq knowledge.</s><s>We conducted a series of experiments to assess these strategies.</s><s>First, we evaluated the accuracy and generalization performance of the proposed DTI model (GCADTI) through several comparative experiments.</s><s>Second, we assessed the accuracy and generalization of DTLCDR in comparison experiments.</s><s>We then performed ablation studies to validate the contribution of the target information and pretrained cell-language representations to model improvements.</s><s>Additionally, evaluation of variants of GDSC1 and CTRPv2 further validated the effectiveness of the target information.</s><s>Third, we used DTLCDR for drug repurposing and validated it using cell viability experiments.</s><s>Finally, we evaluated the performance of transferring DTLCDR to PDTC and TCGA data.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Evaluation of GCADTI in comparison experiments</head><p><s>To ensure the accuracy of the target activity of drugs generated using the GCADTI model, we conducted systematic performance comparison experiments using GCADTI with three state-of-the-art baseline methods (GraphDTA <ref type="bibr" target="#b33">[34]</ref>, DeepConv-DTI <ref type="bibr" target="#b34">[35]</ref>, and Drug-BAN <ref type="bibr" target="#b35">[36]</ref>).</s><s>The experimental settings used were the following four dataset splitting strategies (Fig. <ref type="figure" target="#fig_0">S1</ref>).</s><s>i) Warm start: compoundprotein pairs are randomly split into training and test sets in a 9:1 ratio, with the test set including some compounds or proteins present in the training data.</s><s>ii) Cold start for drugs: compounds are randomly split into training and test sets in a 9:1 ratio, ensuring that compounds in the test set are unseen in the training set, while some proteins are present in both sets.</s><s>iii) Cold start for proteins: proteins are randomly split into training and test sets in a 9:1 ratio, ensuring that proteins in the test set are unseen in the training set.</s><s>iv) Cold start for both drugs and proteins: proteins were randomly split into training and test sets in an 8:2 ratio, and compounds already present in the training set were removed from the test set, ensuring no overlap of compounds or proteins between the two sets.</s><s>In all settings, a part of the training set was then divided into a final ratio of 8:1:1 for the training, validation, and test sets, and the validation set was used to decide when to stop the training.</s><s>For each setting, we conducted three independent runs using three random seeds for dataset partitioning, followed by model training and reporting of the average results along with the standard deviation.</s><s>In this study, DTI prediction was formulated as a classification problem, with the area under the receiver operating curve (AUROC) and area under the precision-recall curve (AUPRC) as the evaluation metrics.</s></p><p><s>The overall performances of all methods under the four dataset split settings are shown in Fig. <ref type="figure" target="#fig_1">2A</ref> and Table <ref type="table">S1</ref>.</s><s>We can see that even though all models experience a performance drop from the warm start scenario to the cold star scenario, especially for unseen protein scenarios, our proposed GCADTI still outperforms all other state-of-the-art baseline models.</s><s>GCADTI achieved AUROC of 0.8744, 0.8544, 0.7001, and 0.6773 in the warm start, drug cold start, protein cold start, and both cold start scenarios, respectively.</s></p><p><s>Because not all drugs in the datasets of the CDR prediction task can be found in the DTI datasets, prediction of target profiles for the following DTLCDR model tends to correspond to the drug cold start scenario.</s><s>Fig. <ref type="figure" target="#fig_1">2B</ref> shows the counts of the bioactivity data points associated with each protein target in the training set.</s><s>Among the 978 cancer-related targets in the preprocessed dataset, 165 targets had fewer than 100 training samples, most targets had between 100 and 5000 training samples, and only 23 targets had more than 5000 training samples.</s><s>It is widely recognized that predicting DTIs for targets associated with less training data is more challenging <ref type="bibr" target="#b36">[37]</ref>.</s><s>We evaluated GCADTI's DTI prediction capability of GCADTI for 978 proteins in a drug cold start scenario.</s><s>As shown in Fig. <ref type="figure" target="#fig_1">2C</ref>, GCADTI achieved high prediction accuracy across targets with varying sample sizes.</s><s>For targets with fewer than 100 training samples, the median AUROC in the test set was slightly lower than 0.8.</s><s>For targets within the other three sample size ranges, the median AUROC exceeded 0.85.</s><s>Although GCADTI's performance of the GCADTI on targets with small sample sizes (&lt;100) was slightly lower than that on targets with larger sample sizes, it still demonstrated satisfactory prediction accuracy and generalization capability.</s></p><p><s>Additionally, the scatter plot in Fig. <ref type="figure" target="#fig_1">2D</ref> illustrates that GCADTI achieve AUROC values between 0.8 and 1.0 for most proteins, with a small portion between 0.6 and 0.8, and only a very few below 0.6.</s><s>The median AUROC and AUPRC values were 0.8846 and 0.9658, respectively.</s><s>Therefore, we suggest that the GCADTI can provide a reliable predicted target activity profile for subsequent CDR prediction tasks.</s><s>To further refine the predictions, protein targets with AUROC values below 0.5 were excluded.</s><s>Ultimately, 810 protein targets with superior prediction performances were selected for DTLCDR, with each drug represented by an 810D feature.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Evaluation of DTLCDR in comparison experiments</head><p><s>For performance comparison experiments, we compared DTLCDR with three state-of-the-art baseline methods on the GDSC2 dataset: DeepTTA <ref type="bibr" target="#b37">[38]</ref>, GraphDRP <ref type="bibr" target="#b14">[15]</ref>, and twin graph neural networks for drug response prediction (TGDRP) <ref type="bibr" target="#b38">[39]</ref>.</s><s>DeepTTA is a transformer-based model that creates drug embeddings from the SMILES substructure and uses an MLP module to extract features from the gene expression data <ref type="bibr" target="#b37">[38]</ref>.</s><s>GraphDRP uses GNNs for drug feature extraction, and 1D CNN for genomic feature extraction <ref type="bibr" target="#b14">[15]</ref>.</s><s>TGDRP abstracts cell lines as graphs based on Search Tool for the Retrieval of Interacting Genes/Proteins (STRING) PPI networks and employs GNNs for both cell lines and drug representation learning <ref type="bibr" target="#b38">[39]</ref>.</s></p><p><s>Similar to the three scenarios for DTI prediction mentioned above, the experimental settings used the following dataset split strategies.</s><s>i) Warm start: randomly split drug-cell line pairs.</s><s>ii) Cold start for cell lines: prediction of unseen cell lines.</s><s>iii) Cold start for drugs: prediction of unseen drugs.</s><s>For each setting, we conducted three independent runs using three random seeds for dataset partitioning, followed by model training and reporting of the average results along with the standard deviation.</s><s>In this study, CDR prediction was formulated as a regression problem using three evaluation metrics: Pearson's correlation coefficient (PCC), Spearman's correlation coefficient (SPM), and R 2 .</s><s>All competitive method experiments were conducted on the GDSC2 dataset with a 5-fold cross-validation procedure, while a 10-fold cross-validation was implemented in the drug cold-start scenario.</s></p><p><s>The overall performances of all methods under the three dataset split settings are shown in Fig. <ref type="figure" target="#fig_2">3A</ref> and Table <ref type="table">1</ref>.</s><s>Compared to the warm start scenario, the performances of all models were slightly lower in the cold start scenario.</s><s>Our proposed DTLCDR model achieved the highest PCC value (0.9492) in the warm start experiments, but slightly underperformed TGDRP in the SPM and R 2 metrics, while outperforming the other two baseline models, DeepTTA and GraphDRP.</s><s>In cell-line cold start experiments, DTLCDR showed a PCC value of 0.8667, ranking second in comparison, whereas it ranked third in the SPM and R 2 metrics, underperforming DeepTTA and TGDRP.</s><s>Moreover, the performance gaps between the different models were insignificant in both scenarios.</s><s>Most models can reach a high PCC value &gt; 0.8 during the cold start for cell lines, indicating that predicting the effect of a certain drug on a new cell line is relatively easy when its effect on other cell lines is known.</s></p><p><s>As shown in Fig. <ref type="figure" target="#fig_2">3A</ref>, all models experienced a significant performance drop from the warm start to the cold start for drug.</s><s>This was predictable because the training set contained only 175 compounds, and as a result, the models only learned limited chemical information, which was insufficient for accurately predicting molecules with novel structures.</s><s>Despite the significant challenge of predicting unseen drugs, our model outperformed all baseline models on the three metrics.</s><s>As shown in Table <ref type="table">1</ref>, compared to the best baseline method, DeepTTA, DTLCDR improved PCC by 0.04, SPM by 0.02, and R 2 by 0.17 in the drug cold start scenario.</s><s>Additionally, the standard deviations of all three metrics for DTLCDR are lower than those of the other baseline models, indicating that DTLCDR demonstrates stable performance in predicting different novel structures.</s><s>In summary, the comparison experiments indicated that DTLCDR has improved generalizability and robustness in predicting drug responses to new molecular structures.</s><s>This may be because DTLCDR incorporates drug target information, whereas the other models focus solely on the extraction of more efficient drug structural information.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Ablation studies</head><p><s>We conducted an ablation experiment to verify the effectiveness of the individual components of the proposed DTLCDR model.</s><s>Specifically, we removed one or two components from the DTLCDR framework, observed the subsequent performance, and analyzed their contributions to the overall model performance.</s><s>We implemented five variants of the DTLCDR: DTLCDR (Drug-GIN), DTLCDR (Drug-descriptors (Drug-desc)), DTLCDR (GCADTI), DTLCDR (pretrained scBERT language model (P-LM)), and DTLCDR (Exp-MLP).</s><s>For example, DTLCDR (Drug-GIN) uses only the GIN module for drug feature extraction, removing both the drug descriptors and target information from GCADTI.</s><s>Similarly, DTLCDR (Drug-desc):</s></p><formula xml:id="formula_0">Drug- desc þ P-LM þ Exp-MLP; DTLCDR (GCADTI): GCADTI þ P-LM þ Exp- MLP; DTLCDR (P-LM): Drug-GIN þ Drug-desc þ GCADTI þ P-LM; and DTLCDR (Exp-MLP): Drug-GIN þ Drug-desc þ GCADTI þ Exp- MLP.</formula><p><s>To better compare the contributions of drug target information and drug structural information to the model, all ablation experiments were conducted in the drug cold start scenario.</s></p><p><s>As shown in Table <ref type="table" target="#tab_0">2</ref> and Fig. <ref type="figure" target="#fig_2">3B</ref>, each variant exhibited a decrease in all three metrics compared to DTLCDR, indicating that each module made a positive contribution to the performance of DTLCDR.</s><s>Comparing the extraction between the drug and cell features, it was observed that the contribution of drug features was generally greater than that of the cell features.</s><s>When cell features were removed, the PCC value decreased by 0.0168 and 0.0362 from DTLCDR to the variants, whereas the PCC value decreased by 0.0848, 0.0729, and 0.0584 when drug features were removed.</s><s>This suggests that drug features contribute more to the overall model performance than cell line features.</s></p><p><s>For drug features, the DTLCDR (GCADTI) variant exhibited higher values than DTLCDR (Drug-GIN) and DTLCDR (Drug-desc) for the three metrics, demonstrating that drug target information is more effective than drug chemical structure information when predicting drug responses.</s><s>This can be explained by the ability of the target information to reflect the biological mechanisms of drugs, providing a perspective that extends beyond the molecular structure.</s><s>The importance of target information becomes particularly apparent when drug data are limited, as it serves as a valuable complement to chemical features, capturing functional or mechanistic similarities between drugs, and thereby enhancing the accuracy of drug response predictions for novel drugs.</s><s>With respect to drug structural and physicochemical features, although their contribution is less significant than that of the target information, removing either of them still leads to a decrease in the overall performance of the DTLCDR.</s><s>Therefore, drug structural information and physicochemical features remain important drug representations in CDR prediction tasks and have been widely applied in previous studies.</s><s>For example, the baseline models DeepTTA, GraphDRP, and TGDRP used in previous comparison experiments employed advanced neural network architectures such as GNNs and transformers for drug structural feature learning.</s></p><p><s>For cell line features, the DTLCDR (P-LM) variant showed a higher value than DTLCDR (Exp-MLP) on the three metrics,</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tabel 1</head><p><s>Performance comparison of drug-target and single-cell language based cancer drug response (CDR) (DTLCDR) and other baseline models.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Model</head><p><s>Warm start Cold start for cell line Cold start for drug</s></p><formula xml:id="formula_1">PCC SPM R 2 PCC SPM R 2 PCC SPM R 2</formula><p><s>DeepTTA 0.9368 ± 0.0004 0.9149 ± 0.0009 0.8760 ± 0.0013 0.8754 ± 0.0027 0.8368 ± 0.0031 0.7614 ± 0.0067 0.5822 ± 0.2415 0.5622 ± 0.1782 0.1418 ± 0.6222 GraphDRP 0.9393 ± 0.0007 0.9182 ± 0.0007 0.8778 ± 0.0007 0.8138 ± 0.0007 0.7639 ± 0.0007 0.6604 ± 0.0007 0.5111 ± 0.1519 0.4393 ± 0.1681 0.1347 ± 0.2613 TGDRP 0.8898 ± 0.0011 0.9437 ± 0.0003 0.9209 ± 0.0005 0.7388 ± 0.0046 0.8616 ± 0.0021 0.8207 ± 0.0028 0.5447 ± 0.1776 0.4629 ± 0.1764 0.2079 ± 0.2664 DTLCDR 0.9492 ± 0.0001 0.9299 ± 0.0004 0.8996 ± 0.0008 0.8667 ± 0.0015 0.8268 ± 0.0017 0.7510 ± 0.0025 0.6210 ± 0.1470 0.5855 ± 0.1537 0.3179 ± 0.2304</s></p><p><s>The bold data indicates the maximum value in each column of the table.</s><s>PCC: Pearson's correlation coefficient; SPM: Spearman's correlation coefficient; TGDRP: twin graph neural networks for drug response prediction.</s></p><p><s>indicating that integration of the pretrained language model enhances prediction accuracy.</s><s>This is likely because the pretrained scBERT language model acquired general knowledge from largescale single-cell expression data, such as general co-expression patterns and gene-gene interactions.</s><s>Fine-tuned scBERT in DTLCDR can capture the underlying gene expression patterns in cell lines, thereby improving cell-line representation.</s></p><p><s>To further illustrate the results, we present scatter plots showing the results of the variants DTLCDR (GCADTI), DTLCDR (Drug-GIN), and DTLCDR (Drug-desc) across each cell line (Figs.</s><s>3CÀH).</s><s>In Figs.</s><s>3CÀE, the performance of DTLCDR (GCADTI) is compared with that of DTLCDR (Drug-GIN).</s><s>The results showed that most cell lines were distributed above the diagonal line, particularly for the PCC and SPM metrics, indicating that DTLCDR (GCADTI) significantly outperformed DTLCDR (Drug-GIN) for most cell lines.</s><s>In Figs.</s><s>3FÀH, the performance of DTLCDR (GCADTI) is compared with that of DTLCDR (Drug-desc).</s><s>The results demonstrated that DTLCDR (GCADTI) performed better than DTLCDR (Drug-desc) with respect to most cell lines, particularly for the SPM and R 2 metrics.</s><s>This further demonstrates that predicting the response to new drugs using drug target information is more accurate than using drug structure and descriptors for most cell lines.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Evaluation of DTLCDR variants on GDSC1 and CTRPv2 databases</head><p><s>Although the GDSC2 is recognized as a high-quality drug sensitivity database, its limited drug coverage presents constraints for comprehensive model evaluation.</s><s>To further validate the effectiveness of drug target information in predicting drug response, we evaluated the performance of two variants, DTLCDR (GCADTI) and DTLCDR (Drug-GIN), in a drug cold start test using the GDSC1 and CTRPv2 databases.</s><s>DTLCDR (Drug-GIN) was selected instead of DTLCDR (Drug-desc) because of the broader application of structural drug information in drug response prediction.</s></p><p><s>After data preprocessing, the GDSC1 dataset contained 170,498 drug-cell line pairs, covering 343 drugs and 985 cell lines, whereas the CTRPv2 dataset contained 241,670 drug-cell line pairs, covering 544 drugs and 887 cell lines.</s><s>Compared with GDSC2, these two databases included a relatively larger number of drugs.</s><s>Both datasets were split into training, validation, and test sets using the drug cold start method, and 10-fold cross-validation was performed to calculate the average values and standard deviations of the evaluation metrics.</s></p><p><s>Table <ref type="table" target="#tab_0">S2</ref> summarizes the PCC, SPM, and R 2 values of DTLCDR (GCADTI) and DTLCDR (Drug-GIN) for the GDSC1 and CTRPv2 datasets.</s><s>Fig. <ref type="figure" target="#fig_3">4</ref> compares the performances of the two variants across all cell lines in the GDSC1 and CTRPv2 datasets for the three metrics.</s><s>In the GDSC1 dataset, a larger number of scatter points  were located above the diagonal line (Figs.</s><s>4AÀC).</s><s>In the CTRPv2 dataset, nearly all scatter points were above the diagonal line (Figs.</s><s>4DÀF).</s><s>Thus, DTLCDR (GCADTI) outperformed DTLCDR (Drug-GIN) in most cell lines in both the GDSC1 and CTRPv2 datasets, further highlighting the effectiveness of drug target information.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Drug repositioning using DTLCDR</head><p><s>To evaluate the performance of the DTLCDR model in real-world scenarios, we conducted virtual screening-based drug repurposing using the MedChemExpress (MCE) bioactive compound library.</s><s>This library contained 19,729 molecules with known targets and bioactivity information commonly used for drug repurposing.</s></p><p><s>First, the DTLCDR model was used to predict drug responses to 19,729 molecules across a panel of cell lines, including the breast cancer cell line (CCL) MCF-7, non-small cell lung CCL A-549, and lung squamous carcinoma cell lines NCI-H520 and HCC95.</s><s>The top 100 ranked compounds were selected based on their prediction results.</s><s>To ensure that the candidate compounds had no previously reported anticancer activity, the relevant literature and patent information for these 100 compounds were searched using the Sci-Finder platform, and those with documented cancer-related activity were excluded.</s><s>Subsequently, 42 compounds were purchased.</s></p><p><s>The 42 compounds (Y1eY42) were tested on the four CCLs using the Cell Counting Kit-8 (CCK-8) assay.</s><s>Each compound was incubated at a concentration of 10 mM for 24 h, and their inhibitory effects on cell proliferation were measured (Fig. <ref type="figure" target="#fig_1">S2</ref>).</s><s>Based on these results, the top five compounds (Y17, Y23, Y24, Y27, Y33, and Y41) were selected for further experiments to obtain fitted IC 50 curves.</s><s>The structures of these five compounds are shown in Fig. <ref type="figure" target="#fig_2">S3</ref>.</s><s>These compounds are initially known for their non-cancer-related therapeutic applications: Y17 is a compound used for osteoarthritis treatment; Y23 is an antimalarial agent; Y33 has previously been studied for thrombosis treatment; and Y24 and Y41 are used to suppress inflammatory responses.</s></p><p><s>The four CCLs were then treated with a concentration gradient of the five compounds for 48 h and detailed information is provided in the Supplementary data.</s><s>The dose-response curves were fitted to calculate the IC 50 values (Fig. <ref type="figure" target="#fig_4">5</ref>).</s><s>Four of the five compounds exhibited micromolar-level inhibitory activity in the MCF-7 cell line (Fig. <ref type="figure" target="#fig_4">5A</ref>), and all five compounds achieved micromolar-level inhibitory activity in three lung CCLs (Figs. 5BÀD).</s><s>The drug repurposing screening experiment identified five potential anticancer compounds, demonstrating that DTLCDR achieved an impressive hit rate in predicting and identifying active compounds with anticancer potential, highlighting its promising application in future cancer drug discovery and repurposing.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Evaluation of transferring DTLCDR to PDTC data</head><p><s>Because adversarial networks are widely used to address systematic biases between preclinical and clinical genomic information <ref type="bibr" target="#b39">[40]</ref>, we transformed DTLCDR into DTLACDR using the domain adaptation approach CDAN.</s><s>The DTLACDR was trained on the GDSC dataset and tested on the ex vivo PDTC dataset.</s><s>In the PDTC dataset, drugs were divided into "shared drug sets" (PDTC in GDSC ) and "nonshared drug sets" (PDTC out GDSC ) based on whether the drugs in PDTC were included in the GDSC dataset.</s><s>The PDTC dataset contained 1570 samples covering 99 drugs.</s><s>Among them, the PDTC in GDSC contained 906 samples covering 50 drugs, whereas the PDTC out GDSC contained 664 samples covering 49 drugs (Table <ref type="table">S3</ref>).</s></p><p><s>To evaluate the performance of DTLACDR on the PDTC, we compared it with several baseline models.</s><s>The outstanding model CODE-AE was used as a baseline <ref type="bibr" target="#b9">[10]</ref>, which learns shared and private information between cell lines and patient expression data and then uses the shared encoder from the pretrained CODE-AE to generate new representations for CDR prediction in PDTC and TCGA.</s><s>In addition, we used other baseline models from the CODE-AE study for comparison, which demonstrated that CODE-AE outperformed the other baseline models <ref type="bibr" target="#b9">[10]</ref>.</s></p><p><s>Because the baseline models mentioned above are single-drug models that cannot predict drugs not included in the GDSC training set, comparison experiments were conducted on the PDTC in GDSC dataset.</s><s>Figs.</s><s>6A and B displays the performance of DTLACDR and other baseline models for each drug in PDTC in GDSC by AUROC and AUPRC metrics, with each point representing the prediction result of a model for a specific drug.</s><s>In terms of the AUROC, DTLACDR ranked fourth among the 18 models.</s><s>The mean AUROC of all shared drugs was 0.610, which was lower than those of CODE-AE (0.6987), VAE (0.6263), and ADAE (0.6208).</s><s>As shown in Fig. <ref type="figure" target="#fig_5">6A</ref>, most points representing the other models were located to the left of the red points, indicating that DTLACDR's AUROC for most drugs was higher than that of most baseline models.</s><s>A similar pattern was observed in Fig. <ref type="figure" target="#fig_5">6B</ref>.</s><s>Overall, DTLACDR outperformed majority of the baseline models for the shared drugs PDTC and GDSC.</s></p><p><s>Although our model did not achieve the best performance for PDTC in GDSC , DTLACDR can be used to predict drugs in PDTC out GDSC , whereas the other models cannot.</s><s>Figs.</s><s><ref type="figure" target="#fig_5">6C</ref> and <ref type="figure">D</ref> presents the performance of DTLACDR on drugs in the PDTC out GDSC dataset.</s><s>The mean AUROC of the 49 drugs was 0.549 and the mean AUPRC was 0.656.</s><s>Compared to the results for PDTC in GDSC (AUROC ¼ 0.6101 and AUPRC ¼ 0.6533), DTLACDR showed a slight decrease in the AUROC for PDTC out GDSC , but its AUPRC performance remained comparable.</s><s>Among the 49 drugs, 35 achieved a mean AUROC &gt; 0.5, and 42 achieved a mean AUPRC &gt; 0.5.</s><s>These results indicate that, for most drugs, DTLACDR demonstrates a relatively effective predictive performance, which highlights its potential for predicting non-shared drugs between PDTC and GDSC.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.7.">Evaluation of transferring DTLCDR to TCGA data</head><p><s>To further validate the effectiveness of DTLACDR in predicting patient drug response and its potential in personalized medicine, we evaluated its performance on TCGA dataset.</s><s>TCGA provides extensive molecular data and clinical information from patients across dozens of cancer types, and has been widely employed in previous clinical CDR prediction studies <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b40">41]</ref>.</s><s>After data pre-processing, only five drugs were associated with more than 20 samples (Table <ref type="table">S3</ref>).</s></p><p><s>Figs. <ref type="figure" target="#fig_5">6E</ref> and <ref type="figure">F</ref> shows the performance of the DTLACDR and baseline models for the five drugs.</s><s>We observed that the AUROC of DTLACDR are over 0.6 for all five drugs, and the AUPRC are over 0.8 for all five drugs.</s><s>Compared with the other baseline models, DTLACDR's predictions for the five drugs mostly achieved the best or second-best performance, with particularly superior performance for gemcitabine and sorafenib.</s><s>Notably, DTLACDR significantly outperformed all other baseline models in terms of the AUPRC for all five drugs, demonstrating the potential of the model to predict positive samples.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusions</head><p><s>Existing preclinical CDR studies have often overlooked the evaluation of unseen drugs, and focusing solely on warm start scenarios may lead to inflated estimates of the model performance.</s><s>The limited number of drugs in preclinical datasets makes it difficult to predict new drugs.</s><s>Previously reported clinical CDR prediction models within a single-drug pattern require that the drugs to be predicted be included in the training cell line datasets.</s><s>However, many of these drugs lack sufficient response data from cell lines, making it difficult to effectively train models.</s></p><p><s>To address the challenge of drug response prediction in personalized medicine, we propose a multimodal fusion framework called DTLCDR.</s><s>This model employs two key strategies: first, it enhances drug feature extraction by incorporating target information derived from a well-trained GCADTI model; second, it improves cell representation by fine-tuning a pretrained language model that captures general knowledge from single-cell data.</s><s>However, these strategies have rarely been considered in previous CDR prediction studies.</s><s>DTLCDR demonstrated outstanding performance through a comprehensive evaluation, particularly in predicting unseen drugs.</s><s>Ablation studies and evaluations across multiple databases have highlighted the effectiveness of integrating predicted target profiles and pretrained cell-language representations.</s><s>In vitro cell viability assays further validated their potential for real-world applications.</s><s>Moreover, DTLCDR was modified to DTLACDR and applied to the clinical datasets PDTC and TCGA, where it achieved impressive performance.</s><s>Unlike traditional single-drug models, the multidrug pattern of DTLACDR enables the prediction of responses to drugs that are not covered in the training cell line datasets.</s><s>In conclusion, our results suggest that DTLCDR is a promising tool for personalized drug discovery.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Overview of the deep learning (DL) framework.</s><s>(A) The framework consists of three components: the graph convolution attention drug-target interaction (GCADTI) architecture for generating the target profiles of drugs, the drug-target and single-cell language based cancer drug response (CDR) (DTLCDR) architecture for predicting drug response in cell lines, and the transferred DTLCDR (DTLACDR) architecture for clinical CDR prediction.</s><s>(B) The pretrained single-cell bidirectional encoder representations from transformers (scBERT) architecture in DTLCDR.</s><s>(C) The target profiles of drugs predicted by GCADTI.</s><s>GCN: graph convolution network; MLP: multilayer perceptron; DTI: drug-target interaction; Gene emb: gene embedding; mRNA: messenger RNA; EXP: expression; scRNA: single-cell RNA.</s><s>Fig. 1B was drawn by using BioRender.com</s><s>and Fig. 1C was drawn by using PyMOL software (pymol.org).</s></p></div></figDesc><graphic coords="3,41.95,66.73,511.41,431.26" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Performance evaluation of graph convolution attention drug-target interaction (GCADTI).</s><s>(A) Performance comparison between GCADTI and baseline methods under four dataset split settings, each value of area under the receiver operating curve (AUROC) and area under the precision-recall curve (AUPRC) was the average result of three independent tests.</s><s>(B) The counts of bioactivity data points associated with each protein target in the training set.</s><s>(C) The performance of GCADTI across targets with different sample sizes.</s><s>(D) Distribution of AUROC and AUPRC across different proteins in the drug cold start scenario.</s><s>Each point represents a protein.</s><s>DTI: drug-target interaction.</s></p></div></figDesc><graphic coords="5,47.51,397.36,500.35,303.82" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Performance evaluation of drug-target and single-cell language based cancer drug response (CDR) (DTLCDR).</s><s>(A) Performance comparison between DTLCDR and baseline methods under three dataset split settings, each value of Pearson's correlation coefficient (PCC), Spearman's correlation coefficient (SPM), and R 2 was the average result of the crossvalidation tests.</s><s>(B) Performance comparison DTLCDR and five variants in ablation experiments.</s><s>(CeE) Scatter plots of the PCC (C), SPM (D), and R 2 (E) results of the variants DTLCDR (graph convolution attention drug-target interaction (GCADTI)) and DTLCDR (Drug-graph isomorphic networks (GIN)) across each cell line.</s><s>Each point represents a cell line.</s><s>(FeH) Scatter plots of the PCC (F), SPM (G), and R 2 (H) results of the variants DTLCDR (GCADTI) and DTLCDR (Drug-descriptors (Drug-desc)) across each cell line.</s><s>TGDRP: twin graph neural networks for drug response prediction; DTLCDR (Drug-desc): DTLCDR (Drug-descriptors); DTLCDR (P-LM): DTLCDR (pretrained single-cell bidirectional encoder representations from transformers (scBERT) language model); DTLCDR (Exp-MLP): DTLCDR (expression-MLP (EXP-MLP)).</s></p></div></figDesc><graphic coords="7,45.87,66.73,503.74,354.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Scatter plots of the Pearson's correlation coefficient (PCC), Spearman's correlation coefficient (SPM), and R 2 results of the variants drug-target and single-cell language based cancer drug response (CDR) (DTLCDR) (graph convolution attention drug-target interaction (GCADTI)) and DTLCDR (Drug-graph isomorphic networks (GIN)) across each cell line in the two datasets.</s><s>(AeC) Genomics of drug sensitivity in cancer version 1 (GDSC1) dataset: Pearson's correlation coefficient (PCC) (A), Spearman's correlation coefficient (SPM) (B), and R 2 values (C).</s><s>(DeF) Cancer Therapeutics Response Portal Version 2 (CTRPv2) dataset: PCC (D), SPM (E), and R 2 values (F).</s><s>Each point represents a cell line.</s></p></div></figDesc><graphic coords="8,67.07,407.34,461.28,293.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Cell proliferation curve in (A) MCF-7, (B) A-549, (C) NCI-H520, and (D) HCC95 cell lines treated with screened top five ranked compounds.</s><s>IC 50 : half maximal inhibitory concentration.</s></p></div></figDesc><graphic coords="9,72.00,447.65,451.42,270.71" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Performance evaluation of transferred DTLCDR (DTLACDR).</s><s>(A, B) Performance comparison of DTLACDR with other baseline models for each drug shared between patientderived tumor xenograft (PDTX)-derived tumor cells (PDTC) and Genomics of Drug Sensitivity in Cancer (GDSC) datasets by area under the receiver operating curve (AUROC) (A) and area under the precision-recall curve (AUPRC) (B) metrics.</s><s>(C, D) AUROC (C) and AUPRC (D) of DTLACDR on non-shared drugs that are present in PDTC but not present in GDSC.</s><s>(E, F) Performance comparison of DTLACDR with other baseline models for five drugs in The Cancer Genome Atlas (TCGA) dataset by AUROC (E) and AUPRC (F) metrics.</s><s>CELLIGNER: cell line alignment; ENET: elastic net; RF: random forest; MLP: multilayer perceptron; AE: autoencoder; DAE: deconfounding AE; VAE: variational AE; VAEN: variational AE followed by elastic net; CORAL: correlation alignment for deep domain adaptation; ADAE: adversarial deconfounding AE; COXEN: co-expression extrapolation; COXRF: co-expression extrapolation and random forest; DSN-MMD: domain separation network-minimization of their maximum mean discrepancy; DANN: domain-adversarial training of neural networks; TCRP: translation of cellular response prediction; VELODROME: semi-supervised method of out-of-distribution generalization; CODE: context-aware deconfounding AE; ADV: adversarial.</s></p></div></figDesc><graphic coords="10,41.95,262.09,511.41,396.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Jie Yu:</head><figDesc><div><p><s>Writing e original draft, Visualization, Validation, Software, Methodology, Investigation, Formal analysis, Data curation, Conceptualization.</s><s>Cheng Shi: Visualization, Validation, Methodology, Investigation, Writing e original draft.</s><s>Yiran Zhou: Writing e review &amp; editing, Supervision, Data curation.</s><s>Ningfeng Liu: Software, Methodology.</s><s>Xiaolin Zong: Investigation, Project administration.</s><s>Zhenming Liu: Supervision, Resources, Project administration, Funding acquisition, Conceptualization.</s><s>Liangren Zhang: Writing e review &amp; editing, Supervision, Resources, Project administration, Funding acquisition, Conceptualization.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 2</head><label>2</label><figDesc><div><p><s>Ablation study on Genomics of Drug Sensitivity in Cancer version 2 (GDSC2).</s></p></div></figDesc><table><row><cell>Method</cell><cell>PCC</cell><cell>SPM</cell><cell>R 2</cell></row><row><cell>DTLCDR (Drug-GIN)</cell><cell cols="3">0.5362 ± 0.2433 0.4741 ± 0.1773 0.2630 ± 0.1825</cell></row><row><cell cols="4">DTLCDR (Drug-desc) 0.5481 ± 0.1825 0.5134 ± 0.1790 0.2596 ± 0.1934</cell></row><row><cell>DTLCDR (GCADTI)</cell><cell cols="3">0.5626 ± 0.2023 0.5129 ± 0.1843 0.2718 ± 0.2061</cell></row><row><cell>DTLCDR (P-LM)</cell><cell cols="3">0.6042 ± 0.1238 0.5421 ± 0.1486 0.3163 ± 0.1597</cell></row><row><cell>DTLCDR (Exp-MLP)</cell><cell cols="3">0.5848 ± 0.0911 0.5317 ± 0.1541 0.3099 ± 0.2072</cell></row><row><cell>DTLCDR</cell><cell cols="3">0.6210 ± 0.1470 0.5855 ± 0.1537 0.3179 ± 0.2304</cell></row><row><cell cols="4">PCC: Pearson's correlation coefficient; SPM: Spearman's correlation coefficient; GIN:</cell></row><row><cell cols="4">graph isomorphic network; DTLCDR (Drug-desc): drug-target and single-cell language</cell></row><row><cell cols="4">based cancer drug response (CDR) (DTLCDR) (Drug-descriptors); GCADTI:</cell></row><row><cell cols="4">graph convolution attention drug-target interaction; DTLCDR (P-LM): DTLCDR (pre-</cell></row><row><cell cols="4">trained single-cell bidirectional encoder representations from transformers (scBERT)</cell></row><row><cell cols="4">language model); DTLCDR (Exp-MLP): DTLCDR (expression-MLP (EXP-MLP)).</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p><s>J. Yu, C. Shi, Y. Zhou et al.</s><s>Journal of Pharmaceutical Analysis 15 (2025) 101315</s></p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>This research was supported by the <rs type="funder">National Key Research and Development Program of China</rs> (Grant No.: <rs type="grantNumber">2023YFC2605002</rs>), the <rs type="funder">National Key R&amp;D Program of China</rs> (Grant No.: <rs type="grantNumber">2022YFF1203003</rs>), <rs type="funder">Beijing AI Health Cultivation Project, China</rs> (Grant No.: <rs type="grantNumber">Z221100003522022</rs>), the <rs type="funder">National Natural Science Foundation of China</rs> (Grant No.: <rs type="grantNumber">82273772</rs>), and the <rs type="funder">Beijing Natural Science Foundation, China</rs> (Grant No.: <rs type="grantNumber">7212152</rs>).</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_mEvNT9w">
+					<idno type="grant-number">2023YFC2605002</idno>
+				</org>
+				<org type="funding" xml:id="_caRvTeN">
+					<idno type="grant-number">2022YFF1203003</idno>
+				</org>
+				<org type="funding" xml:id="_dvhE6Ez">
+					<idno type="grant-number">Z221100003522022</idno>
+				</org>
+				<org type="funding" xml:id="_uW5ckuW">
+					<idno type="grant-number">82273772</idno>
+				</org>
+				<org type="funding" xml:id="_FKDW7RV">
+					<idno type="grant-number">7212152</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that there are no conflicts of interest.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supplementary data</head><p><s>Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.jpha.2025.101315">https://doi.org/10.1016/j.jpha.2025.101315</ref>.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Pharmacogenomics: Driving personalized medicine</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sadee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hartmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="789" to="e814" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Tumour heterogeneity and resistance to cancer therapies</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dagogo-Jack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Shaw</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Clin. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="81" to="e94" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Computational models for predicting drug responses in cancer research</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Azuaje</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="820" to="e829" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Artificial intelligence in cancer research and precision medicine</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bhinder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gilvary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Madhukar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Discov</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="900" to="e915" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Deep learning methods for drug response prediction in cancer: Predominant and emerging trends</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Partin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Brettin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Med. (Lausanne)</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">1086097</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The Cancer Genome Atlas Pan-Cancer analysis project</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cancer Genome Atlas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Research</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Weinstein</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Collisson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Genet</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<date type="published" when="2013">2013. 1113e1120</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Genomics of drug sensitivity in cancer (GDSC): A resource for therapeutic biomarker discovery in cancer cells</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="955" to="D961" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Deep learning for drug response prediction in cancer</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baptista</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Ferreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rocha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="360" to="e379" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">PANCDR: Precise medicine prediction using an adversarial network for cancer drug response</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note>bbae088</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">A context-aware deconfounding autoencoder for robust prediction of personalized clinical drug response from cell-line compound screening</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="879" to="e892" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Representation of molecules for drug response prediction</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>An</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page">393</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">DeepDRA: Drug repurposing using multi-omics data integration with autoencoders</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mohammadzadeh-Vardin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ghareyazi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gharizadeh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page">307649</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Improving prediction of phenotypic drug response on cancer cell lines using deep convolutional network</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page">408</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">DeepCDR: A hybrid graph convolutional network for predicting cancer drug response</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="911" to="918" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Graph convolutional networks for drug response prediction</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Trans. Comput. Biol. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="146" to="e154" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">SWnet: A deep learning model for drug response prediction from cancer genomic signatures and compound chemical structures</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">434</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">DeepDSC: A deep learning method to predict drug sensitivity of cancer cell lines</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Trans. Comput. Biol. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="575" to="e582" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Explainable drug sensitivity prediction through cancer pathway enrichment</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">C</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gottlieb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">3128</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Pathway-guided deep neural network toward interpretable and predictive modeling of drug sensitivity</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="4497" to="e4505" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">HiDRA: Hierarchical network for drug response prediction with attention</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nam</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="3858" to="e3867" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">scDrug: From single-cell RNA-seq to drug response prediction</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Y</forename><surname>Hsieh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Struct. Biotechnol. J</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="150" to="e157" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<monogr>
+		<title level="m" type="main">Large-scale cell representation learning via Divideand-Conquer contrastive learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Nie</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.2306.04371</idno>
+		<idno>arXiv. 2023</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.2306.04371" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Tissue-guided LASSO for prediction of clinical drug response using preclinical samples</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bhope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">1007607</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Reusability report: Evaluating reproducibility and reusability of a fine-tuned model to predict drug response in cancer patient samples</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>So</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="792" to="e798" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Preclinical-to-clinical anti-cancer drug response prediction and biomarker identification using TINDL</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Hostallero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genomics Proteomics Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="535" to="e550" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Phenotypic drug discovery: Recent successes, lessons learned and new directions</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Vincent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nueda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="899" to="e914" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">scBERT as a large-scale pretrained deep language model for cell type annotation of single-cell RNA-seq data</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="852" to="e866" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<monogr>
+		<title level="m" type="main">How powerful are graph neural networks? arXiv</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Leskovec</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1810.00826</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.1810.00826" />
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<monogr>
+		<title level="m" type="main">Conditional adversarial domain adaptation</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1705.10667</idno>
+		<idno>arXiv. 2017</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.1705.10667" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Gene2vec: Distributed representation of genes based on co-expression</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Dai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Genomics</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page">82</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">A subcomponent-guided deep learning method for interpretable cancer drug response prediction</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page">1011382</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Correlating chemical sensitivity and basal gene expression reveals mechanism of action</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Rees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Seashore-Ludlow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Cheah</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="109" to="e116" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">A biobank of breast cancer explants with preserved intra-tumor heterogeneity to screen anticancer compounds</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bruna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">M</forename><surname>Rueda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Greenwood</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>260e274.e22</note>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">GraphDTA: Predicting drug-target binding affinity with graph neural networks</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Le</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Quinn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="1140" to="e1147" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">DeepConv-DTI: Prediction of drug-target interactions via deep learning with convolution on protein sequences</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Keum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nam</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">1007129</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Interpretable bilinear attention network with domain adaptation improves drugetarget prediction</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Miljkovi C</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>John</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="126" to="e136" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">A review of deep learning methods for ligand based drug virtual screening</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fundam. Res</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="715" to="e737" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">DeepTTA: A transformer-based model for predicting cancer drug response</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page">100</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">TGSA: Protein-protein association-based twin graph neural networks for drug response prediction with similarity augmentation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ouyang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="461" to="e468" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">TUGDA: Task uncertainty guided domain adaptation for robust generalization of cancer drug response prediction from in vitro to in vivo settings</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Peres Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Suphavilai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nagarajan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="76" to="83" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">A systematic assessment of deep learning methods for drug response prediction: From in vitro to clinical applications</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">605</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

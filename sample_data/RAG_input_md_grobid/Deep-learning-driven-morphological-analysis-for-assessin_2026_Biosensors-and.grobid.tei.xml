@@ -1,0 +1,2256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Deep learning-driven morphological analysis for assessing EMT state and drug sensitivity of single tumor cell</title>
+				<funder ref="#_YZTvCvf">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_G6ys3VT">
+					<orgName type="full">Ningbo Natural Science Foundation</orgName>
+				</funder>
+				<funder ref="#_fxAaXnv">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-09-29">29 September 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Yiyao</forename><surname>Yang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Materials Science and Chemical Engineering</orgName>
+								<orgName type="laboratory">State Key Laboratory for Quality and Safety of Agro-Products</orgName>
+								<orgName type="institution">Ningbo University</orgName>
+								<address>
+									<postCode>315211</postCode>
+									<settlement>Ningbo</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yuxin</forename><surname>Guo</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Sciences</orgName>
+								<orgName type="institution">Xi&apos;an Jiaotong-Liverpool University</orgName>
+								<address>
+									<postCode>215123</postCode>
+									<settlement>Suzhou</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhaoliang</forename><surname>Wang</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution">Ningbo University of Technology</orgName>
+								<address>
+									<postCode>315211</postCode>
+									<settlement>Library Ningbo</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yifan</forename><surname>Weng</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Xiangya School of Medicine</orgName>
+								<orgName type="institution">Central South University</orgName>
+								<address>
+									<postCode>410013</postCode>
+									<settlement>Changsha</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tingting</forename><surname>Hao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Materials Science and Chemical Engineering</orgName>
+								<orgName type="laboratory">State Key Laboratory for Quality and Safety of Agro-Products</orgName>
+								<orgName type="institution">Ningbo University</orgName>
+								<address>
+									<postCode>315211</postCode>
+									<settlement>Ningbo</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Qingqing</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">School of Materials Science and Chemical Engineering</orgName>
+								<orgName type="laboratory">State Key Laboratory for Quality and Safety of Agro-Products</orgName>
+								<orgName type="institution">Ningbo University</orgName>
+								<address>
+									<postCode>315211</postCode>
+									<settlement>Ningbo</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shuihua</forename><surname>Wang</surname></persName>
+							<email>shuihua.wang@xjtlu.edu.cn</email>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biological Sciences</orgName>
+								<orgName type="institution">Xi&apos;an Jiaotong-Liverpool University</orgName>
+								<address>
+									<postCode>215123</postCode>
+									<settlement>Suzhou</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhiyong</forename><surname>Guo</surname></persName>
+							<email>guozhiyong@nbu.edu.cn</email>
+							<idno type="ORCID">0000-0003-1288-1573</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Materials Science and Chemical Engineering</orgName>
+								<orgName type="laboratory">State Key Laboratory for Quality and Safety of Agro-Products</orgName>
+								<orgName type="institution">Ningbo University</orgName>
+								<address>
+									<postCode>315211</postCode>
+									<settlement>Ningbo</settlement>
+									<country key="CN">PR China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Deep learning-driven morphological analysis for assessing EMT state and drug sensitivity of single tumor cell</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Biosensors and Bioelectronics</title>
+						<title level="j" type="abbrev">Biosensors and Bioelectronics</title>
+						<idno type="ISSN">0956-5663</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">291</biblScope>
+							<biblScope unit="page">118051</biblScope>
+							<date type="published" when="2025-09-29">29 September 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">831B6CC2F7A2CB7E2A3A1B442786E893</idno>
+					<idno type="DOI">10.1016/j.bios.2025.118051</idno>
+					<note type="submission">Received 18 July 2025; Received in revised form 27 September 2025; Accepted 28 September 2025 Biosensors and Bioelectronics 291 (2026) 118051</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Deep learning Morphological analysis Circulating tumor cells (CTCs) Epithelial-mesenchymal transition (EMT) Drug sensitivity Single tumor cell</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Metastasis driven by the epithelial-mesenchymal transition (EMT) in circulating tumor cells (CTCs) is a major challenge in cancer treatment.</s><s>Current EMT assessment methods rely on invasive detection of protein or genetic markers, lack single-cell resolution, and fail to provide real-time dynamic insights, especially for rare CTCs.</s><s>Here, we developed a convolutional neural network (CNN)-based deep learning model that quantifies EMT states in single or scarce CTCs through non-invasive, label-free morphological profiling.</s><s>First, TGF-β-stimulated EMT induction in MCF-7 cells was monitored through quantitative assessment of EMT-related protein expression, identifying key transitional timepoints.</s><s>Then, five distinct morphological states representing EMT progression were selected via combined morphological observation.</s><s>Finally, cellular images from these states were processed by the developed convolutional neural network (CNN) model, which performs label-free morphological profiling at single-cell resolution.</s><s>This approach enables real-time, individualized evaluation of metastatic potential, advancing precision diagnostics and therapeutic strategies for cancer management.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Metastasis remains a major obstacle to successful cancer treatment and the leading cause of cancer-related mortality <ref type="bibr" target="#b17">(Kiri and Ryba, 2024;</ref><ref type="bibr" target="#b2">Castaneda et al., 2022;</ref><ref type="bibr" target="#b10">Ganesh and Massague, 2021;</ref><ref type="bibr" target="#b24">Mani et al., 2024;</ref><ref type="bibr" target="#b32">Qian et al., 2017)</ref>.</s><s>The epithelial-mesenchymal transition (EMT) in tumor cells significantly enhances their invasive and metastatic potential by suppressing epithelial phenotypic markers while activating mesenchymal characteristic genes.</s><s>Therefore, the EMT-associated state alteration demonstrates substantial clinical relevance in cancer management <ref type="bibr" target="#b3">(Christiansen and Rajasekaran, 2006;</ref><ref type="bibr" target="#b12">Gerashchenko et al., 2016;</ref><ref type="bibr" target="#b15">Jinesh and Brohl, 2022;</ref><ref type="bibr" target="#b16">Khanbabaei et al., 2022;</ref><ref type="bibr" target="#b23">Lo and Zhang, 2018;</ref><ref type="bibr" target="#b28">Pang et al., 2018;</ref><ref type="bibr" target="#b29">Pastushenko and Blanpain, 2019;</ref><ref type="bibr" target="#b34">Saitoh, 2023;</ref><ref type="bibr" target="#b38">Simeonov et al., 2021;</ref><ref type="bibr" target="#b39">Singh et al., 2018)</ref>.</s></p><p><s>Current mainstream approaches for assessing EMT state primarily rely on detection of EMT-related proteins (e.g., N-cadherin, E-cadherin, Vimentin, Occludin) and transcription factors (e.g., Snail, Twist, Zeb 1).</s></p><p><s>However, these methods typically require cell lysis, labeling, or staining procedures, which inevitably result in cellular damage and make it difficult to obtain real-time, dynamic information on EMT state <ref type="bibr" target="#b6">(Erin et al., 2020;</ref><ref type="bibr" target="#b8">Fang and Kang, 2021;</ref><ref type="bibr" target="#b20">Li et al. 2017</ref><ref type="bibr" target="#b21">Li et al. , 2021;;</ref><ref type="bibr" target="#b30">Puchinskaya, 2019;</ref><ref type="bibr" target="#b31">Puchinskaya and Prokopenia, 2020;</ref><ref type="bibr" target="#b37">Serrano-Gomez et al., 2016;</ref><ref type="bibr" target="#b41">Ulianova et al., 2021;</ref><ref type="bibr" target="#b45">Yang et al., 2016;</ref><ref type="bibr" target="#b47">Zhang and Stuelten, 2024)</ref>.</s><s>Furthermore, population-level detection strategies obscure the critical impact of single-cell heterogeneity on metastatic processes <ref type="bibr" target="#b5">(Diamantopoulou et al., 2020;</ref><ref type="bibr" target="#b18">Kitz et al., 2021)</ref>.</s><s>Additionally, the technical challenge is compounded by the extreme scarcity of circulating tumor cells (CTCs), which are the actual metastatic precursors in clinical specimens, making their EMT state particularly difficult to characterize.</s><s>Consequently, developing methodologies for individualized assessment of EMT state in single or rare CTCs holds significant implications for analyzing anticancer drug sensitivity, monitoring metastatic progression, and formulating personalized therapeutic strategies.</s></p><p><s>Although morphological alterations during EMT enable preliminary assessment of cellular states, conventional evaluations suffer from substantial subjective variability and lack standardized quantitative metrics <ref type="bibr" target="#b13">(Ida et al., 2025;</ref><ref type="bibr" target="#b26">Nakaya and Sheng, 2013;</ref><ref type="bibr" target="#b27">Nurmagambetova et al., 2023;</ref><ref type="bibr" target="#b33">Quinsgaard et al., 2024;</ref><ref type="bibr" target="#b36">Savagner, 2010;</ref><ref type="bibr" target="#b48">Zhao et al., 2021)</ref>.</s><s>Deep learning techniques, leveraging their powerful image feature extraction capabilities, have demonstrated remarkable advantages in overcoming human interpretation biases and have been widely implemented in tumor cell classification <ref type="bibr" target="#b1">(Calderaro et al., 2023;</ref><ref type="bibr" target="#b4">Courtiol et al., 2019;</ref><ref type="bibr" target="#b11">Gao et al., 2022;</ref><ref type="bibr" target="#b22">Li, 2023;</ref><ref type="bibr" target="#b25">Moen et al., 2019;</ref><ref type="bibr" target="#b42">Vermeulen et al., 2023;</ref><ref type="bibr" target="#b43">Whitney et al., 2020)</ref>, recognition, segmentation, prediction and screening <ref type="bibr" target="#b0">(Balagopal et al., 2021;</ref><ref type="bibr" target="#b7">Ertl-Wagner and Khalvati, 2021;</ref><ref type="bibr" target="#b9">Gagnon et al., 2023;</ref><ref type="bibr" target="#b14">Jiang et al., 2023;</ref><ref type="bibr" target="#b19">Lee and Jang, 2022;</ref><ref type="bibr" target="#b35">Sandino et al., 2021;</ref><ref type="bibr" target="#b40">Tian et al., 2024;</ref><ref type="bibr" target="#b44">Wu et al., 2020;</ref><ref type="bibr" target="#b46">Zeune et al., 2020)</ref>.</s><s>However, no existing deep learning-based methodology has been reported for individualized EMT state evaluation in single or limited CTCs.</s><s>This study innovatively developed a convolutional neural networkbased deep learning model that enables real-time dynamic quantification of EMT state in CTCs through single-cell morphological profiling, thereby advancing precision oncology applications.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head><p><s>Materials and reagents, instruments and cell culture are shown in Supporting Information.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Image data collection and preprocessing</head><p><s>Epithelial-mesenchymal transition (EMT) of MCF-7 cells was induced by transforming growth factor-β1 (TGF-β1) as follows: (1) The above culture dishes were maintained in 5 % CO 2 at 37 • C for 12 h to ensure well adhesion.</s><s>The spent medium was discarded, and adherent cells were gently rinsed with 1 mL of 1 × PBS, followed by replenishment with 1 mL of fresh culture medium.</s><s>(2) After 1 min, 250 μL 5 ng/ mL TGF-β1 solution was added and then 50 μL of 5 ng/mL TGF-β1 was added at 1, 2, 3, and 4 h.</s><s>Images of cells in states i, ii, iii, iv, and v were taken at 0, 1.5, 2.5, 3.5, and 4.5 h, respectively, with cells maintained under standard culture conditions except during imaging sessions.</s><s>(3) A total of 1516 cell images across five EMT states were obtained.</s><s>Individual cell morphologies were delineated using the Cellpose segmentation tool, followed by label-specific processing for single-cell analysis.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Construction of the deep learning model</head><p><s>The preprocessed images were organized into a state-labeled dataset, which was randomly partitioned into training, validation, and test sets at a ratio of 6 : 3: 1.</s></p><p><s>To enhance model generalizability, multimodal data augmentation strategies was implemented to strengthen feature recognition capabilities.</s><s>The following methods are included: (1) Illumination augmentation: RandomBrightnessContrast and HueSaturationValue were applied to compensate for microscope light source fluctuations and imaging variability, improving robustness against illumination changes.</s><s>(2) Channel randomization: Channel shuffling disrupted model dependency on fixed RGB channel orders, reinforcing spatial feature learning.</s><s>(3) Geometric transformations: Horizontal/vertical flipping and random rotation simulated stochastic cellular growth orientations in culture systems while preserving morphological topology.</s><s>(4) Deformation modeling: Thin Plate Spline interpolation emulated nonlinear optical distortions in microscope imaging, enhancing adaptability to elastic cellular deformations.</s><s>(5) Affine transformation: Linear spatial variations (translation, scaling, shear) generated via affine operations mimicked stage displacement artifacts while maintaining structural consistency.</s></p><p><s>The augmented images were fed into the YOLOv11 architecture for training cellular invasion capability assessment.</s><s>The model workflow comprised three stages: (1) Feature extraction: Multi-scale semantic features were hierarchically extracted from input images.</s><s>(2) Feature fusion: Cross-scale information flow was optimized through integration of heterogeneous feature layers.</s><s>(3) Classification detection: Parallel predictions on multi-scale feature maps yielded target localization, class probabilities, and confidence scores, ultimately outputting single-celllevel invasion capability assessments.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">ELISA assay</head><p><s>The steps were as follows: (1) The cell suspension was transferred to 2 mL centrifuge tubes and centrifuged at 1000×g for 10 min to collect the supernatant.</s><s>(2) Standard wells: 50 μL of serially diluted standards (S0-S5: 0, 0.5, 1, 2, 4, 8 ng/mL) was added to designated wells.</s><s>Sample wells: 10 μL of supernatant mixed with 40 μL of sample dilution buffer was loaded.</s><s>Blank wells: No reagents were added.</s><s>(3) Horseradish peroxidase (HRP)-conjugated detection antibody (100 μL/well) was added to all wells except blank wells.</s><s>Plates were sealed with adhesive film and incubated at 37 • C for 60 min (4) Liquid was discarded, and wells were blotted dry on absorbent paper.</s><s>Each well was filled with diluted wash buffer, incubated for 1 min, then emptied.</s><s>This washing cycle was repeated five times.</s><s>( <ref type="formula">5</ref>) 50 μL of substrate A and B was added to each well, respectively, followed by 15 min dark incubation at 37 • C.</s></p><p><s>(6) 50 μL of stop solution was added per well.</s><s>The absorbance at 450 nm was measured within 15 min by Infinite M200 PRO, and a standard curve was constructed for quantitative analysis.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Collection of clinical samples</head><p><s>Peripheral blood samples were collected from healthy adult volunteers using EDTA vacuum tubes.</s><s>Collected blood samples were processed within 2 h of collection.</s><s>All experiments involving spiked-in MCF-7 cells were performed on the same day the blood was drawn.</s><s>Cellular images were acquired under standardized conditions and analyzed using the developed deep learning model to assess invasive capability.</s><s>This study was approved by the Ethics Committee of Ningbo University (Approval No.: NBU-W-2022-001), and all experiments were conducted with full informed consent from participants.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Protocol of assessing drug sensitivity</head><p><s>(1) Cell preparation: MCF-7 cells at state V were selected, and residual TGF-β1 growth factor was aspirated from culture dishes.</s><s>A matrix replacement was performed using DMEM basal medium, with 1 mL of fresh DMEM added per dish to establish a standardized drug-response microenvironment.</s><s>( <ref type="formula">2</ref> This experimental protocol ensures comparability across drug treatment groups through standardized drug concentrations, controlled incubation durations, and normalized imaging parameters.</s><s>The 10 mM drug concentration was established based on preliminary dose-response optimization studies, which demonstrated its capacity to reliably induce observable morphological alterations in cells while maintaining experimental reproducibility under defined operational conditions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results and discussion</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Principle of deep learning-based EMT state and drug sensitivity profiling in CTCs</head><p><s>Scheme 1 illustrates a deep learning-driven morphological analysis framework for evaluating epithelial-mesenchymal transition (EMT) states and drug sensitivity in single circulating tumor cells (CTCs).</s><s>Initially, TGF-β-stimulated EMT induction in MCF-7 cells was monitored through quantitative assessment of EMT-related protein expression, identifying key transitional timepoints.</s><s>Five distinct morphological states representing EMT progression were selected via combined morphological observation.</s><s>Cellular images from these states were processed by a convolutional neural network (CNN) model, which performs label-free morphological profiling at single-cell resolution.</s><s>The model dynamically classifies EMT states and quantifies metastatic potential (invasion capacity), thereby enabling individualized drug sensitivity analysis for precision oncology applications.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Feasibility of assessing EMT state via cellular morphology</head><p><s>Expression of key proteins during TGF-β1-induced epithelialmesenchymal transition (EMT), enzyme-linked immunosorbent assay (ELISA) was performed to quantify changes in N-cadherin, E-cadherin, Vimentin, and Occludin levels in MCF-7 cells exposed to TGF-β1 for varying durations (0, 1.5, 2.5, 3.5, and 4.5 h), as shown in Fig. <ref type="figure" target="#fig_2">1A-D</ref>.</s><s>During the initial four time points (0-3.5 h), E-cadherin expression was progressively downregulated, while N-cadherin exhibited significant upregulation, demonstrating the characteristic "E/N-cadherin switch" that reflects core molecular events of EMT progression.</s><s>Specifically, the replacement of E-cadherin by N-cadherin in epithelial cells reduces intercellular adhesion strength and enhances migratory and invasive capabilities.</s><s>Concurrently, Vimentin levels continuously increased during this phase.</s><s>As an intermediate filament protein, Vimentin facilitates cytoskeletal remodeling, endowing cells with enhanced mechanical stability and motility.</s><s>In contrast, Occludin expression declined, leading to loosened intercellular tight junctions and further promoting the transition toward a mesenchymal phenotype.</s><s>However, at 4.5 h post-treatment, partial recovery of expression levels was observed for all four proteins.</s><s>This phenomenon may stem from negative feedback regulation triggered by sustained TGF-β1 stimulation through activation of non-canonical signaling pathways, or partial reversion to epithelial characteristics mediated by synergistic microenvironmental factors.</s><s>Notably, given the irreversible nature of epigenetic reprogramming during EMT, complete restoration of the original epithelial phenotype remains unlikely.</s><s>Complementary morphological observations (Fig. <ref type="figure" target="#fig_2">1E-I</ref>) revealed state-dependent phenotypic transitions: State i: displayed typical epithelial morphology with regular polygonal shapes and dense intercellular junctions (Fig. <ref type="figure" target="#fig_2">1E</ref>); State ii: exhibited cytoskeletal remodeling with spindle-like protrusions while maintaining cellular connections (Fig. <ref type="figure" target="#fig_2">1F</ref>); State iii: demonstrated elongated cell bodies, reduced contact areas, and enhanced filopodia formation (Fig. <ref type="figure" target="#fig_2">1G</ref>); State iv: showed free-floating cells with rounded morphology and diminished polarity, indicative of advanced mesenchymal transition (Fig. <ref type="figure" target="#fig_2">1H</ref>); State v: presented a metastable epithelial-like morphology with blurred organelle contours and reduced metabolic activity (Fig. <ref type="figure" target="#fig_2">1I</ref>).</s><s>These morphological alterations align temporally with the protein expression patterns, establishing cell shape characteristics as reliable indicators for EMT status assessment and potential invasiveness prediction, thereby providing morphological criteria for phenotypic evaluation during EMT processes.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Performance of deep learning model for morphological analysis</head><p><s>The effects of data augmentation applied to training set images are illustrated in Supplementary Fig. <ref type="figure" target="#fig_2">S1</ref>.</s><s>Enhanced statistical analysis in Fig. <ref type="figure" target="#fig_3">S2</ref> demonstrates a balanced data distribution across categories with minimal inter-state dataset disparities and appropriate bounding box dimensions, indicating robust generalization capability and stability of the model.</s><s>Upon feeding cell images of distinct phenotypic states into the constructed deep learning model, the output results (Fig. <ref type="figure" target="#fig_3">2A-E</ref> Y. <ref type="bibr">Yang et al. Biosensors and Bioelectronics 291 (2026)</ref> 118051 between individual cells and state i reference features, while states ii-v are differentiated through cyan, white, green, and navy-blue identifiers.</s><s>This dual-output architecture enables simultaneous EMT state classification and parametric invasion capability analysis.</s><s>The confusion matrix (Fig. <ref type="figure" target="#fig_3">2F</ref>) confirms high prediction accuracy across all five cellular states.</s><s>Subsequent evaluation using standard YOLO model metrics (Fig. <ref type="figure" target="#fig_3">2G</ref>) demonstrates superior performance under biologically challenging conditions.</s><s>Despite significant morphological heterogeneity and classification complexity, the model achieves mAP 50 values exceeding 95 % after 60 epochs, reflecting robust performance across varying IoU thresholds.</s><s>The precision and recall metrics gradually stabilized during later training phases, indicating that the model achieved a correct prediction and classification rate exceeding 96 % for cellular states, with high coincidence rate between the actual bounding boxes and the predicted bounding boxes indicates favorable prediction accuracy.</s></p><p><s>Comparative analysis with classical YOLO architectures (YOLOv5, YOLOv6, and YOLOv8) highlights the superiority of our model's optimized feature extraction mechanism in capturing critical cellular state information, delivering state-of-the-art object detection accuracy (Fig. <ref type="figure" target="#fig_4">S3</ref>, Table <ref type="table">S1</ref>).</s><s>Moreover, model validation results (Fig. <ref type="figure" target="#fig_5">S4</ref>) demonstrate that all performance metrics reach advanced levels, with the F1 score approaching the theoretical maximum, indicating an optimal balance between precision and recall.</s><s>Confidence threshold analysis reveals positive correlation between precision and threshold elevation, achieving 100 % accuracy at a threshold of 0.897.</s><s>In multiclass detection tasks, precision curves for all five target categories maintain stable upward trajectories, while recall curves exhibit expected inverse relationships with threshold increments, aligning with fundamental target detection principles.</s><s>PR curve analysis further validates model robustness, showing minimal precision fluctuations during recall enhancement while maintaining high-level stability.</s><s>These characteristics confirm the classifier's exceptional discriminative capacity across samples of varying detection complexities, substantiating its practical value in sophisticated biomedical image analysis.</s><s>Collectively, the YOLOv11 model demonstrates superior performance in single-CTC EMT state analysis and invasion potential quantification, outperforming comparable architectures in cellular feature interpretation and imagebased predictive analytics.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Assessing EMT state of CTC in whole blood</head><p><s>Cellular images from whole blood samples were processed through the constructed deep learning model for invasive capacity analysis of CTCs, with results displayed in Fig. <ref type="figure" target="#fig_4">3A-F</ref>.</s><s>The model demonstrated efficient and accurate identification of CTCs within complex hematological backgrounds, while simultaneously determining their EMT states and invasive capacities based on cellular morphological characteristics.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Assessing drug sensitivity of CTC</head><p><s>MCF-7 cells stimulated to state v by TGF-β1 were treated with four drugs, and the acquired cellular images were processed through the constructed deep learning model.</s><s>Drug efficacy results for cisplatin (Fig. <ref type="figure" target="#fig_5">4A</ref>), paclitaxel (Fig. <ref type="figure" target="#fig_5">4B</ref>), doxorubicin (Fig. <ref type="figure" target="#fig_5">4C</ref>), and rapamycin (Fig. <ref type="figure" target="#fig_5">4D</ref>) are illustrated.</s><s>Paclitaxel (Fig. <ref type="figure" target="#fig_5">4B</ref>) demonstrated the highest efficacy in reversing EMT, with treated cells predominantly exhibiting EMT-reversed phenotypes (states i, ii, and iii) and the highest proportion of epithelial-state cells, characterized by reconstructed polarity and regenerated intercellular junctions.</s><s>In contrast, rapamycin (Fig. <ref type="figure" target="#fig_5">4D</ref>) shows minimal EMT reversal, as most cells remain in state iv with sustained mesenchymal characteristics.</s><s>These findings validate the validity and applicability of the deep learning model for multi-drug screening and cellular drug sensitivity evaluation.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Comprehensive discussion</head><p><s>In this study, we established a deep learning-driven framework for non-invasive, label-free morphological profiling to quantify EMT states and predict drug sensitivity at single-cell resolution.</s><s>The principal innovation of our work lies in its capacity to dynamically assess EMT progression without the need for biomarkers and to successfully analyze rare CTCs within the complex background of whole blood.</s></p><p><s>Traditional techniques for evaluating EMT, such as immunofluorescence, Western blot, and qPCR, rely on the detection of biomolecular markers.</s><s>Although these methods provide molecular-level information, they require cell fixation, lysis, or labeling, which prevent real-time dynamic monitoring and non-invasive analysis.</s><s>In contrast, our approach enables continuous monitoring of the EMT process while preserving cell viability, offering a novel technical platform for investigating dynamic EMT transitions.</s></p><p><s>Existing morphological analysis based on computer vision often relied on hand-crafted features, which were limited in expressiveness and generalizability.</s><s>Although deep learning has been increasingly applied to cell classification and segmentation, most studies have focused on cell type identification or basic morphological parameter measurement.</s><s>To our knowledge, this is the first study to employ the YOLOv11 architecture for simultaneous EMT state classification and invasion capability assessment, providing interpretable outputs with high accuracy at single-cell resolution.</s><s>In addition, compared with cell segmentation methods based on U-Net or Mask R-CNN, our approach not only achieves cell segmentation but also accomplishes EMT state classification and quantitative invasion assessment, delivering more comprehensive functionality.</s><s>Furthermore, relative to traditional classification networks such as ResNet or Vision Transformer, YOLOv11 maintains high accuracy while offering superior real-time performance and multi-scale detection capabilities, making it more suitable for clinical translation.</s></p><p><s>The core advantages of our method are threefold: First, it enables truly label-free, non-invasive EMT state evaluation, avoiding the biases and cellular damage associated with labeling.</s><s>Second, it pioneers the application of an object detection architecture to EMT state analysis, providing simultaneous cell localization, state classification, and invasion capability assessment.</s><s>Finally, the method maintains high detection sensitivity even within whole blood environments, offering a novel solution for clinical CTC analysis.</s><s>Nevertheless, several limitations should be noted.</s><s>The current model was validated only on the MCF-7 cell line; future studies should include more cell types and primary patient samples.</s><s>Although we included five EMT states, the process in patient-derived tumors may exhibit greater heterogeneity.</s><s>Incorporating additional morphological features and temporal information could improve the model's generalizability.</s><s>Moreover, the current model does not integrate multi-modal data (e.g., gene expression or proteomics), which represents a promising future direction.</s><s>Despite these limitations, our method provides a novel label-free analytical tool for cancer metastasis research, demonstrating significant potential for deciphering EMT states in rare CTCs and predicting drug response.</s><s>Further validation in clinical samples and exploration of its integration with existing molecular biology techniques will be valuable next steps.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Conclusion</head><p><s>In this work, we established a deep learning-driven platform for noninvasive, real-time EMT state evaluation in single or rare CTCs using morphological profiling.</s><s>This method overcomes the limitations of conventional biomarker-dependent techniques by eliminating labeling, minimizing subjectivity, and resolving single-cell heterogeneity.</s><s>As a universal analytical tool, it holds promise for clinical applications in metastasis prediction, drug sensitivity testing, and adaptive treatment optimization across diverse cancer types.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head><p><s>Yiyao Yang: Writingoriginal draft, Formal analysis, Data curation.</s><s>Yuxin Guo: Writingoriginal draft, Investigation, Data curation.</s><s>Zhaoliang Wang: Supervision, Software, Resources.</s><s>Yifan Weng: Validation.</s><s>Tingting Hao: Project administration.</s><s>Qingqing Zhang: Funding acquisition, Conceptualization.</s><s>Shuihua Wang: Methodology, Funding acquisition, Conceptualization.</s><s>Zhiyong Guo: Writingreview &amp; editing, Supervision, Resources, Funding acquisition, Conceptualization.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc><div><p><s>) Drug intervention: Four chemotherapeutic agents were prepared as working solutions (calibrated to 10 mM): Platinum-based agent: Cisplatin; Microtubule stabilizer: Paclitaxel; Topoisomerase inhibitor: Doxorubicin; mTOR inhibitor: Rapamycin.</s><s>Equal volumes (50 μL) of drug solutions were added to designated culture dishes via parallel pipetting to achieve target final concentrations, respectively.</s><s>Post-administration, dishes were incubated at room temperature for 10 min to ensure complete drug diffusion across the cellular monolayer.</s><s>(3) Microscopic imaging: Time-lapse imaging was conducted by CKX53 inverted microscope to capture earlystage morphological alterations induced by drug exposure.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc><div><p><s>Scheme 1. Schematic diagram of deep learning-driven morphological analysis for assessing EMT state and drug sensitivity of single tumor cell.</s></p></div></figDesc><graphic coords="3,126.99,471.01,341.28,255.17" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Changes in protein expression levels of E-cadherin, N-cadherin, Vimentin, and Occludin during EMT: (A) E-cadherin, (B) N-cadherin, (C) Vimentin, and (D) Occludin.</s><s>Cell images of five states: (E) state i, (F) state ii, (G) state iii, (H) state iv, and (I) state v. Scale bar, 10 μm.</s></p></div></figDesc><graphic coords="4,77.39,55.41,440.50,292.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Deep learning model analysis of EMT states in five states: (A) state i, (B) state ii, (C) state iii, (D) state iv, and (E) state v. (F) Confusion matrix.</s><s>(G) Model performance metrics: Training-phase bounding box, classification, and dynamic feature losses; precision; recall; validation-phase bounding box, classification, and dynamic feature losses; average precision; mean average precision.</s><s>Scale bar: 10 μm.</s></p></div></figDesc><graphic coords="5,39.63,55.42,517.10,475.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Deep learning model for invasive capacity quantification of CTC in whole blood samples.</s><s>Scale bar: 10 μm.</s></p></div></figDesc><graphic coords="6,39.63,55.42,516.96,232.13" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Deep learning model for drug sensitivity assessment: (A) Cisplatin, (B) Paclitaxel, (C) Doxorubicin, (D) Rapamycin.</s><s>Scale bar: 10 μm.</s></p></div></figDesc><graphic coords="6,77.39,325.43,440.50,296.21" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p><s>This work was financially supported by <rs type="funder">National Natural Science Foundation of China</rs> (<rs type="grantNumber">82273681</rs>), <rs type="programName">Basic Research Program of Jiangsu</rs> (<rs type="grantNumber">BK20241815</rs>) and <rs type="funder">Ningbo Natural Science Foundation</rs> (<rs type="grantNumber">2024J476</rs>).</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_fxAaXnv">
+					<idno type="grant-number">82273681</idno>
+					<orgName type="program" subtype="full">Basic Research Program of Jiangsu</orgName>
+				</org>
+				<org type="funding" xml:id="_G6ys3VT">
+					<idno type="grant-number">BK20241815</idno>
+				</org>
+				<org type="funding" xml:id="_YZTvCvf">
+					<idno type="grant-number">2024J476</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data and code availability</head><p><s>Data are available on request.</s><s>Code and raw data relevant to data analysis in this study is available at GitHub (<ref type="url" target="https://github.com/NBUGuozy/EMT">https://github.com/NBUGuozy/EMT</ref>)</s><s>and Zenodo (<ref type="url" target="https://doi.org/10.5281/zenodo.17047914">https://doi.org/10.5281/zenodo.17047914</ref>).</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supplementary data</head><p><s>Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.bios.2025.118051">https://doi.  org/10.1016/j.bios.2025.118051</ref>.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Balagopal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Morgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Weng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dohopolski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Barkousaraie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Gonzalez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Garant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hannan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jiang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.media.2021.102101</idno>
+		<ptr target="https://doi.org/10.1016/j.media.2021.102101" />
+	</analytic>
+	<monogr>
+		<title level="j">Med. Image Anal</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page">102101</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Calderaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ghaffari Laleh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Maille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Favre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pujals</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Klein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bazille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Heij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Uguen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Luedde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Di Tommaso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Beaufrère</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Chatain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gastineau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nguyen-Canh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Thi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gnemmi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Graham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Charlotte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wendum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Allende</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Aucejo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Diaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rivière</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Herrero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Evert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Calvisi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Augustin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Q</forename><surname>Leow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H W</forename><surname>Leung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Boleslawski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>François</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W H</forename><surname>Cha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Forner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Reig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Allaire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Scatton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chatelain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Boulagnon-Rombi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sturm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Menahem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Frouin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tougeron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tournigand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kempf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ningarhari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Michalak-Provost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gopal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Brustia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Vibert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Schulze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Rüther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Weidemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rhaiem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Pawlotsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Luciani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mulé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Laurent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Amaddeo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Regnault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>De Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sempoux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Navale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Westerhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C L</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bednarsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gouw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Guettier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lequoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Harada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sripongpun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wetwittayaklang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Loménie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tantipisit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kaewdech</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Paradis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Caruso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Kather</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-023-43749-3</idno>
+		<ptr target="https://doi.org/10.1038/s41467-023-43749-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">8290</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Castaneda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hollander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Kuburich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Mani</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.semcancer.2022.10.006</idno>
+		<ptr target="https://doi.org/10.1016/j.semcancer.2022.10.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Semin. Cancer Biol</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="17" to="31" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Christiansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Rajasekaran</surname></persName>
+		</author>
+		<idno type="DOI">10.1158/0008-5472.Can-06-0410</idno>
+		<ptr target="https://doi.org/10.1158/0008-5472.Can-06-0410" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="8319" to="8326" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Courtiol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Maussion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moarii</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pronier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pilcer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sefta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Manceron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Toldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zaslavskiy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Le Stang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Girard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Elemento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Nicholson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Blay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Galateau-Sallé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wainrib</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Clozel</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41591-019-0583-3</idno>
+		<ptr target="https://doi.org/10.1038/s41591-019-0583-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1519" to="1525" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Diamantopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Castro-Giner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Aceto</surname></persName>
+		</author>
+		<idno type="DOI">10.1084/jem.20200356</idno>
+		<ptr target="https://doi.org/10.1084/jem.20200356" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Med</title>
+		<imprint>
+			<biblScope unit="volume">217</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<date type="published" when="2020">2020. 20200356</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Drug resist</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Erin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grahovac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Brozovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Efferth</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.drup.2020.100715</idno>
+		<ptr target="https://doi.org/10.1016/j.drup.2020.100715" />
+	</analytic>
+	<monogr>
+		<title level="j">Update</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page">100715</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ertl-Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Khalvati</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/neuonc/noab249</idno>
+		<ptr target="https://doi.org/10.1093/neuonc/noab249" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuro Oncol</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="300" to="301" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kang</surname></persName>
+		</author>
+		<idno type="DOI">10.1158/0008-5472.Can-21-3302</idno>
+		<ptr target="https://doi.org/10.1158/0008-5472.Can-21-3302" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="issue">23</biblScope>
+			<biblScope unit="page" from="5800" to="5802" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gagnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mastorakos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Goodwill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Beaumont</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Conlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Seibert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hattangandi-Gluth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kesari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schulte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Piccioni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Farid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rudie</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/neuonc/noad179.0726</idno>
+		<ptr target="https://doi.org/10.1093/neuonc/noad179.0726" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuro Oncol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="191" to="192" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. ment_5</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ganesh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Massague</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41591-020-01195-4</idno>
+		<idno>41591-020-01195-4</idno>
+		<ptr target="https://doi.org/10.1038/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="34" to="44" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Shan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Yi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jamanetworkopen.2022.25608</idno>
+		<ptr target="https://doi.org/10.1001/jamanetworkopen.2022.25608" />
+	</analytic>
+	<monogr>
+		<title level="j">JAMA Netw. Open</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">2225608</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gerashchenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Denisov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pautova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zavyalova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cherdyntseva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Perelmuter</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/annonc/mdw393.06</idno>
+		<ptr target="https://doi.org/10.1093/annonc/mdw393.06" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="545" to="551" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. 6</note>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Taira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nashimoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kumatani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shiku</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.analchem.4c04204</idno>
+		<ptr target="https://doi.org/10.1021/acs.analchem.4c04204" />
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chem</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="312" to="318" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Islam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xiong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.xcrm.2023.101146</idno>
+		<ptr target="https://doi.org/10.1016/j.xcrm.2023.101146" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep. Med</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">101146</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">G</forename><surname>Jinesh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Brohl</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41392-022-01132-6</idno>
+		<idno>41392-022-01132-6</idno>
+		<ptr target="https://doi.org/10.1038/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Signal Transduct. Targeted Ther</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">296</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><surname>Khanbabaei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ebrahimi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>García-Rodríguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ghasemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pourghadamyari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mohammadi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Kristensen</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13046-022-02488-x</idno>
+		<ptr target="https://doi.org/10.1186/s13046-022-02488-x" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Clin. Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">278</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ryba</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12943-024-02069-w</idno>
+		<ptr target="https://doi.org/10.1186/s12943-024-02069-w" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">154</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Goodale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Postenka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Lowes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Allan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10585-020-10070-y</idno>
+		<ptr target="https://doi.org/10.1007/s10585-020-10070-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Exp. Metastasis</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="97" to="108" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Jang</surname></persName>
+		</author>
+		<idno type="DOI">10.3350/cmh.2021.0394</idno>
+		<ptr target="https://doi.org/10.3350/cmh.2021.0394" />
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Mol. Hepatol</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="754" to="772" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Riedt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goossens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Carrillo García</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Szczepanski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brandes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Pieters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Dobrosch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Gütgemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Farla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Radaelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hulpiau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mallela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fröhlich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>La Starza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Matteucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Brossart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mecucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Huylebroeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Janzen</surname></persName>
+		</author>
+		<idno type="DOI">10.1182/blood-2016-05-714659</idno>
+		<ptr target="https://doi.org/10.1182/blood-2016-05-714659" />
+	</analytic>
+	<monogr>
+		<title level="j">Blood</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="460" to="472" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">W</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Y</forename><surname>Qian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Y</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Westover</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">X</forename><surname>Xu</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13046-021-02006-5</idno>
+		<ptr target="https://doi.org/10.1186/s13046-021-02006-5" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Clin. Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">220</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41587-023-02038-6</idno>
+		<ptr target="https://doi.org/10.1038/s41587-023-02038-6" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page">1521</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">H F</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.devcel.2018.05.033</idno>
+		<ptr target="https://doi.org/10.1016/j.devcel.2018.05.033" />
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Cell</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="663" to="665" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Hsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">G</forename><surname>Zaorsky</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-024-45307-x</idno>
+		<ptr target="https://doi.org/10.1038/s41467-024-45307-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">1519</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">E</forename><surname>Moen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bannon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kudo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Graf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Covert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Van Valen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41592-019-0403-1</idno>
+		<ptr target="https://doi.org/10.1038/s41592-019-0403-1" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1233" to="1246" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nakaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sheng</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.canlet.2013.02.037</idno>
+		<ptr target="https://doi.org/10.1016/j.canlet.2013.02.037" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Lett</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="9" to="15" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nurmagambetova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Mustyatsa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saidova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Vorobjev</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-023-48279-y</idno>
+		<ptr target="https://doi.org/10.1038/s41598-023-48279-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">22164</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carbini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Moreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Maki</surname></persName>
+		</author>
+		<idno type="DOI">10.1200/jco.2017.74.9523</idno>
+		<ptr target="https://doi.org/10.1200/jco.2017.74.9523" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="210" to="216" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">I</forename><surname>Pastushenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Blanpain</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tcb.2018.12.001</idno>
+		<ptr target="https://doi.org/10.1016/j.tcb.2018.12.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="212" to="226" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Puchinskaya</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/annonc/mdz413.040</idno>
+		<ptr target="https://doi.org/10.1093/annonc/mdz413.040" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. 7), vii11</note>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Puchinskaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Prokopenia</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.annonc.2020.08.178</idno>
+		<ptr target="https://doi.org/10.1016/j.annonc.2020.08.178" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. 4), S252</note>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Qian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Mei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s40880-017-0206-7</idno>
+		<ptr target="https://doi.org/10.1186/s40880-017-0206-7" />
+	</analytic>
+	<monogr>
+		<title level="j">Chin. J. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page">38</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M B</forename><surname>Quinsgaard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Korsnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Korsnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Moestue</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.yexcr.2024.113993</idno>
+		<ptr target="https://doi.org/10.1016/j.yexcr.2024.113993" />
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Cell Res</title>
+		<imprint>
+			<biblScope unit="volume">437</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">113993</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Semin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Saitoh</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.semcancer.2023.10.001</idno>
+		<ptr target="https://doi.org/10.1016/j.semcancer.2023.10.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Biol</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="21" to="29" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sandino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Verma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Becerra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Romero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tiwari</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/neuonc/noab196.806</idno>
+		<ptr target="https://doi.org/10.1093/neuonc/noab196.806" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuro Oncol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="202" to="203" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. ment_6</note>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Savagner</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/annonc/mdq292</idno>
+		<ptr target="https://doi.org/10.1093/annonc/mdq292" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="89" to="92" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Serrano-Gomez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maziveyi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Alahari</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12943-016-0502-x</idno>
+		<ptr target="https://doi.org/10.1186/s12943-016-0502-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Simeonov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Byrns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Norgard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">Z</forename><surname>Stanger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shendure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mckenna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Lengner</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ccell.2021.05.005</idno>
+		<ptr target="https://doi.org/10.1016/j.ccell.2021.05.005" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1150" to="1162" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Venugopal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Singh</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.pharmthera.2017.08.009</idno>
+		<ptr target="https://doi.org/10.1016/j.pharmthera.2017.08.009" />
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol. Ther</title>
+		<imprint>
+			<biblScope unit="volume">182</biblScope>
+			<biblScope unit="page" from="80" to="94" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">F</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Sui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Nemeth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41591-024-02915-w</idno>
+		<ptr target="https://doi.org/10.1038/s41591-024-02915-w" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1309" to="1319" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Ulianova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Sagakyants</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Novikova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Nepomnyashchaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Chernikova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Bakulina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Pushkareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Dzhenkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Shaposhnikov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Kolesnikov</surname></persName>
+		</author>
+		<idno type="DOI">10.1200/JCO.2021.39.15_suppl.e16028</idno>
+		<ptr target="https://doi.org/10.1200/JCO.2021.39.15_suppl.e16028" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">15</biblScope>
+			<biblScope unit="page">16028</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vermeulen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pagès-Gallego</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kester</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E G</forename><surname>Kranendonk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wesseling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Verburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>De Witt Hamer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Kooi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Dankmeijer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Van Der Lugt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Van Baarsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Hoving</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B J</forename><surname>Tops</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>De Ridder</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41586-023-06615-2</idno>
+		<ptr target="https://doi.org/10.1038/s41586-023-06615-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">622</biblScope>
+			<biblScope unit="issue">7984</biblScope>
+			<biblScope unit="page" from="842" to="849" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Whitney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Giger</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JPROC.2019.2950187</idno>
+		<ptr target="https://doi.org/10.1109/JPROC.2019.2950187" />
+		<title level="m">Proc. IEEE</title>
+		<meeting>IEEE</meeting>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="163" to="177" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Lawrence</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Ma</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tips.2020.10.004</idno>
+		<ptr target="https://doi.org/10.1016/j.tips.2020.10.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends Pharmacol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1050" to="1065" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhou</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13046-016-0298-y</idno>
+		<ptr target="https://doi.org/10.1186/s13046-016-0298-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Clin. Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page">26</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Zeune</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Boink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Van Dalum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nanou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>De Wit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Andree</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Swennenhuis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Van Gils</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W M M</forename><surname>Terstappen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Brune</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s42256-020-0153-x</idno>
+		<ptr target="https://doi.org/10.1038/s42256-020-0153-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="124" to="133" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Stuelten</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.semcancer.2024.04.001</idno>
+		<ptr target="https://doi.org/10.1016/j.semcancer.2024.04.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Semin. Cancer Biol</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Powell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Roarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Stossi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Strempfl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Toneff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Mani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rosen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-021-24545-3</idno>
+		<ptr target="https://doi.org/10.1038/s41467-021-24545-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">4262</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

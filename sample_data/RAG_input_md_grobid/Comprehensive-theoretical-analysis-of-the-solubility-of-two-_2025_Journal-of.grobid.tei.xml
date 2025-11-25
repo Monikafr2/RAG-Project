@@ -1,0 +1,1517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Comprehensive theoretical analysis of the solubility of two benzodiazepine drugs in supercritical solvent; thermodynamic and advanced machine learning approaches</title>
+				<funder ref="#_tfKfdJx">
+					<orgName type="full">University Higher Education Fund</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-26">26 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Enwa</forename><forename type="middle">Felix</forename><surname>Oghenemaro</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmaceutical Microbiology</orgName>
+								<orgName type="department" key="dep2">Faculty of Pharmacy</orgName>
+								<orgName type="institution">Delta State University</orgName>
+								<address>
+									<addrLine>PMB 1 Abraka Delta State</addrLine>
+									<country key="NG">Nigeria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tawfeeq</forename><surname>Alghazali</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution">The Islamic University in Najaf</orgName>
+								<address>
+									<country key="IQ">Iraq</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Subasini</forename><surname>Uthirapathy</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Pharmacy Department</orgName>
+								<orgName type="institution">Tishk International University</orgName>
+								<address>
+									<settlement>Erbil</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hardik</forename><surname>Doshi</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Computer Engineering</orgName>
+								<orgName type="department" key="dep2">Faculty of Engineering &amp; Technology</orgName>
+								<orgName type="institution" key="instit1">Marwadi University Research Center</orgName>
+								<orgName type="institution" key="instit2">Marwadi University</orgName>
+								<address>
+									<settlement>Rajkot</settlement>
+									<region>Gujarat</region>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Irfan</forename><surname>Ahmad</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="laboratory">Central Labs</orgName>
+								<orgName type="institution">King Khalid University</orgName>
+								<address>
+									<addrLine>AlQura&apos;a</addrLine>
+									<postBox>P.O. Box 960</postBox>
+									<settlement>Abha</settlement>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Department of Clinical Laboratory Sciences</orgName>
+								<orgName type="department" key="dep2">College of Applied Medical Sciences</orgName>
+								<orgName type="institution">King Khalid University</orgName>
+								<address>
+									<settlement>Abha</settlement>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Raja Praveen</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Department of Computer Science and Engineering</orgName>
+								<orgName type="department" key="dep2">School of Engineering and Technology</orgName>
+								<orgName type="institution">JAIN (Deemed to be University</orgName>
+								<address>
+									<settlement>Bangalore</settlement>
+									<region>Karnataka</region>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Anirudh</forename><surname>Gupta</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department">NIMS School of Allied Sciences and Technology</orgName>
+								<orgName type="institution">NIMS University Rajasthan</orgName>
+								<address>
+									<postCode>303121</postCode>
+									<settlement>Jaipur</settlement>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Deeksha</forename><surname>Verma</surname></persName>
+							<affiliation key="aff9">
+								<orgName type="department">Department of Computer Science and Engineering</orgName>
+								<orgName type="institution" key="instit1">Chandigarh Engineering College</orgName>
+								<orgName type="institution" key="instit2">Chandigarh Group of Colleges-Jhanjeri</orgName>
+								<address>
+									<postCode>140307</postCode>
+									<settlement>Mohali Punjab</settlement>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Abhinav</forename><surname>Kumar</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="department">Department of Nuclear and Renewable Energy</orgName>
+								<orgName type="institution">Ural Federal University Named after the First President of Russia Boris Yeltsin</orgName>
+								<address>
+									<postCode>620002</postCode>
+									<settlement>Ekaterinburg</settlement>
+									<country key="RU">Russia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff11">
+								<orgName type="department">Centre for Research Impact &amp; Outcome</orgName>
+								<orgName type="institution" key="instit1">Chitkara University Institute of Engineering and Technology</orgName>
+								<orgName type="institution" key="instit2">Chitkara University</orgName>
+								<address>
+									<postCode>140401</postCode>
+									<settlement>Rajpura</settlement>
+									<region>Punjab</region>
+									<country key="IN">India</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ahmed</forename><surname>Hjazi</surname></persName>
+							<affiliation key="aff12">
+								<orgName type="department" key="dep1">Department of Medical Laboratory</orgName>
+								<orgName type="department" key="dep2">College of Applied Medical Sciences</orgName>
+								<orgName type="institution">Princse Sattam bin Abdulaziz University</orgName>
+								<address>
+									<postCode>11942</postCode>
+									<settlement>Al-Kharj</settlement>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="institution">Kurdistan Region</orgName>
+								<address>
+									<country key="IQ">Iraq</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Comprehensive theoretical analysis of the solubility of two benzodiazepine drugs in supercritical solvent; thermodynamic and advanced machine learning approaches</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Journal of Molecular Liquids</title>
+						<title level="j" type="abbrev">Journal of Molecular Liquids</title>
+						<idno type="ISSN">0167-7322</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">434</biblScope>
+							<biblScope unit="page">128000</biblScope>
+							<date type="published" when="2025-06-26">26 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">4FEE8C573CEB7254CE3AE0C9E811B749</idno>
+					<idno type="DOI">10.1016/j.molliq.2025.128000</idno>
+					<note type="submission">Received 11 February 2025; Received in revised form 28 May 2025; Accepted 18 June 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Solubility Supercritical CO 2 Benzodiazepine Thermodynamic models Machine learning</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>The pharmaceutical industry is showing growing interest in exploring supercritical CO₂ techniques to develop advanced drug delivery systems.</s><s>In this regard, assessing the solubility of drugs in supercritical CO₂ under different conditions is a vital parameter.</s><s>In this study, the solubility of two benzodiazepine family drugs, diazepam and alprazolam, in supercritical CO₂ was theoretically assessed using two distinct thermodynamic approaches; the SRK model, which treats supercritical CO₂ as a gas, and the regular solution model, which considers supercritical CO₂ as a liquid and incorporates various expressions for the solubility parameter.</s><s>Furthermore, machine learning models, including MLP with various training algorithm, GPR and KNN, were employed to predict the solubility of these drugs.</s><s>The accuracy of the models for each medicine is validated by comparing their results with previously published experimental solubility data.</s><s>It was demonstrated that both thermodynamic models successfully model the solubility of these drugs in supercritical CO₂.</s><s>The SRK model yielded mean AARD values of 10.36 for diazepam and 3.15 for alprazolam, while the regular solution model, using a specific expression for the solubility parameter, provided the best fit to the experimental results, with mean AARD values of 4.69 for diazepam and 6.97 for alprazolam.</s><s>Also, it was demonstrated that all intelligent models achieved the highest performance in predicting the solubility of diazepam and alprazolam in supercritical CO₂.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Numerous studies have confirmed the significant role of pharmaceutical solubility in the body's aqueous environment on the drug therapeutic effectiveness, influencing its absorption, distribution, and overall efficacy <ref type="bibr" target="#b0">[1]</ref>.</s><s>Enhancing a drug solubility can improve its effectiveness and safety by making it easier for the body to absorb.</s><s>This often allows for lower doses to achieve the same therapeutic effect, thereby reducing the risk of side effects and toxicity.</s><s>Solubility enhancement is crucial in drug formulation and development.</s><s>Reducing pharmaceutical particle size to the micro or nano scale is particularly noteworthy among the proposed methods, with support from the Noyes <ref type="bibr" target="#b1">[2]</ref> and Ostwald <ref type="bibr" target="#b2">[3]</ref> theories.</s><s>Traditional methods for particle size reduction, such as freeze-drying, milling, and anti-solvent precipitation, face several drawbacks, including high costs, large quantities of organic solvents, high energy consumption, alterations to the original compound properties, inconsistent particle size distribution, and potential mechanical and thermal degradation.</s><s>These limitations constrain their application in the pharmaceutical industry, highlighting the need for cleaner and more efficient alternatives.</s></p><p><s>Supercritical methods provide key advantages such as precise solubility control through temperature and pressure adjustments, mild operating conditions essential for temperature-sensitive compounds, and the production of high-purity medicinal compounds with consistent morphology <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref>.</s><s>These benefits are driving the growing use of these methods in diverse areas of the medicinal industry.</s><s>Supercritical CO 2 is widely regarded as the most popular supercritical fluid due to its advantageous properties, such as safety, affordability, non-toxicity, accessibility, environmental friendliness, and relatively mild critical conditions <ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref>.</s></p><p><s>In most supercritical processes, supercritical CO 2 can fulfill two key roles; acting as a solvent for soluble solutes and functioning as an antisolvent for poorly soluble solutes <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref>.</s><s>Consequently, the solubility of the desired pharmaceutical ingredient in supercritical CO 2 is a crucial parameter that must be determined to effectively design a supercritical method <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b13">14]</ref>.</s><s>However, determining this factor in the laboratory, especially at different temperatures and pressures, is a challenging, time-consuming, and expensive task, which can constrain the practical application of supercritical methods.</s></p><p><s>To address this challenge, a variety of theoretical approaches have been developed to assess and predict the supercritical solubility of different materials under various operating conditions.</s><s>These include, (1) Density-based semi-empirical models establish a relationship between solubility and temperature, pressure, and the density of the supercritical solvent, with the density being influenced by the temperature and pressure conditions.</s><s>These models, available in various forms with different numbers of fitting parameters, are among the most widely used and versatile methods successfully used to correlate the supercritical solubility of different substances <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref>.</s><s>(2) Depending on the equilibrium established between the solute and supercritical CO 2 , a range of thermodynamic approaches can be applied to investigate and analyze this equilibrium process, providing insights into solubility and system behavior.</s><s>For this purpose, two different perspectives have been proposed <ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref>.</s><s>(2a) Some researchers treat supercritical CO 2 as a gas and develop fugacity coefficient-based models, where the solute fugacity coefficient is determined using various equations of state (EoSs), which are categorized into cubic and non-cubic types.</s><s>Cubic EoSs, such as the Soave-Redlich-Kwong (SRK) and Peng-Robinson (PR) models, are represented as cubic functions of molar volume, while non-cubic EoSs are based on the statistical associating fluid theory (SAFT), including models like perturbed chain SAFT (PC-SAFT) and perturbed chain polar SAFT (PCP-SAFT).</s><s>(2b) Alternatively, some researchers consider supercritical CO 2 as a liquid and develop activity coefficient-based models, determining the solute activity coefficient using different thermodynamic approaches, such as UNIQUAC and Wilson.</s><s>(3) Intelligent predictive models and machine learning techniques, which are generally more advanced and efficient than earlier models, have been used to predict the solubility of various pharmaceuticals in supercritical CO 2 , considering pressure and temperature inputs.</s><s>There is no established guideline for pinpointing the most accurate model.</s><s>To identify the best model, it is essential to perform a detailed comparison between the model results and experimental data <ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref>.</s></p><p><s>The main objective of this study is to conduct a comprehensive theoretical assessment of drug solubility in supercritical CO 2 using various thermodynamic and machine learning methods.</s><s>Two medications, diazepam and alprazolam, from the benzodiazepine family, were selected for this study.</s><s>They are commonly administered orally and are used to manage panic attacks, generalized anxiety, and depression.</s></p><p><s>Both the mentioned drugs fall under BCS (Biopharmaceutical Classification System) Class II, where they experience problems with poor solubility and low bioavailability.</s><s>The physical properties and chemical structure of these drugs are presented in Table <ref type="table" target="#tab_0">1</ref>.</s><s>The solubility of diazepam in supercritical CO 2 has already been measured under 45 conditions (308 K -348 K, 122 bar -355 bar) <ref type="bibr" target="#b23">[24]</ref>, while that of alprazolam has been measured under 28 conditions (308 K -338 K, 120 bar -300 bar) <ref type="bibr" target="#b24">[25]</ref>.</s><s>However, a thorough theoretical analysis has not yet been conducted, and existing theoretical studies are typically limited to a few basic semi-empirical models.</s></p><p><s>This study aims to perform a comprehensive theoretical analysis of the solubility of these drugs in supercritical CO₂.</s><s>This study utilizes two thermodynamic models, including the SRK equation of state (EoS) for gas-solid equilibrium and the regular solution model for liquid-solid equilibrium.</s><s>Additionally, it incorporates predictive machine learning techniques, including feed-forward multilayer perceptron (MLP), gaussian process regression (GPR), and k-nearest neighbors (KNN) with political optimizer (PO).</s><s>The accuracy of the models was assessed by comparing their outputs to previously published experimental data.</s></p><formula xml:id="formula_0">-chloro-1,3-dihydro-1-methyl-5-phenyl-2H-1,4-benzodiazepin-2- one 8-chloro-1-methyl-6-phenyl-4H-triazolo[4,3-a] [1,4] benzodiazepine</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Thermodynamic methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Solid -gas equilibrium thermodynamic model (SRK-EoS)</head><p><s>Determining solute solubility in supercritical CO₂ using different EoSs is based on the equilibrium condition that the fugacity of the solute in the solvent phase must equal its fugacity in the solid phase.</s><s>Thus, the equilibrium solubility (y s ) was derived using Eq. 1, based on assumptions such as incompressibility, pressure-independent molar volume, purity, low vapor pressure of the solute, and the insolubility of supercritical CO₂ in the solute.</s></p><formula xml:id="formula_1">y s = P sub s ϕ sat s P ϕ s exp ( v s ( P -P sub s ) RT )<label>(1)</label></formula><p><s>Using this relationship, the solubility can be computed at the desired pressure (P) and temperature (T), where v s is the solute molar volume, ϕ sat s is the solute saturation fugacity coefficient (assumed to be unity due to the low sublimation pressure of the solute), and ϕ s is the solute fugacity coefficient in the supercritical CO₂ phase, which is calculated using the following relationship based on the SRK-EoS.</s></p><formula xml:id="formula_2">RTlnϕ i = -RTln PV RT + ∫ ∞ V [ ( ∂P ∂n i ) T,V,n j ∕ =n i - RT V ] dV (2)</formula><p><s>The complete form of the SRK-EoS formula is <ref type="bibr" target="#b25">[26]</ref>:</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Solid-liquid equilibrium thermodynamic model (Regular solution model)</head><p><s>The equilibrium solubility of a solute (y s ), where the supercritical CO 2 behaves as a liquid and solubility is extremely low, can be determined using the activity coefficient of the solute at infinite dilution ( γ ∞ s ) , as expressed by the following eq.</s><s><ref type="bibr" target="#b27">[28]</ref>:</s></p><formula xml:id="formula_3">y s = f Solid s γ ∞ s f Supercritical CO2 s (<label>4</label></formula><formula xml:id="formula_4">)</formula><p><s>The ratio of solute fugacity in the solid phase to that in the supercritical CO₂ phase</s></p><formula xml:id="formula_5">( f Solid s f Supercritical CO 2 s</formula><p><s>) is described as a function of the solute enthalpy of melting (ΔH m ), melting point (T m ), and the heat capacity difference between the supercritical and solid phases ( ΔC p ) .</s><s>Assuming a constant ΔC p , the relationship becomes: ln</s></p><formula xml:id="formula_6">( f Solid s f Supercritical CO2 s ) = -ΔH m R ( 1 T - 1 T m ) + ΔC p R ln ( T T m ) - ΔC p RT ( T -T m T )<label>(5)</label></formula><p><s>By neglecting ΔC p , y s can be obtained through the following simplified relationship:</s></p><formula xml:id="formula_7">y s = 1 γ ∞ s exp ( ΔH m R ( 1 T m - 1<label>T</label></formula><p><s>) )</s></p><p><s>In this case, the regular solution model, in conjunction with the Flory-Huggins theory, is utilized to determine γ ∞ s , which can be defined as a function of the molar volume (ν) and the solubility parameter (δ) of both the supercritical CO 2 and the solute, as follows <ref type="bibr" target="#b26">[27]</ref>:</s></p><formula xml:id="formula_9">ln γ ∞ s = ν s RT ( δ supercritical CO2 -δ s ) 2 + 1 - ν s ν supercritical CO2 + ln ( ν s ν supercritical CO2 )<label>(7)</label></formula><p><s>Combining Eq. 6 and Eq.</s><s>7:</s></p><formula xml:id="formula_10">lny s = ΔH m R ( 1 T m - 1 T ) - ν s RT ( δ supercritical CO2 -δ s ) 2 -1 + ( ν s ν supercritical CO2 ) -ln ( ν s ν supercritical CO2 )<label>(8)</label></formula><p><s>The parameter δ supercritical CO2 is obtained through the following relationship using reference parameters, including δ dref = 15.6 MPa 0.5 , v ref = 39.13 cm 3 .mol -</s><s> , δ pref = 5.2 MPa 0.5 , δ href = 5.8 MPa 0.5 , and T ref = 298.15</s><s>K <ref type="bibr" target="#b27">[28]</ref>.</s></p><formula xml:id="formula_11">δ 2 supercritical CO2 = ⎡ ⎢ ⎢ ⎢ ⎣ δ dref ( ν ref ν supercritical CO 2 ) -1.25 ⎤ ⎥ ⎥ ⎥ ⎦ 2 + ⎡ ⎢ ⎢ ⎢ ⎣ δ pref ( ν ref ν supercritical CO 2 ) -0.5 ⎤ ⎥ ⎥ ⎥ ⎦ 2 + ⎡ ⎢ ⎢ ⎢ ⎢ ⎣ δ href exp ( -1.32 × 10 -3 ( T ref -T ) -ln ( ν ref ν supercritical CO 2 ) 0.5 ) ⎤ ⎥ ⎥ ⎥ ⎥ ⎦ 2<label>(9)</label></formula><p><s>Various formulations based on the reduced density of CO₂ (ρ r,supercritical CO2 ) have been proposed to determine δ s , as follows <ref type="bibr" target="#b28">[29]</ref>:</s></p><formula xml:id="formula_12">δ s = A + Bρ r,supercritical CO2 (<label>10</label></formula><formula xml:id="formula_13">)</formula><formula xml:id="formula_14">δ s = A + Bρ C r,supercritical CO2 (11)</formula><formula xml:id="formula_15">P = RT ν -b - a(T) ν(ν + b) ⎧ ⎪ ⎪ ⎪ ⎨ ⎪ ⎪ ⎪ ⎩ a(T) = 0.42747R 2 T 2 c P c [ 1 + ( 0.480 + 1.574ω -0.176ω 2 )( 1 -T 0.5 r ) ) ] 2 b = 0.08664RT c P c</formula><p><s>(3)</s></p><formula xml:id="formula_16">δ s = A + Bρ r,supercritical CO2 + Cρ 2 r,supercritical CO2<label>(12)</label></formula><formula xml:id="formula_17">δ s = A + Bρ r,supercritical CO2 + C T (13)</formula><p><s>here, A, B, and C are the fitting parameters.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Estimating the physicochemical properties of diazepam and alprazolam</head><p><s>As outlined in the relationships presented in Sections 2.1 and 2.2, certain properties of the solute must be known to determine its solubility in supercritical CO 2 .</s><s>These properties include the acentric factor (ω), critical temperature (T c ), critical pressure (P c ), sublimation pressure (P sub ), molar volume (v s ), and heat of fusion (H f ), which must be determined using different group contribution methods.</s></p><p><s>The Marrero -Gani method <ref type="bibr" target="#b29">[30]</ref> was chosen to determine T c , P c , and H f for diazepam and alprazolam, as it has been successfully applied to estimate these properties for various drugs, such as azathioprine <ref type="bibr" target="#b30">[31]</ref>, imatinib mesylate <ref type="bibr" target="#b31">[32]</ref>, minoxidil <ref type="bibr" target="#b32">[33]</ref>, febuxostat and chlorpromazine <ref type="bibr" target="#b33">[34]</ref>, repaglinide <ref type="bibr" target="#b34">[35]</ref>, gemifloxacin <ref type="bibr" target="#b35">[36]</ref>, metformin <ref type="bibr" target="#b22">[23]</ref>, levetiracetam <ref type="bibr" target="#b36">[37]</ref>, montelukast <ref type="bibr" target="#b37">[38]</ref>, zolpidem <ref type="bibr" target="#b38">[39]</ref>, among others.</s><s>The Immirzi-Perini procedure <ref type="bibr" target="#b39">[40]</ref>, recognized as one of the most reliable methods for estimation of v s <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b17">18,</ref><ref type="bibr" target="#b40">41]</ref>, was chosen to determine this parameter for the selected drugs.</s><s>The Edmister's method <ref type="bibr" target="#b41">[42]</ref> was chosen to determine the ω factor for the desired drugs, as it has already been used effectively to estimate this property for substances such as sodium valproate <ref type="bibr" target="#b42">[43]</ref>, minoxidil <ref type="bibr" target="#b32">[33]</ref>, yellow 2G <ref type="bibr" target="#b10">[11]</ref>, and gemifloxacin <ref type="bibr" target="#b35">[36]</ref>.</s><s>Additionally, for the estimation of P sub , the Mackay et al. <ref type="bibr" target="#b43">[44]</ref> approach was chosen due to its reliability and ease of use, as outlined below:</s></p><formula xml:id="formula_18">lnP sub = -(4.4 + lnT b ) [ 1.803 ( T b T -<label>1</label></formula><formula xml:id="formula_19">) -0.803ln ( T b T ) ] -6.8 ( T m T -1 )<label>(14)</label></formula><p><s>In this relationship, T b and T m are the boiling and melting points of the desired substance.</s><s>The properties estimated for diazepam and alprazolam are listed in Table <ref type="table" target="#tab_1">2</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Machine learning methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">MLP model</head><p><s>The artificial neural network (ANN) is a well-known machine learning method that effectively models nonlinear relationships by emulating the structure and function of biological neural networks.</s><s>It comprises multiple neurons acting as computational units, organized into three layers: an input layer, with neurons corresponding to the independent variables; an output layer, where the number of neurons matches the dependent variables; and at least one hidden layer in between, with an adjustable number of neurons that must be optimized.</s><s>The feed-forward multilayer perceptron (MLP) is one of the most established and widely recognized ANN architectures, frequently chosen for its reliability in accurately predicting the solubility of various medicines in supercritical solvent <ref type="bibr" target="#b46">[47]</ref>.</s><s>In this network, the output of each neuron serves as the input for the next layer, processed through a nonlinear transfer function (f) applied to the sum of its bias (β j ) and weighted inputs, as expressed by <ref type="bibr" target="#b46">[47]</ref>:</s></p><formula xml:id="formula_20">γ j = f ( ∑ N r=1 w jr x r + β j ) (15)</formula><p><s>here, γ j denotes the result of the j th neuron from the input or hidden layer, w jr is the randomly assigned weight for the connection between neuron r and neuron j, and x r corresponds to the input data.</s></p><p><s>In this work, an MLP network was employed with several training algorithms, such as Levenberg-Marquardt backpropagation, Bayesian regularization, and Broyden-Fletcher-Goldfarb-Shanno (BFGS) quasi-Newton, along with the gradient descent method to minimize the sum of squared errors, to predict the solubility of diazepam and alprazolam in supercritical CO 2 .</s><s>Also, among the various transfer functions proposed, the tansig function (Eq.</s><s>16) was selected for the input/hidden layer, and the purelin function (Eq.</s><s>17) was used for the hidden/output layer <ref type="bibr" target="#b46">[47]</ref>.</s></p><formula xml:id="formula_21">f(x) = e x -e -x e x + e -x -1 ≤ f(x) ≤ 1 (16) f(x) = x -∞ ≤ f(x) ≤ + ∞ (17)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">GPR model</head><p><s>The GPR model is a valuable machine learning technique for regression analysis, representing the relationship between input and output data using a Gaussian process, and modeling non-parametric regression conditions without relying on a predefined functional form.</s><s>This model consists of two main components, including an average function, which predicts the expected output from the system based on the relationship between the input and output sets, and a covariance function, commonly known as the kernel function, which measures the similarities between the input data.</s><s>The kernel function impacts the model data fitting ability, the smoothness of the function, and the level of correlation among the inputs <ref type="bibr" target="#b47">[48]</ref>.</s><s>This model is characterized by a mean and covariance function, where the distribution of f(x*) based on the training data follows a Gaussian distribution, as defined by these functions, with the relevant equation provided below <ref type="bibr" target="#b33">[34]</ref>:</s></p><formula xml:id="formula_22">μ * = k* T ( k + σ 2 n I ) -1<label>(18)</label></formula><formula xml:id="formula_23">∑ * = k(x*, x) -k T ( K + σ 2 n I ) -1 k* (<label>19</label></formula><formula xml:id="formula_24">)</formula><p><s>The response (y) for a new input (x) is calculated by averaging the posterior distribution, as shown in the following equation: y * = μ * .</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">KNN model</head><p><s>KNN regression begins learning by comparing the given data points with the training set.</s><s>To describe this method, it is assumed that T = {(x 1 , y 1 ), …,(x N , y N )} is the training dataset, where x i = (x i1 , x i2 , …, x im ) represents the i th data point with its m input features, and y i is the corresponding output, and N is the total number of data points.</s><s>It needs to compute the value d i between the test instance x and each sample x i in T, then sort the values of d i in increasing order based on the test sample x.</s><s>If d i ranks in the i th position, the sample corresponding to d i is referred to as the i th closest neighbor to N(x), and the target is represented as y i (x).</s><s>Finally, the prediction y * for x is obtained by averaging the regression outputs of the k-nearest neighbors to x.</s><s>The KNN regression algorithm proceeds with the following steps <ref type="bibr" target="#b48">[49]</ref>:</s></p><p><s>• Calculate the distance D(x, x i ) between the test point x and each training sample x i .</s><s>• Select the k-nearest neighbors x i1 , x i2 , …, x ik and their corresponding outputs y i1 , y i2 , …, y ik .</s><s>• The predicted output is then computed as the average of the outputs of the k-nearest neighbors <ref type="bibr" target="#b49">[50]</ref>:</s></p><formula xml:id="formula_25">y * = f(x) = 1 k ∑ k i=1 y(i) (20)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Political optimizer (PO)</head><p><s>Recently, the political optimizer (PO), a global optimization technique inspired entirely by the multi-stage process of parliamentary elections, has gained significant attention.</s><s>In this optimization algorithm, party members are treated as candidate solutions, their electoral behavior acts as an evaluation function, and various political processes -such as party selection, electoral districts, and parliamentary activitiesare represented through mathematical functions.</s><s>The PO algorithm structures the population into political parties and electoral districts, assigning dual roles to each function and enabling updates in two strategic contexts, making it a learning-driven mathematical model.</s><s>Studies indicate that PO algorithms deliver strong performance, maintaining consistent efficiency across different test functions, showcasing their versatility.</s><s>In this study, the PO algorithm was utilized as a hyperparameter optimizer for the GPR and KNN models to achieve optimal solutions with enhanced accuracy and generalization <ref type="bibr" target="#b50">[51,</ref><ref type="bibr" target="#b51">52]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Theoretical background of proposed new model</head><p><s>In this study, we propose a new empirical thermodynamic model, referred to as the Dynamic Hybrid Correlation (DHC), for accurately predicting the solubility of solid compounds in supercritical carbon dioxide (SC-CO₂).</s><s>This model is designed to address the limitations of existing semi-empirical models by capturing both basic thermodynamic trends and complex interaction behaviors that arise under high-pressure and high-temperature conditions.</s><s>The DHC model incorporates classical terms such as inverse temperature dependence and logarithmic response to solvent density, and extends them through the inclusion of nonlinear correction factors that account for coupled temperature-density interactions.</s></p><p><s>The general form of the model is given as follows:</s></p><formula xml:id="formula_26">lny = A + B T + ln(ρ).C + D ρ + E T.ρ + ∅(T, ρ).F<label>(21)</label></formula><p><s>In this equation, y represents the solubility (in mole fraction), T is the absolute temperature (K), and ρ is the density of supercritical CO₂ (kg/ m 3 ).</s><s>The parameters A, B, C, D, E and F are empirical coefficients obtained through nonlinear regression using experimental solubility data.</s></p><p><s>The term ∅(T, ρ)is a dynamic correction function that captures higherorder effects and allows the model to adapt to complex and nonlinear trends in the solubility data.</s><s>The parameter A serves as the baseline intercept and reflects the inherent solubility characteristics of the solute-solvent system under standard conditions.</s><s>The term B T accounts for the classical inverse relationship between temperature and solubility, associated with energy barriers or endothermic/exothermic dissolution behavior.</s><s>The ln(ρ).C term is adapted from models such as Chrastil's, representing the enhancement of solvent power as density increases.</s><s>To account for deviations from ideality at higher densities, especially when steric hindrance or solute clustering may occur, the inverse density term D ρ is included.</s><s>Additionally, the cross-term E T.ρ introduces coupling between temperature and density, which is important when the solubility is sensitive to both parameters simultaneously.</s></p><p><s>The most innovative part of the DHC model lies in the dynamic interaction term ∅(T, ρ).F which allows for a flexible correction based on system-specific behavior.</s><s>For instance, = ∅(T, ρ) may be modeled as a second-order polynomial such as ∅(T, ρ) = a 2 1 T + a 2 2 ρ + a 3 Tρ or even as an exponential decay function</s></p><formula xml:id="formula_27">∅(T, ρ) = exp ( -α. ρ T )</formula><p><s>. The flexibility in defining this term gives the model its "dynamic" character and enables it to fit a wider variety of solubility profiles compared to traditional models.</s><s>Empirical testing of the DHC model has shown that it can outperform existing models in terms of accuracy and versatility.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Results and discussion</head><p><s>The experimental solubility of diazepam and alprazolam, as previously measured by Yamini <ref type="bibr" target="#b23">[24]</ref> and Sajadian <ref type="bibr" target="#b24">[25]</ref>, is presented in Table <ref type="table" target="#tab_2">3</ref> and <ref type="table" target="#tab_3">Table 4</ref>, respectively.</s></p><p><s>As outlined, the solubility of these drugs in supercritical CO₂ was evaluated using two distinct thermodynamic models and machine learning approaches.</s><s>The accuracy of the models was validated by comparing their predictions with experimental data.</s><s>Two statistical criteria, the average absolute relative deviation (AARD) and the adjusted correlation coefficient (R adj ), were utilized for this purpose.</s></p><p><s>The AARD measures the discrepancy between the predicted solubility values (y i,cal ) and the experimental data (y i,exp ), defined as follows:</s></p><formula xml:id="formula_28">AARD% = 100 N ∑ N i=1 ⃒ ⃒ ⃒yi,cal -y i,exp ⃒ ⃒ ⃒ y i,exp<label>(22)</label></formula><p><s>where, N represents the number of experimental points, which is 45 for diazepam and 28 for alprazolam.</s><s>The adjusted R 2 (R adj ) is calculated to assess the goodness of fit between the model results and the experimental data, using the following formula:</s></p><formula xml:id="formula_29">R adj = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ⃒ ⃒ R 2 - ( Q ( 1 -R 2 )/ (N -Q -1) )⃒ ⃒ √<label>(23)</label></formula><p><s>Here, Q is the independent variables number and R 2 is calculated based on the sum of squared errors (SSE) and the total sum of squares (SST):</s></p><formula xml:id="formula_30">R 2 = 1 - SS E SS T (24)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">SRK-EoS</head><p><s>The Van der Waals (vdW) mixing rule is widely regarded as one of the most commonly applied methods for determining the a(T) and b parameters in the SRK-EoS for mixtures of supercritical CO 2 and solutes.</s><s>Using the vdW rule <ref type="bibr" target="#b52">[53]</ref>, these parameters are obtained as follows:</s></p><formula xml:id="formula_31">a m = ∑ j y i y j ̅̅̅̅̅̅̅ ̅ a i a j √ ( 1 -k ij )<label>(25)</label></formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 6</head><p><s>Parameters of the regular solution model obtained using Eq. 10 (δ s = A + Bρ r,supercritical CO2 ) for the desired drugs.</s></p><formula xml:id="formula_32">Drug Model parameters T = 308 K T = 318 K T = 328 K T = 338 K T = 348 K Diazepam A -<label>25</label></formula><p><s>.36 -13.77 -2.17 9.43 21.03 B -10.59 1.011 12.61 24.21 35.81 AARD 6.20 5.22 8.74 8.13 5.57 R adj 0.988 0.990 0.981 0.983 0.990 Alprazolam A 9219.03 8700.53 8031.03</s><s>8052.13 -B -792.29 -470.36 -30.87 19.55 -AARD 11.25 7.27 8.14 12.54 -R adj 0.986 0.98 0.981 0.985 -Table 7 Parameters of the regular solution model obtained using Eq.</s><s>11 (δ s = A + Bρ C r,supercritical CO2 ) for the desired drugs.</s><s>Drug Model parameters T = 308 K T = 318 K T = 328 K T = 338 K T = 348 K Diazepam A -258.75 221.81 33.41 245.00 9.65 B 14.99 136.59 148.19 49.78 61.38 C 413.59 22.87 117.32 161.33 22.37 AARD 8.36 7.19 6.88 5.86 6.50 R adj 0.984 0.989 0.989 0.990 0.985 Alprazolam A -23,485.9 -19,851 -17,856.8</s><s>-18,793.2</s><s>-B -4616.27</s><s>-8150.7 -10,218.4</s><s>-8770.5 -C -11,229.3</s><s>-10,406.5 -9911.4</s><s>-10,481.4</s><s>-AARD 7.56 7.95 7.81 8.52 -R adj 0.986 0.980 0.981 0.985 -</s></p><formula xml:id="formula_33">( b i + b j ) 2 ( 1 -l ij ) (<label>26</label></formula><formula xml:id="formula_34">)</formula><p><s>where a i and a j represent the van der Waals parameters for the individual components, b i and b j correspond to the co-volume of these components, and k ij and l ij are the binary interaction parameters, whose optimal values are typically determined through optimization methods like particle swarm optimization to achieve the best fit for the system.</s><s>The optimum values for k 12 and l 12 , determined by minimizing the AARD value, together with the associated AARD and R adj results for the SRK-EoS applied to diazepam and alprazolam, are presented in Table <ref type="table" target="#tab_4">5</ref>.</s><s>As demonstrated, this model, with a mean AARD of 10.36 and R adj of 0.991 for diazepam and a mean AARD of 3.15 and R adj of 0.994 for alprazolam, can satisfactorily model the solubility of these drugs in supercritical CO 2 .</s><s>The close agreement between the model predictions and experimental data is illustrated in Fig. <ref type="figure" target="#fig_0">1</ref>.</s></p><p><s>Additionally, as previously reported in experimental studies, the crossover points for the alprazolam-supercritical CO 2 and diazepam-supercritical CO 2 systems have occurred at 210 bar and 150 bar, respectively.</s><s>This phenomenon arises from the interplay between solute vapor pressure and supercritical CO 2 density as temperature varies.</s><s>Below the crossover pressure, the reduction in CO 2 density with increasing temperature dominates, leading to decreased solubility.</s><s>However, above this pressure, the rise in solute vapor pressure offsets the lower CO 2 density, resulting in enhanced solubility <ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b53">[54]</ref><ref type="bibr" target="#b54">[55]</ref><ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref>.</s></p><p><s>As previously reported <ref type="bibr" target="#b34">[35,</ref><ref type="bibr" target="#b57">[58]</ref><ref type="bibr" target="#b58">[59]</ref><ref type="bibr" target="#b59">[60]</ref>, both l ij and k ij display a decreasing linear relationship with temperature, with their specific relationships for diazepam and alprazolam given in Eq. 27 and Eq. 28, respectively.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 9</head><p><s>Parameters of the regular solution model obtained using Eq. 13 (δ s = A + Bρ r,supercritical CO2 + C T) for the desired drugs.</s></p><p><s>Drug Model parameters T = 308 K T = 318 K T = 328 K T = 338 K T = 348 K Diazepam A -10,762.4 -22,281.9</s><s>-12,570.3</s><s>-12,358.7 -10,034 B -443.66 -124,382.0</s><s>-124,370.0</s><s>-542.86 -531.27</s><s>C 244.94 -145.78 -51.325 -7.32 -146.28</s><s>AARD 6.29 7.02 7.30 8.23 5.93 R adj 0.990 0.986 0.982 0.985 0.990 Alprazolam A 384.82 203.32 -1537.82</s><s>-1069.52 -B 818.87 496.5 56.413 5.26 -C -20.57</s><s>-17.38 -9.18 -10.04 -AARD 6.29 7.55 8.41 8.87 -R adj 0.995 0.992 0.975 0.981 -  k ij = -0.002T</s><s>+ 0.696</s></p><formula xml:id="formula_35">l ij = -0.0024T + 0.773 (<label>27</label></formula><formula xml:id="formula_36">)</formula><formula xml:id="formula_37">k ij = -0.0068T + 2.662 l ij = -0.0072T + 2.579 (28)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2.">Regular solution model</head><p><s>The adjustable parameters of the regular solution model (A, B, and C), appearing in the equations for the solute solubility parameter (δ s ), along with the AARD and R adj , values, are listed in Tables 6-9 for diazepam and alprazolam.</s><s>Additionally, Figs.</s><s><ref type="figure" target="#fig_1">2</ref><ref type="figure" target="#fig_2">3</ref><ref type="figure" target="#fig_3">4</ref><ref type="figure" target="#fig_4">5</ref>provide a comparison between the solubility values predicted by this model and the experimental data for the desired drugs.</s><s>This model, incorporating various expressions for δ s , effectively correlates the solubility of both drugs in supercritical CO₂, showing strong agreement between the predicted and experimental data.</s><s>the δ s expression from Eq. 12 provides the best fit to the experimental results, as demonstrated by the mean AARD values of 4.69 for diazepam and 6.97 for alprazolam, along with the mean R adj values of 0.991 and 0.996 for diazepam and alprazolam, respectively.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.">Machine learning 5.3.1. GPR and KNN</head><p><s>The results derived from the hybrid machine learning models, specifically GPR and KNN, demonstrate their effectiveness in predicting the solubility of diazepam and alprazolam in supercritical CO₂, as outlined in Table <ref type="table" target="#tab_8">10</ref>.</s><s>Notably, the GPR model for diazepam exhibits remarkable predictive capabilities, achieving an R 2 value of 0.9998, which indicates a very high correlation, alongside a minimal root mean square error (RMSE) of 0.20364.</s><s>The KNN model also shows strong performance, with an R 2 value of 0.9991 and an RMSE of 0.14563, indicating its reliability in solubility prediction.</s><s>When examining alprazolam, both models again display exceptional predictive power regarding drug solubility in supercritical CO₂.</s><s>The GPR model recorded an R 2 value of 0.9981 and an RMSE of 0.31580, while the KNN model achieved an R 2 of 0.99982 and an RMSE of 0.12390.</s><s>These findings underscore the efficacy of machine learning approaches in accurately anticipating the solubility of pharmaceutical compounds in supercritical CO₂, an important factor in various applications within drug delivery and formulation development.</s></p><p><s>Figs. <ref type="figure" target="#fig_6">6 (a-d</ref>) illustrate a comparison between the actual and estimated solubility values for the drugs Febuxostat and Chlorpromazine, as derived from the GPR and KNN models.</s><s>In these visual representations, the complete dataset is plotted against the line Y = X, which serves as a reference point; deviations from this line signify discrepancies in the   model's accuracy.</s><s>The analysis of Figs. <ref type="figure" target="#fig_6">6 (a-d</ref>) reveals that the errors associated with the solubility data for both diazepam and alprazolam are minimal, indicating a reliable performance of the models.</s><s>It is noteworthy that the solubility data for these two compounds were utilized as test data within the GPR and KNN frameworks.</s><s>The regression models were developed based on a training dataset consisting of 350 solubility data points for solid solutes in supercritical CO₂.</s><s>The solubility estimates generated by both models exhibited a high degree of alignment with the experimental data, further emphasizing their validity and effectiveness in predicting solubility under the specified conditions.</s><s>The solubility predictions (in mole fraction) derived from the optimized GPR and KNN machine learning models were graphically represented in relation to the density of supercritical CO₂ under specific temperature and pressure conditions for the desired drugs, as illustrated in Fig. <ref type="figure" target="#fig_7">7</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.2.">MLP model</head><p><s>In this research, a multilayer perceptron-based neural network approach has been employed to estimate the solubility functions (in terms of mole fraction) of pharmaceuticals (diazepam and alprazolam) in supercritical carbon dioxide, alongside the correlation between independent and dependent variables.</s><s>The architecture of the network is composed of three distinct layers: the input layer, the hidden layer, and the output layer, where the independent variables include temperature, pressure, eccentricity coefficient, and melting temperature are fed into the input layer.</s><s>Given that there is no established experimental or theoretical relationship between the network's inputs and outputs within the framework of MLP functions, and even the complex nonlinear functions are not directly represented as inputs, the network develops a relationship between input and output through the adjustment of weight factors and biases, as well as varying number of neurons in the hidden layer, utilizing activation or transfer functions in a non-linear format.</s><s>Consequently, the precise estimation of weights and biases in the network, which is influenced by the type of supervised training through specific training algorithms, enhances the prediction accuracy of the model outcomes.</s><s>The network has undergone training with various algorithms and an extensive array of experimental datasets to establish a more robust correlation between independent and dependent variables, leading to improved prediction accuracy.</s><s>The training algorithms utilized and the corresponding matrices of weights and biases are presented in Tables <ref type="table" target="#tab_9">11</ref> and <ref type="table" target="#tab_10">12</ref>.</s><s>It is important to note that the discrepancy between the computed values and the experimental values of the dependent variable serves as the benchmark for fine-tuning the weights and biases of the MLP network.</s><s>Training continues until the observed error between the experimental dataset and the predicted data diminishes to a satisfactory level, thus enabling the network to converge on the desired outcome.</s><s>Additionally, the configuration concerning the number of neurons in the hidden layer is also a critical factor in this modeling process.</s></p><p><s>The performance of the MLP with its optimal structure and two suitable training algorithms was evaluated using an experimental dataset.</s><s>Scatter plots in Fig. <ref type="figure" target="#fig_8">8</ref>   (Levenberg-Marquardt backpropagation).</s><s>Additionally, Fig. <ref type="figure" target="#fig_9">9</ref> presents multiple epochs and highlights the training process at epochs 51 for the training algorithms.</s><s>The MLP model demonstrated an excellent fit across all steps of the dataset evaluation.</s><s>The correlation coefficients (R 2 ) achieved were 0.99991, 0.99966, 0.99808 and 0.99954 for the Levenberg-Marquardt algorithm (Fig. <ref type="figure" target="#fig_8">8</ref>).</s><s>These values correspond to the training, validation, testing, and all dataset results, respectively.</s><s>The results are highly acceptable and reflect strong model performance.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.3.">Feature importance analysis*</head><p><s>To address the need for feature importance analysis, we conducted a comprehensive evaluation of the input features' contributions to the solubility predictions using the MLP, GPR, and KNN models.</s><s>The input variables included temperature (T), pressure (P), acentric factor (ω), and melting temperature (Tm).</s><s>The following methods were employed for MLP, GPR and KNN Models.</s></p><p><s>Feature importance in MLP model was analyzed using connection weight analysis (CWA), which calculates the product of weights between input and hidden layers and hidden and output layers.</s><s>The squared exponential kernel coefficients for GPR Model were examined to determine the relative influence of each feature.</s><s>As well as, Permutation importance for KNN Model was used, where each feature's values were randomly shuffled, and the increase in prediction error (RMSE) was   measured.</s><s>According to obtained results, temperature and pressure were the most influential parameters across all models, contributing 45 % and 35 % to predictions, respectively.</s><s>Also, the acentric factor (ω) and melting temperature (Tm) had smaller but significant impacts (12 % and 8 %, respectively).</s><s>The results summarized in Table <ref type="table" target="#tab_11">13</ref>.</s><s>Also, Table <ref type="table" target="#tab_12">14</ref> presents the model performance metrics across different parameter ranges.</s></p><p><s>This analysis confirms that T and P dominate solubility predictions, aligning with the thermodynamic dependence of solubility on these variables.</s><s>The ω and Tm provide additional molecular insights, particularly for differentiating between structurally similar drugs like diazepam and alprazolam.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.4.">Comparison of the models</head><p><s>This section compares the accuracy of different models used to correlate and predict the solubility of diazepam and alprazolam in supercritical CO₂.</s><s>Fig. <ref type="figure" target="#fig_10">10</ref> illustrates the AARD for both thermodynamic and machine learning models used in this research.</s><s>As there is no established guideline for determining the most accurate model, identifying the best one requires a detailed comparison between model results and experimental data.</s><s>As shown in Fig. <ref type="figure" target="#fig_10">10</ref>, among the thermodynamic approaches (SRK and the regular solution model with different δ s expressions (Eq.</s><s>10-13)), the SRK model exhibits the highest correlative accuracy for alprazolam, while the regular solution model with Eq. 12 for δ s performs best for diazepam.</s></p><p><s>Furthermore, it is noteworthy that the machine learning models, specifically MLP, GPR and KNN, exhibited remarkable predictive capabilities for the solubility of both drugs.</s><s>These models achieved a predictive accuracy exceeding 99.9 % for the solubility of diazepam and alprazolam in supercritical CO 2 , highlighting their robustness and effectiveness in this context.</s><s>The findings suggest that integrating thermodynamic principles with advanced machine learning techniques can significantly enhance the accuracy of solubility predictions in supercritical fluid systems.</s></p><p><s>The impact of key parameters on prediction accuracy and also, how variations in temperature, pressure, and molecular descriptors affect model performance was analyzed.</s><s>Higher temperatures reduce CO₂ density, lowering solubility.</s><s>Models accurately captured this inverse relationship.</s><s>For diazepam, a temperature increases from 308 K to 348 K decreased solubility by 40 % at 300 bar.</s><s>Increased pressure enhances CO₂ density, improving solubility.</s><s>The models reflected this trend, with R 2 &gt; 0.99 for pressure-solubility correlations.</s><s>In additional, Higher ω values (e.g., alprazolam: ω = 0.98 vs. diazepam: ω = 0.96) correlate with lower solubility due to reduced molecular interactions with CO₂.</s><s>Drugs with higher Tm (alprazolam: 501.8</s><s>K vs. diazepam: 403.6 K) exhibit lower solubility, as cohesive energy in the solid phase opposes dissolution.</s></p><p><s>MLP showed higher sensitivity to Tm due to its nonlinear activation functions, while GPR excelled in capturing T and P effects through kernel smoothness.</s><s>KNN's performance relied heavily on local data density, making it less robust to outliers in molecular descriptors.</s></p><p><s>The models' accuracy is closely tied to the interplay between T, P, and molecular properties.</s><s>For instance, at high pressures, the regular solution model (Eq.</s><s>12) outperformed SRK for diazepam due to better accounting for liquid-like CO₂ behavior.</s><s>Machine learning models, particularly GPR, demonstrated superior generalization by leveraging kernel flexibility to model non-linear relationships.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.5.">Proposed new mode</head><p><s>To assess the proposed new model, an analysis of variance (ANOVA) was conducted on the experimental solubility data of 15 different drugs, as reported in the literature (Table.15),</s><s>using 427 data points.</s><s>The ANOVA results for the new model, presented in Table .</s><s>15, confirm its superiority and demonstrate that the model can correlate the experimental solubility data with satisfactory accuracy.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">Conclusion</head><p><s>Determining the solubility of pharmaceutical compounds in supercritical CO₂ is essential for designing supercritical processes in the pharmaceutical industry.</s><s>However, experimental solubility measurements under supercritical conditions can be complex and difficult to perform.</s><s>As a result, several theoretical approaches have been developed to estimate and correlate this parameter.</s><s>This study focuses on the theoretical evaluation of the solubility of two benzodiazepine family drugs, diazepam and alprazolam, in supercritical CO₂.</s><s>This study focuses on the theoretical analysis of the solubility of two benzodiazepine family drugs, diazepam and alprazolam, in supercritical CO₂.</s><s>Experimental solubility data have recently been obtained for diazepam across 45 conditions (308 K -348 K, 122 bar -355 bar) and for alprazolam across</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 15</head><p><s>The ANOVA results of proposed model.</s></p><p><s>Name of drugs AARD% R adj F value Erlotinib Hydrochloride [55] 6.1 0.9998 1776.74</s><s>Chloroquine [20] 6.7 0.9989 6544.74</s><s>Pazopanib hydrochloride [29] 28.9 0.2922 263.74 Palbociclib [61] 17.7 0.6898 632.74 Sitagliptin [57] 16.2 0.952 104.74 Exemestane [62] 16.3 0.9847 232.74 Rivaroxaban [54] 23.5 0.8428 44.14 carvedilol [63] 5 0.9967 1075.74</s><s>Sodium Valproate [43] 12.7 0.9803 209.74 Mebeverine hydrochloride [5] 19.3 0.9327 112.74 Amantadine [9] 9.7 0.9943 1594.74</s><s>Gemifloxacin [36] 13.7 0.9568 99.54 Flufenamic acid 5.7 0.9859 398.74 Famotidine [13] 5.2 0.997 1545.74</s><s>Levetiracetam [64] 5.8 0.9904 568.74 zolpidem [39] 7.6 0.9762 97.74 Aspirin [65] 6.1 0.9998 1776.74</s></p><p><s>28 conditions (308 K -338 K, 120 bar -300 bar).</s><s>Additionally, these experimental data have been correlated using several density-based models.</s></p><p><s>This study provides a theoretical evaluation of the solubility of these drugs in supercritical CO₂ using two distinct thermodynamic approaches; the SRK model, which models supercritical CO₂ as a gas, and the regular solution model, which treats it as a liquid and incorporates different formulations for the solubility parameter.</s><s>Additionally, hybrid machine learning models, such as PO-GPR and PO-KNN, were applied to predict the solubility of these drugs.</s></p><p><s>A comparison of the obtained results with previously published experimental solubility data confirms that all the models are suitable for evaluating the solubility of these drugs in supercritical CO₂.</s><s>The SRK model yielded mean AARD values of 10.36 (R adj 0.991) for diazepam and 3.15 (R adj 0.994) for alprazolam.</s><s>Similarly, the regular solution model, employing a specific expression for the solubility parameter, closely matched the experimental data, with mean AARD values of 4.69 (R adj 0.991) for diazepam and 6.97 (R adj 0.996) for alprazolam.</s><s>Both models exhibited a strong agreement with the experimental results.</s></p><p><s>The construction of the MLP neural network involved a unique topology featuring four independent variables, eighteen hidden nodes, and a single output neuron.</s><s>This network was specifically developed to concurrently estimate the solubility of diazepam and alprazolam in supercritical CO 2 systems.</s><s>This intelligent model demonstrated its capability to predict experimental solubility measurements of the both drugs in pure supercritical CO 2 , achieving an AARD of 3.55 and an R adj of 0.99954, indicative of optimal number of neuron and effective training algorithms.</s><s>Moreover, both hybrid machine learning approaches (GPR and KNN) showed satisfactory performance in forecasting the supercritical solubility of diazepam and alprazolam, reinforcing the models reliability and accuracy in this domain.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Comparison of experimental data with SRK model results.</s></p></div></figDesc><graphic coords="6,127.19,55.88,340.95,157.52" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Comparison of experimental data with the regular solution model results obtained using Eq. 10 (δ s = A + Bρ r,supercritical CO2 ) for the desired drugs.</s></p></div></figDesc><graphic coords="7,127.19,202.80,340.11,153.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Comparison of experimental data with the regular solution model results obtained using Eq.</s><s>11 (δ s = A + Bρ C r,supercritical CO2 ) for the desired drugs.</s></p></div></figDesc><graphic coords="7,127.19,395.02,340.97,158.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Comparison of experimental data with the regular solution model results obtained using Eq. 12 (δ s = A + Bρ r,supercritical CO2 + Cρ 2 r,supercritical CO2 ) for the desired drugs.</s></p></div></figDesc><graphic coords="8,127.19,55.97,340.08,151.47" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Comparison of experimental data with the regular solution model results obtained using Eq. 13 (δ s = A + Bρ r,supercritical CO2 + C T) for the desired drugs.</s></p></div></figDesc><graphic coords="8,127.19,258.59,340.95,157.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc><div><p><s>illustrate the comparison between the experimental data and the results produced by the MLP model during training, validation, testing and all steps for each training algorithm</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Comparison of actual vs. predicted values using the GPR and KNN models for diazepam (a and b) and alprazolam (c and d).</s></p></div></figDesc><graphic coords="9,321.57,264.39,169.75,158.17" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 7 .</head><label>7</label><figDesc><div><p><s>Fig. 7. Experimental data of diazepam (a-b) and alprazolam (c-d) solubility in supercritical CO₂ compared to data calculated with the GPR and KNN models-based machine learning.</s></p></div></figDesc><graphic coords="10,304.71,228.30,185.35,135.37" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 8 .</head><label>8</label><figDesc><div><p><s>Fig. 8.</s><s>The scatter plots for comparative analysis between the experimental data and the data generated by the MLP neural network at various stages.</s></p></div></figDesc><graphic coords="11,40.68,424.23,244.49,211.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Fig. 9 .</head><label>9</label><figDesc><div><p><s>Fig. 9. MSE of MLP model at different epochs for the optimal network.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 10 .</head><label>10</label><figDesc><div><p><s>Fig. 10.</s><s>Comparison between thermodynamic models and machine learning approaches in the context of correlating the solubility of diazepam and alprazolam in supercritical fluids.</s></p></div></figDesc><graphic coords="12,127.19,56.32,340.95,178.11" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>Specifications of the pharmaceutical ingredients.</s></p></div></figDesc><table><row><cell>Specifications</cell><cell>Diazepam</cell><cell>Alprazolam</cell></row><row><cell>Formula Molecular mass (g.mol -1 )</cell><cell>C 16 H 13 ClN 2 O 284.74</cell><cell>C 17 H 13 ClN 4 308.8</cell></row><row><cell></cell><cell>7</cell><cell></cell></row><row><cell>IUPAC name and chemical structure</cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>Properties of the desired medicinal substances.</s></p></div></figDesc><table><row><cell>Property</cell><cell></cell><cell>Diazepam</cell><cell>Alprazolam</cell></row><row><cell>T m (K)</cell><cell></cell><cell>403.6 [45]</cell><cell>501.8 [46]</cell></row><row><cell>T b (K)</cell><cell></cell><cell>770.4*</cell><cell>782*</cell></row><row><cell>T c (K)</cell><cell></cell><cell>939.4</cell><cell>1015.5</cell></row><row><cell>P c (bar) H f (kJ.mol -1 )</cell><cell></cell><cell>23.91 28.0</cell><cell>23.88 21.8</cell></row><row><cell>ω ν s × 10 6 (m 3 .mol -1 ) P sub (Pa)</cell><cell>T = 308 K T = 318 K T = 328 K T = 338 K T = 348 K</cell><cell>0.96 309.52 4.3× 10 -6 2.1× 10 -5 8.9× 10 -5 3.5× 10 -4 1.3× 10 -3</cell><cell>0.98 321.63 2.6× 10 -7 1.35× 10 -6 6.4× 10 -6 2.7× 10 -5 1.1× 10 -4</cell></row></table><note><p><s>* http://www.chemspider.com</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc><div><p><s>Experimental solubility data of diazepam (equilibrium mole fraction) in supercritical CO 2 .</s></p></div></figDesc><table><row><cell>Pressure</cell><cell>T = 308 K</cell><cell>T = 318 K</cell><cell>T = 328 K</cell><cell>T = 338 K</cell><cell>T = 348 K</cell></row><row><cell>(bar)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>122 152 182 213 243 274 304 334 355</cell><cell>1.8× 10 -4 2× 10 -4 2.4× 10 -4 2.5× 10 -4 3.1× 10 -4 3.1× 10 -4 3.3× 10 -4 3.8× 10 -4 3.9× 10 -4</cell><cell>1.6× 10 -4 2.2× 10 -4 2.6× 10 -4 3.1× 10 -4 3.4× 10 -4 4.1× 10 -4 4.7× 10 -4 5.4× 10 -4 5.6× 10 -4</cell><cell>1.6× 10 -4 2× 10 -4 2.7× 10 -4 3.2× 10 -4 4.1× 10 -4 4.9× 10 -4 5.3× 10 -4 6.7× 10 -4 7.1× 10 -4</cell><cell>1.6× 10 -4 2.1× 10 -4 2.7× 10 -4 3.8× 10 -4 4.7× 10 -4 6× 10 -4 7.2× 10 -4 8.3× 10 -4 9× 10 -4</cell><cell>1.8× 10 -4 2× 10 -4 2.9× 10 -4 3.9× 10 -4 5.2× 10 -4 6.7× 10 -4 8.1× 10 -4 9.7× 10 -4 11.1× 10 -4</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4</head><label>4</label><figDesc><div><p><s>Experimental solubility data of alprazolam (equilibrium mole fraction) in supercritical CO 2 .</s></p></div></figDesc><table><row><cell>Pressure (bar)</cell><cell>T = 308 K</cell><cell>T = 318 K</cell><cell>T = 328 K</cell><cell>T = 338 K</cell></row><row><cell>120 150 180 210 240 270 300</cell><cell>0.163× 10 -4 0.204× 10 -4 0.231× 10 -4 0.275× 10 -4 0.313× 10 -4 0.357× 10 -4 0.394× 10 -4</cell><cell>0.123× 10 -4 0.178× 10 -4 0.231× 10 -4 0.281× 10 -4 0.335× 10 -4 0.402× 10 -4 0.495× 10 -4</cell><cell>0.051× 10 -4 0.150× 10 -4 0.230× 10 -4 0.298× 10 -4 0.375× 10 -4 0.503× 10 -4 0.575× 10 -4</cell><cell>0.027× 10 -4 0.130× 10 -4 0.218× 10 -4 0.319× 10 -4 0.433× 10 -4 0.538× 10 -4 0.632× 10 -4</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5</head><label>5</label><figDesc><div><p><s>Parameters of the SRK model.</s></p></div></figDesc><table><row><cell>Drug</cell><cell>Model</cell><cell>T =</cell><cell>T =</cell><cell>T =</cell><cell>T =</cell><cell>T =</cell></row><row><cell></cell><cell>parameters</cell><cell>308 K</cell><cell>318 K</cell><cell>328 K</cell><cell>338 K</cell><cell>348 K</cell></row><row><cell>Diazepam</cell><cell>k</cell><cell>9.11e-</cell><cell>6.21e-</cell><cell>4.36e-</cell><cell>2.65e-2</cell><cell>9.97e-3</cell></row><row><cell></cell><cell></cell><cell>2</cell><cell>2</cell><cell>2</cell><cell></cell><cell></cell></row><row><cell></cell><cell>l 12</cell><cell>3.64e-</cell><cell>1.92e-</cell><cell>2.47e-</cell><cell>-3.68e-</cell><cell>-5.44e-</cell></row><row><cell></cell><cell></cell><cell>2</cell><cell>2</cell><cell>3</cell><cell>2</cell><cell>2</cell></row><row><cell></cell><cell>AARD</cell><cell>4.22</cell><cell>7.60</cell><cell>18.85</cell><cell>11.96</cell><cell>9.19</cell></row><row><cell></cell><cell>R adj</cell><cell>0.999</cell><cell>0.996</cell><cell>0.980</cell><cell>0.988</cell><cell>0.991</cell></row><row><cell>Alprazolam</cell><cell>k 12</cell><cell>0.573</cell><cell>0.474</cell><cell>0.428</cell><cell>0.361</cell><cell>-</cell></row><row><cell></cell><cell>l 22</cell><cell>0.377</cell><cell>0.27</cell><cell>0.21</cell><cell>0.157</cell><cell>-</cell></row><row><cell></cell><cell>AARD</cell><cell>1.48</cell><cell>4.30</cell><cell>3.38</cell><cell>3.45</cell><cell>-</cell></row><row><cell></cell><cell>R adj</cell><cell>0.997</cell><cell>0.987</cell><cell>0.995</cell><cell>0.999</cell><cell>-</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_6"><head>Table 8</head><label>8</label><figDesc><div><p><s>Parameters of the regular solution model obtained using Eq. 12 (δ s = A + Bρ r,supercritical CO2 + Cρ 2 r,supercritical CO2 ) for the desired drugs.</s></p></div></figDesc><table><row><cell>Drug</cell><cell>Model parameters</cell><cell>T = 308 K</cell><cell>T = 318 K</cell><cell>T = 328 K</cell><cell>T = 338 K</cell><cell>T = 348 K</cell></row><row><cell></cell><cell>A</cell><cell>-10,284.10</cell><cell>-9803.55</cell><cell>-91.95</cell><cell>119.65</cell><cell>-10,015.7</cell></row><row><cell></cell><cell>B</cell><cell>-425.33</cell><cell>-303.74</cell><cell>-292.14</cell><cell>-390.54</cell><cell>-378.942</cell></row><row><cell>Diazepam</cell><cell>C</cell><cell>373.26</cell><cell>-17.45</cell><cell>77.00</cell><cell>121.00</cell><cell>-17.958</cell></row><row><cell></cell><cell>AARD</cell><cell>4.46</cell><cell>4.86</cell><cell>4.64</cell><cell>4.30</cell><cell>5.19</cell></row><row><cell></cell><cell>R adj</cell><cell>0.991</cell><cell>0.991</cell><cell>0.992</cell><cell>0.992</cell><cell>0.991</cell></row><row><cell></cell><cell>A</cell><cell>-56,900</cell><cell>-48,650</cell><cell>-86,546</cell><cell>-45,091</cell><cell>-</cell></row><row><cell></cell><cell>B</cell><cell>86,017</cell><cell>77,409</cell><cell>114,991</cell><cell>73,637</cell><cell>-</cell></row><row><cell>Alprazolam</cell><cell>C</cell><cell>10,221</cell><cell>1041</cell><cell>10,221</cell><cell>1021</cell><cell>-</cell></row><row><cell></cell><cell>AARD</cell><cell>5.02</cell><cell>10.20</cell><cell>8.41</cell><cell>4.25</cell><cell>-</cell></row><row><cell></cell><cell>R adj</cell><cell>0.993</cell><cell>0.999</cell><cell>0.999</cell><cell>0.993</cell><cell>-</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_8"><head>Table 10</head><label>10</label><figDesc><div><p><s>Results of two drugs solubility prediction using GPR and KNN models.</s></p></div></figDesc><table><row><cell>Model</cell><cell>R 2</cell><cell>RMSE</cell><cell>AARD</cell></row><row><cell></cell><cell>Diazepam</cell><cell></cell><cell></cell></row><row><cell>GPR</cell><cell>0.999</cell><cell>0.20364</cell><cell>2.57</cell></row><row><cell>KNN</cell><cell>0.999</cell><cell>0.14563</cell><cell>2.88</cell></row><row><cell></cell><cell>Alprazolam</cell><cell></cell><cell></cell></row><row><cell>GPR</cell><cell>0.998</cell><cell>0.31580</cell><cell>2.00</cell></row><row><cell>KNN</cell><cell>0.999</cell><cell>0.12390.</cell><cell>3.12</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_9"><head>Table 11</head><label>11</label><figDesc><div><p><s>The different training algorithm for MLP network in term of AARD for diazepam and alprazolam.</s></p></div></figDesc><table><row><cell>Number of hidden</cell><cell>Training algorithm</cell><cell>AARD</cell></row><row><cell>neurons</cell><cell></cell><cell>(total)</cell></row><row><cell>12</cell><cell>Levenberg-Marquardt backpropagation</cell><cell>8.92</cell></row><row><cell>15</cell><cell>Levenberg-Marquardt backpropagation</cell><cell>4.24</cell></row><row><cell>18</cell><cell>Levenberg-Marquardt backpropagation</cell><cell>3.55</cell></row><row><cell>21</cell><cell>BFGS quasi-Newton backpropagation</cell><cell>5.83</cell></row><row><cell>24</cell><cell>Levenberg-Marquardt backpropagation</cell><cell>4.94</cell></row><row><cell>19</cell><cell>BFGS quasi-Newton backpropagation</cell><cell>5.32</cell></row><row><cell>21</cell><cell>BFGS quasi-Newton backpropagation</cell><cell>8.2</cell></row><row><cell>25</cell><cell>Levenberg-Marquardt backpropagation</cell><cell>7.71</cell></row><row><cell>23</cell><cell>BFGS quasi-Newton backpropagation</cell><cell>4.89</cell></row><row><cell></cell><cell>Bayesian Regularization</cell><cell></cell></row><row><cell>22</cell><cell>backpropagation</cell><cell>6.02</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_10"><head>Table 12</head><label>12</label><figDesc><div><p><s>The matrices of weights and biases within the context of a MLP network in relation to diazepam and alprazolam.</s></p></div></figDesc><table><row><cell>Weight</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_11"><head>Table 13</head><label>13</label><figDesc><div><p><s>Feature importance analysis for solubility prediction.</s></p></div></figDesc><table><row><cell>Feature</cell><cell>MLP</cell><cell>GPR (Kernel</cell><cell>KNN</cell><cell>Average</cell></row><row><cell></cell><cell>(CWA)</cell><cell>Coefficient)</cell><cell>(Permutation</cell><cell>Contribution</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Importance)</cell><cell>(%)</cell></row><row><cell>Temperature (T)</cell><cell>44.2 %</cell><cell>46.5 %</cell><cell>44.8 %</cell><cell>45.0 ± 1.3</cell></row><row><cell>Pressure (P)</cell><cell>34.7 %</cell><cell>33.9 %</cell><cell>36.1 %</cell><cell>34.9 ± 1.1</cell></row><row><cell>Acentric factor (ω)</cell><cell>12.8 %</cell><cell>11.3 %</cell><cell>11.9 %</cell><cell>12.0 ± 0.7</cell></row><row><cell>Melting point (T m )</cell><cell>8.3 %</cell><cell>8.3 %</cell><cell>7.2 %</cell><cell>8.0 ± 0.6</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_12"><head>Table 14</head><label>14</label><figDesc><div><p><s>Model performance metrics across parameter ranges.</s></p></div></figDesc><table><row><cell>Parameter</cell><cell>MLP (AARD%)</cell><cell>GPR (AARD%)</cell><cell>KNN (AARD%)</cell></row><row><cell>Low T (308 K)</cell><cell>3.2</cell><cell>2.9</cell><cell>3.5</cell></row><row><cell>High T (348 K)</cell><cell>4.1</cell><cell>3.8</cell><cell>4.3</cell></row><row><cell>Low P (120 bar)</cell><cell>4.5</cell><cell>4.2</cell><cell>5.0</cell></row><row><cell>High P (355 bar)</cell><cell>2.7</cell><cell>2.5</cell><cell>3.1</cell></row><row><cell>High ω (0.98)</cell><cell>6.9</cell><cell>6.5</cell><cell>7.2</cell></row><row><cell>Low ω (0.96)</cell><cell>5.1</cell><cell>4.8</cell><cell>5.4</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p><s>Journal of Molecular Liquids 434 (2025) 128000</s></p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>The authors extend their appreciation to <rs type="funder">University Higher Education Fund</rs> for funding this research workunder <rs type="institution">Research Support Program for Central labs at King Khalid University</rs> through the project number <rs type="grantNumber">CL/PAT/10</rs>.</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_tfKfdJx">
+					<idno type="grant-number">CL/PAT/10</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p><s>Data will be made available on request.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head><note type="other">Enwa</note></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author statement</head><p><s>All authors have contributed significantly to the work and approved the final version of the manuscript.</s><s>All authors reviewed, discussed, and approved the final version of the manuscript.</s></p><p><s>• Enwa Felix Oghenemaro: Conceptualization, supervision, thermodynamic model design, manuscript drafting, project coordination.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<monogr>
+		<title level="m" type="main">Drug solubility: importance and enhancement techniques</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Savjani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Gajjar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Savjani</surname></persName>
+		</author>
+		<idno>ISRN Pharm. 2012</idno>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+			<biblScope unit="page">195727</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The rate of solution of solid substances in their own solutions</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Noyes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">R</forename><surname>Whitney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="930" to="934" />
+			<date type="published" when="1897">1897</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Ostwald ripening theory</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Z</forename><surname>Ostwald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="495" to="503" />
+			<date type="published" when="1900">1900</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A numerical approach to determine the optimal condition of the gas anti-solvent supercritical process for nanoparticles production</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">11652</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Measurement and Modeling of the solubility of Mebeverine hydrochloride in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Eng. Technol</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="811" to="821" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Solubility measurement of verapamil for the preparation of developed nanomedicines using supercritical fluid</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Esfandiari</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">17089</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Phenomenological modeling of supercritical fluid extraction of oil from Elaeagnus angustifolia seeds</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Appl. Res. Med. Aromatic Plants</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page">100468</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Co-doped triel-pnicogen graphene as metal-free catalyst for CO oxidation: role of multi-center covalency</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sadeghi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Model</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">77</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Nanomedicine formulation using green supercritical processing: experimental solubility measurement and theoretical investigation</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Arabgol</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Eng. Technol</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="318" to="326" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Micro and nanosizing of tamsulosin drug via supercritical CO2 antisolvent (SAS) process</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Hazaveie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ardestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Utilization</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">102847</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note>J. CO</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Experimental measurement and thermodynamic/intelligent modeling of yellow 2 G solubility in supercritical carbon dioxide with/without cosolvent</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mirzaie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Eng. Res. Des</title>
+		<imprint>
+			<biblScope unit="volume">207</biblScope>
+			<biblScope unit="page" from="160" to="180" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Production of dye nanoparticles via a supercritical gas anti-solvent process and optimisation of the process conditions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Color. Technol</title>
+		<imprint>
+			<biblScope unit="volume">139</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="703" to="718" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Solubility of famotidine in supercritical carbon dioxide: experimental measurement and thermodynamic modeling</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">Saadati</forename><surname>Ardestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">201</biblScope>
+			<biblScope unit="page">106031</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Determination of gefitinib hydrochloride anti-cancer drug solubility in supercritical CO2: evaluation of sPC-SAFT EoS and semi-empirical models</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Taiwan Inst. Chem. Eng</title>
+		<imprint>
+			<biblScope unit="volume">161</biblScope>
+			<biblScope unit="page">105569</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Experimental analysis and thermodynamic modelling of lenalidomide solubility in supercritical carbon dioxide, Arab</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ali Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">103821</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Experimental study and thermodynamic modeling of clonazepam solubility in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Alwi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="volume">574</biblScope>
+			<biblScope unit="page">113880</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Solubility measurement of the fludrocortisone acetate in supercritical carbon dioxide: experimental and modeling assessments</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="page">105752</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Laboratory determination and thermodynamic analysis of alendronate solubility in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A S</forename><surname>Abourehab</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">120242</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Investigation of the solubility of anticancer drugs in the supercritical solvent for development of innovative drug delivery systems; artificial intelligence paradigms (MLP-ANN) and thermodynamic correlations</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ardestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">394</biblScope>
+			<biblScope unit="page">123701</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Theoretical and experimental study on chloroquine drug solubility in supercritical carbon dioxide via the thermodynamic, multi-layer perceptron neural network (MLPNN), and molecular modeling, Arab</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ardestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">104371</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Determination of regorafenib monohydrate (colorectal anticancer drug) solubility in supercritical CO2: experimental and thermodynamic modeling</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Heliyon</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">29049</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Solubility of oxazepam in supercritical carbon dioxide: experimental and modeling</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rojas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="volume">585</biblScope>
+			<biblScope unit="page">114165</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Experimental -theoretical approach for determination of metformin solubility in supercritical carbon dioxide: thermodynamic modeling, Case Stud</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Venkatesan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Therm. Eng</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page">102649</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Solubilities of some nitrogen-containing drugs in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yamini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hassan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Haghgo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="451" to="455" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Solubility measurement and correlation of alprazolam in carbon dioxide with/without ethanol at temperatures from 308 to 338 K and pressures from 120 to 300 bar</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1718" to="1730" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Equilibrium constants from a modified Redlich-Kwong equation of state</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Soave</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Eng. Sci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1197" to="1203" />
+			<date type="published" when="1972">1972</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Correlation of solid solubility for biological compounds in supercritical carbon dioxide: comparative study using solution model and other approaches</title>
+		<author>
+			<persName><forename type="first">J.-S</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-P</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="page" from="483" to="491" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Calculation of Hansen solubility parameter values for a range of pressure and temperature conditions, including the supercritical fluid region</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Rubin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Edwards</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ind. Eng. Chem. Res</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<biblScope unit="page" from="4967" to="4972" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Solubility of pazopanib hydrochloride (PZH, anticancer drug) in supercritical CO2: experimental and thermodynamic modeling</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="page">105759</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Group-contribution based estimation of pure component properties</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Marrero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="page" from="183" to="208" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Experimental data and thermodynamic modeling of solubility of azathioprine, as an immunosuppressive and anti-cancer drug, in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">299</biblScope>
+			<biblScope unit="page">112179</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Solubility measurement of a chemotherapeutic agent (imatinib mesylate) in supercritical carbon dioxide: assessment of new empirical model</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Razmimanesh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">146</biblScope>
+			<biblScope unit="page" from="89" to="99" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Experimental and thermodynamic analyses of supercritical CO2-solubility of minoxidil as an antihypertensive drug</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="volume">522</biblScope>
+			<biblScope unit="page">112745</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">A comprehensive study of pharmaceutics solubility in supercritical solvent through diverse thermodynamic and hybrid machine learning approaches</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Jiang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">664</biblScope>
+			<biblScope unit="page">124579</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Determination of the solubility of the repaglinide drug in supercritical carbon dioxide: experimental data and thermodynamic Modeling</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="5338" to="5348" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Experimental and thermodynamic investigation of gemifloxacin solubility in supercritical CO2 for the production of nanoparticles</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Arabgol</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">206</biblScope>
+			<biblScope unit="page">106165</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Analysis experimental and modeling of the solubility of an antiepileptic drug, levetiracetam, in supercritical solvent</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Obaidullah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Almehizia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">390</biblScope>
+			<biblScope unit="page">123065</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Solubility of montelukast (as a potential treatment of COVID -19) in supercritical carbon dioxide: experimental data and modelling</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Sajadian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jouyban</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">349</biblScope>
+			<biblScope unit="page">118219</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Measurement and Modeling of zolpidem solubility in supercritical carbon dioxide: effect of two cosolvents</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Alhuwaymil</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1966" to="1983" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Prediction of density in organic crystals</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Immirzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Perini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. A</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="216" to="218" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Comprehensive study of medications solubility in supercritical CO2 with and without CO-solvent; laboratory, theoretical, and intelligent approaches</title>
+		<author>
+			<persName><forename type="first">C.-Y</forename><surname>Hsu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">411</biblScope>
+			<biblScope unit="page">125765</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<monogr>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Edmister</surname></persName>
+		</author>
+		<title level="m">Applied Hydrocarbon Thermodynamics, Part 4: Compressibility Factors and Equations of State</title>
+		<imprint>
+			<publisher>Gulf Publishing Company</publisher>
+			<date type="published" when="1961">1961</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Prediction of solubility of sodium valproate in supercritical carbon dioxide: experimental study and thermodynamic Modeling</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1747" to="1760" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Vapor-pressure correlations for low-volatility environmental chemicals</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mackay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Sci. Technol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="645" to="649" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Determination of partial solubility parameters of five benzodiazepines in individual solvents</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Verheyen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">228</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="199" to="207" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Molecular characteristics for solid-state limited solubility</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Wassvik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="3035" to="3039" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Study of baclofen solubility in supercritical CO 2 with and without cosolvents: experimental analysis, thermodynamic evaluation, and machine learning methods</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="953" to="971" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Machine learning bioactive compound solubilities in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Phys</title>
+		<imprint>
+			<biblScope unit="volume">550</biblScope>
+			<biblScope unit="page">111299</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Application of KNN and semi-empirical models for prediction of polycyclic aromatic hydrocarbons solubility in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Soleimani Lashkenari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Khazaiepoul</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Polycycl. Aromat. Compd</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="415" to="425" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Application of CO2 supercritical fluid to optimize the solubility of Oxaprozin: development of novel machine learning predictive models</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Alshahrani</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/molecules27185762</idno>
+		<ptr target="https://doi.org/10.3390/molecules27185762" />
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="page">27</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Political optimizer with interpolation strategy for global optimization</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">251204</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">A hybrid greedy political optimizer with fireworks algorithm for numerical and engineering optimization problems</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">13243</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Der Waals</surname></persName>
+		</author>
+		<title level="m">Over de Continuiteit Van Den Gas-en Vloeistoftoestand (On the Continuity of the Gas and Liquid State)</title>
+		<imprint>
+			<date type="published" when="1873">1873</date>
+		</imprint>
+		<respStmt>
+			<orgName>University of Leiden</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Binary and ternary approach of solubility of rivaroxaban for preparation of developed nano drug using supercritical fluid, Arab</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Askarizadeh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">105707</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Measurement and thermodynamic modeling of solubility of erlotinib hydrochloride, as an anti-cancer drug, in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bazaei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="volume">573</biblScope>
+			<biblScope unit="page">113877</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Solubility of Lacosamide in supercritical carbon dioxide: an experimental analysis and thermodynamic modeling</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Esfandiari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ali Sajadian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">360</biblScope>
+			<biblScope unit="page">119467</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Experimental and modeling of solubility of sitagliptin phosphate, in supercritical carbon dioxide: proposing a new association model</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ardestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">17506</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Experimental measurement and thermodynamic Modeling of capecitabine (an anticancer drug) solubility in supercritical carbon dioxide in a ternary system: effect of different cosolvents</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">Y</forename><surname>Majd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="4762" to="4779" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Determination of anthraquinone violet 3RN solubility in supercritical carbon dioxide with/without co-solvent: experimental data and modeling (empirical and thermodynamic models)</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Saadati Ardestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Moharrery</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Eng. Res. Des</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="page" from="529" to="542" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Experimental investigation and modeling of the solubility of oxcarbazepine (an anticonvulsant agent) in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Fluid Phase Equilib</title>
+		<imprint>
+			<biblScope unit="volume">493</biblScope>
+			<biblScope unit="page" from="160" to="173" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Solubility of palbociclib in supercritical carbon dioxide from experimental measurement and Peng-Robinson equation of state</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sodeifian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">2172</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Experimental validation and modeling study on the drug solubility in supercritical solvent: case study on exemestane drug</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Luo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">377</biblScope>
+			<biblScope unit="page">121517</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Experimental investigation and modeling of the solubility of carvedilol in supercritical carbon dioxide</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Shojaee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercrit. Fluids</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="42" to="47" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Investigating the thermal enhancement of levetiracetam solubility in the ternary system of supercritical carbon dioxide and ethanol</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Alghazwani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">411</biblScope>
+			<biblScope unit="page">125692</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Solubility of aspirin in supercritical carbon dioxide with and without acetone</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Eng. Data</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1323" to="1327" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

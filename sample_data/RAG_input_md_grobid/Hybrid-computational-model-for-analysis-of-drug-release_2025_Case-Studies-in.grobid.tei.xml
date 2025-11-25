@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Hybrid computational model for analysis of drug release from biomaterial matrix: Machine learning aided material design</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-10">10 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Haoyu</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Biomedical Research Center</orgName>
+								<orgName type="institution">Xijing University</orgName>
+								<address>
+									<postCode>710123</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Orthopedics</orgName>
+								<orgName type="institution" key="instit1">The Second Affiliated Hospital</orgName>
+								<orgName type="institution" key="instit2">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<postCode>710004</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zenan</forename><surname>Tian</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Orthopedics</orgName>
+								<orgName type="institution" key="instit1">The Second Affiliated Hospital</orgName>
+								<orgName type="institution" key="instit2">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<postCode>710004</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Long</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Biomedical Research Center</orgName>
+								<orgName type="institution">Xijing University</orgName>
+								<address>
+									<postCode>710123</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Haifan</forename><surname>Wang</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Yuxing</forename><surname>Zhang</surname></persName>
+							<email>prozhangyuxing@163.com</email>
+							<affiliation key="aff0">
+								<orgName type="department">Biomedical Research Center</orgName>
+								<orgName type="institution">Xijing University</orgName>
+								<address>
+									<postCode>710123</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Orthopedics</orgName>
+								<orgName type="institution" key="instit1">The Second Affiliated Hospital</orgName>
+								<orgName type="institution" key="instit2">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<postCode>710004</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wenrui</forename><surname>Ban</surname></persName>
+							<email>banwenrui@163.com</email>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Orthopedics</orgName>
+								<orgName type="institution" key="instit1">The Second Affiliated Hospital</orgName>
+								<orgName type="institution" key="instit2">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<postCode>710004</postCode>
+									<settlement>Xi&apos;an Shaanxi</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Hybrid computational model for analysis of drug release from biomaterial matrix: Machine learning aided material design</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Case Studies in Thermal Engineering</title>
+						<title level="j" type="abbrev">Case Studies in Thermal Engineering</title>
+						<idno type="ISSN">2214-157X</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">73</biblScope>
+							<biblScope unit="page">106505</biblScope>
+							<date type="published" when="2025-06-10">10 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">66143A60D6C66E903EF2C876A092070B</idno>
+					<idno type="DOI">10.1016/j.csite.2025.106505</idno>
+					<note type="submission">Received 29 January 2025; Received in revised form 3 May 2025; Accepted 10 June 2025 Case Studies in Thermal Engineering 73 (2025) 106505</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Drug release Biomaterials Gradient boosting decision trees Deep neural networks Neural oblivious decision ensembles</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Prediction of drug release from novel drug delivery systems is of great importance to enhance the efficiency of therapeutics.</s><s>This study evaluates the predictive capabilities of three machine learning models, Gradient Boosting Decision Trees (GBDT), Deep Neural Networks (DNN), and Neural Oblivious Decision Ensembles (NODE) for modeling complex nonlinear relationships in a dataset containing drug concentration.</s><s>The data is extracted from mass transfer simulation of drug release from a biomaterial matrix, and the main output is spatial concentration distribution of the drug inside the matrix.</s><s>Key input features (r and z) ranged from 0.001 to 0.003 m and 0-0.006 m, respectively, predicting the output concentration (C) within 0.00038-0.000831</s><s>mol/ m 3 .</s><s>The models were optimized using the Stochastic Fractal Search (SFS) algorithm, which systematically adjusted hyperparameters to maximize cross-validation R 2 scores.</s><s>NODE outperformed other models, achieving R 2 scores of 0.99881 (train), 0.99776 ± 0.00003 (validation), and 0.99829 (test), with minimal error metrics: RMSE of 0.00000344 (train) and 0.00000421 (test).</s><s>In contrast, GBDT and DNN achieved test R 2 scores of 0.97117 and 0.97165, respectively.</s><s>NODE's predictions were highly consistent across folds, demonstrating robustness and generalizability.</s><s>SHAP analysis indicated the dominant influence of input feature r, while z contributed negatively to the output.</s><s>The NODE model is the most appropriate method for handling complex interactions in tabular data thanks to its unique combination of interpretability, scalability, and high predictive performance.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Efficient delivery of drugs to the target sites is one of challenges in pharmaceutical area which has significant effect on the treatment efficiency of various diseases such as cancer treatment.</s><s>The delivery of desired dosage and sustained release of drug to the tumor site is the goal for development of advanced cancer treatment methods based on drug delivery method <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref>.</s><s>Controlled release (CR) is an efficient strategy to enhance the therapeutic effects of medicines for patients.</s><s>CR can be carried out via various techniques such as nanoparticles and porous materials <ref type="bibr" target="#b3">[4]</ref>.</s><s>In this technique, the drug is released from the carrier in a highly controlled manner.</s><s>The rate of drug release can be controlled via molecular interaction manipulation, mass transfer rate, and other phenomena <ref type="bibr" target="#b4">[5]</ref>.</s><s>In order to prepare an efficient formulation for CR of medicines, all underlying phenomena should be well understood which can be achieved via modeling the release of drug.</s><s>Drug release modeling such as mass transfer modeling has been successfully carried out for different formulations, and the results are promising to analyze the rate of drug release from CR formulations <ref type="bibr" target="#b5">[6]</ref>.</s></p><p><s>Recently, biomaterial matrices have been used as the host for CR of medicines, due to their biological properties such as biodegradability <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b6">7]</ref>.</s><s>For understanding the release rate, mass transfer was analyzed in the biomaterial matrix to find out the concentration distribution entire the domain.</s><s>The model based on mass transfer and machine learning (ML) can be explored for this problem which is a new paradigm in evaluation of drug release via hybrid mass transfer-ML models.</s><s>This strategy has been already evaluated for different processes and showed promising results in terms of accuracy and versatility <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b8">9]</ref>.</s><s>However, a large dataset is required for training ML models which can be generated via mass transfer simulation of CR system.</s></p><p><s>Machine Learning (ML) has grown increasingly important as it provides effective techniques for modeling complex data relationships to solve critical problems <ref type="bibr" target="#b9">[10]</ref>.</s><s>Among its advancements, deep learning excels in capturing hierarchical patterns, while tree-based methods like Gradient Boosting Decision Trees (GBDT) offer robust performance in tabular data tasks.</s><s>This study explores the capabilities of three methods: GBDT, Deep Neural Networks (DNNs), and Neural Oblivious Decision Ensembles (NODE), leveraging their strengths to model nonlinear relationships in data effectively.</s><s>The models are employed for prediction of dataset derived from drug release from a biomaterial matrix.</s><s>The ML models are combined with mass transfer simulation of drug release for finding the concentration distribution in the system.</s></p><p><s>The selection of these methods is motivated by their unique strengths.</s><s>GBDT is renowned for its reliability and interpretability in structured data problems, DNNs excel in high-dimensional and complex datasets, and NODE bridges the strengths of neural networks and tree-based models, providing scalability and interpretability.</s><s>These models are particularly suited to capturing the intricate interactions between features in datasets characterized by nonlinear dependencies.</s></p><p><s>This paper presents a thorough methodology that combines advanced pre-processing techniques, precise hyperparameter tuning using Stochastic Fractal Search (SFS), and robust cross-validation for performance evaluation.</s><s>Through a systematic comparison of these methods, the study aims to offer valuable insights into their effectiveness and applicability for predictive tasks, thus furthering the use of ML in data modeling for biological applications such as drug delivery.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Data analytics</head><p><s>The dataset used in this study contains more than 6000 data points, offering a solid basis for both model training and evaluation.</s><s>The inputs include the variables r (ranging between 0.001 and 0.003 m) and z (ranging between 0 and 0.006 m), while the output variable C represents the concentration (in mol/m 3 ) with values spanning from 0.00038 to 0.000831.</s><s>The methodology is taken from the previous studies on evaluation of drug concentration in biomaterial matrix via mass transfer and machine learning analyses <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b6">7]</ref>.</s><s>Table <ref type="table">1</ref> summarizes the key statistics of the dataset, offering insights into the range, mean, and variability of the input and output parameters.</s></p><p><s>Computational fluid dynamic methods can be used for simulation of fluid flow and have shown great performance for different geometries and conditions including heat and mass transfer <ref type="bibr" target="#b10">[11,</ref><ref type="bibr" target="#b11">12]</ref>.</s><s>For the mass transfer modeling system in this study, only biomaterial matrix was considered, and the solute concentration variations were obtained by solution of diffusional mass transfer model:</s></p><formula xml:id="formula_0">∇.(-D∇C d ) = R</formula><p><s>where D is drug diffusivity in the biomaterial matrix (m 2 /s), C d is the drug concentration (mol/m 3 ), and R is the chemical reaction rate (mol/m 3 .s).</s><s>The equation of mass transfer was solved in the process via finite element technique using COMSOL Multiphysics package to obtain the concentration distribution in the biomaterial matrix containing drug <ref type="bibr" target="#b4">[5]</ref>.</s><s>The results were then employed for training the ML algorithms.</s><s>Thus, the data framework for ML modeling is constructed for concentration of drug (C) in the matrix versus coordinates.</s></p><p><s>Fig. <ref type="figure">1</ref> illustrates the pair plot of the dataset, showcasing the relationships and distributions among the variables r, z, and C in the drug release dataset.</s><s>This visualization highlights the data's structure and any potential trends or correlations that might inform subsequent modeling efforts.</s></p><p><s>The dataset underwent a thorough pre-processing pipeline to ensure high-quality inputs for modeling.</s><s>In this study, outlier detection performed based on Isolation Forests.</s><s>This method isolates outliers by constructing random decision trees and detecting points with short path lengths, which are indicative of potential anomalies <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b13">14]</ref>.</s><s>By removing these outliers, we ensured the integrity of the dataset and minimized the impact of noisy data on model performance.</s></p><p><s>After outlier detection, the data was normalized using the Min-Max Scaler.</s><s>This method normalizes the input features r and z to a</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 1</head><p><s>The statistics of the variables.</s></p><p><s>Variable Minimum Maximum Mean Standard Deviation r(m) 0.001 0.003 0.001990 0.000727 z(m) 0 0.006 0.003284 0.001794 C(mol/m3) 0.00038 0.000831 0.000707 0.0001</s></p><p><s>range between 0 and 1, maintaining their relative relationships while ensuring compatibility with ML models sensitive to the input data's scale.</s><s>Normalization accelerates model convergence and improves prediction accuracy by maintaining consistency across features <ref type="bibr" target="#b4">[5]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Methodology</head><p><s>The methodology of this study (Fig. <ref type="figure">2</ref>) integrates pre-processing, deep and tree-based models, and optimization techniques to build accurate regression models for predicting the output variable C. In the first place, Pre-processing involved using the Isolation Forest for finding the outliers and the Min-Max Scaler for feature normalization.</s></p><p><s>Three modeling approaches were employed: GBDT, DNN, and NODE.</s><s>Each method was meticulously optimized to model the intricate non-linear relationships between the input features (r and z) and the output (C).</s><s>Hyperparameter tuning was conducted using the SFS algorithm, a metaheuristic technique designed for efficient exploration of high-dimensional parameter spaces.</s><s>This Fig. 2. Overall modeling process designed for prediction of drug release.</s></p><p><s>comprehensive methodology ensured robust model training and validation, delivering high predictive accuracy across multiple validation folds.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Gradient Boosting Decision Trees (GBDT)</head><p><s>GBDT is a robust ensemble learning method designed to solve regression problems by iteratively minimizing a specified loss function.</s><s>GBDT combines the outputs of multiple weak models-shallow decision trees-into a robust predictive model, where each base model (tree) is trained to correct the residual errors of the ensemble so far <ref type="bibr" target="#b14">[15]</ref>.</s><s>During each iteration, a new tree is added, and its predictions are weighted by a learning rate, ν, to control its contribution to the overall model.</s><s>The updated predictions at each stage are expressed as</s></p><formula xml:id="formula_1">F m (x) = F m-1 (x) + ν ⋅ h m (x)</formula><p><s>, where h m (x) stands for the output of the new tree.</s><s>This sequential method allows GBDT to reliably capture complex non-linear patterns <ref type="bibr" target="#b15">[16]</ref>.</s></p><p><s>The performance of GBDT in regression tasks is highly dependent on the tuning of key hyperparameters.</s><s>The learning rate (ν) manages the contribution of each tree to the final model, with smaller values requiring more trees but providing greater stability.</s><s>The number of trees controls the ensemble's size, striking a balance between underfitting and overfitting.</s><s>Tree depth regulates the complexity of individual trees, capturing higher-order interactions when set appropriately.</s><s>Subsampling specifies the fraction of the dataset used for training each tree, introducing randomness to enhance generalization.</s><s>Additional regularization techniques, such as penalizing leaf weights or using L1/L2 regularization, further mitigate overfitting.</s><s>Hyperparameter optimization, typically performed via grid search or Bayesian methods, ensures the model achieves optimal predictive performance <ref type="bibr" target="#b16">[17]</ref>.</s></p><p><s>By leveraging its ability to iteratively refine predictions and model complex feature interactions, GBDT achieves exceptional accuracy in regression tasks, making it a preferred choice for tabular data problems.</s><s>Advanced implementations such as XGBoost, LightGBM, and CatBoost enhance scalability, computational efficiency, and stability, further solidifying GBDT's position as a cornerstone of regression modeling.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Deep Neural Networks (DNNs)</head><p><s>DNNs are powerful ML-based models designed to learn relationships in the dataset with great robustness and reliability <ref type="bibr" target="#b17">[18]</ref>.</s><s>For regression tasks, DNNs are configured to predict continuous outputs by adapting their architecture, activation functions, and optimization methods to suit the problem's requirements <ref type="bibr" target="#b18">[19]</ref>.</s></p><p><s>A standard DNN for regression has the structure including input, hidden, and output layers in its design for data analytics.</s><s>The input layer is attributed to the dataset's features, with one neuron for each input feature.</s><s>The hidden layers are composed of neurons that apply transformations to the data, capturing hierarchical patterns and relationships <ref type="bibr" target="#b19">[20]</ref>.</s><s>These transformations are performed through weighted connections, biases, and non-linear activation functions.</s><s>The output layer, which produces the final predictions, typically consists of one neuron (for single-output regression).</s></p><p><s>The transformations within each layer of a DNN can be described mathematically.</s><s>For a given layer l, z (l) are computed using <ref type="bibr" target="#b20">[21]</ref>:</s></p><formula xml:id="formula_2">z (l) = W (l) a (l-1) + b (l)</formula><p><s>where the matrix of weights is represented by W (l) , while the vector of biases is denoted as b (l) .</s><s>The output activation from the layer before is given by a (l-1) .</s><s>A non-linear transformation is applied using the activation function g( ⋅), producing the following result:</s></p><formula xml:id="formula_3">a (l) = g ( z (l) )</formula><p><s>Fig. <ref type="figure">3</ref>. Deep neural network architecture.</s></p><p><s>Well-known activation functions include ReLU (Rectified Linear Unit) for its simplicity and efficiency, tanh for smooth transformations, and sigmoid for certain specialized use cases.</s><s>ReLU is most commonly used in hidden layers due to its ability to handle vanishing gradient issues effectively.</s></p><p><s>The performance of a DNN in regression tasks depends heavily on the choice of hyperparameters, which can be optimized for better accuracy and generalization.</s><s>Critical hyperparameters include the network's depth, defined by the number of layers, and its capacity to model complex relationships, determined by the count of neurons within each layer.</s><s>The learning rate, which regulates the adjustment magnitude during optimization, and the batch size, specifying the dataset size processed in each training iteration, are equally important.</s><s>Additionally, methods such as dropout, which temporarily disables a subset of neurons during training, are employed to mitigate the risk of overfitting.</s><s>Proper weight initialization is essential for stable and efficient training, as it impacts how optimization begins.</s></p><p><s>DNNs are trained through end-to-end processes using gradient-based optimization methods such as stochastic gradient descent (SGD).</s><s>Employing their capacity to learn non-linear and hierarchical relationships, DNNs perform exceptionally well in regression tasks, particularly with complex and high-dimensional datasets.</s></p><p><s>Fig. <ref type="figure">3</ref> shows the neural network architecture employed in the hybrid computational model.</s><s>The network consists of an input layer that receives spatial coordinates, one or more hidden layers that learn complex relationships in the data, and an output layer that produces a prediction.</s><s>Together, these layers form a feedforward neural network that processes the input data through successive transformations to provide accurate predictions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Neural Oblivious Decision Ensembles (NODE)</head><p><s>NODE is a deep learning method for tabular data, which combines the decision tree structure with the flexibility of neural networks.</s><s>NODE generalizes Oblivious Decision Trees (ODTs), which split data based on fixed features and thresholds at each depth, into differentiable models trained end-to-end via backpropagation.</s><s>This mechanism enables NODE to leverage hierarchical representation learning while retaining the interpretability of tree-based models <ref type="bibr" target="#b21">[22,</ref><ref type="bibr" target="#b22">23]</ref>.</s></p><p><s>At its core, a NODE layer comprises mm differentiable ODTs of depth dd, each receiving the same input vector x ∈ R n .</s><s>The trees use learnable splitting features f ∈ R d , thresholds b ∈ R d , and a response tensor R ∈ R 2 d .</s><s>Differentiability is achieved through the α-entmax transformation, which generalizes softmax to produce sparse probability distributions.</s><s>Splitting features are computed as <ref type="bibr" target="#b21">[22]</ref>:</s></p><formula xml:id="formula_4">fi (x) = ∑ n j=1 x j ⋅ entmax α ( F ij )</formula><p><s>where F ∈ R d×n is a learnable feature selection matrix.</s><s>Thresholding is softened as:</s></p><formula xml:id="formula_5">σ α (x) = entmax α ([x, 0])</formula><p><s>allowing smooth decision boundaries.</s><s>The tree's output combines weighted responses:</s></p><formula xml:id="formula_6">ĥ(x) = ∑ i1,…,i d ∈[0,1] d R i1,…,i d ⋅ C i1,…,i d (x)</formula><p><s>where C(x) encodes routing probabilities at each split.</s><s>NODE adopts a multi-layer structure inspired by DenseNet, where outputs of earlier layers are concatenated as inputs for deeper layers.</s><s>This design captures both shallow and deep patterns, with final predictions averaged across all trees and layers.</s><s>Important hyperparameters of this method include the count of layers, quantity of trees per layer, tree depth, α in entmax, and the dimensionality of tree outputs <ref type="bibr" target="#b23">[24]</ref>.</s></p><p><s>Training is conducted via stochastic gradient descent with standard losses, such as mean squared error for regression, using data preprocessing like quantile normalization to ensure stability.</s><s>Initializations for feature selectors and thresholds are data-aware for faster convergence.</s><s>By integrating tree structures with neural networks, NODE achieves state-of-the-art results on tabular data while offering interpretability, scalability, and adaptability.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Stochastic Fractal Search (SFS)</head><p><s>For hyperparameter tunning, we employed the SFS algorithm, an advanced metaheuristic method.</s><s>Inspired by the principles of organic growth in natural environments, it integrates fractal patterns to boost the effectiveness of exploring the solution <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref>.</s><s>Below steps outline the procedure of this algorithm:</s></p><p><s>• Diffusion Step: The SFS algorithm starts with a diffusion phase, utilizing two independent Gaussian walks.</s><s>A random choice is made between the two walks, governed by a tunable parameter that influences the decision mechanism.</s><s>The primary Gaussian walk (GW1), initiates from the Best Point (μ BP , BP) determined by the optimization algorithm.</s><s>The diffusion process commences at point P i , where two randomly generated numbers ε and ε 0 , uniformly distributed in the range [0, 1], impact the trajectory.</s><s>The expression for GW1 is <ref type="bibr" target="#b24">[25]</ref>:</s></p><formula xml:id="formula_7">GW 1 = Gaussian(μ BP , σ) + (ε ⋅ BP -ε 0 ⋅ Pi)</formula><p><s>The second Gaussian walk, indicated as GW2, starts at the point μ P and is described by the following equation:</s></p><formula xml:id="formula_8">GW 2 = Gaussian(μ P , σ)</formula><p><s>To improve localized exploration around promising candidates, the step size σ for both Gaussian walks is modified according to</s></p><p><s>Ref. <ref type="bibr" target="#b27">[28]</ref>:</s></p><formula xml:id="formula_9">⃒ ⃒ ⃒ ⃒ σ = log(g) g ⋅ (Pi -BP) ⃒ ⃒ ⃒ ⃒</formula><p><s>• Initialization: Each new particle is checked against boundary constraints for the specified dimension j during the initialization phase.</s><s>For a specific particle P, with UB representing the upper bounds as a vector, LB indicating the vector of lower bounds, and ϵ being a random number between 0 and 1, this formula is applied <ref type="bibr" target="#b26">[27]</ref>:</s></p><formula xml:id="formula_10">P j = LB + ε ⋅ (UB -LB)</formula><p><s>• Linear Ranking Function: SFS uses a linear ranking approach on two separate occasions to determine the probability assigned to each particle, based on how well they perform in terms of fitness.</s><s>The probability P ai for particle P i is determined by Ref. <ref type="bibr" target="#b27">[28]</ref>:</s></p><formula xml:id="formula_11">P ai = rank(P i ) N</formula><p><s>• Updating Processes: The first update adjusts each element corresponding to component j and observation i individually.</s><s>The modified point, represented as P ʹ i , is obtained after the first update step, with the update defined by the following equation <ref type="bibr" target="#b25">[26]</ref>:</s></p><formula xml:id="formula_12">P ʹ i (j) = P r (j) -ε ⋅ (P t (j) -P i (j))</formula><p><s>In the subsequent update phase, P ʹ i undergoes further modification by integrating two randomly chosen points, P ʹ t and P ʹ r .</s><s>A uniformly distributed random variable, ε, controls the substitution of the vector point.</s><s>The updated point, denoted as P ʹʹ i , is then computed as follows <ref type="bibr" target="#b25">[26]</ref>:</s></p><formula xml:id="formula_13">P ʹʹ i = P ʹ i -ε ⋅ ⃒ ⃒ P ʹ t -BP ⃒ ⃒ if ε0 ≤ 1<label>2</label></formula><formula xml:id="formula_14">P ʹʹ i = P ʹ i + ε ⋅ ⃒ ⃒ P ʹ t -P ʹ r ⃒ ⃒ if ε0 &gt; 1 2</formula><p><s>The optimization process focused on maximizing the mean R 2 obtained through 5-fold cross-validation (CV), ensuring robust evaluation across different data partitions.</s><s>The SFS algorithm began with an initial sample size of 80, facilitating comprehensive exploration of the parameter space.</s><s>Key settings included a diffusion rate of 0.6 and an attraction rate of 0.25, which provided a balance between local refinement and global exploration.</s><s>These configurations enabled the algorithm to systematically adjust hyperparameters, iteratively improving the mean R 2 score from CV.</s><s>This approach allowed the SFS method to efficiently traverse the search space and enhance model performance without requiring exhaustive computational resources.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Results and discussion</head><p><s>The results were obtained using a comprehensive evaluation process that involved a random split of the dataset, with 80 % allocated for training and validation and the remaining 20 % reserved for testing.</s><s>The validation of the models was conducted through 5-fold cross-validation (CV) to ensure robustness and minimize bias in performance assessment.</s></p><p><s>The performance metrics for the models, including the R 2 scores in the training, validation, and test phases, are listed in Table <ref type="table" target="#tab_1">2</ref>.</s><s>Moreover, Table <ref type="table" target="#tab_2">3</ref> displays the error metrics-specifically the Mean Absolute Error (MAE) and Root Mean Square Error (RMSE)offering a comprehensive assessment of model accuracy throughout the various phases.</s></p><p><s>The GBDT model's performance in predicting drug concentration (C) is depicted in Fig. <ref type="figure" target="#fig_1">4</ref> through a scatter plot of predicted versus actual values.</s><s>The points cluster closely along the diagonal line, reflecting strong predictive accuracy with a test R 2 of 0.97117.</s><s>However, at higher concentrations (above 0.0007 mol/m 3 ), the model underpredicts, as points deviate below the line, indicating limitations in capturing highly nonlinear relationships in complex regions of the dataset.</s><s>Fig. <ref type="figure" target="#fig_2">5</ref> showcases the DNN model's ability to predict drug concentrations, with a scatter plot comparing predicted and actual values.</s><s>The points exhibit tighter clustering around the diagonal than the GBDT model, achieving a slightly higher test R 2 of 0.97165.</s><s>Even at elevated concentrations, deviations are minimal, underscoring DNN's superior capacity to model nonlinear patterns thanks to its multi-layer architecture.</s></p><p><s>The NODE model's performance is illustrated in Fig. <ref type="figure" target="#fig_3">6</ref>, where predicted drug concentrations align almost perfectly with actual values across the entire range.</s><s>The scatter plot shows minimal deviations, reflected in an impressive test R 2 of 0.99829.</s><s>This exceptional accuracy highlights NODE's strength in integrating neural network flexibility with decision tree robustness, making it highly effective for complex tabular data.</s></p><p><s>Among the models evaluated here, NODE demonstrated the best performance, as shown in Tables <ref type="table" target="#tab_1">2</ref> and <ref type="table" target="#tab_2">3</ref> and Figs.</s><s><ref type="figure" target="#fig_1">4</ref><ref type="figure" target="#fig_2">5</ref><ref type="figure" target="#fig_3">6</ref>.</s><s>NODE achieved the highest R 2 scores across all phases: 0.99881 in training, 0.99776 ± 0.00003 in cross-validation (CV), and 0.99829 in testing.</s><s>These findings highlight NODE's capability to effectively model and forecast intricate nonlinear patterns within the dataset.</s><s>Additionally, NODE achieved the smallest error measurements, with training and testing RMSE values of 0.00000344 and 0.00000421, respectively, along with MAE values of 0.00000210 for training and 0.00000241 for testing.</s><s>These metrics underscore the model's accuracy and dependability in predictions.</s></p><p><s>The minimal variance in the CV R 2 score (±0.00003) underscores NODE's robustness and ability to generalize effectively across different data folds.</s><s>This consistency highlights the absence of overfitting, which is a significant concern in high-capacity models.</s><s>NODE's balanced performance across training, validation, and testing phases ensures reliable application in unseen data scenarios.</s></p><p><s>Visual comparisons of predicted versus actual outputs, as illustrated in Figs.</s><s><ref type="figure" target="#fig_1">4</ref><ref type="figure" target="#fig_2">5</ref><ref type="figure" target="#fig_3">6</ref>, further validate NODE's superior performance.</s><s>The NODE model demonstrated the closest alignment to actual data points, with minimal deviations compared to the GBDT and DNN models.</s></p><p><s>In conclusion, NODE is found to be the best model in this study, achieving the highest accuracy and generalization robustness.</s><s>Therefore, it is the most suitable model for modeling and prediction in this research.</s><s>Fig. <ref type="figure" target="#fig_4">7</ref> presents the predicted drug concentration (C) as a function of radial coordinate (r) at a fixed axial position (z = 0.003 m).</s><s>The plot reveals a smooth decline in concentration from the center outward, consistent with a radial gradient driven by diffusive mass transfer.</s><s>This physically realistic trend validates the model's utility in simulating drug release behavior, aiding the design of controlled release systems.</s></p><p><s>In Fig. <ref type="figure" target="#fig_5">8</ref>, the predicted drug concentration (C) is plotted along the axial coordinate (z) at a fixed radial position (r = 0.002 m).</s><s>The concentration decreases steadily with increasing z, mirroring an axial gradient typical of diffusive transport.</s><s>This predictable pattern reinforces the model's relevance and accuracy, offering valuable insights for optimizing drug delivery kinetics.</s></p><p><s>Figs. 7 and 8 illustrate the effects of the input variables r and z on the predicted concentration C, providing insights into the model's response behavior.</s><s>Both inputs clearly show an overall negative relationship with output.</s><s>Fig. <ref type="figure" target="#fig_8">9</ref> presents a contour plot of the predicted  drug concentration (C) as a function of the radial coordinate (r) and axial coordinate (z), clearly visualizing their combined influence on the concentration distribution within the biomaterial matrix.</s><s>The plot shows that concentration is highest at the matrix's center (lower r and z values) and decreases steadily toward the boundaries (higher r and z values).</s><s>As r increases from 0.001 to 0.003 m, the concentration drops significantly, indicating a strong negative relationship.</s><s>Similarly, as z increases from 0 to 0.006 m, the concentration also declines, though less markedly.</s><s>This gradient results from diffusive mass transfer, where the drug diffuses outward from the matrix's core to the surrounding tissue, consistent with the dynamics of controlled release systems.</s><s>The obtained surface concentration plot obtained from mass transfer modeling is shown in Fig. <ref type="figure" target="#fig_9">10</ref> to compare the ML structured concentration distribution with the mass transfer results and great agreement has been obtained which confirms the accuracy of the optimized ML models in prediction of drug concentration in the biomatrix.</s><s>SHAP (SHapley Additive exPlanations) is a widely used interpretability framework designed to explain the impact of individual features on a model's predictions.</s><s>Fig. <ref type="figure" target="#fig_10">11</ref> provides a SHAP summary plot, which visualizes the impact of each input variable on the predicted concentration C. The plot highlights that r has the most significant influence, with higher SHAP values correlating to increased C, while z exhibits a smaller yet consistent negative impact.</s><s>The spread of points along the horizontal axis represents the variability in feature contributions across the dataset, with denser clusters indicating more frequent impacts.</s><s>This analysis underscores the model's reliance on r and z in making predictions, offering valuable insights into the underlying relationships and the model's interpretability.</s></p><p><s>The NODE model developed for predicting drug release showed strong performance, but it has some limitations.</s><s>The dataset used was based entirely on simulations, which may not fully reflect the complexities of real-world drug release systems.</s><s>Additionally, while SHAP analysis improved interpretability, the model could still offer clearer insights for designing biomaterials.</s></p><p><s>For future work, validating the model with experimental data will be crucial to confirm its real-world applicability.</s><s>Adding features like matrix porosity or drug solubility could boost prediction accuracy.</s><s>Exploring hybrid models that combine physical constraints with machine learning could also improve both accuracy and interpretability, enhancing the model's potential for practical drug</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p><s>We analyzed the utilization of three ML models-GBDT, DNN, and NODE-in predicting nonlinear relationships in a dataset of over 6000 points.</s><s>Among the models, NODE demonstrated superior accuracy in fitting, with the highest calculated R 2 (0.99881 for training, 0.99776 ± 0.00003 for cross-validation, and 0.99829 for testing) and the lowest error metrics (RMSE: 0.00000344 for training and 0.00000421 for testing).</s><s>NODE's ability to capture intricate interactions between input features (r and z) and the output variable (C) was evident, with minimal overfitting and exceptional generalizability.</s></p><p><s>Furthermore, SHAP analysis highlighted the significant positive impact of r and the consistent negative effect of z on the predicted output.</s><s>The visualization of the NODE model's predictions underscored its precision and alignment with the dataset's underlying physical relationships.</s><s>These results validate NODE as a robust, interpretable, and scalable model for predictive tasks in tabular datasets, outperforming traditional GBDT and DNN approaches.</s></p><p><s>Overall, integrating advanced pre-processing, systematic hyperparameter tuning using the SFS algorithm, and rigorous evaluation has established NODE as a highly effective method for regression problems, particularly in cases involving nonlinear dependencies.</s><s>This opens up the possibility for future investigation of NODE and other similar hybrid architectures in domains where high accuracy and reliability are crucial.</s><s>Wenrui Ban: Conceptualization, Writingreview &amp; editing, Formal analysis, Validation.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .Fig. 2 .</head><label>12</label><figDesc><div><p><s>Fig. 1.</s><s>Pair plot analysis for r, z, and C.</s></p></div></figDesc><graphic coords="3,115.60,53.44,313.06,312.91" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Comparison of Predicted and Actual outputs (GBDT Model).</s></p></div></figDesc><graphic coords="7,73.02,507.40,398.16,164.02" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Comparison of Predicted and Actual outputs (DNN Model).</s></p></div></figDesc><graphic coords="8,73.02,53.46,398.16,164.02" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Comparison of Predicted and Actual outputs (NODE Model).</s></p></div></figDesc><graphic coords="8,73.02,255.70,398.16,164.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 7 .</head><label>7</label><figDesc><div><p><s>Fig. 7. Radial profile on predicted C (z = 0.003(m)).</s></p></div></figDesc><graphic coords="9,115.60,53.44,313.06,280.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 8 .</head><label>8</label><figDesc><div><p><s>Fig. 8. Axial profile on predicted C (r = 0.002(m)).</s></p></div></figDesc><graphic coords="9,115.65,372.28,312.91,276.91" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>H</head><figDesc><div><p><s>. Wang et al.Case Studies in Thermal Engineering 73 (2025) 106505 delivery applications.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><figDesc><div><p><s>Haoyu Wang: Writingoriginal draft, Investigation, Methodology, Validation.</s><s>Zenan Tian: Formal analysis, Resources, Software, Writingoriginal draft.</s><s>Long Wang: Writingoriginal draft, Methodology, Visualization.</s><s>Haifan Wang: Writingreview &amp; editing, Resources, Conceptualization.</s><s>Yuxing Zhang: Writingoriginal draft, Visualization, Validation, Supervision, Conceptualization.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 9 .</head><label>9</label><figDesc><div><p><s>Fig. 9. Contour Plot of predicted C as a function of r and z (ML modeling).</s></p></div></figDesc><graphic coords="10,115.60,53.44,313.06,359.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Fig. 10 .</head><label>10</label><figDesc><div><p><s>Fig. 10.</s><s>Drug concentration distribution inside the biomatrix obtained via mass transfer simulation.</s></p></div></figDesc><graphic coords="11,200.98,53.44,142.27,422.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 11 .</head><label>11</label><figDesc><div><p><s>Fig. 11.</s><s>SHAP summary plot.</s></p></div></figDesc><graphic coords="11,162.43,514.73,219.46,62.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>R 2 scores of optimized models in Train, Validation, and Test Phases.</s></p></div></figDesc><table><row><cell>Models</cell><cell>Train R 2</cell><cell>CV R 2</cell><cell>Test R 2</cell></row><row><cell>GBDT</cell><cell>0.98750</cell><cell>0.98033 ± 0.00549</cell><cell>0.97117</cell></row><row><cell>DNN</cell><cell>0.97280</cell><cell>0.96955 ± 0.00137</cell><cell>0.97165</cell></row><row><cell>NODE</cell><cell>0.99881</cell><cell>0.99776 ± 0.00003</cell><cell>0.99829</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc><div><p><s>The Error Metrics calculated for the optimized models.</s></p></div></figDesc><table><row><cell>Models</cell><cell>RMSE</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p><s>Data will be made available on request.</s></p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Nanocarriers in skin cancer treatment: emerging drug delivery approaches and innovations</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Jadhav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Mandlik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nano TransMed</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">100068</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Cancer treatment approaches within the frame of hyperthermia, drug delivery systems, and biosensors: concepts and future potentials</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">S</forename><surname>Sayed</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">RSC Adv</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">53</biblScope>
+			<biblScope unit="page" from="39297" to="39324" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Polysaccharide-based drug delivery targeted approach for Colon cancer treatment: a comprehensive review</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Biol. Macromol</title>
+		<imprint>
+			<biblScope unit="page">139177</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Computational analysis of controlled drug release from porous polymeric carrier with the aid of mass transfer and artificial intelligence modeling</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Alshahrani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Alotaibi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Begum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">28422</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Model development using hybrid method for prediction of drug release from biomaterial matrix</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alqarni</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chemometr. Intell. Lab. Syst</title>
+		<imprint>
+			<biblScope unit="volume">253</biblScope>
+			<biblScope unit="page">105216</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Mathematical modeling of release kinetics from supramolecular drug delivery systems</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mircioiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmaceutics</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">140</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Modeling and validation of drug release kinetics using hybrid method for prediction of drug efficiency and novel formulations</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Alshahrani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Alotaibi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alqarni</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Chem</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Integration of machine learning and CFD for modeling mass transfer in water treatment using membrane separation process</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Y</forename><surname>Thajudeen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Alshehri</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">23970</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Development of advanced hybrid computational model for description of molecular separation in liquid phase via polymeric membranes</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Liq</title>
+		<imprint>
+			<biblScope unit="volume">396</biblScope>
+			<biblScope unit="page">123999</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Machine learning: Algorithms, real-world applications and research directions</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">H</forename><surname>Sarker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">SN Computer Sci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">160</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Thermodynamic analysis of micropolar-casson fluid flow with PST and PHF heating condition over a curved stretching surface</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Abbas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Shatanawi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A M</forename><surname>Shatnawi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ain Shams Eng. J</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page">102778</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Models based analysis of radiative induced MHD hybrid nanofluid flow over an exponentially stretching sheet</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Khan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Mod. Phys. B</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">2550033</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Outlier detection using isolation forest and local outlier factor</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Conference on Research in Adaptive and Convergent Systems</title>
+		<meeting>the Conference on Research in Adaptive and Convergent Systems</meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Isolation forest</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Ting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-H</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Eighth Ieee International Conference on Data Mining</title>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2008">2008. 2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<monogr>
+		<author>
+			<persName><forename type="first">C</forename><surname>Li</surname></persName>
+		</author>
+		<ptr target="http://www.ccs.neu.edu/home/vip/teach/MLcourse/4_boosting/slides/gradient_boosting.pdf" />
+		<title level="m">A gentle introduction to gradient boosting</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page">30</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Gradient boosting machines, a tutorial</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Natekin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Knoll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurorob</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">21</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Gradient boosted regression trees in scikit-learn</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Prettenhofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Louppe</surname></persName>
+		</author>
+		<editor>PyData</editor>
+		<imprint>
+			<date type="published" when="2014">2014. 2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Deep neural networks as scientific models</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Cichy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kaiser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cognit. Sci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="305" to="317" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Deep neural networks, gradient-boosted trees, random forests: statistical arbitrage on the S&amp;P 500</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Krauss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">A</forename><surname>Do</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Huck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Oper. Res</title>
+		<imprint>
+			<biblScope unit="volume">259</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="689" to="702" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">A survey of deep neural network architectures and their applications</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurocomputing</title>
+		<imprint>
+			<biblScope unit="volume">234</biblScope>
+			<biblScope unit="page" from="11" to="26" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Caterini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Chang</surname></persName>
+		</author>
+		<title level="m">Deep Neural Networks in a Mathematical Framework</title>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<monogr>
+		<author>
+			<persName><forename type="first">S</forename><surname>Popov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Morozov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Babenko</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1909.06312</idno>
+		<title level="m">Neural oblivious decision ensembles for deep learning on tabular data</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">NCART: neural classification and regression tree for tabular data</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pattern Recogn</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page">110578</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wielopolski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Furman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zięba</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">NodeFlow: towards End-to-End flexible probabilistic regression on tabular data</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page">593</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<monogr>
+		<author>
+			<persName><forename type="first">M</forename><surname>Elkomy</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:2102.01503</idno>
+		<title level="m">A survey on (stochastic fractal search) algorithm</title>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Stochastic fractal search: a powerful metaheuristic algorithm</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Salimi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Knowl. Base Syst</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="1" to="18" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Computational intelligence investigations on the correlation of pharmaceutical solubility in mixtures of binary solvents: effect of composition and temperature</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alqarni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alqarni</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chin. J. Phys</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="503" to="514" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">A novel stochastic fractal search algorithm with fitness-distance balance for global numerical optimization</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Aras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gedikli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Kahraman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Swarm Evol. Comput</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page">100821</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

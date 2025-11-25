@@ -21,15 +21,12 @@ encoded = base64.b64encode(data).decode()
 def ai_act():
     AI_act_chunk = '''
     **Ostrzeżenie dotyczące korzystania z aplikacji**\n
-    To narzędzie wykorzystuje sztuczną inteligencję do wyszukiwania informacji w kartach charakterystyki produktów leczniczych i ma wyłącznie charakter informacyjny.\n
+    To narzędzie wykorzystuje sztuczną inteligencję do wyszukiwania informacji w wybranych artykułach naukowych ma wyłącznie charakter informacyjny.\n
     Ważne ograniczenia:
 
-    - Aplikacja **nie może** być używana do diagnozy medycznej ani zastępować konsultacji z lekarzem lub farmaceutą
     - System może generować **niepełne lub błędne** informacje
-    - Informacje mogą być **nieaktualne lub niezgodne** z najnowszymi danymi
-    - Nie należy podejmować decyzji dotyczących leczenia wyłącznie na podstawie wyników z tej aplikacji\n
+    - Informacje mogą być **nieaktualne lub niezgodne** z najnowszymi danymi\n
 
-    Przed zastosowaniem jakichkolwiek informacji dotyczących leków zawsze skonsultuj się z lekarzem lub farmaceutą.\n
     Podstawa prawna: https://artificialintelligenceact.eu/the-act/
     '''
     st.write(AI_act_chunk)
@@ -74,9 +71,9 @@ tab_search, tab_data, tab_upload, tab_config = st.tabs(
 
 with tab_search:
     st.markdown(
-        "Zadaj pytanie dotyczące **Charakterystyki Produktu Leczniczego..**."
+        "Zadaj pytanie dotyczące **Najnowszych zastosowań ML i AI w farmacji**."
     )
-    st.markdown(":red[**UWAGA**]: To narzędzie ma charakter wyłącznie informacyjny i nie zastępuje konsultacji z lekarzem lub farmaceutą. System AI może popełniać błędy.")
+    st.markdown(":red[**UWAGA**]: To narzędzie ma charakter wyłącznie informacyjny. System AI może popełniać błędy.")
     query = st.text_input("Pytanie:", key ="query_input")
 
     if st.button("Zapytaj..."):

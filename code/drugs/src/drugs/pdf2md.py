@@ -56,7 +56,7 @@ def pdf2md(pdf_path: str, output_path: str = None)-> (str, str):
     utils.clean_tables = safe_clean_tables
     try:
         doc = pymupdf.open(pdf_path)
-        result_md = pymupdf4llm.to_markdown(doc, header=False, footer=False)
+        result_md = pymupdf4llm.to_markdown(doc, header=False, footer=False, ignore_graphics=True, ignore_images=True,)
     finally:
         utils.clean_tables = original_clean_tables
     
