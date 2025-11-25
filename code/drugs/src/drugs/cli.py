@@ -1,6 +1,7 @@
 import argparse
 
-from .converters import convert_pdfs_to_markdown
+from .converters import convert_pdfs_to_markdown, convert_pdfs_to_markdown_docling
+
 from . import __version__
 
 def main():
@@ -13,10 +14,16 @@ def main():
     pdf2md_parser = subparsers.add_parser("pdf2md", help="Convert all PDFs in a directory to Markdown files")
     pdf2md_parser.add_argument("--pdf_dir_path", type=str, required=True, help="Directory containing PDF files")
     pdf2md_parser.add_argument("--output_path", type=str, required=True, help="Directory to save Markdown files")
+    
+    pdf2md_parser_docling = subparsers.add_parser("docling", help="Convert all PDFs in a directory to Markdown files")
+    pdf2md_parser_docling.add_argument("--pdf_dir_path", type=str, required=True, help="Directory containing PDF files")
+    pdf2md_parser_docling.add_argument("--output_path", type=str, required=True, help="Directory to save Markdown files")
 
     args = parser.parse_args()
     if args.command == "pdf2md":
         convert_pdfs_to_markdown(args.pdf_dir_path, args.output_path)
+    elif args.command == "docling":
+        convert_pdfs_to_markdown_docling(args.pdf_dir_path, args.output_path)
     else:
         parser.print_help()
         return

@@ -2,7 +2,6 @@ import os
 import re
 from docling.document_converter import DocumentConverter
 
-
 def pdf2doc2md(pdf_path: str, output_path: str = None)-> (str, str):
     
     if not os.path.isfile(pdf_path):
@@ -12,11 +11,11 @@ def pdf2doc2md(pdf_path: str, output_path: str = None)-> (str, str):
     if output_path and not os.path.isdir(output_path):
         raise ValueError(f"[ ERROR ] Output path is not a directory")   
     
+
     converter = DocumentConverter()
     result = converter.convert(pdf_path)
     
     result_md = result.document.export_to_markdown()
-    
     if output_path:
         out_fn = re.sub("\\.pdf$", ".md", os.path.basename(pdf_path), flags=re.IGNORECASE)
         output_path = os.path.join(output_path, out_fn)
