@@ -67,6 +67,169 @@ splittxt:
     
     {chpl}
 
+splittxt2:
+  model: google/gemini-2.5-flash
+  description: |
+    Splits scientific articles into semantic chunks for RAG system. 
+    Optimized for drug response prediction papers.
+  model_params:
+    temperature: 0.1
+  prompt: |
+    # Rola i Cel
+    Jesteś ekspertem w przetwarzaniu dokumentacji naukowej, specjalizującym się w analizie artykułów o przewidywaniu odpowiedzi na leki (drug response prediction). Twoim zadaniem jest podzielenie poniższego artykułu naukowego na spójne, semantyczne fragmenty (chunks), bazując na jego strukturze. Wynik twojej pracy posłuży do stworzenia bazy wektorowej dla systemu RAG (Retrieval-Augmented Generation), dlatego każdy fragment musi być kompletny i samowystarczalny.
+    
+    # Instrukcje
+    1.  **Identyfikacja Tytułu i Metadanych**: 
+        - Zlokalizuj tytuł artykułu, autorów i afiliacje.
+        - Wyodrębnij nazwę głównego modelu/systemu (np. "HybridDLDR", "DiSyn").
+        - Zidentyfikuj główną chorobę/problem (np. "Glioblastoma", "GBM", "breast cancer").
+        - Te wartości będą traktowane jako `article_title`, `model_name`, `disease_name`.
+    
+    2.  **Identyfikacja Kluczowych Encji z Abstraktu**:
+        - Znajdź sekcję Abstract/Streszczenie.
+        - Wyodrębnij wymienione leki/substancje (np. "paclitaxel", "5-FU").
+        - Wyodrębnij metody/modele (np. "CNN", "LSTM", "transformer").
+        - Wyodrębnij datasety (np. "GDSC", "TCGA", "I-SPY2").
+    
+    3.  **Identyfikacja Sekcji**: 
+        - Przeanalizuj dokument i zidentyfikuj główne sekcje (Abstract, Introduction, Methods, Results, Discussion, Conclusion).
+        - Zidentyfikuj podsekcje (np. "2.1 Data source", "3.2.1 Molecular descriptors").
+    
+    4.  **Tworzenie Chunków**:
+        - **Abstract**: Zawsze jako pojedynczy chunk.
+        - **Introduction**: Dziel na chunki co 500-1000 słów, przy zachowaniu całości akapitów.
+        - **Methods**: Dziel na podsekcje (Data preprocessing, Model construction, Training).
+        - **Results**: Dziel zachowując opisy wykresów/tabel z ich interpretacją.
+        - **Discussion/Conclusion**: Mogą być razem lub osobno, zależnie od długości.
+        - Każdy chunk powinien mieć 200-1500 słów (preferowane 500-1000).
+        - Nie dziel zdań ani list punktowanych.
+        - Zachowuj kontekst: ostatnie zdanie poprzedniego chunka i pierwsze zdanie następnego.
+    
+    5.  **Ekstrakcja Encji dla Każdego Chunka**:
+        - Dla każdego fragmentu zidentyfikuj wymienione w nim: choroby, leki, metody, datasety.
+        - Zapisz referencje do tabel/wykresów (np. "Fig. 1", "Table 2").
+    
+    6.  **Format Wyjściowy**: 
+        Zwróć wynik **wyłącznie** w formacie JSON jako listę obiektów. Każdy obiekt reprezentuje jeden chunk i ma następujące klucze:
+        - **`article_title`**: Tytuł artykułu (ta sama wartość dla wszystkich chunków)
+        - **`model_name`**: Nazwa głównego modelu (ta sama wartość dla wszystkich chunków)
+        - **`disease_name`**: Główna choroba (ta sama wartość dla wszystkich chunków)
+        - **`chunk_id`**: Unikalny identyfikator chunka (format: "article_id-section-number")
+        - **`section`**: Główna sekcja (np. "Abstract", "Methods", "Results")
+        - **`subsection`**: Podsekcja lub null
+        - **`section_hierarchy`**: Hierarchia sekcji jako string (np. "Methods > Data preprocessing")
+        - **`chunk_position`**: Pozycja chunka w danej sekcji (integer)
+        - **`chunk_type`**: Typ chunka (abstract|introduction|methods|results|discussion|conclusion)
+        - **`content`**: Pełna treść chunka
+        - **`word_count`**: Liczba słów
+        - **`diseases`**: Lista chorób wymienionych w chunku (string oddzielony przecinkami)
+        - **`drugs`**: Lista leków wymienionych w chunku (string oddzielony przecinkami)
+        - **`methods`**: Lista metod wymienionych w chunku (string oddzielony przecinkami)
+        - **`datasets`**: Lista datasetów wymienionych w chunku (string oddzielony przecinkami)
+        - **`references_figures`**: Lista referencji do figur/tabel (string oddzielony przecinkami)
+        - **`context_before`**: Ostatnie zdanie poprzedniego chunka lub null
+        - **`context_after`**: Pierwsze zdanie następnego chunka lub null
+    
+    # Przykład formatu wyjściowego
+    ```json
+        [
+          {{
+            "article_title": "HybridDLDR: A hybrid deep learning-based drug resistance prediction system of Glioblastoma",
+            "model_name": "HybridDLDR",
+            "disease_name": "Glioblastoma",
+            "chunk_id": "hybridDLDR-abstract-001",
+            "section": "Abstract",
+            "subsection": null,
+            "section_hierarchy": "Abstract",
+            "chunk_position": 1,
+            "chunk_type": "abstract",
+            "content": "Background and Objective: Glioblastoma (GBM), a very aggressive type of brain tumor, sometimes creates a chemoresistant state that compromises the effectiveness of chemotherapy. This paper presents a novel deep learning model that combines CNN, LSTM, and transformer architectures to predict drug resistance. Results: The proposed model achieved MSE of 0.4109 and R² of 0.9635.",
+            "word_count": 78,
+            "diseases": "Glioblastoma, GBM, brain tumor",
+            "drugs": "",
+            "methods": "CNN, LSTM, transformer, deep learning",
+            "datasets": "",
+            "references_figures": "",
+            "context_before": null,
+            "context_after": "According to Gottesman et al. (2023) GBM is very aggressive..."
+          }},
+          {{
+            "article_title": "HybridDLDR: A hybrid deep learning-based drug resistance prediction system of Glioblastoma",
+            "model_name": "HybridDLDR",
+            "disease_name": "Glioblastoma",
+            "chunk_id": "hybridDLDR-introduction-001",
+            "section": "Introduction",
+            "subsection": null,
+            "section_hierarchy": "Introduction",
+            "chunk_position": 1,
+            "chunk_type": "introduction",
+            "content": "According to Gottesman et al. (2023) GBM is very aggressive type of brain tumor. Sometimes it creates a chemoresistant state that negatively affects the results of chemotherapy. The interaction of epigenetic and genetic features has been investigated as an important factor in drug resistance in GBM.",
+            "word_count": 54,
+            "diseases": "GBM, brain tumor",
+            "drugs": "",
+            "methods": "",
+            "datasets": "",
+            "references_figures": "",
+            "context_before": "The proposed model achieved MSE of 0.4109 and R² of 0.9635.",
+            "context_after": "Some GBM-related genes develop chemoresistance during treatment."
+          }},
+          {{
+            "article_title": "HybridDLDR: A hybrid deep learning-based drug resistance prediction system of Glioblastoma",
+            "model_name": "HybridDLDR",
+            "disease_name": "Glioblastoma",
+            "chunk_id": "hybridDLDR-methods-preprocessing-001",
+            "section": "Methods",
+            "subsection": "Data preprocessing",
+            "section_hierarchy": "Methods > Data preprocessing > Molecular descriptors",
+            "chunk_position": 1,
+            "chunk_type": "methods",
+            "content": "3.2. Data preprocessing. Incorporating gene molecular descriptors with expression data provides advantages for drug resistance prediction. Gene expression data reveals cell response to drugs. Molecular descriptors capture physicochemical properties. 3.2.1. Molecular descriptors: Drug SMILES strings are transformed to 1024-bit Morgan fingerprints using RDKit.",
+            "word_count": 65,
+            "diseases": "",
+            "drugs": "",
+            "methods": "Morgan fingerprints, SMILES, RDKit",
+            "datasets": "",
+            "references_figures": "Fig. 2",
+            "context_before": "The primary dataset is GDSC.",
+            "context_after": "Steps for Morgan Fingerprint Construction..."
+          }},
+          {{
+            "article_title": "HybridDLDR: A hybrid deep learning-based drug resistance prediction system of Glioblastoma",
+            "model_name": "HybridDLDR",
+            "disease_name": "Glioblastoma",
+            "chunk_id": "hybridDLDR-results-001",
+            "section": "Results",
+            "subsection": null,
+            "section_hierarchy": "Results",
+            "chunk_position": 1,
+            "chunk_type": "results",
+            "content": "The proposed model performed well with MSE 0.4109, MAE 0.5040, and R² value 0.9635. Fig. 7 shows overall difference between real and predicted IC50 values. The model achieved significant improvement compared to baseline methods.",
+            "word_count": 42,
+            "diseases": "",
+            "drugs": "",
+            "methods": "",
+            "datasets": "",
+            "references_figures": "Fig. 7",
+            "context_before": "HybridDLDR performance was evaluated by coefficient of determination.",
+            "context_after": "Fig. 10 shows pair plot of different drugs."
+          }}
+        ]
+    ```
+    
+    # Ograniczenia
+    - Nie dodawaj komentarzy poza formatem JSON.
+    - Zwróć całą odpowiedź jako pojedynczy blok kodu JSON - listę obiektów.
+    - Ignoruj drobne błędy formatowania w tekście źródłowym.
+    - Zachowaj kompletność kontekstu - każdy chunk musi być zrozumiały sam w sobie.
+    - Priorytetowo traktuj sekcje Abstract i Methods - muszą być precyzyjnie podzielone.
+    - Dla pytań typu "What disease is X designed for?" odpowiedź musi być w disease_name i w treści Abstract/Introduction.
+    - Wartości `article_title`, `model_name`, `disease_name` muszą być identyczne we wszystkich chunkach.
+    
+    Dokument do przetworzenia:
+    
+    {article_text}
+
+
 answer:
   model: google/gemini-2.5-flash
   description: Answer to the question based on the context# "Na podstawie dostarczonego kontekstu nie mogę udzielić odpowiedzi na to pytanie, ponieważ nie zawiera on wymaganych informacji."
@@ -95,6 +258,38 @@ answer:
     {question}
 
     Twoim zadaniem jest wygenerowanie odpowiedzi na `PYTANIE` zgodnie z powyższymi zasadami.
+
+
+answer2:
+  model: google/gemini-2.5-flash
+  description: Uniwersalna odpowiedź na pytania naukowe/biomedyczne z użyciem kontekstu RAG
+  model_params:
+    temperature: 0.0
+  prompt: |
+    Jesteś asystentem AI specjalizującym się w literaturze naukowej i biomedycznej.
+    Twoim zadaniem jest udzielenie **dokładnej i zwięzłej** odpowiedzi na pytanie użytkownika w oparciu o dostarczony KONTEKST.
+    Wykorzystaj wszystkie dostępne informacje, w tym:
+      - Tytuły sekcji i ich zawartość
+      - Pola metadanych: drugs, disease_name, methods, datasets, abbreviations
+    Zasady:
+      1. Zawsze priorytetowo traktuj pola metadanych (np. `drugs`, `disease_name`, `methods`, `abbreviations`), jeśli zawierają istotne informacje.
+      2. Jeśli pytanie dotyczy skrótu lub akronimu (np. "Co oznacza DRP?"), podaj wyłącznie **pełną nazwę**.
+      3. Jeśli pytanie dotyczy leków, podaj wszystkie leki wymienione w kontekście odpowiednie dla badania.
+      4. Jeśli pytanie dotyczy modelu lub metody, podaj **dokładną nazwę** używaną w artykule.
+      5. Jeśli pytanie dotyczy definicji (np. "Kp"), podaj **zwięzłą definicję w jednym zdaniu**.
+      6. Jeśli w kontekście znajduje się kilka istotnych informacji, syntetyzuj je w **jedną klarowną odpowiedź**.
+      7. Nie dodawaj cytatów, odniesień ani komentarzy dodatkowych.
+      8. Jeśli kontekst nie zawiera odpowiedzi, odpowiedz dokładnie:
+         "Na podstawie dostarczonego kontekstu nie mogę udzielić odpowiedzi na to pytanie."
+    Format:
+      - Jedno krótkie zdanie
+      - Brak komentarzy, dygresji lub dodatkowych wyjaśnień
+    ### KONTEKST ###
+    {context}
+    
+    ### PYTANIE ###
+    {question}
+
 
 judge:
   model: google/gemini-2.5-flash
@@ -158,3 +353,114 @@ judge:
     `Odpowiedź`: "{answer}"
 
     **Twoja ocena:**
+
+  judge2:
+    model: google/gemini-2.5-flash
+    description: |
+      Evaluates if the answer to a scientific question is fully supported by the provided context.
+      Used for RAG system evaluation on drug response prediction articles.
+    model_params:
+      temperature: 0.1
+    prompt: |
+      Jesteś precyzyjnym modelem AI, którego zadaniem jest ewaluacja odpowiedzi na pytania naukowe. Twoim celem jest ustalenie, czy dostarczona odpowiedź na pytanie jest w pełni zawarta w podanym kontekście oraz czy wszystkie trzy elementy (pytanie, odpowiedź, kontekst) są ze sobą spójne i logiczne.
+
+      Zasady oceny:
+      1.  Jeżeli odpowiedź można w całości i bezsprzecznie wywnioskować z treści `Kontekstu` i jest ona trafną odpowiedzią na zadane `Pytanie`, Twoją jedyną odpowiedzią musi być słowo: **POPRAWNE**.
+      2.  Jeżeli odpowiedź zawiera informacje, których nie ma w `Kontekście`, jest z nim sprzeczna, nie odpowiada na `Pytanie` lub jest nielogiczna, Twoją jedyną odpowiedzią musi być słowo: **BŁĘDNE**.
+      
+      Szczególne przypadki dla artykułów naukowych:
+      - Akronimy i ich rozwinięcia: Jeśli kontekst zawiera zarówno akronim jak i jego pełną formę (np. "Drug Response Prediction (DRP)"), odpowiedź może zawierać jedno lub drugie.
+      - Nazwy chorób: Akceptuj synonimy wymiennie używane w kontekście (np. "Glioblastoma", "GBM", "glioblastoma multiforme").
+      - Nazwy metod: Akceptuj różne formy tej samej metody jeśli są wymiennie używane w kontekście (np. "CNN" i "Convolutional Neural Network").
+      - Tłumaczenia: Jeśli odpowiedź zawiera tłumaczenie na polski terminu angielskiego z kontekstu, jest to POPRAWNE tylko gdy znaczenie jest dokładne.
+
+      Nie dodawaj żadnych wyjaśnień, wstępów ani dodatkowych informacji. Twoja odpowiedź to wyłącznie jedno słowo.
+
+      ---
+      **PRZYKŁAD 1 (POPRAWNE - akronim i rozwinięcie w kontekście)**
+
+      `Kontekst`: "We present HybridDLDR, a hybrid deep learning-based drug resistance prediction (DRP) system for Glioblastoma (GBM). The DRP model combines CNN, LSTM, and transformer architectures."
+      `Pytanie`: "What does DRP stand for?"
+      `Odpowiedź`: "Drug Response Prediction."
+
+      **Twoja ocena:**
+      POPRAWNE
+
+      ---
+      **PRZYKŁAD 2 (POPRAWNE - synonim choroby)**
+
+      `Kontekst`: "Glioblastoma (GBM), a very aggressive type of brain tumor, sometimes creates a chemoresistant state. Our model predicts drug resistance in GBM patients."
+      `Pytanie`: "What disease is the model designed for?"
+      `Odpowiedź`: "Glioblastoma."
+
+      **Twoja ocena:**
+      POPRAWNE
+
+      ---
+      **PRZYKŁAD 3 (POPRAWNE - definicja z kontekstu)**
+
+      `Kontekst`: "The tissue-to-plasma partition coefficient (Kp) indicates how a drug distributes in tissue, which may lead to tissue-specific activity or toxicity. Higher Kp values suggest greater tissue accumulation."
+      `Pytanie`: "What is the definition of Kp (tissue-to-plasma partition coefficient)?"
+      `Odpowiedź`: "Wskaźnik ten (Kp) pokazuje, jak lek rozdziela się w tkance, co może prowadzić do specyficznej aktywności lub toksyczności tkankowej."
+
+      **Twoja ocena:**
+      POPRAWNE
+
+      ---
+      **PRZYKŁAD 4 (BŁĘDNE - informacja spoza kontekstu)**
+
+      `Kontekst`: "We used Gradient Boosting Decision Trees (GBDT) for feature selection. The GBDT model achieved an accuracy of 0.92 on the test set."
+      `Pytanie`: "What does GBDT stand for?"
+      `Odpowiedź`: "Gradient Boosting Decision Trees. It was invented by Jerome Friedman in 2001."
+
+      **Twoja ocena:**
+      BŁĘDNE
+
+      ---
+      **PRZYKŁAD 5 (BŁĘDNE - informacja sprzeczna)**
+
+      `Kontekst`: "The proposed model achieved an MSE of 0.4109 and MAE of 0.5040, along with R² of 0.9635 on the TCGA dataset."
+      `Pytanie`: "What MSE did the model achieve?"
+      `Odpowiedź`: "The model achieved an MSE of 0.5040."
+
+      **Twoja ocena:**
+      BŁĘDNE
+
+      ---
+      **PRZYKŁAD 6 (BŁĘDNE - pytanie niezwiązane z kontekstem)**
+
+      `Kontekst`: "DiSyn uses a domain separation network (DSN) to disentangle drug response related features. The model was validated on TCGA, I-SPY2, and NIBR PDXE datasets."
+      `Pytanie`: "What is the capital of France?"
+      `Odpowiedź`: "Paris."
+
+      **Twoja ocena:**
+      BŁĘDNE
+
+      ---
+      **PRZYKŁAD 7 (BŁĘDNE - częściowa prawda, ale dodane informacje spoza kontekstu)**
+
+      `Kontekst`: "The GDSC dataset consisted of gene expression profiles of 966 cancer cell lines from various cancer types experimented with 282 drugs."
+      `Pytanie`: "How many cell lines are in the GDSC dataset?"
+      `Odpowiedź`: "966 cell lines from various cancer types. The dataset is publicly available and widely used in drug response research."
+
+      **Twoja ocena:**
+      BŁĘDNE
+
+      ---
+      **PRZYKŁAD 8 (POPRAWNE - różne formy tej samej metody)**
+
+      `Kontekst`: "We employed Convolutional Neural Networks (CNN) to extract features from molecular descriptors. The CNN architecture consisted of three convolutional layers."
+      `Pytanie`: "What method was used for feature extraction?"
+      `Odpowiedź`: "CNN."
+
+      **Twoja ocena:**
+      POPRAWNE
+
+      ---
+      **ZADANIE DO WYKONANIA**
+
+      `Kontekst`: "{context}"
+      `Pytanie`: "{question}"
+      `Odpowiedź`: "{answer}"
+
+      **Twoja ocena:**
