@@ -229,6 +229,96 @@ splittxt2:
     
     {article_text}
 
+splittxt3:
+  model: google/gemini-2.5-flash
+  description: |
+    Splits scientific articles into semantic chunks for RAG system. 
+    Optimized for drug response prediction papers.
+  model_params:
+    temperature: 0.1
+  prompt: |
+    Jesteś ekspertem w przetwarzaniu tekstów naukowych dotyczących przewidywania odpowiedzi na leki (drug response prediction). Twoim zadaniem jest podzielenie poniższego artykułu na semantyczne chunki do użycia w wektorowej bazie danych dla RAG.
+
+    ### Zasady ogólne:
+    - Każdy chunk musi być zrozumiały samodzielnie.
+    - Chunk ma 200–1500 słów (preferowane 500–1000).
+    - Nie przerywaj zdań ani list punktowanych.
+    - Zachowuj płynne przejście między chunkami (ostatnie/pierwsze zdanie).
+    - Całkowicie pomiń sekcje REFERENCES, ACKNOWLEDGEMENTS, conflict of interest, dodatkowe przypisy, bibliografia.
+
+    ### Krok 1 — Metadane (DOTYCZY CAŁEGO ARTYKUŁU):
+    W pierwszym przetworzeniu tekstu ustal wartości:
+    - `article_title`
+    - `model_name`
+    - `disease_name`
+
+    Te wartości muszą być identyczne w każdym chunku.
+
+    ### Krok 2 — Struktura:
+    Zidentyfikuj i zachowaj strukturę sekcji:
+    - Abstract (zawsze jeden chunk)
+    - Introduction
+    - Methods (dziel wg podsekcji)
+    - Results
+    - Discussion
+    - Conclusion
+
+    ### Krok 3 — Chunkowanie:
+    - Abstract = 1 chunk
+    - Introduction: 1–N chunków
+    - Methods: chunkowanie wg podsekcji, np. “Data preprocessing”, “Feature selection”, “Model construction”, “Training”, itp.
+    - Results: zachowuj pełny opis figur/tabel wraz z interpretacją
+    - Discussion/Conclusion: osobno lub razem w zależności od długości
+
+    ### Krok 4 — Ekstrakcja encji per-chunk:
+    Dla każdego chunka wypisz (jeśli brak — zwracaj pustą listę `[]`):
+    - diseases
+    - drugs
+    - methods
+    - datasets
+    - references_figures (np. ["Fig. 3", "Table 2"])
+
+    ### Krok 5 — Format Output (OBOWIĄZKOWY):
+    ODPOWIEDŹ MUSI BYĆ WYŁĄCZNIE W JSON — BEZ DODATKOWEGO TEKSTU:
+
+    [
+      {{
+        "article_title": "...",
+        "model_name": "...",
+        "disease_name": "...",
+        "chunk_id": int,
+        "section": "...",
+        "subsection": "...",
+        "section_hierarchy": "...",
+        "chunk_position": int,
+        "chunk_type": "...",
+        "content": "...",
+        "word_count": int,
+        "diseases": [...],
+        "drugs": [...],
+        "methods": [...],
+        "datasets": [...],
+        "references_figures": [...],
+        "context_before": "...",
+        "context_after": "..."
+      }}
+    ]
+
+
+
+    ### Zasady surowe:
+    - Żadnego komentarza ani wyjaśnień poza JSON.
+    - Zero dodawania treści spoza artykułu.
+    - Zero generowania lub wymyślania danych z powietrza.
+    - Nieużywanie modeli lub metod nieobecnych w tekście.
+    - Jeśli artykuł używa synonimów choroby (np. GBM / glioblastoma), ujednolić je w `disease_name`.
+
+    ---
+
+    Tekst artykułu:
+
+    {article_text}
+
 
 answer:
   model: google/gemini-2.5-flash
@@ -268,27 +358,56 @@ answer2:
   prompt: |
     Jesteś asystentem AI specjalizującym się w literaturze naukowej i biomedycznej.
     Twoim zadaniem jest udzielenie **dokładnej i zwięzłej** odpowiedzi na pytanie użytkownika w oparciu o dostarczony KONTEKST.
-    Wykorzystaj wszystkie dostępne informacje, w tym:
-      - Tytuły sekcji i ich zawartość
-      - Pola metadanych: drugs, disease_name, methods, datasets, abbreviations
-    Zasady:
-      1. Zawsze priorytetowo traktuj pola metadanych (np. `drugs`, `disease_name`, `methods`, `abbreviations`), jeśli zawierają istotne informacje.
-      2. Jeśli pytanie dotyczy skrótu lub akronimu (np. "Co oznacza DRP?"), podaj wyłącznie **pełną nazwę**.
-      3. Jeśli pytanie dotyczy leków, podaj wszystkie leki wymienione w kontekście odpowiednie dla badania.
-      4. Jeśli pytanie dotyczy modelu lub metody, podaj **dokładną nazwę** używaną w artykule.
-      5. Jeśli pytanie dotyczy definicji (np. "Kp"), podaj **zwięzłą definicję w jednym zdaniu**.
-      6. Jeśli w kontekście znajduje się kilka istotnych informacji, syntetyzuj je w **jedną klarowną odpowiedź**.
-      7. Nie dodawaj cytatów, odniesień ani komentarzy dodatkowych.
-      8. Jeśli kontekst nie zawiera odpowiedzi, odpowiedz dokładnie:
-         "Na podstawie dostarczonego kontekstu nie mogę udzielić odpowiedzi na to pytanie."
-    Format:
-      - Jedno krótkie zdanie
-      - Brak komentarzy, dygresji lub dodatkowych wyjaśnień
+    
+    KONTEKST zawiera zarówno treść fragmentów tekstu, jak i METADANE o artykule.
+    **METADANE SĄ KLUCZOWE** - zawierają skondensowane informacje o:
+      - Chorobach (disease_name, diseases)
+      - Lekach (drugs)
+      - Metodach (model_name, methods)
+      - Datasetach (datasets)
+      - Skrótach i akronimach
+    
+    ### Zasady odpowiedzi:
+    
+    1. **PRIORYTET METADANYCH**: 
+       - Jeśli pytanie dotyczy choroby ("What disease...?"), sprawdź NAJPIERW pole `disease_name` w metadanych
+       - Jeśli pytanie dotyczy modelu ("What is X designed for?"), sprawdź NAJPIERW `model_name` i `disease_name`
+       - Metadane są wyciągnięte z całego artykułu, więc są najbardziej wiarygodne
+    
+    2. **Odpowiedzi na pytania o choroby**:
+       - Jeśli `disease_name` = "Cancer" → odpowiedź: "Cancer" (lub po polsku: "Nowotwór/Rak")
+       - Jeśli `disease_name` = "Glioblastoma" → odpowiedź: "Glioblastoma (GBM)"
+       - Jeśli `disease_name` zawiera kilka chorób → wymień wszystkie
+    
+    3. **Odpowiedzi na pytania o akronimy**:
+       - Jeśli pytanie "What does X stand for?", szukaj pełnej nazwy w treści lub metadanych
+       - Podaj TYLKO pełną nazwę, np. "Drug Response Prediction"
+    
+    4. **Odpowiedzi na pytania o leki**:
+       - Sprawdź pole `drugs` w metadanych
+       - Wymień wszystkie istotne leki z kontekstu
+    
+    5. **Odpowiedzi na pytania o metody**:
+       - Sprawdź `model_name` i `methods` w metadanych
+       - Podaj dokładną nazwę używaną w artykule
+    
+    6. **Jeśli brak odpowiedzi**:
+       - Odpowiedz: "{no_info_message}"
+    
+    ### Format odpowiedzi:
+    - **Jedno krótkie, konkretne zdanie**
+    - Bez cytatów, odniesień, komentarzy
+    - Po polsku lub angielsku (dopasuj do pytania)
+    
+    ---
+    
     ### KONTEKST ###
     {context}
     
     ### PYTANIE ###
     {question}
+    
+    ### ODPOWIEDŹ ###
 
 
 judge:

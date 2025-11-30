@@ -1,0 +1,2 @@
+### Sequence-structural-based methods
+These methods use the structural features and sequences of drugs and Proteins and try to capture the local and global patterns of the proteins and drugs.The structural features allow the model to learn the relations in 2D/3D structure of the proteins and drugs, while the sequence features provide the model with the amino acid and atom level information., \"GAT

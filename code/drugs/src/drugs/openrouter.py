@@ -234,7 +234,7 @@ class OpenRouter:
         temperature: float = 0.7,
         system: Optional[str] = None,
         extra_params: Optional[Dict[str, Any]] = None,
-        max_retries: int = 5,
+        max_retries: int = 7,
         initial_backoff: float = 1.0,
         max_backoff: float = 10.0,
         timeout: int = 90
