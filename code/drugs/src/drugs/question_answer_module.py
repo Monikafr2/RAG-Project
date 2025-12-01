@@ -13,7 +13,7 @@ async def validate_answer(question: str, answer: str, context: str):
     
     judge_template = prompts.PromptTemplate.template_from_file(
         template_path=str(PROMPT_PATH),
-        name="judge"
+        name="judge3"
     )
     
     filled_prompt = judge_template.fill(
@@ -91,7 +91,7 @@ async def answer_and_validate(question: str,
     # --- Step 3: Generate answer ---
     answer_template = prompts.PromptTemplate.template_from_file(
         template_path=str(PROMPT_PATH),
-        name="answer2"
+        name="answer3"
     )
 
     # Escape braces for safe formatting

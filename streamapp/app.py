@@ -116,6 +116,16 @@ with tab_search:
     with col2:
         show_context = st.checkbox("Pokaż pełny kontekst", value=False)
 
+    option = st.selectbox(
+        "Wybierz bazę kontekstową:",
+        ["Na bazie GROBID", "Na bazie Gemini 3"]
+    )
+    
+    collections = {
+        "Na bazie GROBID": "scientific_articles_split_without_references",
+        "Na bazie Gemini 3": "scientific_articles_gemini3"
+    }
+    
     if ask_button and query:
         if not st.session_state.openrouter_key:
             st.error("⚠️ Proszę ustawić klucz OpenRouter API w zakładce 'Konfiguracja'")
@@ -128,7 +138,7 @@ with tab_search:
                     result = asyncio.run(
                         question_answer_module.answer_and_validate(
                             question=query,
-                            collection_name=st.session_state.collection_name,
+                            collection_name=collections[option],
                             show_context=False, 
                             persist_directory=st.session_state.chroma_path
                         )
@@ -158,8 +168,8 @@ with tab_search:
                                 st.text(context)
                         with st.expander("💰 Informacje o kosztach"):
                             st.metric("Koszt zapytania", f"${cost:.5f}")
-                            st.caption(f"Collection: {st.session_state.collection_name}")
-                            st.caption(f"Retrieval: Top {st.session_state.n_results} results")
+                            st.caption(f"Kolekcja: {option}")
+                            st.caption(f"Wynik: Top {st.session_state.n_results} wyników")
                 except Exception as e:
                     st.error(f"❌ Błąd podczas przetwarzania zapytania: {str(e)}")
                     import traceback
