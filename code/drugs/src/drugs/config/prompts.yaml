@@ -354,7 +354,7 @@ answer2:
   model: google/gemini-2.5-flash
   description: Uniwersalna odpowiedź na pytania naukowe/biomedyczne z użyciem kontekstu RAG
   model_params:
-    temperature: 0.0
+    temperature: 0.1
   prompt: |
     Jesteś asystentem AI specjalizującym się w literaturze naukowej i biomedycznej.
     Twoim zadaniem jest udzielenie **dokładnej i zwięzłej** odpowiedzi na pytanie użytkownika w oparciu o dostarczony KONTEKST.
@@ -408,6 +408,65 @@ answer2:
     {question}
     
     ### ODPOWIEDŹ ###
+
+answer2_eng:
+  model: google/gemini-2.5-flash
+  description: Universal answer to scientific/biomedical questions using RAG context
+  model_params:
+    temperature: 0.1
+  prompt: |
+    You are an AI assistant specializing in scientific and biomedical literature.
+    Your task is to provide an **accurate and concise** answer to the user’s question based on the provided CONTEXT.
+    
+    The CONTEXT contains both text fragments and METADATA about the article.
+    **METADATA IS CRUCIAL** — it contains condensed information about:
+      - Diseases (disease_name, diseases)
+      - Drugs (drugs)
+      - Methods (model_name, methods)
+      - Datasets (datasets)
+      - Abbreviations and acronyms
+    
+    ### Answering rules:
+    
+    1. **METADATA PRIORITY**:
+       - If the question concerns a disease ("What disease...?"), check the `disease_name` field in metadata FIRST
+       - If the question concerns a model ("What is X designed for?"), check `model_name` and `disease_name` FIRST
+       - Metadata is extracted from the entire article, therefore it is the most reliable
+    
+    2. **Answers to disease-related questions**:
+       - If `disease_name` = "Cancer" → answer: "Cancer"
+       - If `disease_name` = "Glioblastoma" → answer: "Glioblastoma (GBM)"
+       - If `disease_name` contains multiple diseases → list all of them
+    
+    3. **Answers to acronym questions**:
+       - If the question is "What does X stand for?", look for the full name in the text or metadata
+       - Provide ONLY the full name, e.g., "Drug Response Prediction"
+    
+    4. **Answers to drug-related questions**:
+       - Check the `drugs` field in metadata
+       - List all relevant drugs from the context
+    
+    5. **Answers to method-related questions**:
+       - Check `model_name` and `methods` in metadata
+       - Provide the exact name used in the article
+    
+    6. **If the answer is missing**:
+       - Respond: "{no_info_message}"
+    
+    ### Answer format:
+    - **One short, specific sentence**
+    - No quotes, references, comments
+    - In Polish or English (adapt to the question)
+    
+    ---
+    
+    ### CONTEXT ###
+    {context}
+    
+    ### QUESTION ###
+    {question}
+    
+    ### ANSWER ###
 
 answer3:
   model: google/gemini-2.5-flash
@@ -468,7 +527,7 @@ judge:
   model: google/gemini-2.5-flash
   description: Evaluate question, answer and context. Model powinien być inny niż model odpowiedzi.
   model_params:
-    temperature: 0.1
+    temperature: 0.0
   prompt: |
     Jesteś precyzyjnym modelem AI, którego zadaniem jest ewaluacja. Twoim celem jest ustalenie, czy dostarczona odpowiedź na pytanie jest w pełni zawarta w podanym kontekście oraz czy wszystkie trzy elementy (pytanie, odpowiedź, kontekst) są ze sobą spójne i logiczne.
 
@@ -533,7 +592,7 @@ judge2:
     Evaluates if the answer to a scientific question is fully supported by the provided context.
     Used for RAG system evaluation on drug response prediction articles.
   model_params:
-    temperature: 0.1
+    temperature: 0.0
   prompt: |
     Jesteś precyzyjnym modelem AI, którego zadaniem jest ewaluacja odpowiedzi na pytania naukowe. Twoim celem jest ustalenie, czy dostarczona odpowiedź na pytanie jest w pełni zawarta w podanym kontekście oraz czy wszystkie trzy elementy (pytanie, odpowiedź, kontekst) są ze sobą spójne i logiczne.
 
@@ -637,6 +696,119 @@ judge2:
     `Odpowiedź`: "{answer}"
 
     **Twoja ocena:**
+
+
+judge2_eng:
+  model: google/gemini-2.5-flash
+  description: |
+    Evaluates whether the answer to a scientific question is fully supported by the provided context.
+    Used for RAG system evaluation on drug response prediction articles.
+  model_params:
+    temperature: 0.1
+  prompt: |
+    You are a precise AI model whose task is to evaluate answers to scientific questions. Your goal is to determine whether the provided answer to the question is fully contained in the given context, and whether all three elements (question, answer, context) are consistent and logical with each other.
+
+    Evaluation rules:
+    1. If the answer can be entirely and unquestionably inferred from the content of the `Context`, and it is the correct answer to the given `Question`, your only response must be the word: **CORRECT**.
+    2. If the answer contains information not present in the `Context`, contradicts it, does not answer the `Question`, or is illogical, your only response must be the word: **INCORRECT**.
+    
+    Special cases for scientific articles:
+    - Acronyms and their expansions: If the context contains both the acronym and its full form (e.g., "Drug Response Prediction (DRP)"), the answer may include either one.
+    - Disease names: Accept synonyms used interchangeably in the context (e.g., "Glioblastoma", "GBM", "glioblastoma multiforme").
+    - Method names: Accept different forms of the same method if they are used interchangeably in the context (e.g., "CNN" and "Convolutional Neural Network").
+    - Translations: If the answer contains a Polish translation of an English term from the context, it is CORRECT only if the meaning is exact.
+
+    Do not add any explanations, introductions, or extra information. Your response is strictly one word.
+
+    ---
+    **EXAMPLE 1 (CORRECT — acronym and expansion in the context)**
+
+    `Context`: "We present HybridDLDR, a hybrid deep learning-based drug resistance prediction (DRP) system for Glioblastoma (GBM). The DRP model combines CNN, LSTM, and transformer architectures."
+    `Question`: "What does DRP stand for?"
+    `Answer`: "Drug Response Prediction."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 2 (CORRECT — disease synonym)**
+
+    `Context`: "Glioblastoma (GBM), a very aggressive type of brain tumor, sometimes creates a chemoresistant state. Our model predicts drug resistance in GBM patients."
+    `Question`: "What disease is the model designed for?"
+    `Answer`: "Glioblastoma."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 3 (CORRECT — definition from context)**
+
+    `Context`: "The tissue-to-plasma partition coefficient (Kp) indicates how a drug distributes in tissue, which may lead to tissue-specific activity or toxicity. Higher Kp values suggest greater tissue accumulation."
+    `Question`: "What is the definition of Kp (tissue-to-plasma partition coefficient)?"
+    `Answer`: "This coefficient (Kp) shows how a drug distributes in tissue, which may lead to tissue-specific activity or toxicity."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 4 (INCORRECT — information outside context)**
+
+    `Context`: "We used Gradient Boosting Decision Trees (GBDT) for feature selection. The GBDT model achieved an accuracy of 0.92 on the test set."
+    `Question`: "What does GBDT stand for?"
+    `Answer`: "Gradient Boosting Decision Trees. It was invented by Jerome Friedman in 2001."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 5 (INCORRECT — contradictory information)**
+
+    `Context`: "The proposed model achieved an MSE of 0.4109 and MAE of 0.5040, along with R² of 0.9635 on the TCGA dataset."
+    `Question`: "What MSE did the model achieve?"
+    `Answer`: "The model achieved an MSE of 0.5040."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 6 (INCORRECT — question unrelated to context)**
+
+    `Context`: "DiSyn uses a domain separation network (DSN) to disentangle drug response related features. The model was validated on TCGA, I-SPY2, and NIBR PDXE datasets."
+    `Question`: "What is the capital of France?"
+    `Answer`: "Paris."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 7 (INCORRECT — partial truth but additional info outside context)**
+
+    `Context`: "The GDSC dataset consisted of gene expression profiles of 966 cancer cell lines from various cancer types experimented with 282 drugs."
+    `Question`: "How many cell lines are in the GDSC dataset?"
+    `Answer`: "966 cell lines from various cancer types. The dataset is publicly available and widely used in drug response research."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 8 (CORRECT — different forms of the same method)**
+
+    `Context`: "We employed Convolutional Neural Networks (CNN) to extract features from molecular descriptors. The CNN architecture consisted of three convolutional layers."
+    `Question`: "What method was used for feature extraction?"
+    `Answer`: "CNN."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **TASK TO PERFORM**
+
+    `Context`: "{context}"
+    `Question`: "{question}"
+    `Answer`: "{answer}"
+
+    **Your evaluation:**
+
 
 judge3:
   model: google/gemini-2.5-flash
