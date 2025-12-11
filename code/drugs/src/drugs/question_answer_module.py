@@ -125,7 +125,7 @@ async def answer_and_validate(question: str,
     # --- Step 3: Generate answer ---
     answer_template = prompts.PromptTemplate.template_from_file(
         template_path=str(PROMPT_PATH),
-        name="answer4"
+        name="answer2_eng"
     )
 
     # Escape braces for safe formatting
@@ -134,7 +134,7 @@ async def answer_and_validate(question: str,
     filled_prompt = answer_template.fill(
         context=safe_context,
         question=question,
-        no_info_message="Na podstawie dostarczonego kontekstu nie mogę udzielić odpowiedzi na to pytanie."
+        no_info_message="Based on the context provided, I cannot answer this question."
     )
 
     client = openrouter.OpenRouter()
