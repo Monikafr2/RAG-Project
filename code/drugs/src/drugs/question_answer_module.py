@@ -1,19 +1,43 @@
 from pathlib import Path
 import asyncio
-from . import openrouter, chromadbrouter, prompts
 from typing import Optional
 
+from . import openrouter, chromadbrouter, prompts
 
 
 BASE_DIR = Path(__file__).resolve().parent
 PROMPT_PATH = BASE_DIR / "config" / "prompts.yaml"
+
+
+async def validate_question(question: str):
+    """Validate an question using a judge model."""
+
+    judge_template = prompts.PromptTemplate.template_from_file(
+        template_path=str(PROMPT_PATH),
+        name="alko"
+    )
+
+    filled_prompt = judge_template.fill(
+        question=question
+    )
+
+    client = openrouter.OpenRouter()
+    result = await client.send(
+        prompt=filled_prompt.prompt,
+        model=filled_prompt.model_name,
+        **filled_prompt.model_params
+    )
+
+    validation = result["text"].strip().upper()
+
+    return validation
 
 async def validate_answer(question: str, answer: str, context: str):
     """Validate an answer using a judge model."""
     
     judge_template = prompts.PromptTemplate.template_from_file(
         template_path=str(PROMPT_PATH),
-        name="judge2_eng"
+        name="judge5"
     )
     
     filled_prompt = judge_template.fill(
@@ -30,12 +54,16 @@ async def validate_answer(question: str, answer: str, context: str):
     )
     
     validation = result["text"].strip().upper()
-    
-    if "POPRAWNE" in validation:
+
+
+    if "UNSUPPORTED" in validation.upper():
+        print("✗ Answer is INVALID")
+        return False
+    if "SUPPORTED" in validation.upper():
         print("✓ Answer is VALID")
         return True
     else:
-        print("✗ Answer is INVALID")
+        print("INVALID judgment!!!")
         return False
     
 async def answer_and_validate(question: str, 
@@ -60,7 +88,13 @@ async def answer_and_validate(question: str,
 
     if not results["documents"]:
         print("No relevant documents found.")
-        return None, None, None, None
+        return {
+            "answer" : None,
+            "is_valid": None,
+            "cost": None,
+            "context": None,
+            "context_part_valid_status": None
+        }
 
     # --- Step 2: Build context WITH METADATA ---
     context_parts = []
@@ -91,12 +125,12 @@ async def answer_and_validate(question: str,
     # --- Step 3: Generate answer ---
     answer_template = prompts.PromptTemplate.template_from_file(
         template_path=str(PROMPT_PATH),
-        name="answer2_eng"
+        name="answer4"
     )
 
     # Escape braces for safe formatting
     safe_context = context.replace("{", "{{").replace("}", "}}")
-    
+
     filled_prompt = answer_template.fill(
         context=safe_context,
         question=question,
@@ -111,16 +145,28 @@ async def answer_and_validate(question: str,
     )
 
     answer = answer_result["text"]
+    print(dir(answer))
     print(f"\nAnswer:\n{answer}")
     cost = embedder.get_cost_summary()["total"]
     print(f"\nTotal cost: ${cost:.5f}")
 
-    # --- Step 4: Validate answer --- 
-    is_valid = await validate_answer(
-        question=question,
-        answer=answer,
-        context=safe_context
-    )
+    validate_res = []
+    for part in context_parts:
+        safe_part = part.replace("{", "{{").replace("}", "}}")
+        # --- Step 4: Validate answer ---
+        is_valid = await validate_answer(
+            question=question,
+            answer=answer,
+            context=safe_part
+        )
+        validate_res.append((is_valid, part))
+    is_valid = any([v[0] for v in validate_res])
     print(f"Answer valid? {is_valid}")
         
-    return answer, is_valid, cost, context
+    return {
+        "answer" : answer,
+        "is_valid": is_valid,
+        "cost": cost,
+        "context": context,
+        "context_part_valid_status": validate_res
+    }
