@@ -1,0 +1,1367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A disentangled generative model for improved drug response prediction in patients via sample synthesis</title>
+				<funder ref="#_4ycGTMm">
+					<orgName type="full">Natural Science Foundation of Shanghai, China</orgName>
+				</funder>
+				<funder ref="#_dSyVShN">
+					<orgName type="full">CAS Youth Innovation Promotion Association, China</orgName>
+				</funder>
+				<funder ref="#_KP3XWMM #_MCqVVBR">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2024-10-24">24 October 2024</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Kunshi</forename><surname>Li</surname></persName>
+							<idno type="ORCID">0009-0008-0490-8506</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bihan</forename><surname>Shen</surname></persName>
+							<idno type="ORCID">0000-0003-4592-2554</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Fangyoumin</forename><surname>Feng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xueliang</forename><surname>Li</surname></persName>
+							<idno type="ORCID">0009-0008-7726-8298</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Yue</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Molecular Pathology Laboratory</orgName>
+								<orgName type="institution" key="instit1">National Center for Liver Cancer</orgName>
+								<orgName type="institution" key="instit2">Eastern Hepatobiliary Surgery Hospital</orgName>
+								<address>
+									<postCode>201800</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Na</forename><surname>Feng</surname></persName>
+							<idno type="ORCID">0009-0007-6111-860X</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Molecular Pathology Laboratory</orgName>
+								<orgName type="institution" key="instit1">National Center for Liver Cancer</orgName>
+								<orgName type="institution" key="instit2">Eastern Hepatobiliary Surgery Hospital</orgName>
+								<address>
+									<postCode>201800</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhixuan</forename><surname>Tang</surname></persName>
+							<idno type="ORCID">0009-0007-5446-0837</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Liangxiao</forename><surname>Ma</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Hong</forename><surname>Li</surname></persName>
+							<email>lihong01@sinh.ac.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department">Shanghai Institute of Nutrition and Health</orgName>
+								<orgName type="laboratory">CAS Key Laboratory of Computational Biology</orgName>
+								<orgName type="institution" key="instit1">University of Chinese Academy of Sciences</orgName>
+								<orgName type="institution" key="instit2">Chinese Academy of Sciences</orgName>
+								<address>
+									<postCode>200031</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A disentangled generative model for improved drug response prediction in patients via sample synthesis</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Journal of Pharmaceutical Analysis</title>
+						<title level="j" type="abbrev">Journal of Pharmaceutical Analysis</title>
+						<idno type="ISSN">2095-1779</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<biblScope unit="issue">6</biblScope>
+							<biblScope unit="page">101128</biblScope>
+							<date type="published" when="2024-10-24">24 October 2024</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">1916EB1931BF972D11B226DF9F63C7F3</idno>
+					<idno type="DOI">10.1016/j.jpha.2024.101128</idno>
+					<note type="submission">Received 10 July 2024 Received in revised form 29 September 2024 Accepted 22 October 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Precision medicine Transfer learning Drug response prediction</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Personalized drug response prediction from molecular data is an important challenge in precision medicine for treating cancer.</s><s>Computational methods have been widely explored and have become increasingly accurate in recent years.</s><s>However, the clinical application of prediction methods is still in its infancy due to large discrepancies between preclinial models and patients.</s><s>We present a novel disentangled synthesis transfer network (DiSyn) for drug response prediction specifically designed for transfer learning from preclinical models to clinical patients.</s><s>DiSyn uses a domain separation network (DSN) to disentangle drug response related features, employs data synthesis technology to increase the sample size and iteratively trains for better feature disentanglement.</s><s>DiSyn is pretrained on large-scale unlabeled cancer samples and validated by three datasets, The Cancer Genome Atlas (TCGA), Investigation of Serial Studies to Predict Your Therapeutic Response With Imaging And moLecular Analysis 2 (I-SPY2) and Novartis Institutes for Biomedical Research Patient-Derived Xenograft Encyclopedia (NIBR PDXE), achieving competitive performance with the state-of-the-art methods on cancer patients and mice.</s><s>Furthermore, the application of DiSyn to thousands of breast cancer patients show the heterogeneity in drug responses and demonstrate its potential value in biomarker discovery and drug combination prediction.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>The prediction of personalized drug responses from molecular omics is important for precision medicine <ref type="bibr" target="#b0">[1]</ref>.</s><s>Large-scale omics data coupled with high-throughput drug sensitivities experiments have generated pharmacogenomic landscapes for many preclinical cancer models, such as cell lines, organoids and patient-derived tumor xenograft (PDX) mouse models.</s><s>Various computational methods for drug response prediction have been developed and achieved satisfactory performance by cross-validation in one large preclinical dataset [1e9].</s><s>However, the application of these methods to predict the therapeutic effects of patients often results in obvious performance decreases <ref type="bibr" target="#b7">[8]</ref>.</s><s>The clinical applicability of prediction methods trained on preclinical cancer models remains an important challenge.</s></p><p><s>The discrepancies between preclinical cancer models and patient tumors stem from systematic differences in their biological characteristics, such as their microenvironments and cellular heterogeneity, as well as differences in experimental technologies, such as drug sensitivity measurements and gene expression profiling.</s><s>To address these discrepancies, initial endeavors focused on aligning the transcriptional profiles of cell lines with those of patient tumors using statistical frameworks.</s><s>Subsequently, drug response was predicted through regression, machine learning or deep learning methodologies.</s><s>For example, combat, which is the commonly used batch-effect correction method, is utilized to homogenize cell line and patient datasets <ref type="bibr" target="#b2">[3,</ref><ref type="bibr" target="#b9">10]</ref>; Patient Response Estimation Corrected by Interpolation of Subspace Embeddings (PRECISE) <ref type="bibr" target="#b10">[11]</ref> extracts consensus features by subspace alignment via principal component analysis (PCA); celligner <ref type="bibr" target="#b11">[12]</ref> identifies correlated variability that is more prevalent in either the tumor data or the cell line data by contrastive PCA; and Tumor Response Assessment by Nonlinear Subspace Alignment of Cell Lines and Tumors (TRANSACT) <ref type="bibr" target="#b12">[13]</ref> captures the biological signals common to both preclinical models and tumors by nonlinear kernel PCA.</s></p><p><s>Leveraging the rapid advancements in artificial intelligence (AI) algorithms, recent studies have used domain adaptation (DA) techniques [14e16] and few-short learning technologies <ref type="bibr" target="#b16">[17]</ref> to enhance the process of transferring knowledge from preclinical models to patient tumors.</s><s>Using large labeled preclinical pharmacogenomic datasets as the source domain and unlabeled clinical datasets as the target domain, the core aim of DA methods is to extract shared components from two domains.</s><s>Adversarial Inductive Transfer Learning (AITL) <ref type="bibr" target="#b13">[14]</ref> employs adversarial inductive DA to adapt not only the input space but also the output space; task uncertainty guided domain adaptation (TUGDA) <ref type="bibr" target="#b14">[15]</ref> is a multi-task DA framework using task uncertainty and covariate-shift to improve the robustness of drug response prediction; and the context-aware deconfounding autoencoder (CODE-AE) <ref type="bibr" target="#b15">[16]</ref> can distinguish domain shared signals from uninteresting confounders.</s><s>The classical batch-effect correction methods, PCA-based alignment methods, and most DA methods, such as AITL or TUGDA, require molecular data from both preclinical models and patient tumors during training.</s><s>Moreover, AITL <ref type="bibr" target="#b13">[14]</ref> and Transfer of Cell Line Response Prediction (TCRP) <ref type="bibr" target="#b16">[17]</ref> require drug response labels from patients during training, limiting their practical applicability.</s><s>CODE-AE implements a pretraining scheme utilizing unlabeled patient data, enabling the training process without the need for labeled patients.</s><s>This feature enhances its suitability for a wider range of real-world application scenarios <ref type="bibr" target="#b15">[16]</ref>.</s></p><p><s>Although significant advances in DA methods for drug response prediction have been reported, several potential shortcomings remain.</s><s>Firstly, existing DA methods overlook features within domain-private components that may encode tumor microenvironment-related information.</s><s>Secondly, due to the high heterogeneity of tumors and inadequate training datasets, existing methods may yield suboptimal predictions when the test data are outside the distribution of training data.</s></p><p><s>A promising way to address these bottlenecks is the utility of synthetically generated data for training, which is being increasingly popular in computer science <ref type="bibr">[18e24]</ref>.</s><s>Typically, it is necessary to disentangle the input features and remix them subsequently at sample or feature level to generate synthetic samples <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26]</ref>.</s><s>In bioinformatics and medicine, data synthesis methods have also been utilized in practical applications such as medical image analysis and drug discovery <ref type="bibr" target="#b22">[23]</ref>.</s><s><ref type="bibr">Gao et al. [24]</ref> demonstrated the effectiveness of synthesized X-ray images in hip imaging and lesion segmentations.</s><s>Kadurin et al. <ref type="bibr" target="#b26">[27]</ref> applied a generative adversarial autoencoder, using a latent neuron for the growth inhibition percentage of tumor cells post-treatment to generate candidate molecular which has potential applications in cancer therapy.</s><s>Polykovskiy et al. <ref type="bibr" target="#b27">[28]</ref> proposed an entangled conditional adversarial autoencoder for de novo drug discovery, reporting efficient in vitro activity of a newly discovered molecule.</s><s>These applications utilized high-quality synthetic data to enhance model robustness, addressed challenges associated with limited annotated datasets, which could also eliminate privacy and ethical concerns from real data.</s><s>They emphasized the potential and importance of synthetic data in advancing medical research and drug development.</s></p><p><s>Based on this, we proposed a novel disentangled synthesis transfer network (DiSyn) to improve the generalizability of drug response prediction.</s><s>Its core idea is to separate features related to drug response and features private for different domains and then synthesize new samples to increase the data size and improve the prediction of label-lacked target domains.</s><s>Three datasets involving cancer patients and tumor-bearing mice were used to evaluate the performance of DiSyn.</s><s>The benchmark results showed that DiSyn achieved significant improvement compared to eighteen baseline methods.</s><s>The contributions of decoupling and synthetic techniques were further demonstrated by visualizing latent features and performing an ablation study.</s><s>We also applied DiSyn to estimate the drug response of breast cancer patients and explored drug sensitivity-related biomarkers based on the predicted results.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Problem formulation</head><p><s>First, we introduce the problem formulation used in the article.</s><s>A domain includes two components <ref type="bibr" target="#b28">[29]</ref>: a feature space X and a marginal probability distribution PðXÞ, where X ¼ fx 1 ; …; x ng2 X .</s><s>Given a specific domain D ¼ fX ; PðXÞg, a task also includes two components: a label space Y and an objective predictive function f ð$Þ.</s><s>In this article, we refer to the labeled dataset from the source domain as D S ¼ fðx s i ; y s i Þg Ns , where x s i 2X s is denoted as the i th instance of N s gene expression profiles from the cell line and y s i 2Y s is its drug response label.</s><s>Similarly, we denote the unlabeled dataset from the target domain as D T ¼ fx t i g Nt , where x t i 2X T is the i th instance of N T gene expression profiles from patients.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">DiSyn architecture</head><p><s>DiSyn aims to construct drug response prediction models from source domain (well-labeled) and apply them to target domain (label-lacked), specifically from cancer cell lines to clinical patients.</s><s>The core strategy of DiSyn involves isolating drug response related features from the input and enhancing prediction performance in target domains by generating and incorporating synthetic samples.</s><s>These processes mutually iterate during training, ensuring that the model continually improves its performance in domains with limited or no labels (Fig. <ref type="figure" target="#fig_0">1A</ref>).</s><s>We refer to the factors that are relevant for specific drug responses as drug-specific features and those that are not relevant for specific drug responses as unspecific features <ref type="bibr" target="#b29">[30,</ref><ref type="bibr" target="#b30">31]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.1.">Task-specific training with pretraining-based DA</head><p><s>DiSyn takes gene expression profiles from the source domain (cancer cell lines) and target domain (e.g., patient tumors) as input, using a domain separation network (DSN) <ref type="bibr" target="#b31">[32]</ref> as a backbone to perform DA.</s><s>Input samples from each domain are partitioned into two subspaces: features that are private within each domain and features that are shared across domains.</s><s>The loss function can be defined as</s></p><formula xml:id="formula_0">L DA ¼ L recon þ a L difference À b L similarity (1)</formula><p><s>where a and b are hyperparameters, L recon is used for the reconstruction of the input data, L difference is an orthogonality constraint to push the common and private features apart, and L similarity is designed to encourage the common features from two domains to be as close as possible.</s><s>L similarity can be either the maximum mean discrepancy <ref type="bibr" target="#b32">[33]</ref> or adversarial loss <ref type="bibr" target="#b33">[34]</ref>.</s><s>The detailed implementations are described in the supplementary methods.</s></p><p><s>Next, DiSyn used a drug-specific training phase to learn the response information specific to each drug.</s><s>The activation of E drugÀspecific is trained to predict the drug response to a given the cell-line input.</s><s>The loss is defined by</s></p><formula xml:id="formula_1">L response ¼ À X Ns i¼1 y i log b y i<label>(2)</label></formula><p><s>where y i and b y i are the real and predicted drug response labels, respectively, of sample x s i in the source domain.</s><s>Through this process, DiSyn obtains drug-specific features from the encoder E drug-specific .</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.2.">Disentanglement and synthesis iteratively update the taskspecific encoder</head><p><s>In the disentanglement step, E drug-specific is kept fixed to train two encoders E s drug-unspecific and E t drug-unspecific , which extract information unrelated to specific drug responses from the source and target domains.</s><s>The loss function can be denoted as</s></p><formula xml:id="formula_2">L ¼ L recon þ s L difference (3)</formula><p><s>where s is a hyperparameter and L recon and L difference are consistent with earlier definitions.</s><s>This step obtains unspecific information from encoders E s drug-unspecific and E t drug-unspecific .</s><s>After dividing the input space into drug-specific features and nonspecific features, we can employ attribute swapping and decoupling synthesis to generate synthetic data ðx syn i ; y syn i Þ.</s><s>As shown in Fig. <ref type="figure" target="#fig_0">1B</ref>, the drug response labels and drug-specific features of synthetic data originate from the source domain, while the unspecific features originate from the target domain</s></p><formula xml:id="formula_3">x syn i ¼ D n concat h E drug-specific À x s i Á ; E t drug-unspecific x t j i o<label>(4)</label></formula><formula xml:id="formula_4">y syn i ¼ y s i (<label>5</label></formula><formula xml:id="formula_5">)</formula><p><s>where ðx s i ;y s i Þ is a labeled cell line sample for the specific drug and x t j is an unlabeled target sample.</s><s>D is the decoder, and concatð ,Þ is the vector concatenation operation.</s><s>Then, we can further update the unspecific feature extractors with synthetic data.</s><s>The loss function is composed of three parts as follows:</s></p><formula xml:id="formula_6">L ¼ L recon þ s L difference À l*L advÀclass (6) L recon ¼ 1 N s X Ns i¼1 kx i À b x i k þ 1 N syn X Nsyn i¼1 kx i À b x i k<label>(7)</label></formula><formula xml:id="formula_7">L difference ¼ transðH s c Þ$H s p 2 F þ transðH syn c Á $H syn p 2 F (8) L adv class ¼ À X NsþNsyn i¼1 y i log b y i<label>(9)</label></formula><p><s>where s and l are hyperparameters, N s and N syn are the number of samples in the source domain and synthetic data, y i is the ground truth drug response label of sample x i , b y i is the corresponding predicted label, k$k 2 F is the squared Frobenius norm, and transð ,Þ is the matrix transposition.</s><s>H s c and H s p are matrices whose rows are drug-specific and drug-unspecific latent features of source samples obtained from the encoders E drug-specific and E s drug-unspecific .</s><s>Similarly, H syn c and H syn p are matrices with latent features of synthetic samples.</s></p><p><s>The synthetic data generated in the disentanglement step can be further involved in the task-specific training stage, which slightly modifies the loss function L respnose as follows:</s></p><formula xml:id="formula_8">L respnose ¼ À X NsþNsyn i¼1 y i log b y i<label>(10)</label></formula><p><s>Source code that produced the findings of the study, including all main and supplemental figures, is available at <ref type="url" target="https://github.com/LiHongCSBLab/DiSyn">https://github.  com/LiHongCSBLab/DiSyn</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Experiment details 2.3.1. Datasets</head><p><s>We used the following datasets in our experiments (Please refer to Table <ref type="table">S1</ref> for more information):</s></p><p><s>The dataset from the Genomics of Drug Sensitivity in Cancer (GDSC) <ref type="bibr" target="#b34">[35]</ref> consisted of gene expression profiles of 966 cancer cell lines from various cancer types experimented with 282 drugs.</s><s>The dataset from The Cancer Genome Atlas (TCGA) <ref type="bibr" target="#b35">[36]</ref> comprised transcriptomic information from a total of 10,237 patients with various types of cancer.</s><s>Part of these individuals received drug treatments, among which 16 drugs were in common with GDSC, and their therapeutic responses were documented using the Response Evaluation Criteria in Solid Tumors (RECIST).</s><s>The dataset from the Novartis Institutes for Biomedical Research PDX Encyclopedia (NIBR PDXE) <ref type="bibr" target="#b36">[37]</ref> involved 176 samples from different cancer types.</s><s>Some of these were tested with 8 drugs that were also used in the GDSC.</s><s>The dataset from I-SPY2 <ref type="bibr" target="#b37">[38]</ref> consisted of 988 transcriptomic profiles from patients diagnosed with breast cancer.</s><s>A portion of them received treatment with paclitaxel.</s></p><p><s>The gene expression profiles from GDSC <ref type="bibr" target="#b34">[35]</ref> and tumor profiles from target datasets were used for pretraining.</s><s>The expression profile of each gene was scaled by Max-Min normalization.</s><s>We employed a published method <ref type="bibr" target="#b38">[39]</ref> to select the top 1,000 highly variable genes (HVGs) among the samples.</s><s>HVGs from cell lines and patients were merged as input variables.</s><s>The drug response AUC values of the cell lines were obtained from the GDSC and were converted to binary labels by taking the median of each drug as the cutoff.</s><s>The labeled GDSC cell lines were used as the source domain.</s><s>Another three datasets (TCGA <ref type="bibr" target="#b35">[36]</ref>, I-SPY2 <ref type="bibr" target="#b37">[38]</ref>, and NIBR PDXE <ref type="bibr" target="#b36">[37]</ref>) were taken as the target domain, and their response labels were reserved for test datasets.</s><s>Considering the sample size, we selected 23 drugs for testing, with 16 drugs from TCGA, eight drugs from PDX, and one drug from I-SPY2 <ref type="bibr" target="#b37">[38]</ref>.</s><s>Patients from TCGA and I-SPY 2 data were partitioned into two subgroups based on RECIST: positive samples that had a partial or complete response and negative samples that had progressive or stable disease <ref type="bibr" target="#b39">[40]</ref>.</s><s>PDX mice were partitioned using the same criteria based on the modified RECIST criteria <ref type="bibr" target="#b36">[37]</ref>.</s></p><p><s>The original GDSC, PDXE, TCGA, and I-SPY2 are all publicly available datasets.</s><s>GDSC were downloaded from the portal website <ref type="url" target="https://www.cancerrxgene.org/">https://www.cancerrxgene.org/</ref>.</s><s>PDXE data were downloaded as supplementary information of the original paper <ref type="bibr" target="#b36">[37]</ref>.</s><s>TCGA data were obtained from the official website <ref type="url" target="https://portal.gdc.cancer.gov/">https://portal.gdc.cancer.  gov/</ref>.</s><s>And I-SPY2 data were downloaded from the Gene Expression Omnibus (GEO) website (<ref type="url" target="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194040">https://www.ncbi.nlm.nih.gov/geo/  query/acc.cgi?</ref>acc¼GSE194040) and supplemental material of the original paper <ref type="bibr" target="#b37">[38]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.2.">Training and evaluation</head><p><s>We investigated the classification performance of DiSyn in three publicly available datasets: TCGA <ref type="bibr" target="#b35">[36]</ref>, I-SPY2 <ref type="bibr" target="#b37">[38]</ref>, and NIBR PDXE <ref type="bibr" target="#b36">[37]</ref> datasets.</s><s>First, DiSyn was trained using a labeled cell line and unlabeled data from each target dataset to build separate classification models for each drug.</s><s>To assess the robustness of DiSyn, we conducted 5 independent repeated experiments with different random seeds.</s><s>In each experiment, we employed a five-fold crossvalidation and reported the average performance of all the test folds.</s><s>Source samples (cell lines from the GDSC) were partitioned into five folds in a stratified fashion by drug sensitivity for cross-validation.</s><s>With each runtime, we trained the model using 4/5 of the folds, while the remaining 1/5 was utilized as the validation set to search for the optimal hyperparameters (Table <ref type="table">S2</ref>).</s><s>The area under the receiver operating characteristic curve (AUROC) on the validation set was used as the stopping criterion because it is stable to changes in label distributions <ref type="bibr" target="#b40">[41]</ref> and has been evaluated across various classification methods <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16]</ref>.</s><s>For models with optimal parameters, we reported the average performance of all testing folds for multiple metrics, including AUROC, area under the precision-recall curve (AUPRC), accuracy (ACC), F1 score, and average precision score (APS).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.3.">Baseline methods</head><p><s>Baseline methods refer to a set of established methods developed by previous researchers that serve as a point of comparison for evaluating the performance of our newly developed method DiSyn.</s><s>Specifically, in the TCGA dataset, we compared DiSyn with various baseline methods for cross-dataset drug response prediction, including four classical machine learning approaches (random forest <ref type="bibr" target="#b41">[42]</ref>, support vector machine (SVM) <ref type="bibr" target="#b42">[43]</ref>, elastic net <ref type="bibr" target="#b43">[44]</ref> and adaptive boosting (AdaBoost) <ref type="bibr" target="#b44">[45]</ref>), nine deep learning models without considering domain differences (clinical response prediction using deep neural network (CRDNN) <ref type="bibr" target="#b2">[3]</ref>, DrugCell <ref type="bibr" target="#b6">[7]</ref>, prediction of anticancer compound sensitivity with multimodal attention-based neural networks (PaccMann) <ref type="bibr" target="#b4">[5]</ref>, variational autoencoder with elastic net strategy (VAEN) <ref type="bibr" target="#b1">[2]</ref>, multi-omics late integration method based on deep neural networks (MOLI) <ref type="bibr" target="#b3">[4]</ref>, four twin graph neural networks for drug response prediction and a similarity augmentation module (TGSA) <ref type="bibr" target="#b5">[6]</ref> variants with different omics data as input), and five state-of-the-art methods addressing domain differences (AITL, TUGDA, PRECISE, TRANSACT, and CODE-AE).</s></p><p><s>All baseline methods were retrained using the GDSC cell line dataset with drug response labels.</s><s>The unlabeled target datasets were also used for unsupervised pretraining.</s><s>Due to the inductive hypothesis of AITL <ref type="bibr" target="#b13">[14]</ref>, the drug response labels of the test dataset were also used for supervised training.</s><s>To ensure fairness, the setting of five experiment replicates and five-fold split settings for crossvalidation were consistent across all baseline models and DiSyn.</s></p><p><s>For classical machine learning approaches, we used the Python package scikit-learn to select the optimal parameters and train the models.</s><s>For other methods, the training codes were downloaded from GitHub.</s><s>For TRANSACT, we used the optimal hyperparameters mentioned in the article, and for most other models that have hyperparameter ranges in their projects, we employed these ranges for grid search to obtain the best hyperparameters.</s><s>The specific parameter range we used for the grid search can be found in Table <ref type="table">S2</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.4.">Cell culture</head><p><s>The breast cell line (MDA-MB-231, obtained from American Type Culture Collection, Manassas, Virginia, USA) was maintained in complete medium supplemented with 12% fetal bovine serum (FBS, Shanghai XP Biomed Ltd., Shanghai, China), 100 units/mL penicillin (New Cell &amp; Molecular Biotech Co., Ltd., Suzhou, China), and 100 mg/mL streptomycin (New Cell &amp; Molecular Biotech Co., Ltd.) at 37 C, 5% CO 2 saturated humidity.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.5.">Cell viability assay</head><p><s>The cell viability was detected by Cell Counting Kit-8 (CCK-8) assays according to manufacturer's instructions.</s><s>Briefly, all cells were seeded in 96-wells plates at a density of 2,000 cells per well.</s><s>The corresponding concentrations of 5-Fluorouracil (5-FU, Sigma-Aldrich, St. Louis, MO, USA) and Gefitinib (Sigma-Aldrich, St. Louis, MO, USA) were added to continue the incubation for 6, 12, 24, 48, 72, and 96 h, respectively.</s><s>After treatment, the medium was removed and replaced with 110 mL of 10% CCK-8 solution (New Cell &amp; Molecular Biotech Co., Ltd.) in serum-free medium, and the cells were incubated at 37 C, 5% CO 2 saturated humidity for 1.5 h.</s><s>Then we detected an optical density 450 (OD450) of each well using Microplate Reader (BioTek, Biotek Winooski, Vermont, USA).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">DiSyn workflow</head><p><s>Inspired by the DSN <ref type="bibr" target="#b31">[32]</ref>, DiSyn adapts a novel disentangled transfer network that contains one common encoder, two private encoders, one decoder, and two adversarial discriminators (Fig. <ref type="figure" target="#fig_0">1B</ref>).</s><s>The unlabeled gene expression profiles from the source and target domains are inputted into the network for pretraining, which allows the common encoder to extract features shared between two domains.</s><s>Next, task-specific training of the network is performed using the labeled samples from the source domain to update the common encoder to a drug-specific encoder that captures drug response related features.</s><s>Then, the drug-specific features from the source domain and unspecific features from the target domain are combined by the decoder to synthesize new labeled samples, which are further involved in the disentangling process (Fig. <ref type="figure" target="#fig_0">1C</ref>).</s><s>By iterating between disentanglement and synthesis, DiSyn progressively extracts effective features and enhances its predictive performance.</s></p><p><s>To evaluate the effectiveness of DiSyn on drug response, the model was implemented on GDSC, which is a large-scale pharmacogenomic dataset of human cancer cell lines, and three target datasets: TCGA <ref type="bibr" target="#b35">[36]</ref> (patients, sixteen drugs), I-SPY2 <ref type="bibr" target="#b37">[38]</ref> (patients, one drug) and NIBR PDXE <ref type="bibr" target="#b36">[37]</ref> (mice, eight drugs) (Table <ref type="table">S1</ref>).</s><s>The expression profiles of 966 cell lines from the GDSC dataset <ref type="bibr" target="#b34">[35]</ref> and corresponding samples from the target dataset <ref type="bibr" target="#b45">[46]</ref> were used for unsupervised pretraining.</s><s>Then, cell lines with drug response labels were used as the source domain to predict labels of target domain samples from another three datasets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">DiSyn captures drug-specific features associated with therapeutic responses</head><p><s>Taking GDSC dataset and TCGA cohorts as examples, we used tdistributed stochastic neighbor embedding (t-SNE) plots to visualize the low-dimensional representations of the feature spaces of the source and target samples during DiSyn training.</s><s>At the beginning, the original gene expression profiles were clearly separated according to the t-SNE plot (Fig. <ref type="figure" target="#fig_1">2A</ref>); such difference has also been observed in many studies <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b15">16]</ref>.</s><s>After DiSyn pretraining, the latent features encoded from the shared encoder exhibited substantial overlap between the TCGA and GDSC samples (Fig. <ref type="figure" target="#fig_1">2B</ref>), confirming the efficiency of DiSyn in domain alignment.</s><s>Then, the drug-specific encoder and unspecific encoders were derived from the first fine-tuning and disentanglement training phase.</s><s>Taking paclitaxel as an example, the latent features obtained from the paclitaxel-specific encoder separated responders and non-responders better than the latent features obtained from the drug-unspecific encoders (Figs.</s><s><ref type="figure" target="#fig_1">2C</ref> and <ref type="figure">D</ref>, distance ¼ 9.78 and distance ¼ 4.76.</s><s>The distance was calculated based on the centroids of the responders and nonresponders respectively).</s><s>Moreover, the addition of synthetic data enlarged the gap between responders and non-responders by improving the ability of the paclitaxelspecific encoder (Fig. <ref type="figure" target="#fig_1">2E</ref>, distance ¼ 26.58).</s><s>The latent features encoded from the nonspecific drug encoders clearly indicate the sample domains instead of the drug response (Figs.</s><s><ref type="figure" target="#fig_1">2D</ref> and <ref type="figure">F</ref>).</s><s>The results indicated that DiSyn gradually learned the shared drugspecific features between the source and target domains over the course of training.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">DiSyn enhances the prediction performance in clinical settings</head><p><s>To evaluate the model's transferability in the clinical context, we conducted comprehensive experiments using patient data from TCGA as the target domain.</s><s>Comparisons between DiSyn and 18 baseline models were conducted across 16 drugs using five evaluation metrics: AUROC, AUPRC, ACC, F1, and APS score (Figs.</s><s>3AeE and Tables <ref type="table">S2eS7</ref>).</s><s>The results indicated that DiSyn outperformed the baseline models across most of the metrics.</s><s>We ranked all methods based on their performance on each drug.</s><s>The average rankings of DiSyn across the 16 drugs were 1.19, 2.81, 2.63, 2.50, and 4.75 for the AUROC, AUPRC, APS, ACC, and F1 scores, respectively (Fig. <ref type="figure" target="#fig_2">3F</ref>).</s><s>These rankings were significantly better than those of all baseline models (P &lt; 0.05).</s><s>When the AUROC was used as the evaluation index, DiSyn achieved the best results, ranking first for 14 (87.5%)</s><s>drugs.</s><s>The average AUROC of DiSyn was 0.775, representing a 15.36% improvement compared to the best baseline model (Fig. <ref type="figure" target="#fig_2">3A</ref>).</s><s>For five independent experiments with different random seeds, the variations in the evaluation metrics are small, suggesting that DiSyn could offer robust predictions via hyperparameter optimization.</s></p><p><s>It is worth mentioning that variations exist among different drugs regardless of the prediction method employed.</s><s>The DiSyn predictions consistently demonstrated superior performance for vinorelbine, tamoxifen, bleomycin, etoposide, and vinblastine, with multiple metric values exceeding 0.8 (Figs.</s><s>3AeE).</s><s>The effects of temozolomide and sorafenib are difficult to predict by any method.</s><s>DiSyn, along with other state-of-the-art methods addressing domain differences (AITL, TUGDA, PRECISE, TRANSACT, and CODE-AE), obtained high AUROC and ACC, but low AUPRC, APS, and F1, while other deep learning methods without considering domain differences (CRDNN, DrugCell, PaccMann, VAEN, MOLI, and TGSA) obtained high AUPRC, APS, and F1, but low AUROC and ACC.</s><s>The reasons are multifaceted, potentially involving imbalanced sample sizes in the target domain or disparities in cancer types between the labeled source and target samples.</s></p><p><s>We further evaluated DiSyn using another independent dataset, I-SPY2 <ref type="bibr" target="#b37">[38]</ref>, in which two drugs, paclitaxel and MK-2206, were labeled in the GDSC cell line dataset.</s><s>DiSyn was used to construct prediction models for paclitaxel and MK-2206.</s><s>For 179 patients treated with paclitaxel, DiSyn's prediction achieved an improvement of 10.06% in the average AUROC score compared to the second-ranked baseline method (Fig. <ref type="figure" target="#fig_0">S1</ref>).</s><s>The other 60 patients were treated with a combination of paclitaxel and MK-2206.</s><s>We hypothesized that if the single-drug models predict a patient to be effective for both paclitaxel and MK-2206, this patient will be more likely to be truly effective when treated with combination therapy.</s><s>According to this hypothesis, when patients who ranked in the top 20, 30, or 40 according to the two single-drug models were considered to be predicted as responders to combination therapy, the true positive rates were 100% (4/4), 87.5% (7/8), and 66.7% (8/12), respectively.</s><s>This finding suggested that single-drug models built with DiSyn could also provide an insight into drug combinations.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">DiSyn improves the prediction performance of PDX models</head><p><s>We utilized the NIBR PDXE data <ref type="bibr" target="#b36">[37]</ref> as a target domain to evaluate the transferability of DiSyn to patient-derived xenograft models.</s><s>Eight drugs shared in the PDX and GDSC datasets were selected for evaluation.</s><s>We compared DiSyn with eight representative baseline models (Fig. <ref type="figure" target="#fig_3">4</ref> and Tables <ref type="table">S8eS12</ref>).</s><s>Consistent with the results of the previous experiments, DiSyn showed a convincing predictive ability to transfer drug response information from cancer cell lines to patient-derived tumors, obtaining a 5.44% improvement in the average AUROC compared to that of the best baseline model across the eight drugs tested.</s><s>With AUPRC and APS as metrics, DiSyn also demonstrated notable improvements of 12.17% and 10.73%, respectively.</s></p><p><s>The overall improvement of DiSyn in the PDX dataset was slightly lower than that in the TCGA cohort, and DiSyn did not outperform baseline models consistently.</s><s>The reason may be that the pretraining stage of DiSyn used the expression profiles of 176 mice and 10,237 patients when predicting the PDX and TCGA datasets, respectively.</s><s>The relatively small sample size of the PDX model may have impeded the learning capacity of the DiSyn pretraining step.</s><s>Accumulations of larger-scale cancer data may further improve DiSyn's performance.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Ablation study</head><p><s>To further investigate the performance impact of different model components, we evaluated the performance of DiSyn with different variants, including different regularization strategies, different sample sizes and different numbers of iterations of data synthesis.</s><s>The distribution of AUROC values for 16 drugs in the TCGA dataset was used as the comparative index.</s><s>Consistent with prior research <ref type="bibr" target="#b31">[32]</ref>, the adversarial regularization method (ADV) obtained a larger performance gain than the maximum mean discrepancy regularization or the base models without the domain similarity loss (Fig. <ref type="figure" target="#fig_4">5A</ref>).</s></p><p><s>In addition, the impacts of different synthetic data sizes and numbers of iterations on performance were evaluated.</s><s>As illustrated in Fig. <ref type="figure" target="#fig_4">5B</ref>, there was an evident improvement in terms of the AUROC performance, particularly when the synthetic data initially participated compared to the training without data synthesis (P &lt; 0.001).</s><s>A one-fold synthetic dataset means adding the same size of synthetic samples as the labeled cell lines for a given drug.</s><s>Adding one-fold synthetic samples for one-round, two-round or three-round iterative training resulted in average AUROC increases of 19.65%, 21.78% or 14.17%, respectively.</s><s>The best performance was achieved by conducting at least two iterations on single-fold or double-fold synthetic samples or just one iteration on triple-fold synthetic samples (Fig. <ref type="figure" target="#fig_4">5B</ref>).</s><s>These results indicate that, compared to the performance gained from different regularization strategies, the application of synthetic data has a more pronounced impact on the model's performance, which notably enhances the predictive capabilities.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Estimated atlas of drug responses for human breast cancer</head><p><s>Large-scale measurements of drug responses in human patients are extremely difficult.</s><s>With the effective prediction method DiSyn, we can estimate drug response for any patient with expression profiles.</s><s>The data of 1089 breast cancer patients in the TCGA dataset were used as an example to generate an estimated response atlas for 16 drugs.</s><s>The predictive response values were ranked for each drug, and the samples with the top 5% or bottom 5% of the predictive values were regarded as responders or nonresponders, respectively.</s><s>A total of 46.8% of patients responded to at least one drug.</s><s>Different drugs are effective for distinct patients, with some overlap, which further demonstrates the importance of personalized treatment (Fig. <ref type="figure" target="#fig_5">6A</ref>).</s><s>The top 3 drugs with the highest proportions of responders among patients with breast cancer were 5-FU, Docetaxel, and Doxorubicin.</s><s>All of these drugs are United States Food and Drug Administration (FDA)-approved for breast cancer, indicating that the prediction of DiSyn is reliable.</s></p><p><s>To determine the association between the predicted drug response and gene expression, 5-FU was used for further analysis.</s><s>We identified 385 differentially expressed genes (DEGs) (adjusted P value &lt; 0.1) between responsive and nonresponsive patients.</s><s>These genes could be used to divide breast cancer patients into two groups with different responses to 5-FU (Fig. <ref type="figure" target="#fig_5">6B</ref>).</s><s>DEGs were significantly enriched in pathways of interest, such as focal adhesion and epithelial cell differentiation, and significantly overlapped with genes whose expression was upregulated when epidermal growth factor receptor (EGFR), transforming growth factor beta (TGFB) or rapidly accelerated fibrosarcoma (RAF) was overexpressed in epithelial cell lines of breast cancer (adjusted P value &lt; 0.0001).</s><s>Compared with responders, nonresponders had stronger EGFR pathway activity and greater EGFR gene expression (Figs. <ref type="figure" target="#fig_5">6C</ref> and <ref type="figure">D</ref>, P &lt; 0.0001).</s><s>This led to the hypothesis that inhibiting the EGFR pathway could improve the therapeutic effects of 5-FU in these original nonresponders.</s><s>Similar results and hypotheses have been reported in a previous experimental study.</s><s>EGFR is significantly elevated in 5-FU-resistant tumors compared with normal tissues and 5-FU-sensitive tumors, and targeting EGFR sensitizes 5-FU-resistant cancer cells <ref type="bibr" target="#b46">[47]</ref>.</s><s>This consistent example demonstrated that DiSyn could be used to identify drug sensitivityrelated markers and provide clues for potential combination therapy.</s></p><p><s>To evaluate the therapeutic effects of the drug combination in breast cancer, we selected the EGFR high-expressing MDA-MB-231 cell line for in vitro viability assays (see "Methods" section for details).</s><s>The results demonstrated that the combination of Gefitinib (an EGFR inhibitor) and 5-FU inhibited cell viability with greater efficacy compared to either agent alone (Fig. <ref type="figure" target="#fig_5">6E</ref>), suggesting the effectiveness of our methods in identifying potential drug combinations.</s><s>Notably, MDA-MB-231 is also a typical triple-negative breast cancer (TNBC) cell line, which is a subtype with the worst prognosis and limited treatment options in breast cancer cases <ref type="bibr" target="#b47">[48]</ref>.</s><s>These findings provide a promising strategy for TNBC therapy, warranting further studies to fully explore its potential.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p><s>In this study, we developed a new deep learning method, DiSyn, to enhance the generalization performance of drug response prediction beyond cell line datasets.</s><s>The classification performance and robustness of DiSyn were demonstrated by a comprehensive benchmark using 3 test datasets against 18 baseline models.</s><s>Additionally, we estimated the therapeutic effects of 16 drugs for more than 1000 human breast tumors, which is valuable for better understanding the heterogeneity of cancer treatment.</s></p><p><s>The most important improvement of DiSyn is training using a mix of real and synthetic data.</s><s>DiSyn disentangled drug-specific and unspecific features from the input data.</s><s>Then, utilizing the drug-unspecific representations from the target domain, the model could generate synthetic data, which provide examples and variations that might not be explicitly represented in the original dataset, to be further involved in model training.</s><s>Inspired by Cao et al. <ref type="bibr" target="#b21">[22]</ref>, our model alternates between disentanglement and drug-specific training stages, progressively enhancing the predictive performance throughout these iterations.</s><s>The initial motivation behind this iterative process is that an effective feature extractor can generate more accurate synthetic data, and accurate synthetic data can further promote extractor training.</s><s>The ablation study demonstrated that DiSyn could not only transfer knowledge within the decoupled subspace but also leverage synthetic data to further promote transfer capability.</s><s>Through the innovative iterative approach, DiSyn achieved a significant performance improvement compared to 18 baseline methods.</s></p><p><s>Previously, we and others have explored the effects of different omics data on model performance, such as copy number variations, genomic mutations and gene expression <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b48">49]</ref>.</s><s>The expression profiles usually exhibit similar or better performance than other omics; therefore, we did not discuss other omics methods in this study.</s><s>Like most deep learning methods <ref type="bibr" target="#b49">[50]</ref>, DiSyn training relies on hyperparameter optimization.</s><s>Using the AUROC as the optimal criterion results in a high AUROC, as expected, but does not guarantee the performance of other metrics.</s><s>It is recommended that algorithm developers select the most relevant evaluation indicator to set the stopping criterion for optimization.</s><s>Additionally, the complex architecture of DiSyn limits its interpretability.</s><s>Although we used t-SNE to visualize latent features and used breast cancer as an example to identify candidate biomarkers of 5-FU, these results are preliminary and require more rigorous investigations.</s></p><p><s>In conclusion, DiSyn offers a powerful and reliable framework for drug response prediction from preclinical cancer models to clinical applications.</s><s>Furthermore, the application of DiSyn to large patient cohorts may reveal new biomarkers related to drug responses.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p><s>Our study presents DiSyn, a deep learning model that achieves remarkable improvements in drug response prediction for cancer.</s><s>By integrating disentangled feature learning and data synthesis, DiSyn outperforms existing methods, demonstrating its robustness and potential for clinical application.</s><s>The model's success in predicting drug responses across diverse datasets underscores its reliability and the promise of AI in advancing personalized medicine.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Architecture illustration of disentangled synthesis transfer network (DiSyn).</s><s>(A) Illustration of DiSyn's workflow.</s><s>Drug response related features are separated from the input and then synthetic samples are utilized to help improving prediction performance in label-lacked target domains.</s><s>These two processes mutually iterate in the subsequent training.</s><s>(B) Architecture of DiSyn.</s><s>The model comprises drug-specific encoder E drug-specific sharing across domains, drug unspecific encoder on both source domain E s drugeunspecific and target domain E t drug-unspecific respectively, one decoder, and two adversarial discriminators.</s><s>The training process consists of pretraining, drug-specific training, and disentanglement stages.</s><s>For more details, please refer to the DiSyn architecture section.</s><s>(C) Illustration of the data synthesis process.</s><s>We specifically showcased the data synthesis process during the model training.</s><s>The drug-specific features from source samples and the drug-unspecific features from target samples are used for recombination to generate novel synthetic samples, and the label of the synthetic samples was derived from the source samples.</s></p></div></figDesc><graphic coords="3,45.41,66.73,504.45,531.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Visualization of the original profiles and latent features encoded from disentangled synthesis transfer network (DiSyn).</s><s>(A) t-distributed stochastic neighbor embedding (t-SNE) results generated from the original gene expression features.</s><s>(B) Latent features encoded by the pretrained encoder.</s><s>(C) Latent features encoded by the paclitaxel-specific encoder without synthetic samples.</s><s>(D) Latent features encoded by unspecific encoders without synthetic samples.</s><s>(E) Latent features encoded by the paclitaxel-specific encoder with synthetic samples.</s><s>(F) Latent features encoded by unspecific encoders with synthetic samples.</s><s>TCGA: The Cancer Genome Atlas; GDSC: Genomics of Drug Sensitivity in Cancer.</s></p></div></figDesc><graphic coords="6,54.20,66.73,486.92,641.37" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Performance comparison of disentangled synthesis transfer network (DiSyn) and baseline models on The Cancer Genome Atlas (TCGA) patient data.</s><s>(A) Area under the receiver operating characteristic curve (AUROC) score for 16 drugs of DiSyn and baseline models.</s><s>(B) Area under the precision-recall curve (AUPRC).</s><s>(C) Accuracy (ACC).</s><s>(D) F1 score.</s><s>(E) Average precision score (APS).</s><s>(F) Heatmap showing the average rank of 16 drugs (Tables S3eS7).</s><s>AdaBoost: adaptive boosting; PRECISE: Patient Response Estimation Corrected by Interpolation of Subspace Embeddings; TRANSACT: Tumor Response Assessment by Nonlinear Subspace Alignment of Cell Lines and Tumors; SVM: support vector machine; TUGDA: task uncertainty guided domain adaptation; AITL: Adversarial Inductive Transfer Learning; CODE-AE: context-aware deconfounding autoencoder; VAEN: variational autoencoder with elastic net strategy; MOLI: multi-omics late integration method based on deep neural networks; TGSA: twin graph neural networks for drug response prediction and a similarity augmentation module; TGSA_CNV: TGSA variants with only gene copy number variation input; PaccMann: prediction of anticancer compound sensitivity with multimodal attention-based neural networks; TGSA_EXP: TGSA variants with only gene expression input; TGSA_MUT: TGSA variants with only gene mutation input; CRDNN: clinical response prediction using deep neural network.</s></p></div></figDesc><graphic coords="7,43.48,66.05,508.31,601.91" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Performance comparison of disentangled synthesis transfer network (DiSyn) and baseline models on patient-derived tumor xenograft (PDX) mouse data.</s><s>(AeH) Area under the receiver operating characteristic curve (AUROC) results for tamoxifen (A), ruxolitinib (B), LGK974 (C), trametinib (D), erlotinib (E), paclitaxel (F), 5-Fluorouracil (5-FU) (G), and gemcitabine (H).</s><s>Eight representative baseline models were selected to reduce the computational time.</s><s>The detailed results of the other evaluation metrics are presented in Table S8.</s><s>CODE-AE: context-aware deconfounding autoencoder; TRANSACT: Tumor Response Assessment by Nonlinear Subspace Alignment of Cell Lines and Tumors; PRECISE: patient Response Estimation Corrected by interpolation of Subspace Embeddings; AdaBoost: adaptive boosting; TUGDA: task uncertainty guided domain adaptation; SVM: support vector machine.</s></p></div></figDesc><graphic coords="8,45.13,66.73,505.16,616.71" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Ablation studies were conducted on 16 drugs from The Cancer Genome Atlas (TCGA) dataset to assess the effects of various model components and the inclusion of synthetic data on prediction performance.</s><s>Specifically, we analyzed how these factors influenced the area under the receiver operating characteristic curve (AUROC) values.</s><s>In each figure, a single point represents the 5-fold-average AUROC for one drug.</s><s>(A) Distribution of AUROC values under different regularization methods: base models without domain similarity loss (BASE), maximum mean discrepancy regularization method (MMD), and adversarial regularization method (ADV).</s><s>(B) Distribution of AUROC values when varying the folds of synthetic data and the number of iterations during training.</s><s>Asterisks indicate the level of statistical significance according to the Wilcoxon test, * P &lt; 0.05, ** P &lt; 0.01.</s></p></div></figDesc><graphic coords="9,46.38,66.73,502.53,204.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Predicted drug responses of breast cancer patients.</s><s>(A) Number of patients predicted to be responsive to each drug, with a pie chart representing the proportion of patients responsive to different numbers of drugs.</s><s>(B) Expression of differentially expressed genes (DEGs) between breast cancer patients who were responsive (R) or non-responsive (NR) to 5-Fluorouracil (5-FU).</s><s>P-values were calculated using the Wilcoxon test and adjusted for multiple tests.</s><s>Each row represents a gene, and each column represents a patient.</s><s>(C) Enrichment plot of DEGs in the epidermal growth factor receptor (EGFR) pathway, with the EGFR-related gene set obtained from the "EGFR_UP.V1_UP" term in the MSigDB database.</s><s>The enrichment score was calculated using Gene Set Enrichment Analysis (GSEA).</s><s>(D) Boxplot comparing EGFR expression levels between 5-FU responders and nonresponders.</s><s>Asterisks indicate the level of statistical significance according to the Wilcoxon test, ** P &lt; 0.01.</s><s>(E) Cell Counting Kit-8 (CCK-8) assays of breast cells treated with 5-FU and Gefitinib individually or together.</s><s>The abscissa is the different treatment time, and the ordinate represents the cell viability after treatment.</s><s>Two-way analysis of variance (ANOVA) was used to analyze the data ( **** P &lt; 0.0001).</s><s>The data are shown as mean ± standard devition (SD).</s></p></div></figDesc><graphic coords="10,42.52,66.73,510.23,385.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><figDesc><div><p><s>Kunshi Li: Writing e review &amp; editing, Writing e original draft, Visualization, Validation, Supervision, Software, Resources, Project administration, Methodology, Investigation, Formal analysis, Data curation, Conceptualization.</s><s>Bihan Shen: Writing e review &amp; editing, Writing e original draft, Visualization, Validation, Supervision, Project administration, Investigation, Formal analysis, Data curation, Conceptualization.</s><s>Fangyoumin Feng: Investigation, Conceptualization.</s><s>Xueliang Li: Writing e review &amp; editing.</s><s>Yue Wang: Methodology.</s><s>Na Feng: Methodology.</s><s>Zhixuan Tang: Resources.</s><s>Liangxiao Ma: Resources.</s><s>Hong Li: Writing e review &amp; editing, Supervision, Funding acquisition, Conceptualization.</s></p></div></figDesc></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>This work was supported by the <rs type="funder">National Natural Science Foundation of China</rs> (Grant Nos.: <rs type="grantNumber">32170680</rs> and <rs type="grantNumber">T2122018</rs>), the <rs type="funder">Natural Science Foundation of Shanghai, China</rs> (Grant No.: <rs type="grantNumber">21ZR1476000</rs>), and the <rs type="funder">CAS Youth Innovation Promotion Association, China</rs> (Grant No.: <rs type="grantNumber">Y2022076</rs>).</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_KP3XWMM">
+					<idno type="grant-number">32170680</idno>
+				</org>
+				<org type="funding" xml:id="_MCqVVBR">
+					<idno type="grant-number">T2122018</idno>
+				</org>
+				<org type="funding" xml:id="_4ycGTMm">
+					<idno type="grant-number">21ZR1476000</idno>
+				</org>
+				<org type="funding" xml:id="_dSyVShN">
+					<idno type="grant-number">Y2022076</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that there are no conflicts of interest.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supplementary data</head><p><s>Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.jpha.2024.101128">https://doi.org/10.1016/j.jpha.2024.101128</ref>.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Large-scale pharmacogenomic studies and drug response prediction for personalized cancer medicine</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Mou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Genet. Genom</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="540" to="e551" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Deep generative neural network for accurate drug response imputation</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">1740</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A deep learning framework for predicting response to therapy in cancer</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sakellaropoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vougas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Narang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="3367" to="e3373" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">MOLI: Multi-omics late integration with deep neural networks for drug response prediction</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sharifi-Noghabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Zolotareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Collins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="501" to="509" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Toward explainable anticancer compound sensitivity prediction via multimodal attention-based convolutional encoders</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Manica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oskooei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Born</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="479" to="e4806" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">TGSA: Protein-protein association-based twin graph neural networks for drug response prediction with similarity augmentation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ouyang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="461" to="e468" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Predicting drug response and synergy using a deep learning model of human cancer cells</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Kuenzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Fong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="672" to="e684" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">A systematic assessment of deep learning methods for drug response prediction: From in vitro to clinical applications</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">605</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">A community effort to assess and improve drug sensitivity prediction algorithms</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Costello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Heiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Georgii</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1202" to="e1212" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Clinical drug response can be predicted using baseline gene expression levels and in vitro drug sensitivity in cell lines</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Geeleher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Cox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genome Biol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">47</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">PRECISE: A domain adaptation approach to transfer predictors of drug response from pre-clinical models to tumors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mourragui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Loog</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Van De Wiel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="510" to="519" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Global computational alignment of tumor and cell line transcriptional profiles</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Warren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jones</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">22</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Predicting patient response with models trained on cell lines and patient-derived xenografts by nonlinear transfer learning</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M C</forename><surname>Mourragui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Loog</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Vis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="page">2106682118</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">AITL: Adversarial Inductive Transfer Learning with input and output space adaptation for pharmacogenomics</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sharifi-Noghabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Zolotareva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="380" to="388" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">TUGDA: Task uncertainty guided domain adaptation for robust generalization of cancer drug response prediction from in vitro to in vivo settings</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Peres Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Suphavilai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nagarajan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="76" to="83" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A context-aware deconfounding autoencoder for robust prediction of personalized clinical drug response from cell-line compound screening</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="879" to="e892" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Few-shot learning creates predictive models of drug response that translate from high-throughput screens to individual patients</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Fong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Luo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="233" to="e244" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">DRANet: Disentangling representation and adaptation networks for unsupervised cross-domain adaptation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Im</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</title>
+		<meeting><address><addrLine>Nashville, TN, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2021-06">June 20e25, 2021. 2021</date>
+			<biblScope unit="page" from="15247" to="e15256" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<monogr>
+		<title level="m" type="main">DACS: Domain adaptation via crossdomain mixed sampling, 2021 IEEE Winter Conference on Applications of Computer Vision (WACV)</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tranheden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Olsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Pinto</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021-01-38">January 3e8, 2021. 2021</date>
+			<biblScope unit="page" from="1378" to="e1388" />
+			<pubPlace>Waikoloa, HI, USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Learning from synthetic data: Addressing domain shift for semantic segmentation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sankaranarayanan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Balaji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jain</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">IEEE/CVF Conference on Computer Vision and Pattern Recognition</title>
+		<meeting><address><addrLine>Salt Lake City, UT, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2018-06-18">2018. June 18-23, 2018. 2018</date>
+			<biblScope unit="page" from="3752" to="e3761" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Learning semantic segmentation from synthetic data: A geometrically guided input-output adaptation approach</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">IEEE/ CVF Conference on Computer Vision and Pattern Recognition (CVPR)</title>
+		<meeting><address><addrLine>Long Beach, CA, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2019-06-15">2019. June 15-20, 2019. 2019</date>
+			<biblScope unit="page" from="1841" to="e1850" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">DiDA: Iterative boosting of disentangled synthesis and domain adaptation</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Katzir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jiang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">11th International Conference on Information Technology in Medicine and Education (ITME)</title>
+		<meeting><address><addrLine>Wuyishan, Fujian, China</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2021-11">2021. November 19e21, 2021. 2021</date>
+			<biblScope unit="page" from="201" to="e208" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Synthetic data outside computer vision</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Nikolenko</surname></persName>
+		</author>
+		<editor>I. Nikolenko</editor>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<publisher>Springer</publisher>
+			<biblScope unit="volume">174</biblScope>
+			<biblScope unit="page" from="217" to="e226" />
+			<pubPlace>Cham</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Synthetic Data for Deep Learning</note>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Synthetic data accelerates the development of generalizable learning-based algorithms for X-ray image analysis</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Killeen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="294" to="e308" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Domain agnostic learning with disentangled representations</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Sun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 36th International Conference on Machine Learning (ICML)</title>
+		<meeting>the 36th International Conference on Machine Learning (ICML)<address><addrLine>Long Beach, California, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2019-06">June 9e15, 2019. 2019</date>
+			<biblScope unit="page" from="5102" to="e5112" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Collaborative learning with disentangled features for zero-shot domain adaptation 2021</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Young</forename><surname>Jhoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Heo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">IEEE/CVF International Conference on Computer Vision (ICCV)</title>
+		<meeting><address><addrLine>Montreal, QC, Canada</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2021-10">October 10e17, 2021. 2021</date>
+			<biblScope unit="page" from="8876" to="e8885" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The cornucopia of meaningful leads: Applying deep adversarial autoencoders for new molecule development in oncology</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kadurin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aliper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kazennov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncotarget</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2017">2017. 10883e10890</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Entangled conditional adversarial autoencoder for de novo drug discovery</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Polykovskiy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zhebrak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vetrov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">4405</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">A survey on transfer learning</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Knowl. Data Eng</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1345" to="e1359" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">A two-step disentanglement method</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hadad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shahar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">IEEE/ CVF Conference on Computer Vision and Pattern Recognition (CVPR)</title>
+		<meeting><address><addrLine>Salt Lake City, UT, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2018-06">2018. June 18e23. 2018. 2018</date>
+			<biblScope unit="page" from="772" to="e780" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<monogr>
+		<title level="m" type="main">Disentangling factors of variation in deep representations using adversarial training</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mathieu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sprechmann</surname></persName>
+		</author>
+		<idno>arXiv. 2016</idno>
+		<ptr target="https://arxiv.org/abs/1611.03383v1" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Domain separation networks</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bousmalis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Trigeorgis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Silberman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">30th Conference on Neural Information Processing Systems</title>
+		<meeting><address><addrLine>Barcelona, Spain</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2016-12">December 5e10, 2016. 2016</date>
+			<biblScope unit="page" from="343" to="e351" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">A kernel method for the twosample-problem</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gretton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Borgwardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rasch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems 19: Proceedings of the 2006 Conference</title>
+		<editor>
+			<persName><forename type="first">B</forename><surname>Sch€ Olkopf</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Platt</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">T</forename><surname>Hofmann</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge, Massachusetts, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>The MIT Press</publisher>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="page" from="513" to="e520" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Unsupervised domain adaptation by backpropagation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ganin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Lempitsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">32nd International Conference on Machine Learning</title>
+		<meeting><address><addrLine>Lille, France</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2015-07">July 6e11, 2015. 2015</date>
+			<biblScope unit="page" from="1180" to="e1189" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Systematic identification of genomic markers of drug sensitivity in cancer cells</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Heidorn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="page" from="570" to="e575" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The cancer genome atlas: Creating lasting value beyond its data</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hutter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Zenklusen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page">285</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">High-throughput screening using patientderived tumor xenografts to predict clinical trial drug response</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Korn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ferretti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<date type="published" when="2015">2015. 1318e1325</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Redefining breast cancer subtypes to guide treatment prioritization and maximize response: Predictive biomarkers across 10 cancer therapies</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wulfkuhle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="609" to="e623" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Leveraging TCGA gene expression data to build predictive models for cancer drug response</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Clayton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Pujol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Mcdonald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page">364</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Evaluating the molecule-based prediction of clinical drug responses in cancer</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<date type="published" when="2016">2016. 2891e2895</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">An introduction to ROC analysis</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fawcett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pattern Recognit. Lett</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="861" to="e874" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Random forests</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Breiman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mach. Learn</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="5" to="e32" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Support-vector networks</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cortes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Vapnik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mach. Learn</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="273" to="e297" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Regularization and variable selection via the elastic net</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hastie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. R. Stat. Soc. Series B Stat. Methodol</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page">768</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">A desicion-theoretic generalization of on-line learning and an application to boosting</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Freund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Schapire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Computational Learning Theory</title>
+		<editor>
+			<persName><forename type="first">P</forename><surname>Vit</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Berlin</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="1995">1995</date>
+			<biblScope unit="volume">904</biblScope>
+			<biblScope unit="page" from="23" to="e37" />
+		</imprint>
+	</monogr>
+	<note>first ed.</note>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">A survey and systematic assessment of computational methods for drug response prediction</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="232" to="e246" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Targeting EGFR sensitizes 5-Fu-resistant colon cancer cells through modification of the lncRNA-FGD5-AS1-miR-330-3p-Hexokinase 2 axis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Ther. Oncolytics</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="14" to="e25" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Triple negative breast cancer: Pitfalls and progress</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zagami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Carey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NPJ Breast Cancer</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">95</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Cell-of-origin patterns dominate the molecular classification of 10,000 tumors from 33 types of cancer</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Hoadley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hinoue</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page" from="291" to="e304" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">How much can deep learning improve prediction of the responses to drugs in cancer cell lines?</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page">378</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

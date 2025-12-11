@@ -1,0 +1,5 @@
+streamlit
+PyMuPDF 
+pymupdf4llm
+asyncio
+

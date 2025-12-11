@@ -1,0 +1,1759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Prediction of drug response in major depressive disorder using ensemble of transfer learning with convolutional neural network based on EEG</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-06-20">20 June 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Mohsen</forename><surname>Sadat Shahabi</surname></persName>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Ahmad</forename><surname>Shalbaf</surname></persName>
+							<email>shalbaf@sbmu.ac.ir</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biomedical Engineering and Medical Physics</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">Shahid Beheshti University of Medical Sciences</orgName>
+								<address>
+									<settlement>Tehran</settlement>
+									<country key="IR">Iran</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Arash</forename><surname>Maghsoudi</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biomedical Engineering, Science and Research Brach</orgName>
+								<orgName type="institution">Islamic Azad University</orgName>
+								<address>
+									<settlement>Tehran</settlement>
+									<country key="IR">Iran</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Biomedical Engineering and Medical Physics</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">Shahid Beheshti University of Medical Sciences</orgName>
+								<address>
+									<settlement>Tehran</settlement>
+									<country key="IR">Iran</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Prediction of drug response in major depressive disorder using ensemble of transfer learning with convolutional neural network based on EEG</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Biocybernetics and Biomedical Engineering</title>
+						<title level="j" type="abbrev">Biocybernetics and Biomedical Engineering</title>
+						<idno type="ISSN">0208-5216</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">41</biblScope>
+							<biblScope unit="issue">3</biblScope>
+							<biblScope unit="page" from="946" to="959"/>
+							<date type="published" when="2021-06-20">20 June 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">DBB64F4E77BF86731B3C26A426AB83F9</idno>
+					<idno type="DOI">10.1016/j.bbe.2021.06.006</idno>
+					<note type="submission">Received 13 January 2021 Received in revised form 10 June 2021 Accepted 12 June 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Depression Electroencephalogram Transfer learning Convolutional neural network Continuous wavelet transform</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Major Depressive Disorder (MDD) is one of the leading causes of disability worldwide.</s><s>Prediction of response to Selective Serotonin Reuptake Inhibitors (SSRIs) antidepressants in patients with MDD is necessary for preventing side effects of mistreatment.</s><s>In this study, a deep Transfer Learning (TL) strategy based on powerful pre-trained convolutional neural networks (CNNs) in the big data datasets is developed for classification of Responders and Non-Responders (R/NR) to SSRI antidepressants, using 19-channel Electroencephalography (EEG) signal acquired from 30 MDD patients in the resting state.</s><s>Multiple time-frequency images are obtained from each EEG channel using Continuous Wavelet Transform (CWT) for feeding into pre-trained CNN models that are VGG16, Xception, Den-seNet121, MobileNetV2 and InceptionResNetV2.</s><s>Our plan is to adapt and fine-tune the weights of networks to the target task with the small-sized dataset.</s><s>Finally, to improve the recognition performance, an ensemble method based on majority voting of outputs of five mentioned deep TL architectures has been developed.</s><s>Results indicate that the best performance among basic models achieved by DenseNet121 with accuracy, sensitivity and specificity of 95.74%, 95.56% and 95.64%, respectively.</s><s>An Ensemble of these basic models created to surpass the accuracy obtained by each individual basic model.</s><s>Our experiments show that ensemble model can gain accuracy, sensitivity and specificity of 96.55%, 96.01%</s><s>and 96.95%, respectively.</s><s>Therefore, proposed ensemble of TL strategy of pre-trained CNN models based on WT images obtained from EEG signal can be used for antidepressants treatment outcome prediction with a high accuracy.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>1.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p><s>Major Depressive Disorder (MDD) is one of the leading causes of disability worldwide and a life threatening disease that increases suicidal thoughts in patients and must be treated in time <ref type="bibr" target="#b0">[1]</ref>.</s><s>Most common treatment option for MDD patients in clinics are prescribed antidepressants that used as first-line treatment <ref type="bibr" target="#b1">[2]</ref>.</s><s>However, only half of MDD patients respond to treatment using antidepressants <ref type="bibr" target="#b2">[3]</ref>.</s><s>Due to heterogeneity of the condition, choosing the right antidepressant is based on experience and sometimes based on trial and error, thus its effectiveness is limited <ref type="bibr" target="#b3">[4]</ref>.</s><s>If treatment failed, a sufficient period of 2 to 4 weeks is wasted.</s><s>The limitation in treatment effectiveness, necessitates for prediction of response to a specific treatment.</s><s>Many researchers tried to discriminate MDD patients that respond to antidepressants using various predictors including neuroimaging, sociodemographic, symptom profile, genetics, clinical comorbidities, and peripheral markers <ref type="bibr" target="#b4">[5]</ref>.</s><s>Among these methods, neuroimaging methods based on Electro-Encephalogram (EEG) signal obtained from scalp electrodes is a popular choice and has special advantages due to its easy-to-setup, low cost, high temporal resolution and clinical acceptance <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref>.</s></p><p><s>Some researchers tried to predict treatment outcome for antidepressants prior to treatment using EEG signal.</s><s>Wajid et al. extracted time-frequency features from different frequency bands of EEG signal and classified them using a logistic regression model <ref type="bibr" target="#b11">[12]</ref>.</s><s>Three time-frequency decomposition techniques including wavelet transform (WT) analysis, short-time Fourier transform (STFT) and empirical mode decomposition (EMD) used for classifying MDD patients as responder and non-responder.</s><s>Best classification accuracy of 91.6% achieved using combination of best features from there mentioned decomposition methods.</s><s>Khodayari-Rostamabad et al. extracted a set of candidate features from pre-treatment resting-state EEG signal, including power spectral density, squared spectral coherence, mutual information, left-to-right hemisphere and anterior/posterior power ratios of all channels and best features selected based on Fisher discriminant ratio <ref type="bibr" target="#b12">[13]</ref>.</s><s>Then a Mixture of Factor Analysis (MFA) classifier used to classify treatment outcome based on multiple features and accuracy of purposed model reached to 87.9%.</s><s>Zhdanov et al. predicted antidepressants treatment outcome using clinical and pre-treatment EEG data of 122 participants from Canadian Biomarker Integration Network in Depression (CAN-BIND-1) study <ref type="bibr" target="#b13">[14]</ref>.</s><s>A Support Vector Machine (SVM) classifier was able to identify responders with 79.2% accuracy.</s><s>Jaworska et al. used multiple machine learning algorithms including Random Forest classifier to predict response to antidepressant using multiple features extracted from pre-treatment EEG signal, clinical information and source-localized current density <ref type="bibr" target="#b14">[15]</ref>.</s><s>When most important features of three methods combined together, classification model accuracy raised to 88%.</s><s>Rajpurkar et al. developed a new machine learning algorithm to predict outcomes of antidepressant treatment using pretreatment EEG that uses Gradient Boosted Decision Tree (GBDT) classifier <ref type="bibr" target="#b15">[16]</ref>.</s><s>EEG features including absolute/relative power of EEG frequency bands in occipital and frontal regions, and beta-alpha ratios are considered.</s><s>Results indicated that most important EEG features were absolute delta band power at the occipital electrode sites (O1 and Oz) with highest C-index score of 0.963.</s><s>Moreover, Van der Vinne et al. investigated Frontal Alpha Asymmetry (FAA) feature stability in 423 MDD patients and concluded that FAA is a stable EEG feature over time and type of antidepressant <ref type="bibr" target="#b16">[17]</ref>.</s><s>Actually FAA is asymmetry of EEG signal power between left and right hemispheres in alpha band power of frontal electrodes.</s><s>In another studies EEG biomarker for prescription of antidepressants in MDD are investigated <ref type="bibr" target="#b17">[18]</ref>.</s></p><p><s>As mentioned above, EEG signal classification of responders and non-responders using traditional machine learning methods needs feature extraction, perform feature selection and finally conventional classification methods <ref type="bibr" target="#b18">[19]</ref>.</s><s>But in recent years, deep neural networks that mimics human brain hierarchical structure of neurons, has gained so much attention in the field of image and signal classification, natural language processing and many other fields as a disruptive alternative to the aforementioned feature based methods <ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref>.</s><s>By using deep neural networks and especially convolutional neural networks (CNNs), best classification accuracies acquired without feature extraction in medical image classification problems <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>.</s><s>These algorithms are able to automatically extract significant features and classify them directly from the data.</s><s>CNN models has been utilized for EEG classification by converting EEG from signal space to image space <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b28">29]</ref>.</s><s>For example Garg et al used WT to create 2-D scalogram images from EEG signals as input of a CNN model for emotion recognition problem <ref type="bibr" target="#b29">[30]</ref>.</s><s>Li combined WT images and a simplified CNN model for classification of motor imagery EEG signals to the left and right hand tasks <ref type="bibr" target="#b31">[32]</ref>.</s><s>Shovon et.</s><s>al utilized STFT images of three EEG channels as inputs to a multi-input CNN model for motor imagery EEG signal classification <ref type="bibr" target="#b30">[31]</ref>.</s><s>Also, some works have done for EEG classification of depressed patients from healthy subjects using CNNs <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref>.</s><s>Mumtaz et al used one-dimensional CNN as their base model and achieved 98% accuracy in classification of healthy and MDD subjects <ref type="bibr" target="#b31">[32]</ref>.</s><s>In another study, Dang et al used time-frequency representation of multichannel EEG signals in different frequency bands as inputs to a multilayer CNN network for classification of healthy and MDD subjects <ref type="bibr" target="#b32">[33]</ref>.</s></p><p><s>However, CNN models have tremendous number of parameters and hyper-parameters and need a lot of training data to optimize all of them <ref type="bibr" target="#b34">[35]</ref>.</s><s>Since there are many obstacles against obtaining proper clinical EEG data, then gathering huge datasets might be very problematic.</s><s>This problem can be minimized using deep Transfer Learning (TL) strategy so that CNN models have already been pre-trained on huge number of samples in a specific domain and then to be used for a slightly different domain with limited training data <ref type="bibr" target="#b35">[36]</ref>.</s><s>TL can significantly reduce number of parameters and resources needed for model development.</s><s>Zhang et al proposed a deep TL model based on VGG16, VGG19 and ResNet50 models for cross-subject seizure detection <ref type="bibr" target="#b36">[37]</ref>.</s><s>They used 'ImageNet' initial weights and fine-tuned top layers with two neurons as output layer for binary classification.</s><s>Their model accuracy reached to 98% for seizure/non-seizure classification.</s><s>Cimtay et al used InceptionResNetV2 as a feature extractor for emotion recognition using 3-D images created from EEG signals of multiple datasets <ref type="bibr" target="#b37">[38]</ref>.</s><s>Classification capability of pretrained CNN model is enhanced using extra pooling and dense layers added to the top of basic model.</s><s>Shalbaf et al used AlexNet, ResNet-18, VGG-19 and Inception-v3 models for EEG-based diagnosis of schizophrenia patients from healthy controls <ref type="bibr" target="#b38">[39]</ref>.</s><s>Continuous WT utilized to create time-frequency representations from EEG signal.</s><s>Features extracted by these pre-trained networks are fed to a SVM classifier for classification and best accuracy of 98.6% gained for ResNet-18 pre-trained network.</s><s>Raghu et al investigated ten pre-trained networks for the recognition of epileptic seizure types as an 8-class classification problem <ref type="bibr" target="#b39">[40]</ref>.</s><s>In this study, Alexnet, Vgg16, Vgg19, Squeezenet, Googlenet, Inceptionv3, Densenet201, Resnet18, Resnet50, and Resnet101 used as pre-trained networks or as feature extraction models for a SVM classifier.</s><s>Stacks of spectrogram images were fed to each network and finally InceptionV3 and Googlenet achieved highest classification accuracies.</s></p><p><s>Aim of this work is developing a deep TL strategy based on powerful pre-trained CNNs, to predict antidepressant treatment outcome of MDD patients, using time-frequency images obtained from WT of pre-treatment resting-state EEG signal.</s><s>Our plan is to learn a powerful CNN with previous training in the big data datasets and then adapt its network weight to the target task with the small-sized dataset.</s><s>We use ensemble of different CNNs based TL methods for obtaining best performance for classification of MDD patients as responder and non-responders to antidepressants.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Dataset</head><p><s>In this study, the resting-state 19-channel EEG recording of 60 subjects in eye-close (EC) situations is utilized [12]<ref type="foot" target="#foot_1">foot_1</ref> .</s><s>30 subjects diagnosed as MDD based on DSM-IV criteria and received prescription for treatment using Selective Serotonin Reuptake Inhibitors (SSRIs) antidepressants and 30 remaining subjects were healthy controls.</s><s>After 4 weeks of regular dose, 12 patients responded to treatment based on Beck Depression Inventory (BDI) measure while 18 patients did not show significant improvement.</s><s>Response to SSRI treatment is defined as 50% improvement in clinical symptoms assessed with the pre-vs.</s><s>post-treatment BDI scores [41-43].</s><s>In other words, response to SSRI treatment means that the score of questionnaires of BDI after a treatment period shows at least 50 percent decrease in depression severity.</s><s>In this work, 12 MDD patients are present as responder and 18 patients are as non-responder.</s><s>Clinical characteristics are summarized in Table1.</s><s>EEG data were recorded for 5-minutes using19electrode EEG cap with linked-ear reference from the scalp.</s><s>All electrodes are placed according to international 10-20 system.</s><s>Five pack of electrodes assigned to five regions of brain.</s><s>Frontal region includes Fp1, F3, F7, Fz, Fp2, F4, and F8 electrodes, parietal lobe includes P3, Pz and P4 electrodes, occipital region contains O1 and O2 electrodes, left and right temporal regions include T3, T4, T5, T6 electrodes and finally C3, C4 and Cz electrodes assigned to the central region of brain.</s><s>We have done the pre-processing steps used by Mumtaz et al. in the same data <ref type="bibr" target="#b11">[12]</ref>.</s><s>The sample rate was 256 Hz and signals were band-pass filtered in 0.5-70 Hz <ref type="bibr" target="#b11">[12]</ref>.</s><s>Notch filter in 50 Hz applied to reject power line noise.</s><s>In this study, 126 s of EEG data of each subject was utilized and remaining data were discarded.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">EEG signal to image conversion</head><p><s>CNN models can be utilized for EEG classification by converting EEG from signal space to image space.</s><s>In this study, we used WT to create 2-D scalogram images as 2D time-frequency maps from EEG signals as input of a CNN model.</s><s>Continuous WT uses multiple scales of a basis function to decompose a signal and provides detailed analysis of a signal [12].</s><s>WT has the ability to illustrate EEG features by decomposing time-frequency patterns.</s><s>Because of non-stationary nature of EEG signal, wavelet decomposition yields a detailed and robust representation of signal.</s><s>WT of each 3 s of EEG signal calculated using 'morlet' mother function and scale parameter between 1 and 256, thus the size of each 2D time-frequency map will be 256*768.</s><s>Three sequential images from 9 s of EEG signal are concatenated to create three channels of a RGB image and finally, this 3D image is resized to feed into the CNN model.</s><s>So from each subject with 126 s, we created 14 (126/9) input 3D image.</s><s>Finally, with 126 s of 19 EEG channels for each of 30 MDD patients, then 7980 (14*19*30) input 3D images are produced.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Cnn</head><p><s>CNN models constructed from multiple convolutional layers that extract spatial dependencies in the input image and create different abstract representations in each layer using filters with various sizes.</s><s>By stacking multiple of these convolutional layers, a CNN model can automatically produce best features for feeding to a classifier.</s><s>Different pre-trained CNN models are used for EEG classification.</s><s>Most of these architectures built upon simple topology of VGG model <ref type="bibr" target="#b43">[44]</ref> that actually is a stack of multiple convolutional layers.</s><s>Some new concepts like inception blocks <ref type="bibr" target="#b44">[45]</ref>, residual learning and skip connection <ref type="bibr" target="#b45">[46]</ref> combined to create models with more capabilities.</s><s>These</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.1.">Vgg 16</head><p><s>One type of pre-trained CNN models that is used in this study is VGG-16 model.</s><s>Simplicity of VGG architecture and its modular pattern in layers made it famous and widely popular for image classification <ref type="bibr" target="#b46">[47]</ref>.</s><s>VGG-16 uses small convolution filters for decreasing computational complexity and a deeper network architecture with 16 layers <ref type="bibr" target="#b43">[44]</ref>.</s><s>Fig. <ref type="figure" target="#fig_1">1</ref> shows a schematic of VGG-16.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.2.">Xception</head><p><s>Xception model derived from the idea of inception module <ref type="bibr" target="#b47">[48]</ref>.</s><s>This architecture uses 1 Â 1 convolutions followed by 3 Â 3 convolutions to firstly reduce dimensionality in filter space and secondly save spatial information <ref type="bibr" target="#b44">[45]</ref>.</s><s>This approach can make network efficient by decoupling spatial and channel correlation <ref type="bibr" target="#b46">[47]</ref>.</s><s>Fig. <ref type="figure" target="#fig_3">2</ref> shows the architecture of Xception module.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.3.">DenseNet</head><p><s>DenseNet <ref type="bibr" target="#b48">[49]</ref> used cross-layer connectivity between each preceding layer to all subsequent layers in feed-forward fashion.</s><s>Direct connection between layers improves flow of information in the network through gradients shared among layers in back propagation algorithm, therefore, this architecture can minimize vanishing gradient problem <ref type="bibr" target="#b46">[47]</ref>.</s><s>This architecture is shown in Fig. <ref type="figure" target="#fig_4">3</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.4.">MobileNetV2</head><p><s>MobileNet model is introduced for embedded systems and mobile applications to smoothly do the computer vision tasks on devices with low processing capacity.</s><s>It's based on depthwise separable convolutions to build light weight deep neural networks <ref type="bibr" target="#b49">[50]</ref>.</s><s>A newer version of this architecture called MobileNetV2 is used in this study (Fig. <ref type="figure">4</ref>) <ref type="bibr" target="#b50">[51]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.5.">Inception-ResNetV2</head><p><s>Inception-ResNetV2 architecture is based on Inception blocks that use split, transform and merge functions for feature extraction.</s><s>Using small and asymmetric filters in inception</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Fine-Tune</head><p><s>For fine-tuning of each model, 'imagenet' weights used as initial weights of networks and then top fully-connected layers discarded and replaced by a task-specific classifier and finally whole layers of models leaved to be trainable.</s><s>Top fully connected layer/layers should be replaced by two other fully connected layers for the purpose of binary classification.</s><s>A fully connected layer with 128 or 256 neurons and ReLu activation function followed by a single neuron with a sigmoid activation function used for binary classification of abstract features extracted from EEG images.</s><s>After each fullyconnected layer, a batch normalization layer used to normalize extracted features against their mean and standard deviation.</s><s>The first fully connected layer is equipped by L1 and L2 regularizers for each neuron weight, bias and activation function to control parameter changes and prevent overfitting of network.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Performance evaluation</head><p><s>Performance of different TL models are compared using accuracy, sensitivity, specificity, F1-score measures, Receiver Operating Curve (ROC) and Precision-Recall Curve (PRC).</s><s>ROC curves used for model performance measurement and high  value of AUC (Area Under ROC Curve) shows that model works well.</s><s>ROC curve shows True Positive Rate (TPR) against False Positive Rate (FNR) when classification threshold changes between 0 and 1.</s><s>A skillful model would bow up to top left of plot.</s><s>12 responders and 18 non-responders in our dataset, makes a 50% imbalance for class distribution in this study.</s><s>This is not a very bad case of data imbalance, but should be considered in model development and evaluation.</s><s>Therefore PRC curve used here to investigate each model's performance against majority and minority classes.</s><s>PRC curve plots precision against recall for thresholds between 0 and 1. Precision and recall do not use true negative in their calculations, therefore PRC is not affected by majority class predictions.</s><s>Along with these measures, confusion matrix also shows details of a model performance using, the proportion of responders that were correctly classified (i.e., true positives [TP]), the proportion of non-responders that were correctly classified (i.e., true negatives [TN]), the proportion Fig. 4 -MobileNetV2 Architecture and its code, Dwise Conv stands for Depth wise Convolution.  of responders that were misclassified as non-responders (i.e., false positive <ref type="bibr">[FP]</ref>) and the portion of non-responders that were misclassified as responders (i.e., false negative [FN]) <ref type="bibr" target="#b14">[15]</ref>.</s><s>Totally 7980 images (14*19*30) were extracted from EEG signal of 30 MDD patients and then all images uniformly were shuffled and from these images, 1596 images are separated as final test data and 6384 images are used for train and validation of model.</s><s>In this study, for train and validation of model, 10-fold cross validation method used for calculating model generalizability.</s><s>In each fold of a 10-fold cross validation, 10% of train data hold out for validation and tuning hyper-parameters.</s><s>Hyper-parameters of each CNN model tuned separately for exceling accuracy of the network.</s><s>Performance measures of each fold calculated on the validation set and averaged on different folds.</s><s>When hyper-parameters tuned and best model configuration with highest validation accuracy selected, it will be trained on whole train data (6384 images) and used to predict new unseen test data (1596 images).</s><s>Comparison of these models for WT input images have been done using accuracy, sensitivity, specificity, F1-score and AUC.</s><s>Then in second step all models from the first step are used to create an ensemble of basic models.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head><p><s>Prediction of response to antidepressants is investigated using pretreatment EEG signals recorded in resting state.</s></p><p><s>The procedure is shown in Fig. <ref type="figure">6</ref>.</s><s>After pre-processing of acquired EEG signal, we segmented EEG signal of each single channel to constant length non-overlapping windows (nine second) and converted to 3D color images as explained in previous section using WT transform.</s><s>Learning rate and batch size were optimized for each model in the validation process to reach the maximum performance (as mentioned in table <ref type="table" target="#tab_3">2</ref>).</s><s>Average learning curves including accuracy and loss, for training and validation data in all 10 folds are presented in Figs.</s><s><ref type="figure">7</ref> and <ref type="figure">8</ref>. Shaded area around each plot shows maximum and minimum values that were achieved by each curve in all folds of cross-validation.</s><s>In other words, shaded area shows maximum fluctuation that a model had in all folds.</s><s>Performance of all models in Fig. <ref type="figure">7</ref> exponentially grows up to reach a plateau after 50 epochs.</s><s>This indicates that continuous WT with ''morlet" mother function is a reliable tool for extracting time-frequency features of EEG signal.</s><s>If we keep training the models, it is possible to lose model performance and the accuracy may decrease.</s><s>As depicted in Figs.</s><s><ref type="figure">7</ref> and <ref type="figure">8</ref>, training accuracy is higher than the accuracy of validation and training loss is lower than validation loss.</s><s>That is because of model ability to learn various patterns in training data that are not necessarily discriminating patterns of validation data.</s><s>In these figures, some models are more stable than others which have more fluctuations, but finally all models converge.</s><s>Stability of model performance in all folds shows reliability of trained model, reproducibility of results and generalizability of the model.</s><s>There is negligible fluctuation in training phase but a more considerable fluctuation in validation phase.</s></p><p><s>When models passed through 10 fold cross validation and hyper-parameters are tuned for best performance (table <ref type="table" target="#tab_3">2</ref>), we trained each model on all 6384 train images and calculate performance measures on 1596 images of new unseen test data Fig. <ref type="figure">6</ref> -Different stages passed for prediction of treatment outcome using EEG signals.</s></p><p><s>to evaluate of the models.</s><s>Fig. <ref type="figure" target="#fig_9">9</ref> shows accuracy and loss curves for training of final models on whole train data.</s><s>All performance metrics for evaluation of final models on test set are summarized in table <ref type="table" target="#tab_4">3</ref>. Results indicate that Dense-Net121 has the best performance in the test dataset regarded to accuracy, sensitivity, specificity, F1-score and AUC that are respectively 95.74%, 95.56%, 95.64%, 95.6% and 0.988.</s><s>Also, VGG16 model has the next top performance by accuracy of 94.74%.</s><s>ROC and PRC curves for evaluating the performance of all models are also shown in Fig. <ref type="figure" target="#fig_10">10</ref>.</s><s>ROC curves in Fig. <ref type="figure" target="#fig_10">10</ref> are sticking to left top corner that means AUC values are near 1 as shown in table 3.</s><s>In addition, ROC curves of all models show very high values of AUC that means models are stable.</s><s>Also, PRC curves show very small perturbations and keep having high AUC values of ROC.</s><s>PRC curve compares each model's precision against its recall and is more informative than ROC curve especially in the case of imbalanced data that is the case of this study.</s><s>Finally, a popular and effective way to generalize and enhance the performance of a classification model is using ensemble methods.</s><s>Therefore, an ensemble model created using majority voting among all basic TL models.</s><s>The results in table 3 showed that this combination of five basic models improved overall accuracy up to 96.55%.</s><s>Sensi-tivity, specificity and F1-score of ensemble model are 96.01%,</s><s>96.95% and 96.41% respectively that shows an improvement compared to each single model.</s><s>Confusion matrixes of all TL models and final ensemble model are presented in Fig. <ref type="figure" target="#fig_11">11</ref>.</s><s>Here, true labels and predicted labels are shown respectively in rows and columns of confusion matrix.</s><s>Highest value of TP belongs to MobileNetV2 and highest value of TN belongs to ensemble model.</s><s>On the other hand, lowest values of FP and FN belong to the ensemble model and Mobi-leNetV2 respectively.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p><s>In the present study, we investigated EEG classification for responders and non-responders to SSRI antidepressants using ensemble of different pre-trained CNN models based on TL.</s><s>We used WT images obtained from EEG signal as input to the CNN models to compare the effect of different representations of EEG signals on the classification accuracy.</s><s>We explored 5 state-of-the-art pre-trained CNN architectures, namely VGG16, Xception, DenseNet121, MobileNetV2 and InceptionResNetV2.</s><s>These pre-trained networks are finetuned on the target task and DenseNet121 model is the best    among the other models based on the accuracy (95.74%), sensitivity (95.56%), specificity (95.64%),</s><s>F1-score (95.6%) and AUC (0.988) metrics.</s><s>Finally, to improve the classification accuracy, an ensemble method based on majority voting of outputs of 5 deep TL architectures has been developed with higher accuracy (96.55%), sensitivity (96.01%), and specificity (96.95%) than the individual TL models.</s><s>Therefore, we created a combination of multiple TL models that can accurately classify responders and non-responders to specific treatment using antidepressants.</s></p><p><s>Our proposed well-trained deep learning model can extract some specialized features from input EEG that simultaneously are stable and predictive.</s><s>Bag of convolution filters in hierarchical convolutional layers of a deep learning model yields some complex features that are optimized for robustness through multiple subjects.</s><s>Several studies mentioned that absolute/relative power of EEG frequency bands (such as FAA <ref type="bibr" target="#b16">[17]</ref>) and complexity measures of EEG that represent non-linear dynamics of brain (such as Sample Entropy <ref type="bibr" target="#b42">[43]</ref>) are predictive biomarkers for treatment outcome prediction.</s><s>These predictive biomarkers depend on location, power and frequency distribution of EEG signal.</s><s>However, in our CNN models, global characteristics of EEG signal are considered, comprehensively.</s><s>WT images that are decomposition of EEG signal through time and frequency, are separately provided for each of 19 channels of EEG signal.</s><s>Then, our deep learning   model extracts optimal features to simultaneously consider power of frequency bands (because of frequency decomposition in WT), asymmetry of EEG powers (because of channel dependence of each WT image) and complexity of EEG signal (because of non-linear nature of CNN model).</s><s>So, we can expect this superior performance of our deep learning model.</s><s>This accurate prediction capability from pre-treatment EEG results in timely decision for tailoring or switching antidepressants.</s><s>Because changes in clinical symptoms after initiation of antidepressants often take some time to be apparent that prolongs decision for switching or tailoring antidepressants <ref type="bibr" target="#b51">[52,</ref><ref type="bibr" target="#b52">53]</ref>.</s><s>Consequently, our precise deep learning model can help in designing an efficient treatment plan.</s></p><p><s>CNN models are known to have high variance in performance because of high number of parameters and sensitivity to initial conditions <ref type="bibr" target="#b53">[54]</ref>.</s><s>Besides, EEG signals have shown nonlinear behavior especially in the case of multi-channel recordings <ref type="bibr" target="#b36">[37]</ref> and depression can induce functional and even anatomical changes in brain <ref type="bibr" target="#b54">[55]</ref>.</s><s>So each model's performance can highly alter in each part of dataset and for each set of hyper-parameters used for TL model.</s><s>This problem can be minimized using ensemble learning that combines different models to construct a good model with best achievable performance.</s><s>This can be done in different ways to save the model performance and the generalization for new unseen data <ref type="bibr" target="#b53">[54]</ref>.</s><s>For example Pei et al. <ref type="bibr" target="#b55">[56]</ref> used the ensemble of multiple basic SVM models using features extracted from different MRI regions in combination with genetic biomarkers for prediction of response to MDD treatment that led to improvement of the accuracy.</s><s>Here we have used different TL models trained on the same data as the basic models.</s><s>Combining different models can increase final model's performance by utilizing the capabilities of each basic model for classification of some part of data.</s><s>That means that each basic model may have a skill in some part of data and combination of these models using majority voting would yield a better performance.</s></p><p><s>Demographics and clinical variables can be used for MDD treatment prediction with some success <ref type="bibr" target="#b58">[59]</ref>.</s><s>In the present study, patients with age of 18-65 years are included and the average age of responders and non-responders are 40.7 and 41.1, respectively.</s><s>Non-responders have slightly higher age compared to responders that is not significant.</s><s>Indeed, there is same number of male and female subjects in responder and non-responder groups.</s><s>So, there is no significant difference in demographic variables.</s><s>However, average pre-treatment BDI-II scores of responders and non-responders are 18.4 (±7.</s><s>4) and 22.8 (±12.5),</s><s>respectively.</s><s>As table 1 show, pre-treatment BDI-II score of responders is a little lower than BDI-II score of non-responders.</s><s>This means that non-responders are experiencing higher symptom severity than responders.</s></p><p><s>A recent meta-analysis reported that only a few studies on antidepressant outcomes were done with cross-validation or another method for out-of-sample verification <ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b56">57]</ref>.</s><s>In this work each model's performance and stability is validated through k-fold cross-validation that k selected to be 10.</s><s>As demonstrated in learning curves of Figs. <ref type="figure">7</ref> and <ref type="figure">8</ref>, acceptable variation of model performance achieved for all models.</s><s>The value of k selected to be 10 that is acceptable and high enough to measure model's stability and generalizability and to preserve computational efficacy <ref type="bibr" target="#b57">[58]</ref>.</s><s>Hyperparameter tuning using cross-validation, resulted in models that generalized very well on WT images of test set.</s><s>Hyperparameters are listed in table 2 and other hyper-parameters like regularizes, activation function type, dropout rate, number and size of dense layers and optimizer type were wisely selected and tuned for each model to obtain best performance on validation set by using grid searching method.</s><s>This tuning process has been done using accuracy and loss curves for each model.</s><s>Training and validation curves in Figs.</s><s><ref type="figure">7</ref> and <ref type="figure">8</ref> show that TL models used in this study, have the capability to learn patterns for classification of responders and nonresponders.</s><s>Here, we used imagenet weights for initialization of model weights instead of random initialization.</s><s>It is worthy to mention that using random initialization, the model performance in this study is decreased.</s><s>This shows that imagenet weights have huge capabilities and this is because of large dataset that used for reaching to these weights through CNN models.</s><s>Very large dataset can provide very good representation of low-level features from each type of image <ref type="bibr" target="#b58">[59]</ref>, including edges, curvatures and other basic elements of an image that is common between images in imagenet dataset and WT images of present study.</s></p><p><s>Ensemble of basic models is a common way for increasing model generalization and prediction accuracy.</s><s>We highlighted results of the proposed ensemble model in table 4. All performance metrics of the ensemble model are improved against all single TL models.</s><s>AUC of ensemble model decreased against basic models but is not out of acceptable range for a well-performing model.</s><s>Fig. <ref type="figure" target="#fig_11">11</ref> shows confusion matrixes of all final models and ensemble model.</s><s>Confusion matrix of ensemble model shows that combining all models together, highly decreased number of FP and increased number of TN predictions.</s><s>Highest TN and lowest FP among all models belongs to the proposed ensemble model.</s><s>It is interesting because of increased power of ensemble model to predict non-responders.</s><s>This finding yields a model that can accurately classify non-responders to a specific treatment that can prevent clinicians from beginning a mistreatment.</s><s>Finding non-responders to a specific treatment with high confidence, leads physicians to select another possible choice of treatment.</s></p><p><s>Table <ref type="table" target="#tab_5">4</ref> compares results of our work with new best other studies in the prediction of antidepressant treatment outcome from EEG signal.</s><s>As it is observed, the performance achieved in this study is promising for automatic treatment outcome prediction.</s><s>Compared to other similar studies, this work has the advantage of combination of the WT image converted from EEG signals and ensemble of powerful pretrained CNNs based on TL methods comparing the other methods that caused higher accuracy.</s><s>Relatively small number of subjects used in this study can make models vulnerable to bias and lack of generalizability.</s><s>We tried to minimize this problem using 10-fold cross validation and TL models.</s><s>In the future, for further increasing model performance and generalization, Long short-term memory (LSTM) neural network can be used, that is a recurrent cell with learning capability, upon CNN models to extract best temporal, spatial and frequency features from EEG signal.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p><s>We performed a comprehensive study to investigate the effects of new ensemble of powerful pre-trained CNN models based on TL to classify responders and non-responders to treatment using SSRI antidepressants based on EEG signal and provided insightful findings.</s><s>This work showed that TL strategy based on pre-trained CNNs developed through cross-validation can overcome the limitation in number of training samples and provides generalizability for deep learning models.</s><s>Our findings demonstrate that WT images obtained from pre-treatment resting-state EEG that contain power spectrum patterns of different frequency bands can capture non-stationary nature of EEG signal and have significant capabilities in the prediction of treatment outcome.</s><s>Images created using WT consider all frequency bands of EEG by implementing multiple scales of basis function to envelope whole frequency domain.</s><s>This means that intuitively WT images contain information of all EEG bands and put them next to each other.</s><s>Because of using morlet mother function as basis function for WT calculations, there is smooth transitions between different parts of an image and therefore helps deep learning model to learn most reliable patterns in the WT image.</s><s>Finally, results indicate that the best performance among basic models achieved by Dense-Net121 with accuracy, sensitivity and specificity of 95.74%, 95.56% and 95.64%, respectively.</s><s>An ensemble of these basic TL models can perform better than each individual model by utilizing capabilities of each model in classification of each WT image.</s><s>It was observed that the majority voting among the results of 5 deep transfer learning architectures namely VGG16, Xception, DenseNet121, MobileNetV2 and Incep-tionResNetV2 has the highest performance based on accuracy (96.55%), sensitivity (96.01%), and specificity (96.95%) metrics.</s><s>Superior results in this paper compared to new best other similar studies shows the power of obtained WT images of EEG signal and ensemble of powerful CNN architectures based on TL strategy for classification of responders and non-responders to SSRI antidepressants.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc><div><p><s>networks have a lot of weights that should be trained and have hyper parameters, including batch size and learning rate that shall be optimized for each model separately.</s><s>In this work, five different pre-trained CNN models used that are VGG16, Dense-Net121, InceptionResNetV2, Xception and MobileNetV2.</s><s>These pre-trained CNN models are trained on ImageNet dataset that consider 1000 classes as classification output.</s><s>In this work, Adaptive moment estimation (Adam) optimizer using binary cross-entropy loss function used for fine-tuning of the models through 50 epochs.</s><s>Learning rate and batch size were optimized for each model in the validation process to reach the maximum performance.</s><s>Classification layer jointly trained with pre trained CNN model to predict responders and nonresponders categories.</s><s>Keras 2 package used for implementation of these models and training phase performed on Nvidia K80 GPU with 12 GB RAM from Google Colaboratory.</s><s>Pretrained models utilized in this paper and also implementation and training of each model is done in keras package.</s><s>Python programming language is used to write functions to utilize keras methods for model creation and training.</s><s>These keras methods are included 'applications' for model creation and 'fit' and 'compile' for training.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 1 -</head><label>1</label><figDesc><div><p><s>Fig. 1 -VGG-16 architecture and its code.</s></p></div></figDesc><graphic coords="4,66.05,69.68,469.32,236.35" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc><div><p><s>module and combining them by 1*1 convolutions as a bottleneck, produces a cross-channel correlation between different paths in model.</s><s>Inception-ResNetV2 combines the power of residual learning and inception block (Fig.5.)<ref type="bibr" target="#b46">[47]</ref>.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 2 -</head><label>2</label><figDesc><div><p><s>Fig. 2 -Xception building block and its code.</s></p></div></figDesc><graphic coords="5,61.46,69.68,469.32,214.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 3 -</head><label>3</label><figDesc><div><p><s>Fig. 3 -DenseNet121 Architecture and its code.</s></p></div></figDesc><graphic coords="5,55.79,323.15,480.63,220.37" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 5 -</head><label>5</label><figDesc><div><p><s>Fig. 5 -Building Block of Inception-ResNetV2 and its code.</s></p></div></figDesc><graphic coords="6,60.38,357.17,477.97,251.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>b i o c</head><figDesc><div><p><s>y b e r n e t i c s a n d b i o m e d i c a l e n g i n e e r i n g 4 1 ( 2 0 2 1 ) 9 4 6 -9 5 9</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><figDesc><div><p><s>WT decomposes original signal to combinations of multiple scales and translations of mother function.</s><s>Time-frequency representation of EEG signal can magnify specific patterns that highlights responders and non-responders differences.</s><s>Independently, 5 versions of pre-trained CNNs model named VGG16, Xception, Dense-Net121, MobileNetV2 and InceptionResNetV2 on ImageNet datasets were fine-tuned on our dataset of images, with the goal of transferring the information into our task that has limited training data.</s><s>Each CNN model can handle a specific input image size, then input images created using WT (256*768*3) should be resized for feeding into each CNN model.</s><s>VGG-16, MobileNetV2 and DensNet121 accepts input images of size 224*224*3.</s><s>While, InceptionResNetV2 and Xception uses input image size of 299*299*3.</s><s>Totally 7980 (14*19*30) images were extracted from all 19 channels of resting-state EEG of 30 MDD patients.</s><s>Then 1596 images are separated as final test data and 6384 images are used for train and validation of model.</s><s>10-fold cross validation used for training the basic TL models.</s><s>Because of non-linear behavior of EEG data and high variance of CNN models, training a convolutional model will suffer from high variability.</s><s>This problem can be minimized by averaging the accuracy from different folds of cross-validation.</s><s>In this manner, the basic model can learn different patterns laid in different parts of data without missing a portion of training data for model development process.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 7 - 6 -9 5 9 Fig. 8 -</head><label>7698</label><figDesc><div><p><s>Fig. 7 -Accuracy curves of train and validation of cross-validation process.</s></p></div></figDesc><graphic coords="8,60.38,192.76,480.39,252.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Fig. 9 -</head><label>9</label><figDesc><div><p><s>Fig. 9 -Accuracy (left) and loss (right) of training final model on all train set.</s></p></div></figDesc><graphic coords="9,55.79,365.67,477.97,201.66" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 10 -</head><label>10</label><figDesc><div><p><s>Fig. 10 -ROC and PRC of final models.</s></p></div></figDesc><graphic coords="10,66.05,69.68,469.32,176.66" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Fig. 11 -</head><label>11</label><figDesc><div><p><s>Fig. 11 -Confusion matrixes of all final TL models and ensemble model.</s></p></div></figDesc><graphic coords="10,60.38,286.30,479.18,268.95" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><figDesc><div><p><s>b i o c y b e r n e t i c s a n d b i o m e d i c a l e n g i n e e r i n g 4 1 ( 2 0 2 1 ) 9 4 6 -9 5 9</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><figDesc><div><p><s>Mohsen Sadat Shahabi: Methodology, Software, Investigation, Validation, Writing -original draft.</s><s>Ahmad Shalbaf: Conceptualization, Methodology, Investigation, Supervision, Validation, Writing-Reviewing and Editing.</s><s>Arash Maghsoudi: Conceptualization, Methodology, Investigation, Validation, Writing -review &amp; editing.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 1 -</head><label>1</label><figDesc><div><p><s><ref type="bibr" target="#b11">[12]</ref>ary of MDD patient's clinical characteristics[12]</s></p></div></figDesc><table><row><cell>Information</cell><cell>Responder</cell><cell>Non-Responder</cell><cell>Total</cell></row><row><cell>Age [years]</cell><cell>40.7 (±13.0)</cell><cell>41.1 (±12.5)</cell><cell>40.3 (±12.9)</cell></row><row><cell>Gender (female/male)</cell><cell>8/8</cell><cell>9/9</cell><cell>17/17</cell></row><row><cell>Pretreatment BDI-II</cell><cell>18.4 (±7. 4)</cell><cell>22.8 (±12.5)</cell><cell>20.6 (±8.6)</cell></row><row><cell>Post-treatment BDI-II</cell><cell>9.1 (±6.3)</cell><cell>22.1 (±3.3)</cell><cell>15.6 (±4.5)</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 2 -</head><label>2</label><figDesc><div><p><s>Main hyper-parameters of TL models.</s></p></div></figDesc><table><row><cell>Model Name</cell><cell>batch_size</cell><cell>Learning Rate</cell><cell>FC_layer Size</cell><cell>Input image</cell></row><row><cell>VGG16</cell><cell>64</cell><cell>8E-06</cell><cell>256</cell><cell>224*224*3</cell></row><row><cell>InceptionResNetV2</cell><cell>64</cell><cell>3E-04</cell><cell>128</cell><cell>299*299*3</cell></row><row><cell>Xception</cell><cell>64</cell><cell>2E-04</cell><cell>128</cell><cell>299*299*3</cell></row><row><cell>MobileNetV2</cell><cell>16</cell><cell>9E-05</cell><cell>256</cell><cell>224*224*3</cell></row><row><cell>DensNet121</cell><cell>64</cell><cell>3E-04</cell><cell>128</cell><cell>224*224*3</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 3 -</head><label>3</label><figDesc><div><p><s>Comparison of different metrics for performance measures of all models.</s></p></div></figDesc><table><row><cell></cell><cell>Accuracy</cell><cell>Sensitivity</cell><cell>Specificity</cell><cell>F1-score</cell><cell>AUC</cell></row><row><cell>Model Name</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>VGG16</cell><cell>94.74</cell><cell>94.55</cell><cell>94.59</cell><cell>94.57</cell><cell>0.983</cell></row><row><cell>IncResNetV2</cell><cell>94.42</cell><cell>94.37</cell><cell>94.16</cell><cell>94.26</cell><cell>0.978</cell></row><row><cell>Xception</cell><cell>93.17</cell><cell>92.88</cell><cell>93.02</cell><cell>92.95</cell><cell>0.976</cell></row><row><cell>MobileNetV2</cell><cell>94.55</cell><cell>94.68</cell><cell>94.2</cell><cell>94.41</cell><cell>0.983</cell></row><row><cell>DensNet121</cell><cell>95.74</cell><cell>95.56</cell><cell>95.64</cell><cell>95.6</cell><cell>0.998</cell></row><row><cell>Ensemble Model</cell><cell>96.55</cell><cell>96.01</cell><cell>96.95</cell><cell>96.41</cell><cell>0.96</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 4 -</head><label>4</label><figDesc><div><p><s>Comparison of classification results of our work and new existing works in the prediction of antidepressant treatment outcome from EEG signal.</s><s>ACC, SEN and SPE stand for Accuracy, Sensitivity and Specificity respectively.</s></p></div></figDesc><table><row><cell>Study</cell><cell>Dataset</cell><cell>Methods or features</cell><cell>Classifier/Analyzer</cell><cell>Results</cell></row><row><cell>Mumtaz et al., 2017</cell><cell>16 R/18 NR</cell><cell>Combination of Wavelets</cell><cell>Logistic Regression</cell><cell>ACC = 91.6%</cell></row><row><cell>[12]</cell><cell></cell><cell>+ STFT + EMD features</cell><cell></cell><cell>SEN = 90.0%</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>SPE = 90.0%</cell></row><row><cell>Khodayari-</cell><cell>11 R/11 NR</cell><cell>power spectral density,</cell><cell>MFA</cell><cell>ACC = 87.4%</cell></row><row><cell>Rostamabad et al.,</cell><cell></cell><cell>squared spectral coherence,</cell><cell></cell><cell>SEN = 94.9%</cell></row><row><cell>2013 [13]</cell><cell></cell><cell>mutual information, left-to-</cell><cell></cell><cell>SPE = 80.9%</cell></row><row><cell></cell><cell></cell><cell>right hemispheres and</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>anterior/posterior power</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>ratio</cell><cell></cell><cell></cell></row><row><cell>Zhdanov et al., 2020</cell><cell>CAN-BIND-155 R/67</cell><cell>power spectral,</cell><cell>SVM</cell><cell>ACC = 82.4%</cell></row><row><cell>[14]</cell><cell>NR</cell><cell>spatiotemporal complexity</cell><cell></cell><cell>SEN = 72.9%</cell></row><row><cell></cell><cell></cell><cell>features</cell><cell></cell><cell>SPE = 85.5%</cell></row><row><cell>Jaworska et al., 2019</cell><cell>27 R/24 NR</cell><cell>Demographic data, EEG</cell><cell>RF</cell><cell>ACC = 88%</cell></row><row><cell>[15]</cell><cell></cell><cell>power features, source-</cell><cell></cell><cell>SEN = 77%</cell></row><row><cell></cell><cell></cell><cell>localized current density</cell><cell></cell><cell>SPE = 99%</cell></row><row><cell>Rajpurkar et al., 2020</cell><cell>528 R &amp; NR</cell><cell>Bag of features (including</cell><cell>GBDT</cell><cell>C-Index = 0.963</cell></row><row><cell>[16]</cell><cell></cell><cell>O1-Oz delta band power)</cell><cell></cell><cell></cell></row><row><cell>Van der Vinne et al.,</cell><cell>453 R &amp; NR</cell><cell>FAA Stability</cell><cell>ANOVA</cell><cell>Response Rate = 66.4%</cell></row><row><cell>2019 [17]</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Van der Vinne et al.,</cell><cell>122 R &amp; NR</cell><cell>EEG-informed prescription</cell><cell>ANOVA</cell><cell>-</cell></row><row><cell>2021 [18]</cell><cell></cell><cell>(using Frontal Alpha</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>Asymmetry, Alpha Peak</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>Frequency and EEG</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>abnormality)</cell><cell></cell><cell></cell></row><row><cell>Van der Vinne et al.,</cell><cell>57 R &amp; NR</cell><cell>EEG Abnormality (Diffuse</cell><cell>ANOVA</cell><cell>Response Rate = 74%</cell></row><row><cell>2019 [60]</cell><cell></cell><cell>Slowing, Focal Slowing,</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>Paroxysmal and Non-</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>Paroxysmal Activity)</cell><cell></cell><cell></cell></row><row><cell>Our work</cell><cell>12 R/18 NR</cell><cell>WT images</cell><cell>ensemble of CNN TL</cell><cell>ACC = 96.55%</cell></row><row><cell></cell><cell></cell><cell></cell><cell>models</cell><cell>SEN = 96.01%</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>SPE = 96.95%</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p><s>b i o c y b e r n e t i c s a n d b i o m e d i c a l e n g i n e e r i n g 4 1 ( 2 0 2 1 ) 9 4 6 -9 5 9</s></p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_1"><p><s>Data is available from: https://figshare.com/articles/EEG_Data_New/4244171</s></p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_2"><p><s>https://keras.io/ b i o c y b e r n e t i c s a n d b i o m e d i c a l e n g i n e e r i n g 4 1 ( 2 0 2 1 ) 9 4 6 -9 5 9</s></p></note>
+		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of Competing Interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>R E F E R E N C E S</head></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Suicidal behaviour in mood disorders-who, when, and why? Can</title>
+		<author>
+			<persName><forename type="first">¨e</forename><surname>Isometsa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Psych</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="120" to="130" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Analysis of features selected by a deep learning model for differential treatment selection in depression</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mehltretter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rollins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Benrimoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fratila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Perlman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Israel</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/frai.2019.0003110.3389/frai.2019.00031.s001</idno>
+		<idno>0003110.3389/frai.2019.00031.s001</idno>
+		<ptr target="https://doi.org/10.3389/frai" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Artif. Intell</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2019">2020. 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The sequenced treatment alternatives to relieve depression (STAR* D) trial: a review</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sinyor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schaffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Levitt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can. J. Psych</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="126" to="135" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A new paradigm for the prediction of antidepressant treatment response</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Leuchter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Cook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Hunter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Korb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dialogues Clin. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">435</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">A systematic meta-review of predictors of antidepressant treatment outcome in major depressive disorder</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Perlman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Benrimoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Israel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rollins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-F</forename><surname>Tunteng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Affect. Disord</title>
+		<imprint>
+			<biblScope unit="volume">243</biblScope>
+			<biblScope unit="page" from="503" to="515" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Automated EEG-based screening of depression using deep convolutional neural network</title>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">R</forename><surname>Acharya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Oh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hagiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Adeli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Subha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Methods Programs Biomed</title>
+		<imprint>
+			<biblScope unit="volume">161</biblScope>
+			<biblScope unit="page" from="103" to="113" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Complexity analysis of EEG data in persons with depression subjected to transcranial magnetic stimulation</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lebiecka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Zuchowicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wozniak-Kwasniewska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Szekely</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Olejarczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>David</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">1385</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Automated depression detection using deep representation and sequence learning with EEG signals</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Yildirim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Talo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">B</forename><surname>Baloglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Aydin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Puthankattil</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10916-019-1345-y</idno>
+		<ptr target="https://doi.org/10.1007/s10916-019-1345-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Syst</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<monogr>
+		<title level="m" type="main">Machine learning approaches in Detecting the Depression from Resting-state Electroencephalogram (EEG)</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Radenkovic</surname></persName>
+		</author>
+		<idno>arXiv:190311454</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">A Review Study. arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Major depression detection from EEG signals using kernel eigenfilter-bank common spatial patterns</title>
+		<author>
+			<persName><forename type="first">S-C</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C-T</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H-C</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W-T</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y-H</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/s17061385</idno>
+		<ptr target="https://doi.org/10.3390/s17061385" />
+	</analytic>
+	<monogr>
+		<title level="j">Sensors</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">1385</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Frontal-temporal functional connectivity of EEG signal by standardized permutation mutual information during anesthesia</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Afshani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shalbaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shalbaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sleigh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Neurodyn</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="531" to="540" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A waveletbased technique to predict treatment outcome for major depressive disorder</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Mumtaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mam</forename><surname>Yasin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ssa</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Malik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A machine learning approach using EEG data to predict response to SSRI treatment for major depressive disorder</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Khodayari-Rostamabad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Hasey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>De Bruin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Maccrimmon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1975" to="1985" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Use of machine learning for predicting escitalopram treatment outcome from electroencephalography recordings in adult patients with depression</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zhdanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Atluri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Vaghei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">J</forename><surname>Daskalakis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Blumberger</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jamanetworkopen.2019.18377</idno>
+		<ptr target="https://doi.org/10.1001/jamanetworkopen.2019.18377" />
+	</analytic>
+	<monogr>
+		<title level="j">JAMA network open</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2020">2020. 1918377</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Leveraging machine learning approaches for predicting antidepressant treatment response using electroencephalography (EEG) and clinical data. Front</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Jaworska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>De La Salle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-H</forename><surname>Ibrahim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Blier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Knott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">768</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Evaluation of a machine learning model based on pretreatment symptoms and electroencephalographic features to predict outcomes of antidepressant treatment in adults with depression: a prespecified secondary analysis of a randomized clinical trial</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rajpurkar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Dass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Irvin</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jamanetworkopen.2020.6653</idno>
+		<ptr target="https://doi.org/10.1001/jamanetworkopen.2020.6653" />
+	</analytic>
+	<monogr>
+		<title level="j">JAMA network open</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2020">2020. 206653</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Stability of frontal alpha asymmetry in depressed patients during antidepressant treatment</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Van Der Vinne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Vollebregt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mjam</forename><surname>Van Putten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arns</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nicl.2019.102056</idno>
+		<ptr target="https://doi.org/10.1016/j.nicl.2019.102056" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clin</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">102056</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">EEG biomarker informed prescription of antidepressants in MDD: a feasibility trial</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Van Der Vinne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Vollebregt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Rush</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eebes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mjam</forename><surname>Van Putten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. Neuropsychopharmacol</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="14" to="22" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A review of classification algorithms for EEG-based brain-computer interfaces: A 10 year update</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lotte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bougrain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cichocki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Clerc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Congedo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rakotomamonjy</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2552/aab2f2</idno>
+		<ptr target="https://doi.org/10.1088/1741-2552/aab2f2" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">31005</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">A survey of brain computer interfaces and their applications</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Major</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Conrad</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE SoutheastCon</title>
+		<imprint>
+			<date type="published" when="2014">2014. 2014</date>
+			<publisher>Institute of Electrical and Electronics Engineers Inc</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A review of deep learning with special emphasis on architectures, applications and recent trends</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sengupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Basak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Saikia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Paul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Tsalavoutis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Atiah</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.knosys.2020.105596</idno>
+		<ptr target="https://doi.org/10.1016/j.knosys.2020.105596" />
+	</analytic>
+	<monogr>
+		<title level="j">Knowl.-Based Syst</title>
+		<imprint>
+			<biblScope unit="volume">194</biblScope>
+			<biblScope unit="page">105596</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Improving the reliability of deep neural networks in NLP: A review</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Alshemali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kalita</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.knosys.2019.105210</idno>
+		<ptr target="https://doi.org/10.1016/j.knosys" />
+	</analytic>
+	<monogr>
+		<title level="j">Knowl.-Based Syst</title>
+		<imprint>
+			<biblScope unit="volume">191</biblScope>
+			<biblScope unit="page">105210</biblScope>
+			<date type="published" when="2019">2020. 2019.105210</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Big data and artificial intelligence modeling for drug discovery</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Rev. Pharmacol. Toxicol. Appl. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="573" to="589" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Monitoring the level of hypnosis using a hierarchical SVM system</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shalbaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shalbaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Saffar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sleigh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Monitor. Comput</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="331" to="338" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Major depressive disorder diagnosis based on effective connectivity in EEG signals: a convolutional neural network and long short-term memory approach</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saeedi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Saeedi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Maghsoudi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shalbaf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Neurodyn</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="239" to="252" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Deep learning in medical image registration: a review</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Curran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yang</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1361-6560/ab843e</idno>
+		<ptr target="https://doi.org/10.1088/1361-6560/ab843e" />
+	</analytic>
+	<monogr>
+		<title level="j">Physics in Medicine. Biol. Philos</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="20T" to="R21" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A review of the application of deep learning in medical image classification and segmentation</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Deep Learning Techniques for EEG Signal Applications-a Review</title>
+		<author>
+			<persName><forename type="first">Merlin</forename><surname>Praveena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Angelin</forename><surname>Sarah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IETE Journal of Research</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Deep learning for electroencephalogram (EEG) classification tasks: a review</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Craik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Contreras-Vidal</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2552/ab0ab5</idno>
+		<ptr target="https://doi.org/10.1088/1741-2552/ab0ab5" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">31001</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Emotion Recognition in Valence-Arousal Space from Multi-channel EEG data and Wavelet based Deep Learning Framework</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Garg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Verma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Procedia Comput. Sci</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page" from="857" to="867" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Classification of motor imagery eeg signals with multi-input convolutional neural network by augmenting stft</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Shovon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Al</forename><surname>Nazi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Dash</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hossain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">2019 5th International Conference on Advances in Electrical Engineering</title>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<biblScope unit="page" from="398" to="403" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A deep learning framework for automatic diagnosis of unipolar depression</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Mumtaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Qayyum</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ijmedinf.2019.103983</idno>
+		<ptr target="https://doi.org/10.1016/j.ijmedinf" />
+	</analytic>
+	<monogr>
+		<title level="j">Int J Med Inform</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page">103983</biblScope>
+			<date type="published" when="2019">2019. 2019.103983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Multilayer brain network combined with deep convolutional neural network for detecting major depressive disorder</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grebogi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nonlinear Dyn</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="667" to="677" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">HybridEEGNet: A convolutional neural network for EEG feature learning and depression discrimination</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Access</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="30332" to="30342" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Learning from imbalanced data</title>
+		<author>
+			<persName><forename type="first">Haibo</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Garcia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Knowl. Data Eng</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1263" to="1284" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A survey on deep transfer learning</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">International conference on artificial neural networks</title>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="270" to="279" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Crosssubject seizure detection in EEGs using deep transfer learning</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Wang</forename><forename type="middle">W</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xiao</forename><forename type="middle">Y</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xiao</forename><forename type="middle">S</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Math. Methods Med</title>
+		<imprint>
+			<biblScope unit="volume">2020</biblScope>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Investigating the use of pretrained convolutional neural network on cross-subject and crossdataset EEG emotion recognition</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Cimtay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ekmekcioglu</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/s20072034</idno>
+		<ptr target="https://doi.org/10.3390/s20072034" />
+	</analytic>
+	<monogr>
+		<title level="j">Sensors</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page">2034</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Transfer learning with deep convolutional neural network for automated detection of schizophrenia from EEG signals</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shalbaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bagherzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Maghsoudi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phys. Eng. Sci. Med</title>
+		<imprint>
+			<biblScope unit="volume">2020</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">EEG based multi-class seizure type classification using convolutional neural network and transfer learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Raghu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sriraam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Temel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Kubben</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="202" to="212" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Treatment goals: response and nonresponse</title>
+		<author>
+			<persName><forename type="first">J-P</forename><surname>Macher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-A</forename><surname>Crocq</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dialogues Clin Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">83</biblScope>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Definitions of antidepressant treatment response, remission, nonresponse, partial response, and other relevant outcomes: a focus on treatment-resistant depression</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Nierenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Dececco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Psych</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="5" to="9" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Detection of depression and scaling of severity using six channel EEG data</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mahato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Goyal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Paul</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Syst</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<monogr>
+		<title level="m" type="main">Very deep convolutional networks for large-scale image recognition. Very Deep Convolutional Networks for Large-scale Image Recognition</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Simonyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zisserman</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<monogr>
+		<title level="m" type="main">Going deeper with convolutions</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Szegedy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sermanet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Reed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Anguelov</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="page" from="1" to="9" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<monogr>
+		<title level="m" type="main">Deep residual learning for image recognition</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sun</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page" from="770" to="778" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<monogr>
+		<title level="m" type="main">A survey of the recent architectures of deep convolutional neural networks</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sohail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Zahoora</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Qureshi</surname></persName>
+		</author>
+		<idno>arXiv:190106032</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<monogr>
+		<title level="m" type="main">Xception: Deep learning with depthwise separable convolutions</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chollet</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="1251" to="1258" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Densely connected convolutional networks</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Van Der Maaten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Q</forename><surname>Weinberger</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="4700" to="4708" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kalenichenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Weyand</surname></persName>
+		</author>
+		<idno>arXiv:04861. 2017</idno>
+		<title level="m">Efficient convolutional neural networks for mobile vision applications</title>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sandler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zhmoginov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L-C</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mobilenetv</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="4510" to="4520" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>Inverted residuals and linear bottlenecks.</note>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Switching antidepressants in the treatment of major depression: When, how and what to switch to?</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Boyce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hopwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hamilton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bassett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Baune</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Affect. Disord</title>
+		<imprint>
+			<biblScope unit="volume">261</biblScope>
+			<biblScope unit="page" from="160" to="163" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Inadequate response to treatment in major depressive disorder: augmentation and adjunctive strategies</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rafeyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">I</forename><surname>Papakostas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Jackson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Trivedi</surname></persName>
+		</author>
+		<idno type="DOI">10.4088/JCP.OT19037BR3</idno>
+		<ptr target="https://doi.org/10.4088/JCP.OT19037BR3" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Psych</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">An experimental evaluation of ensemble methods for EEG signal classification</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pattern Recogn. Lett</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">15</biblScope>
+			<biblScope unit="page" from="2157" to="2163" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Neuropsychophysiological correlates of depression</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Srivastava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prakash</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shashikumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vssr</forename><surname>Ryali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Bhat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Khan</surname></persName>
+		</author>
+		<idno type="DOI">10.4103/0972-6748.90336</idno>
+		<ptr target="https://doi.org/10.4103/0972-6748.90336" />
+	</analytic>
+	<monogr>
+		<title level="j">Industrial psychiatry journal</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">82</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Ensemble Learning for early-response prediction of antidepressant treatment in major depressive disorder</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Magn. Reson. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="161" to="171" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Electroencephalographic biomarkers for treatment response prediction in major depressive illness: a meta-analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Widge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Bilge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Montana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Deckersbach</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">176</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="44" to="56" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">What is an optimal value of k in k-fold cross-validation in discrete Bayesian network analysis?</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Marcot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Hanea</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Statistics</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="23" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<monogr>
+		<title level="m" type="main">Do better imagenet models transfer better?</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kornblith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shlens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">V</forename><surname>Le</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="page" from="2661" to="2671" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Normalization of EEG in depression after antidepressant treatment with sertraline? A preliminary report</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Van Der Vinne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Vollebregt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">N</forename><surname>Boutros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fallahpour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mjam</forename><surname>Van Putten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Affect Disord</title>
+		<imprint>
+			<biblScope unit="volume">259</biblScope>
+			<biblScope unit="page" from="67" to="72" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

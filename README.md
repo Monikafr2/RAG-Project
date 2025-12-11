@@ -1,93 +1,164 @@
-# Drugs
+# Drugs - Medical Semantic Search (RAG) System
 
+A Python-based Retrieval-Augmented Generation (RAG) system for processing and querying medical documentation, including Polish drug product characteristics (ChPL) and scientific articles on drug response prediction.
 
+## 🚀 Quick Start
 
-## Getting started
+```bash
+# Install
+cd code/drugs
+pip install -e .
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+# Set API key
+export OPENROUTER_API_KEY="sk-or-your-key"
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+# Convert PDFs to markdown
+drugs pdf2md --pdf_dir_path ./sample_data/CHPL --output_path ./output
 
-## Add your files
+# Index documents
+drugs index ./output --collection drug_documents
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+# Query
+drugs question "What is the recommended dosage?" --collection drug_documents
+
+# Run web interface
+cd streamapp && streamlit run app.py
+```
+
+## 📋 Features
+
+- **PDF to Markdown Conversion** - Preserves tables and Polish characters
+- **Intelligent Section Extraction** - LLM-based document structuring
+- **Vector Database Storage** - ChromaDB with OpenRouter embeddings
+- **Semantic Search & Q&A** - Natural language queries with answer validation
+- **Web Interface** - Streamlit-based interactive UI
+- **Cost Tracking** - Monitor API usage and costs
+
+## 📚 Documentation
+
+- **[Complete Project Documentation](./PROJECT_DOCUMENTATION.md)** - Comprehensive guide
+- **[API Documentation](./documentation.md)** - Detailed API reference
+- **[Design Documentation](./design.md)** - System architecture
+- **[Testing Plan](./TESTING_PLAN.md)** - Testing strategy
+
+## 🏗️ Architecture
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/data_science_in_medicine/drugs.git
-git branch -M main
-git push -uf origin main
+PDF → Markdown → Section Extraction (LLM) → Embeddings → ChromaDB → Query → Results
 ```
 
-## Integrate with your tools
+## 🛠️ Installation
 
-- [ ] [Set up project integrations](https://gitlab.com/data_science_in_medicine/drugs/-/settings/integrations)
+### Prerequisites
+- Python 3.8+
+- OpenRouter API key ([Get one here](https://openrouter.ai/keys))
 
-## Collaborate with your team
+### Install Dependencies
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+```bash
+pip install PyMuPDF pymupdf-layout pymupdf4llm camelot-py[cv] \
+    chromadb requests aiohttp tiktoken PyYAML llama-index-core \
+    streamlit tqdm
+```
 
-## Test and Deploy
+Or install from source:
 
-Use the built-in continuous integration in GitLab.
+```bash
+cd code/drugs
+pip install -e .
+```
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+## 🐳 Docker Deployment
 
-***
+```bash
+# Using Docker Compose
+docker-compose up
 
-# Editing this README
+# Access at http://localhost:40126
+```
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## 📖 Usage Examples
 
-## Suggestions for a good README
+### Python API
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+```python
+import asyncio
+from drugs import question_answer_module
 
-## Name
-Choose a self-explaining name for your project.
+async def main():
+    result = await question_answer_module.answer_and_validate(
+        question="What disease is DiSyn designed for?",
+        collection_name="scientific_articles_split_without_references"
+    )
+    print(f"Answer: {result['answer']}")
+    print(f"Valid: {result['is_valid']}")
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+asyncio.run(main())
+```
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### Command Line
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+```bash
+# Convert PDFs
+drugs pdf2md --pdf_dir_path ./pdfs --output_path ./markdown
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+# Index documents
+drugs index ./markdown --collection my_collection
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+# Ask questions
+drugs question "Your question here" --collection my_collection
+```
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## 🧪 Testing
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+```bash
+# Install test dependencies
+pip install -e ".[dev]"
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+# Run tests
+pytest
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+# With coverage
+pytest --cov=drugs --cov-report=html
+```
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## 📁 Project Structure
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+```
+drugs/
+├── code/drugs/          # Main package
+├── streamapp/          # Streamlit web app
+├── sample_data/        # Sample documents
+├── chromadb/           # Vector database storage
+└── tests/              # Test suite
+```
 
-## License
-For open source projects, say how it is licensed.
+## 👥 Team
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+**Mentor**: Mateusz Bednarski
+
+- Dorota Danielak
+- Ewa Militowska
+- Monika Fajfer-Jakubek
+- Konrad J. Dębski
+
+## 📊 Project Board
+
+[ClickUp Board](https://app.clickup.com/90151851303/v/b/6-901516878090-2)
+
+## 📝 License
+
+See project license file.
+
+## 🔗 Additional Resources
+
+- [OpenRouter Documentation](https://openrouter.ai/docs)
+- [ChromaDB Documentation](https://docs.trychroma.com/)
+- [Streamlit Documentation](https://docs.streamlit.io/)
+
+---
+
+**Version**: 0.0.3
+
+For detailed documentation, see [PROJECT_DOCUMENTATION.md](./PROJECT_DOCUMENTATION.md).
+

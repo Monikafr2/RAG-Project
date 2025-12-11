@@ -1,0 +1,11 @@
+pytanie_PL,pytanie_EN,oczekiwana_odpowiedz
+Co oznacza skrót DRP?,What does DRP stand for?,Drug Response Prediction (Predykcja Reakcji na Lek).
+Jakie leki były testowane pod kątem kardiotoksyczności w badaniu z wykorzystaniem obrazowania holograficznego?,What drugs were tested for cardiotoxicity in the study using holographic imaging?,"E-4031, isoprenaline (izoprenalina) oraz sertindole (sertindol)."
+Jaka jest definicja Kp (współczynnika podziału tkanka-osocze)?,What is the definition of Kp (tissue-to-plasma partition coefficient)?,"Wskaźnik ten (Kp) pokazuje, jak lek rozdziela się w tkance, co może prowadzić do specyficznej aktywności lub toksyczności tkankowej."
+Co oznacza skrót SSRI?,What does SSRI stand for?,Selective Serotonin Reuptake Inhibitors (Selektywne Inhibitory Wychwytu Zwrotnego Serotoniny).
+Dla jakiej choroby HCLGT-DRP ma przewidywać odpowiedź na leki?,What disease is HCLGT-DRP designed to predict drug response for?,Cancer (Nowotwór / Rak).
+Jaka jest pełna nazwa inhibitora Eg5 wspomnianego w jednym z artykułów?,What is the full name of the Eg5 inhibitor mentioned in one of the papers?,Mitotic kinesin Eg5 (Mitozyna kinezy Eg5).
+Co oznacza skrót GBDT?,What does GBDT stand for?,Gradient Boosting Decision Trees.
+Jaka jest nazwa modelu 'disentangled synthesis transfer network'?,What is the name of the 'disentangled synthesis transfer network' model?,DsTNet.
+Jak wykorzystano transfer learning w badaniu MDD z użyciem danych EEG?,How was transfer learning used in the MDD study with EEG data?,Użyto strategii głębokiego transfer learningu (TL) opartej na wstępnie wytrenowanych splotowych sieciach neuronowych (CNN) do klasyfikacji pacjentów na odpowiadających i nieodpowiadających na leczenie SSRI.
+Jak 'maskowany wariacyjny autoenkoder' (MVAE) pomaga w dopasowaniu domen?,How does the 'masked variational autoencoder' (MVAE) help with domain alignment?,MVAE-DAM (model oparty na MVAE) jest proponowany do dopasowania dystrybucji cech między danymi z linii komórkowych a danymi pacjentów.

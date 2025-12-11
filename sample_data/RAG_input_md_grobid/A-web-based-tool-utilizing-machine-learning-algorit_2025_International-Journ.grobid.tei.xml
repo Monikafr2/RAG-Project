@@ -1,0 +1,1156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A web-based tool utilizing machine learning algorithms for predicting illicit drug use in emergency departments</title>
+				<funder ref="#_hkNTncM">
+					<orgName type="full">Taiwan Food and Drug Administration</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-30">30 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Tsung-Chien</forename><surname>Lu</surname></persName>
+							<idno type="ORCID">0000-0003-2729-7142</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Emergency Medicine</orgName>
+								<orgName type="institution">National Taiwan University Hospital</orgName>
+								<address>
+									<settlement>Taipei City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Emergency Medicine</orgName>
+								<orgName type="department" key="dep2">College of Medicine</orgName>
+								<orgName type="institution">National Taiwan University</orgName>
+								<address>
+									<settlement>Taipei City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chih-Chuan</forename><surname>Lin</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Emergency Medicine</orgName>
+								<orgName type="institution" key="instit1">Linkou Chang Gung Memorial Hospital and College of Medicine</orgName>
+								<orgName type="institution" key="instit2">Chang Gung University</orgName>
+								<address>
+									<settlement>Taoyuan City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">School of Medicine</orgName>
+								<orgName type="institution">Chang-Gung University</orgName>
+								<address>
+									<settlement>Taoyuan City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Null-</forename><forename type="middle">I</forename><surname>Weng</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Fan-Ya</forename><surname>Chou</surname></persName>
+							<idno type="ORCID">0000-0003-1149-423X</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Emergency Medicine</orgName>
+								<orgName type="institution">National Taiwan University Hospital</orgName>
+								<address>
+									<settlement>Taipei City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Emergency Medicine</orgName>
+								<orgName type="department" key="dep2">College of Medicine</orgName>
+								<orgName type="institution">National Taiwan University</orgName>
+								<address>
+									<settlement>Taipei City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cheng- Chung</forename><surname>Fang</surname></persName>
+							<idno type="ORCID">0000-0001-5386-6674</idno>
+						</author>
+						<author>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Emergency Medicine</orgName>
+								<orgName type="institution">National Taiwan University Hospital</orgName>
+								<address>
+									<addrLine>7 Chung Shan S. Rd.</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff7">
+								<orgName type="department">Zhongzheng Dist</orgName>
+								<address>
+									<postCode>100225</postCode>
+									<settlement>Taipei City</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A web-based tool utilizing machine learning algorithms for predicting illicit drug use in emergency departments</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">International Journal of Medical Informatics</title>
+						<title level="j" type="abbrev">International Journal of Medical Informatics</title>
+						<idno type="ISSN">1386-5056</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">203</biblScope>
+							<biblScope unit="page">106031</biblScope>
+							<date type="published" when="2025-06-30">30 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">A365999BBFF7A4C0DB974A4827725923</idno>
+					<idno type="DOI">10.1016/j.ijmedinf.2025.106031</idno>
+					<note type="submission">Received 22 January 2025; Received in revised form 11 May 2025; Accepted 28 June 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Machine learning Emergency department Illicit drug use Novel psychoactive substances</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Background: Identifying illicit drug use through urine testing is time-consuming in the era of new psychoactive substances.</s><s>This study aimed to develop a machine learning (ML) prediction model for early identification of illicit drug use in suspected emergency department (ED) patients.</s><s>Methods: Data from the Taiwan Emergency Department Drug Abuse Surveillance (TEDAS) database (2020-2023) was used.</s><s>Six feature categories-demographics, triage data, referral source, symptoms, physical findings, and clinical characteristics-were included.</s><s>The primary outcome was positive urine results for illicit drugs, confirmed by liquid chromatography-tandem mass spectrometry.</s><s>Data were divided chronologically into training/validation and testing sets.</s><s>Three supervised ML algorithms, including random forest, CatBoost, and light gradient boosting machine, were tested using K-fold cross-validation, and performance was evaluated by the area under the receiver operating characteristic curve (AUC) in the test set.</s><s>Results: The analysis included 13,615 urine test results from ED cases, identifying 3,185 positive cases (23.4%).</s><s>A total of 9,529 cases (2020-2022) formed the training/validation cohort, and 4,086 (2023) were used for testing.</s><s>Twenty features were used to construct the prediction model.</s><s>The CatBoost classifier performed best, achieving an AUC of 0.846 (95% confidence interval [CI]: 0.831-0.859) in the testing cohort.</s><s>A web-based tool and mobile apps were implemented to assist emergency physicians in predicting illicit drug use.</s><s>Conclusions: The machine learning model effectively predicts illicit drug use in ED patients and has been successfully implemented for free access.</s><s>Further analysis is needed to assess post-implementation performance and its potential for use in other countries.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>The global surge of novel psychoactive substances (NPS), including synthetic cathinones, synthetic cannabinoids, phenethylamines, piperazines, and tryptamines, poses a significant challenge to public health and substance abuse management <ref type="bibr" target="#b0">[1,</ref><ref type="bibr">2,</ref><ref type="bibr" target="#b1">3]</ref>.</s><s>Marketed as "research chemicals," "bath salts," or "plant foods", NPS serve as legal alternatives to traditional illicit drugs like methamphetamine, cocaine, and 3,4methylenedioxymethamphetamine (MDMA), contributing to their widespread use <ref type="bibr" target="#b2">[4]</ref>.</s><s>Polysubstance use, where patients consume multiple drugs simultaneously, has become increasingly prevalent, with study like Sweden's STRIDA project reporting that approximately 50 % of illicit drug cases involve multiple substances <ref type="bibr" target="#b3">[5]</ref>.</s><s>In Europe, NPS products may contain mixtures of up to seven compounds, with synthetic cathinones detected in over 25 % of these blends <ref type="bibr" target="#b4">[6]</ref>.</s><s>This complexity blurs traditional toxidrome patterns, which emergency physicians rely on to identify drugs like amphetamines or opioids, thus complicating accurate diagnosis in emergency departments <ref type="bibr">(EDs)</ref>.</s></p><p><s>Current state-of-the-art (SOTA) approaches for detecting NPS include advanced analytical techniques and computational methods.</s><s>Liquid chromatography-tandem mass spectrometry (LC-MS/MS) is the gold standard of analytical technique for detecting illicit drugs including NPS <ref type="bibr" target="#b5">[7,</ref><ref type="bibr" target="#b6">8]</ref>.</s><s>It combines liquid chromatography, which separates complex mixtures based on chemical properties, with tandem mass spectrometry, which identifies compounds by their mass-to-charge ratios, enabling precise identification (high sensitivity) of diverse substances in biological samples like urine <ref type="bibr" target="#b6">[8]</ref>.</s><s>Recent advancements, such as highresolution mass spectrometry (HRMS) and quadrupole time-of-flight (Q-TOF) systems, have further enhanced the detection of unknown NPS compounds <ref type="bibr" target="#b7">[9]</ref>.</s><s>However, these methods are costly, require specialized equipment and expertise, and have turnaround times of hours to days, rendering them impractical for real-time ED diagnostics <ref type="bibr" target="#b8">[10]</ref>.</s><s>Traditional urine drug screen immunoassays, while rapid and costeffective, suffer from high false positive or false negative rates for NPS due to their structural diversity and limited cross-reactivity <ref type="bibr" target="#b9">[11,</ref><ref type="bibr" target="#b10">12,</ref><ref type="bibr" target="#b11">13]</ref>.</s><s>Efforts to develop NPS-specific immunoassays are underway but remain limited in scope and validation for polysubstance use <ref type="bibr" target="#b12">[14]</ref>.</s><s>Machine learning (ML) has emerged as a SOTA tool for medical diagnostics, with applications in predicting drug toxicity or classifying substance use based on clinical or chemical data <ref type="bibr" target="#b13">[15,</ref><ref type="bibr" target="#b14">16]</ref>.</s><s>However, ML models for NPS detection in ED settings are scarce and often rely on retrospective data, limiting their real-time utility <ref type="bibr" target="#b15">[17]</ref>.</s></p><p><s>In Taiwan, NPS use has surged since the early 2000s <ref type="bibr" target="#b16">[18]</ref>, with the Taiwan Emergency Department Drug Abuse Surveillance (TEDAS) project, established in 2019, revealing that over 50 % of recreational drugs detected in ED cases are NPS, often in polysubstance combinations <ref type="bibr" target="#b5">[7]</ref>.</s><s>While TEDAS employs LC-MS/MS for comprehensive testing, results take several days, underscoring the need for rapid diagnostic tools.</s><s>Although self-reported surveys from 2014 indicate a stable lifetime drug use prevalence of 1.4 %, the consumption of "club drugs," particularly NPS, has risen significantly <ref type="bibr" target="#b17">[19,</ref><ref type="bibr" target="#b18">20]</ref>.</s><s>The unpredictable and severe effects of NPS place a substantial burden on EDs <ref type="bibr" target="#b19">[21]</ref>, necessitating tools for early identification and management of illicit drug use.</s></p><p><s>This study leverages the TEDAS nationwide registry, which systematically collects clinical data and urine samples from suspected ED cases, to develop an ML-based prediction tool for identifying illicit drug use among ED patients in Taiwan.</s><s>Unlike LC-MS/MS, our tool provides realtime diagnostic support, and unlike immunoassays, it accounts for the complexity of NPS and polysubstance use.</s><s>By integrating ML algorithms with clinical data, we aim to create a decision support tool that enhances emergency physicians' ability to predict illicit drug use effectively, addressing the limitations of current SOTA approaches.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Study design, setting, and population</head><p><s>To develop an ML-based prediction tool for identifying illicit drug use among ED patients in Taiwan, this retrospective cohort study leveraged data from the TEDAS database, which is a nationwide deidentified repository that systematically collects clinical manifestations and urine sample analyses from ED patients suspected of illicit drug use.</s><s>The study included all patients presenting to the EDs of participating hospitals from 2020 to 2023 who underwent urine drug screening due to suspected illicit drug use.</s><s>Suspicion was based on at least one of 14 standardized clinical criteria, established through expert consensus <ref type="bibr" target="#b5">[7]</ref>, including bizarre behavior, first-time seizure, abnormal gaze, sympathomimetic toxidrome, altered mental status, out-ofhospital cardiac arrest (OHCA) with no clear cause, suicide, self-harm, violent behavior, jumping from height, motor vehicle accident, self-reported drug use, suspected drug use, or drug use history.</s><s>The methodological framework consisted of four key steps: (1) defining the study cohort using clinical suspicion criteria, (2) extracting relevant clinical and demographic features from the TEDAS database, (3) preprocessing data for ML model training, and (4) validating model performance against LC-MS/MS-confirmed outcomes.</s><s>This study was approved by the Institutional Review Board of Chang Gung Memorial Hospital (No. 202300050B0), with a waiver of informed consent due to the retrospective, de-identified nature of the data.</s><s>The study protocol adhered to the "Minimum Information about Clinical Artificial Intelligence Modeling: MI-CLAIM checklist" guidelines to ensure transparency and reproducibility <ref type="bibr" target="#b20">[22]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Collection of features</head><p><s>The TEDAS database provided 41 input features, organized into six clinically relevant feature categories-( <ref type="formula">1</ref>) demographics (age, sex), (2) triage data (temperature, heart rate, respiratory rate, systolic and diastolic blood pressure, oxygen saturation, level of consciousness, injury status, transfer, and alcohol use), (3) source of referral (patient, friend, family, emergency medical technician [EMT], police, others), ( <ref type="formula">4</ref>) symptoms (seizure, urinary incontinence, facial flushing, sweating, delusion), (5) physical findings (breathing sounds, bowel sounds, myoclonus, pupil response), and (6) the 14 clinical criteria for suspected illicit drug use.</s><s>These features were chosen for their relevance to ED drug-related presentations.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Outcome Measures</head><p><s>Urine samples from patients were collected and tested for illicit drug use using electrospray ionization LC-MS/MS <ref type="bibr" target="#b5">[7]</ref>.</s><s>The primary outcome of this study was a positive result for at least one illicit drug detected in the urine sample, which served as the classification label for our binary classification task.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Data analysis and feature selection</head><p><s>Data entry and processing were performed using Microsoft Excel 2016, with further analysis conducted in IBM SPSS Statistics for Windows (Version 24.0, Armonk, NY, USA).</s><s>Starting with 41 features, we employed backward sequential feature selection (SFS) to iteratively remove the least impactful features while evaluating metrics such as accuracy, sensitivity, and specificity.</s><s>This process reduced the feature set to the most predictive variables, enhancing model interpretability and computational efficiency.</s><s>Features underwent preprocessing, including normalization of continuous variables, encoding of categorical variables, and handling of missing values, to prepare the dataset for ML training.</s><s>For variables with missing values, we imputed missing data by replacing values with the mean, median, or mode of each respective class, provided the missing rate was below 20 % for that variable.</s><s>Results are presented as percentages for categorical variables, standard deviations (SD) for continuous variables, and medians with interquartile ranges (IQR) for time variables.</s><s>Univariate analyses were conducted to assess outcome differences between groups using appropriate statistical tests, including Student's t-test, chi-squared test, Fisher's exact test, or Mann-Whitney U test, based on data distribution.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Machine learning model construction</head><p><s>Three supervised ML algorithms-random forest (RF), CatBoost (CB), and light gradient boosting machine (LGBM)-were used to construct prediction models.</s><s>The dataset was chronologically split into training/validation (2020-2022) and testing cohorts (2023) based on patient presentation time.</s><s>K-fold cross-validation was applied, with K ranging from 7 to 10, and the model with the highest AUC was selected.</s><s>For each model, recursive feature elimination with K-fold cross-  validation within the training set identified key features, iteratively removing features until AUC declined.</s><s>The features selected by the topperforming model were then applied to the other models, and performance was evaluated.</s></p><p><s>Alongside AUC, we reported classification performance on the testing cohort, including accuracy, F1-score, precision (positive predictive value [PPV]), recall (sensitivity), specificity, negative predictive value (NPV), and area under the precision-recall curve (AUPRC) for each model.</s><s>To enhance interpretability, SHapley Additive exPlanations (SHAP) analysis and feature importance were incorporated <ref type="bibr" target="#b21">[23]</ref>.</s><s>All ML analyses were conducted in Python 3.8 (Python Software Foundation, Wilmington, DE) with the scikit-learn 0.23.1 package.</s><s>Additionally, a web-based decision support tool and mobile apps were developed using the ML model, providing free nationwide access for emergency physicians to early identify illicit drug use in emergency settings.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Characteristics of study subjects</head><p><s>From 2020 to 2023, the TEDAS project recorded 13,615 ED visits with suspected drug use, identifying 3,185 positive cases (23.4 %).</s><s>The dataset was split into a training/validation cohort (9,529 cases, 2020-2022; 2,371 positive, 24.9 %) and a testing cohort (4,086 cases, 2023; 814 positive, 19.9 %).</s><s>Table <ref type="table" target="#tab_0">1</ref> summarizes the demographic and clinical characteristics of both cohorts, while Table <ref type="table" target="#tab_4">2</ref> presents the univariate analyses of features for patients with and without illicit drug use.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Main results</head><p><s>Using 20 features selected via backward SFS and 7-fold crossvalidation, three ML models-RF, CB, and LGBM-were developed to predict illicit drug use.</s><s>the LGBM model initially achieved the best AUC performance.</s><s>These same features were then applied to the other two models (CB and RF).</s><s>The selected 20 features included demographics (age, sex); triage data (temperature, heart rate, respiratory rate, systolic   The models demonstrated strong discrimination in the training/validation cohort and maintained robust AUC performance in the testing cohort (Fig. <ref type="figure" target="#fig_0">1</ref>).</s><s>The models were trained and validated using 7-fold cross-validation on the training/validation cohort (9,529 cases, 2020-2022) and evaluated on a separate testing cohort (4,086 cases, 2023), with illicit drug use outcomes confirmed by LC-MS/MS, the gold standard for drug detection.</s><s>Of them, the CB model achieved the highest AUC of 0.846 (95 % CI: 0.831-0.859) in the testing cohort, followed by LGBM at 0.843 (95 % CI: 0.829-0.857)</s><s>and RF at 0.828 (95 % CI: 0.813-0.843).</s><s>For precision-recall balance, CB and LGBM both scored an AUPRC of 0.663 (95 % CI: 0.634-0.692),</s><s>with RF at 0.622 (95 % CI: 0.591-0.652).</s><s>No significant differences in AUC or AUPRC were observed across the models.</s><s>Additional metrics (accuracy, sensitivity, specificity, NPV, and PPV) are detailed in Table <ref type="table" target="#tab_7">3</ref>. Hyperparameters tuned for each model are detailed in Supplementary Table <ref type="table" target="#tab_0">1</ref></s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>(20 features) and Supplementary Table 2 (41 features).</head><p><s>Fig. <ref type="figure" target="#fig_1">2</ref> presents a heat map of the computed 20 features, ordered by their median normalized importance across all three constructed ML models.</s><s>Fig. <ref type="figure" target="#fig_5">3</ref> illustrates feature importance using SHAP values, with outcomes analyzed through 7-fold cross-validation, visually highlighting the impact of each feature on prediction accuracy within the models.</s><s>A web-based decision support tool (<ref type="url" target="https://www.toxconsult.org.tw/calculator">https://www.toxconsult.  org.tw/calculator</ref>, in both Chinese and English) and mobile apps (Android: <ref type="url" target="https://reurl.cc/x11OxE">https://reurl.cc/x11OxE</ref>;</s><s>iOS: <ref type="url" target="https://reurl.cc/nZZEVv">https://reurl.cc/nZZEVv</ref>, in Chinese) were developed to provide free access to the prediction algorithms.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p><s>Our ML models-RF, CB, and LGBM-demonstrated robust performance in predicting illicit drug use among ED patients, with CB achieving the highest AUC of 0.846 (95 % CI: 0.831-0.859)</s><s>and a PPV of 78.5 % in the testing cohort.</s><s>This represents a significant improvement over clinical suspicion, highlighting the models' ability to enhance diagnostic accuracy.</s><s>The use of LC-MS/MS as the ground truth and temporal cohort separation confirms the models' effectiveness for ED diagnostics.</s><s>By integrating routinely collected ED clinical data from patient history and physical exams, our models enhance their applicability for real-time diagnostics and enable physicians to initiate treatments.</s></p><p><s>Instead of using a traditional ML model, all three models were designed with ensemble methods, which combine multiple predictive models to create a single, unified prediction, thereby enhancing accuracy <ref type="bibr" target="#b22">[24]</ref>.</s><s>RF was chosen for its robustness and interpretability, capturing non-linear feature interactions in the TEDAS data and reducing overfitting <ref type="bibr" target="#b23">[25]</ref>.</s><s>CB was selected for its superior handling of categorical features minimizing preprocessing and overfitting through ordered boosting <ref type="bibr" target="#b24">[26]</ref>, and LGBM was included for its computational efficiency and scalability, enabling rapid predictions critical for ED use <ref type="bibr" target="#b25">[27]</ref>.</s><s>Our models showed excellent discriminatory performance, particularly in terms of AUC on the testing cohort.</s><s>All model achieved high specificity and NPV, supporting their utility in reliably identifying ED patients unlikely to have used illicit drug use -potentially reducing the need for costly confirmatory laboratory tests.</s><s>The PPV and sensitivity were also satisfactory, indicating that the models can both rule out non-drug-using patients and assist in guiding early clinical decisionmaking for suspected users.</s><s>Among4,086 cases in the testing cohort (814 positives for drug), the pre-test probability of drug use based on physician judgment was approximately 20 %.</s><s>In comparison, the CB classifier, the best-performing model, achieved an AUC of 0.887 (95 % CI: 0.879-0.894) in the training set and 0.846 (95 % CI: 0.831-0.859) in the testing set, with a PPV of 78.5 %.</s><s>This represents a marked improvement over baseline clinical estimates, reinforcing the model's potential to enhance early risk stratification and clinical decisionmaking in the ED setting <ref type="bibr" target="#b26">[28,</ref><ref type="bibr" target="#b27">29]</ref>.</s></p><p><s>The rising prevalence of polysubstance use-evident in Taiwan (e.g., cathinones with ketamine, methamphetamine, opioids) and globally (e. g., opioid-methamphetamine combinations in the U.S.)-complicates diagnosis by obscuring traditional toxidrome patterns <ref type="bibr" target="#b28">[30]</ref><ref type="bibr" target="#b29">[31]</ref><ref type="bibr" target="#b30">[32]</ref><ref type="bibr" target="#b31">[33]</ref><ref type="bibr" target="#b32">[34]</ref><ref type="bibr" target="#b33">[35]</ref><ref type="bibr" target="#b34">[36]</ref>.</s><s>Our models, trained on TEDAS data validated by LC-MS/MS, effectively predict complex drug use patterns, offering a robust tool for EDs where polysubstance use is increasingly common.</s><s>In our ML model, demographic factors like age and sex are key features, while vital signs-including GCS and oxygen saturation-play a critical role, especially during ED triage.</s><s>Patient history elements, such as self-reported illicit drug use, also strongly predict drug use, whereas combined alcohol use   Abbreviations:</s></p><p><s>LGBT, light gradient boosting machine; AUC, area under the receiver operating characteristic curve; AUPRC, area under the precision recall curve; PPV, positive predictive value; NPV, negative predictive value.</s></p><p><s>from inaccuracy for NPS, reducing their reliability <ref type="bibr" target="#b9">[11]</ref><ref type="bibr" target="#b10">[12]</ref><ref type="bibr" target="#b11">[13]</ref>.</s><s>Our models, leveraging routine clinical data, enable rapid, accurate predictions, addressing the limitations of these methods and supporting ED decisionmaking in the NPS era.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Limitations</head><p><s>This study faces several limitations.</s><s>First, there is a potential for selection bias, as the analysis included only TEDAS cases with urine drug samples meeting specific criteria, potentially missing some illicit drug users and underestimate prevalence, which may limit model applicability to all ED cases.</s><s>Second, manual data entry into the TEDAS registry risks errors, incomplete records, or inconsistencies potentially affecting model's accuracy and generalizability.</s><s>Third, the Taiwan-centric dataset may limit the findings' applicability to regions with different drug use patterns, healthcare systems, or demographics.</s><s>Future validation across diverse populations is needed.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">Conclusions</head><p><s>This study demonstrates the efficacy of ML model in predicting illicit drug use among ED patients, achieving a robust AUC of 0.846 and a PPV of 78.5 % with CB classifier, significantly outperforming clinical suspicion.</s><s>By leveraging routine clinical data, these models address the diagnostic challenges posed by NPS and polysubstance use, which obscure traditional toxidrome patterns.</s><s>The models' high specificity and negative predictive value enable reliable identification of non-drugusing patients, reducing unnecessary laboratory tests, while their sensitivity supports early intervention for drug-related conditions.</s><s>Freely accessible via a web-based tool and mobile apps, the models offer a cost-effective, real-time diagnostic solution for ED physicians worldwide.</s><s>Their potential to lower healthcare costs and improve patient outcomes is particularly significant in resource-constrained settings.</s><s>However, further validation across diverse international populations and prospective studies are essential to ensure adaptability to varying drug use patterns and healthcare systems.</s><s>These steps will solidify the   What this study added to our knowledge?</s></p><p><s>• This study developed a machine learning prediction model using data from the Taiwan Emergency Department Drug Abuse Surveillance (TEDAS) database, incorporating six categories of clinical features for early identification of illicit drug use.</s><s>• The CatBoost classifier demonstrated robust predictive performance with an AUC of 0.846, outperforming other ML algorithms in the testing cohort.</s><s>• A practical application of the ML model was achieved through the development of a web-based tool and mobile apps, offering free and accessible decision support for emergency physicians.</s></p><p><s>• The study provides a foundation for broader implementation and further validation in international settings, highlighting the potential for ML to streamline and enhance clinical workflows in detecting drug abuse.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1. Results and the comparisons of the three ML models based on the performances of area under the receiver operating characteristic curves (AUC) on the Training/Validation (A), and Testing (B) cohorts; and area under the precision-recall curve (AUPRC) on the Training/Validation (C), and Testing (D) cohorts.</s><s>(Abbreviations: RF, random forest; CB, CatBoost; LGBM, light gradient boosting machine).</s></p></div></figDesc><graphic coords="8,43.48,55.43,508.32,394.99" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure- 2</head><label>2</label><figDesc><div><p><s>Figure-2-_7fold_Heatmap_Feature_importance_.tiff</s></p></div></figDesc><graphic coords="9,57.88,55.39,479.52,460.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2.A heat map of the selected 20 features ordered by computed median normalized importance across all models of the constructed five different ML models.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc><div><p><s>T.-C.</s><s>Lu et al.</s><s>International Journal of Medical Informatics 203 (2025) 106031 models' role in transforming ED diagnostics in the era of complex illicit drug use.</s><s>Summary points What was already known on the topic?•</s><s>Identifying illicit drug use through urine testing in emergency departments (EDs) is time-consuming and often challenging, particularly with the emergence of new psychoactive substances.</s><s>• Conventional methods for detecting illicit drug use rely heavily on laboratory testing, which may delay clinical decision-making.</s><s>• Machine learning (ML) models have been explored for various clinical applications, but their utility in predicting illicit drug use in ED patients has not been extensively studied.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure -</head><label>-</label><figDesc><div><p><s>Figure-3A-_7fold_CatBoost_shap_.tiff Figure-3B-_7fold_LGBM_shap_.tiff</s></p></div></figDesc><graphic coords="10,303.59,55.42,244.66,354.53" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3.</s><s>The SHapley Additive exPlanations (SHAP) values of the 20 important features as a way to explain the output of the constructed machine learning models by selecting 7-fold cross-validation using CB classifiers (A), LGBM (B), and RF (C).</s><s>(Abbreviations: RF, random forest; CB, CatBoost; LGBM, light gradient boosting machine).</s></p></div></figDesc><graphic coords="10,47.00,55.54,244.66,354.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure</head><figDesc><div><p><s>Figure-3C-_7fold_RandomForest_shap_.tiff</s></p></div></figDesc><graphic coords="11,175.29,55.45,244.66,354.67" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. (continued).</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>T</head><figDesc><div><p><s>.-C.</s><s>Lu et al.</s><s>International Journal of Medical Informatics 203 (2025) 106031</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>The characteristics of the study population of the training/validation and testing cohorts.</s></p></div></figDesc><table><row><cell>Features</cell><cell>Total</cell><cell>Training</cell><cell>Testing</cell><cell>P value</cell></row><row><cell></cell><cell>(n =</cell><cell>cohort</cell><cell>cohort</cell><cell></cell></row><row><cell></cell><cell>13615)</cell><cell>(n = 9529)</cell><cell>(n =</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>4086)</cell><cell></cell></row><row><cell>Demographics</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Age</cell><cell>38.9 ±</cell><cell>38.7 ±</cell><cell>39.3 ±</cell><cell>0.06</cell></row><row><cell></cell><cell>16.3</cell><cell>16.4</cell><cell>16.1</cell><cell></cell></row><row><cell>Sex</cell><cell></cell><cell></cell><cell></cell><cell>0.02*</cell></row><row><cell>Male</cell><cell>8046</cell><cell>5565</cell><cell>2481</cell><cell></cell></row><row><cell></cell><cell>(59.1)</cell><cell>(58.4)</cell><cell>(60.7)</cell><cell></cell></row><row><cell>Female</cell><cell>5453</cell><cell>3874</cell><cell>1579</cell><cell></cell></row><row><cell></cell><cell>(40.1)</cell><cell>(40.7)</cell><cell>(38.6)</cell><cell></cell></row><row><cell>NA</cell><cell>116 (0.9)</cell><cell>90 (0.9)</cell><cell>26 (0.6)</cell><cell></cell></row><row><cell>Triage data</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Temperature (℃)</cell><cell>36.7 ±</cell><cell>36.7 ± 1.2</cell><cell>36.7 ±</cell><cell>0.03*</cell></row><row><cell></cell><cell>1.1</cell><cell></cell><cell>0.9</cell><cell></cell></row><row><cell>Heart rate</cell><cell>99.0 ±</cell><cell>99.0 ±</cell><cell>98.9 ±</cell><cell>0.81</cell></row><row><cell></cell><cell>23.4</cell><cell>23.6</cell><cell>23.0</cell><cell></cell></row><row><cell>Respiratory rate</cell><cell>19.4 ±</cell><cell>19.4 ± 4.8</cell><cell>19.4 ±</cell><cell>0.48</cell></row><row><cell></cell><cell>4.7</cell><cell></cell><cell>4.4</cell><cell></cell></row><row><cell>Systolic blood</cell><cell>129.9 ±</cell><cell>129.9 ±</cell><cell>130.0 ±</cell><cell>0.92</cell></row><row><cell>pressure</cell><cell>26.3</cell><cell>26.6</cell><cell>25.6</cell><cell></cell></row><row><cell>Diastolic blood</cell><cell>80.0 ±</cell><cell>79.9 ±</cell><cell>80.3 ±</cell><cell>0.28</cell></row><row><cell>pressure</cell><cell>18.2</cell><cell>18.5</cell><cell>17.7</cell><cell></cell></row><row><cell>Oxygen saturation</cell><cell>97.1 ±</cell><cell>97.1 ± 5.7</cell><cell>97.2 ±</cell><cell>0.25</cell></row><row><cell>(%)</cell><cell>5.5</cell><cell></cell><cell>5.0</cell><cell></cell></row><row><cell>Level of</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>consciousness</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Clear</cell><cell>8324</cell><cell>5542</cell><cell>2782</cell><cell></cell></row><row><cell></cell><cell>(61.1)</cell><cell>(58.2)</cell><cell>(68.1)</cell><cell></cell></row><row><cell>Drowsy or comatose</cell><cell>3164</cell><cell>2322</cell><cell>842</cell><cell></cell></row><row><cell></cell><cell>(23.2)</cell><cell>(24.4)</cell><cell>(20.6)</cell><cell></cell></row><row><cell>Delirium</cell><cell>1239</cell><cell>943 (9.9)</cell><cell>296 (7.2)</cell><cell></cell></row><row><cell></cell><cell>(9.1)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>NA</cell><cell>888 (6.5)</cell><cell>722 (7.6)</cell><cell>166 (4.1)</cell><cell></cell></row><row><cell>Injury</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,404</cell><cell>7316</cell><cell>3088</cell><cell></cell></row><row><cell></cell><cell>(76.4)</cell><cell>(76.8)</cell><cell>(75.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>2702</cell><cell>1793</cell><cell>909</cell><cell></cell></row><row><cell></cell><cell>(19.8)</cell><cell>(18.8)</cell><cell>(22.2)</cell><cell></cell></row><row><cell>NA</cell><cell>509 (3.7)</cell><cell>420 (4.4)</cell><cell>89 (2.2)</cell><cell></cell></row><row><cell>Transfer</cell><cell></cell><cell></cell><cell></cell><cell>0.5</cell></row><row><cell>No</cell><cell>11,949</cell><cell>8302</cell><cell>3647</cell><cell></cell></row><row><cell></cell><cell>(87.8)</cell><cell>(87.1)</cell><cell>(89.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>753 (5.5)</cell><cell>532 (5.6)</cell><cell>221 (5.4)</cell><cell></cell></row><row><cell>NA</cell><cell>913 (6.7)</cell><cell>695 (7.3)</cell><cell>218 (5.3)</cell><cell></cell></row><row><cell>Alcohol use</cell><cell></cell><cell></cell><cell></cell><cell>0.02*</cell></row><row><cell>No</cell><cell>10,429</cell><cell>7224</cell><cell>3205</cell><cell></cell></row><row><cell></cell><cell>(76.6)</cell><cell>(75.8)</cell><cell>(78.4)</cell><cell></cell></row><row><cell>Yes</cell><cell>2135</cell><cell>1534</cell><cell>601</cell><cell></cell></row><row><cell></cell><cell>(15.7)</cell><cell>(16.1)</cell><cell>(14.7)</cell><cell></cell></row><row><cell>NA</cell><cell>1051</cell><cell>771 (8.1)</cell><cell>280 (6.9)</cell><cell></cell></row><row><cell></cell><cell>(7.7)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Source of referral</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Patient</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6746</cell><cell>4963</cell><cell>1783</cell><cell></cell></row><row><cell></cell><cell>(49.5)</cell><cell>(52.1)</cell><cell>(43.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>6792</cell><cell>4514</cell><cell>2278</cell><cell></cell></row><row><cell></cell><cell>(49.9)</cell><cell>(47.4)</cell><cell>(55.8)</cell><cell></cell></row><row><cell>NA</cell><cell>77 (0.6)</cell><cell>52 (0.5)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>Friend</cell><cell></cell><cell></cell><cell></cell><cell>0.01*</cell></row><row><cell>No</cell><cell>12,166</cell><cell>8476</cell><cell>3690</cell><cell></cell></row><row><cell></cell><cell>(89.4)</cell><cell>(88.9)</cell><cell>(90.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>1372</cell><cell>1001</cell><cell>371 (9.1)</cell><cell></cell></row><row><cell></cell><cell>(10.1)</cell><cell>(10.5)</cell><cell></cell><cell></cell></row><row><cell>NA</cell><cell>77 (0.6)</cell><cell>52 (0.5)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>Family</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>7826</cell><cell>5373</cell><cell>2453</cell><cell></cell></row><row><cell></cell><cell>(57.5)</cell><cell>(56.4)</cell><cell>(60.0)</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 1</head><label>1</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Features</cell><cell>Total</cell><cell>Training</cell><cell>Testing</cell><cell>P value</cell></row><row><cell></cell><cell>(n =</cell><cell>cohort</cell><cell>cohort</cell><cell></cell></row><row><cell></cell><cell>13615)</cell><cell>(n = 9529)</cell><cell>(n =</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>4086)</cell><cell></cell></row><row><cell>Yes</cell><cell>5712</cell><cell>4104</cell><cell>1608</cell><cell></cell></row><row><cell></cell><cell>(42.0)</cell><cell>(43.1)</cell><cell>(39.4)</cell><cell></cell></row><row><cell>NA</cell><cell>77 (0.6)</cell><cell>52 (0.5)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>EMT</cell><cell></cell><cell></cell><cell></cell><cell>0.87</cell></row><row><cell>No</cell><cell>10,320</cell><cell>7228</cell><cell>3092</cell><cell></cell></row><row><cell></cell><cell>(75.8)</cell><cell>(75.9)</cell><cell>(75.7)</cell><cell></cell></row><row><cell>Yes</cell><cell>3218</cell><cell>2249</cell><cell>969</cell><cell></cell></row><row><cell></cell><cell>(23.6)</cell><cell>(23.6)</cell><cell>(23.7)</cell><cell></cell></row><row><cell>NA</cell><cell>77 (0.6)</cell><cell>52 (0.5)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>Police</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>12,097</cell><cell>8579</cell><cell>3518</cell><cell></cell></row><row><cell></cell><cell>(88.9)</cell><cell>(90.0)</cell><cell>(86.1)</cell><cell></cell></row><row><cell>Yes</cell><cell>1441</cell><cell>898 (9.4)</cell><cell>543</cell><cell></cell></row><row><cell></cell><cell>(10.6)</cell><cell></cell><cell>(13.3)</cell><cell></cell></row><row><cell>NA</cell><cell>77 (0.6)</cell><cell>52 (0.5)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>Others</cell><cell></cell><cell></cell><cell></cell><cell>0.51</cell></row><row><cell>No</cell><cell>12,877</cell><cell>9003</cell><cell>3874</cell><cell></cell></row><row><cell></cell><cell>(94.6)</cell><cell>(94.5)</cell><cell>(94.8)</cell><cell></cell></row><row><cell>Yes</cell><cell>648 (4.8)</cell><cell>461 (4.8)</cell><cell>187 (4.6)</cell><cell></cell></row><row><cell>NA</cell><cell>90 (0.7)</cell><cell>65 (0.7)</cell><cell>25 (0.6)</cell><cell></cell></row><row><cell>Symptoms</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Seizure</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>11,870</cell><cell>8279</cell><cell>3591</cell><cell></cell></row><row><cell></cell><cell>(87.2)</cell><cell>(86.9)</cell><cell>(87.9)</cell><cell></cell></row><row><cell>Yes</cell><cell>599 (4.4)</cell><cell>458 (4.8)</cell><cell>141 (3.5)</cell><cell></cell></row><row><cell>NA</cell><cell>1146</cell><cell>792 (8.3)</cell><cell>354 (8.7)</cell><cell></cell></row><row><cell></cell><cell>(8.4)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Urine incontinence</cell><cell></cell><cell></cell><cell></cell><cell>0.03*</cell></row><row><cell>No</cell><cell>11,542</cell><cell>7995</cell><cell>3547</cell><cell></cell></row><row><cell></cell><cell>(84.8)</cell><cell>(83.9)</cell><cell>(86.8)</cell><cell></cell></row><row><cell>Yes</cell><cell>831 (6.1)</cell><cell>605 (6.3)</cell><cell>226 (5.5)</cell><cell></cell></row><row><cell>NA</cell><cell>1242</cell><cell>929 (9.7)</cell><cell>313 (7.7)</cell><cell></cell></row><row><cell></cell><cell>(9.1)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Facial flushing</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,770</cell><cell>7654</cell><cell>3116</cell><cell></cell></row><row><cell></cell><cell>(79.1)</cell><cell>(80.3)</cell><cell>(76.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>1849</cell><cell>1189</cell><cell>660</cell><cell></cell></row><row><cell></cell><cell>(13.6)</cell><cell>(12.5)</cell><cell>(16.2)</cell><cell></cell></row><row><cell>NA</cell><cell>996 (7.3)</cell><cell>686 (7.2)</cell><cell>310 (7.6)</cell><cell></cell></row><row><cell>Sweating</cell><cell></cell><cell></cell><cell></cell><cell>0.02*</cell></row><row><cell>No</cell><cell>11,472</cell><cell>8014</cell><cell>3458</cell><cell></cell></row><row><cell></cell><cell>(84.3)</cell><cell>(84.1)</cell><cell>(84.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>1641</cell><cell>1099</cell><cell>542</cell><cell></cell></row><row><cell></cell><cell>(12.1)</cell><cell>(11.5)</cell><cell>(13.3)</cell><cell></cell></row><row><cell>NA</cell><cell>502 (3.7)</cell><cell>416 (4.4)</cell><cell>86 (2.1)</cell><cell></cell></row><row><cell>Delusion</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,403</cell><cell>7392</cell><cell>3011</cell><cell></cell></row><row><cell></cell><cell>(76.4)</cell><cell>(77.6)</cell><cell>(73.7)</cell><cell></cell></row><row><cell>Yes</cell><cell>2011</cell><cell>1285</cell><cell>726</cell><cell></cell></row><row><cell></cell><cell>(14.8)</cell><cell>(13.5)</cell><cell>(17.8)</cell><cell></cell></row><row><cell>NA</cell><cell>1201</cell><cell>852 (8.9)</cell><cell>349 (8.5)</cell><cell></cell></row><row><cell></cell><cell>(8.8)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Physical findings</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Breathing sound</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Normal</cell><cell>12,612</cell><cell>8853</cell><cell>3759</cell><cell></cell></row><row><cell></cell><cell>(92.6)</cell><cell>(92.9)</cell><cell>(92.0)</cell><cell></cell></row><row><cell>Abnormal</cell><cell>634 (4.7)</cell><cell>419 (4.4)</cell><cell>215 (5.3)</cell><cell></cell></row><row><cell>Absent</cell><cell>112 (0.8)</cell><cell>62 (0.7)</cell><cell>50 (1.2)</cell><cell></cell></row><row><cell>NA</cell><cell>257 (1.9)</cell><cell>195 (2.0)</cell><cell>62 (1.5)</cell><cell></cell></row><row><cell>Bowel sound</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Normal</cell><cell>11,556</cell><cell>7951</cell><cell>3605</cell><cell></cell></row><row><cell></cell><cell>(84.9)</cell><cell>(83.4)</cell><cell>(88.2)</cell><cell></cell></row><row><cell>Slow</cell><cell>691 (5.1)</cell><cell>540 (5.7)</cell><cell>151 (3.7)</cell><cell></cell></row><row><cell>Rapid</cell><cell>387 (2.8)</cell><cell>291 (3.1)</cell><cell>96 (2.3)</cell><cell></cell></row><row><cell>NA</cell><cell>981 (7.2)</cell><cell>747 (7.8)</cell><cell>234 (5.7)</cell><cell></cell></row><row><cell>Myoclonus</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,965</cell><cell>7782</cell><cell>3183</cell><cell></cell></row><row><cell></cell><cell>(80.5)</cell><cell>(81.7)</cell><cell>(77.9)</cell><cell></cell></row></table><note><p><s>(continued on next page)</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 1</head><label>1</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Features</cell><cell>Total</cell><cell>Training</cell><cell>Testing</cell><cell>P value</cell></row><row><cell></cell><cell>(n =</cell><cell>cohort</cell><cell>cohort</cell><cell></cell></row><row><cell></cell><cell>13615)</cell><cell>(n = 9529)</cell><cell>(n =</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>4086)</cell><cell></cell></row><row><cell>Yes</cell><cell>1060</cell><cell>564 (5.9)</cell><cell>496</cell><cell></cell></row><row><cell></cell><cell>(7.8)</cell><cell></cell><cell>(12.1)</cell><cell></cell></row><row><cell>NA</cell><cell>1590</cell><cell>1183</cell><cell>407</cell><cell></cell></row><row><cell></cell><cell>(11.7)</cell><cell>(12.4)</cell><cell>(10.0)</cell><cell></cell></row><row><cell>Pupils</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Normal</cell><cell>11,478</cell><cell>7934</cell><cell>3544</cell><cell></cell></row><row><cell></cell><cell>(84.3)</cell><cell>(83.3)</cell><cell>(86.7)</cell><cell></cell></row><row><cell>Mydriasis</cell><cell>504 (3.7)</cell><cell>343 (3.6)</cell><cell>161 (3.9)</cell><cell></cell></row><row><cell>Miosis</cell><cell>692 (5.1)</cell><cell>533 (5.6)</cell><cell>159 (3.9)</cell><cell></cell></row><row><cell>Anisocoric</cell><cell>80 (0.6)</cell><cell>54 (0.6)</cell><cell>26 (0.6)</cell><cell></cell></row><row><cell>NA</cell><cell>861 (6.3)</cell><cell>665 (7.0)</cell><cell>196 (4.8)</cell><cell></cell></row><row><cell cols="3">Clinical characteristics suspected of illicit drug use</cell><cell></cell><cell></cell></row><row><cell>Bizarre behavior</cell><cell></cell><cell></cell><cell></cell><cell>0.72</cell></row><row><cell>No</cell><cell>9905</cell><cell>6916</cell><cell>2989</cell><cell></cell></row><row><cell></cell><cell>(72.8)</cell><cell>(72.6)</cell><cell>(73.2)</cell><cell></cell></row><row><cell>Yes</cell><cell>3551</cell><cell>2468</cell><cell>1083</cell><cell></cell></row><row><cell></cell><cell>(26.1)</cell><cell>(25.9)</cell><cell>(26.5)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>First-time seizure</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>13,002</cell><cell>9034</cell><cell>3968</cell><cell></cell></row><row><cell></cell><cell>(95.5)</cell><cell>(94.8)</cell><cell>(97.1)</cell><cell></cell></row><row><cell>Yes</cell><cell>454 (3.3)</cell><cell>350 (3.7)</cell><cell>104 (2.5)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Abnormal gaze</cell><cell></cell><cell></cell><cell></cell><cell>0.46</cell></row><row><cell>pattern</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>No</cell><cell>10,910</cell><cell>7593</cell><cell>3317</cell><cell></cell></row><row><cell></cell><cell>(80.1)</cell><cell>(79.7)</cell><cell>(81.2)</cell><cell></cell></row><row><cell>Yes</cell><cell>2546</cell><cell>1791</cell><cell>755</cell><cell></cell></row><row><cell></cell><cell>(18.7)</cell><cell>(18.8)</cell><cell>(18.5)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Sympathomimetic</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>toxidrome</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>No</cell><cell>12,720</cell><cell>9029</cell><cell>3691</cell><cell></cell></row><row><cell></cell><cell>(93.4)</cell><cell>(94.8)</cell><cell>(90.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>736 (5.4)</cell><cell>355 (3.7)</cell><cell>381 (9.3)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Altered mental status</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,167</cell><cell>6903</cell><cell>3264</cell><cell></cell></row><row><cell></cell><cell>(74.7)</cell><cell>(72.4)</cell><cell>(79.9)</cell><cell></cell></row><row><cell>Yes</cell><cell>3289</cell><cell>2481</cell><cell>808</cell><cell></cell></row><row><cell></cell><cell>(24.2)</cell><cell>(26.0)</cell><cell>(19.8)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>OHCA without clue</cell><cell></cell><cell></cell><cell></cell><cell>0.007*</cell></row><row><cell>No</cell><cell>13,302</cell><cell>9292</cell><cell>4010</cell><cell></cell></row><row><cell></cell><cell>(97.7)</cell><cell>(97.5)</cell><cell>(98.1)</cell><cell></cell></row><row><cell>Yes</cell><cell>154 (1.1)</cell><cell>92 (1.0)</cell><cell>62 (1.5)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Suicide</cell><cell></cell><cell></cell><cell></cell><cell>0.01*</cell></row><row><cell>No</cell><cell>11,359</cell><cell>7872</cell><cell>3487</cell><cell></cell></row><row><cell></cell><cell>(83.4)</cell><cell>(82.6)</cell><cell>(85.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>2097</cell><cell>1512</cell><cell>585</cell><cell></cell></row><row><cell></cell><cell>(15.4)</cell><cell>(15.9)</cell><cell>(14.3)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Self-harm</cell><cell></cell><cell></cell><cell></cell><cell>0.05</cell></row><row><cell>No</cell><cell>12,289</cell><cell>8599</cell><cell>3690</cell><cell></cell></row><row><cell></cell><cell>(90.3)</cell><cell>(90.2)</cell><cell>(90.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>1167</cell><cell>785 (8.2)</cell><cell>382 (9.3)</cell><cell></cell></row><row><cell></cell><cell>(8.6)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Violent behavior</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>10,827</cell><cell>7290</cell><cell>3537</cell><cell></cell></row><row><cell></cell><cell>(79.5)</cell><cell>(76.5)</cell><cell>(86.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>2699</cell><cell>2164</cell><cell>535</cell><cell></cell></row><row><cell></cell><cell>(19.8)</cell><cell>(22.7)</cell><cell>(13.1)</cell><cell></cell></row><row><cell>NA</cell><cell>89 (0.7)</cell><cell>75 (0.8)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Jumping from height</cell><cell></cell><cell></cell><cell></cell><cell>0.24</cell></row><row><cell>No</cell><cell>13,306</cell><cell>9286</cell><cell>4020</cell><cell></cell></row><row><cell></cell><cell>(97.7)</cell><cell>(97.4)</cell><cell>(98.4)</cell><cell></cell></row><row><cell>Yes</cell><cell>150 (1.1)</cell><cell>98 (1.0)</cell><cell>52 (1.3)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 1</head><label>1</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Features</cell><cell>Total</cell><cell>Training</cell><cell>Testing</cell><cell>P value</cell></row><row><cell></cell><cell>(n =</cell><cell>cohort</cell><cell>cohort</cell><cell></cell></row><row><cell></cell><cell>13615)</cell><cell>(n = 9529)</cell><cell>(n =</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>4086)</cell><cell></cell></row><row><cell>Motor vehicle</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>accident</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>No</cell><cell>12,717</cell><cell>8930</cell><cell>3787</cell><cell></cell></row><row><cell></cell><cell>(93.4)</cell><cell>(93.7)</cell><cell>(92.7)</cell><cell></cell></row><row><cell>Yes</cell><cell>739 (5.4)</cell><cell>454 (4.8)</cell><cell>285 (7.0)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Self-reported drug use</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>12,166</cell><cell>8350</cell><cell>3816</cell><cell></cell></row><row><cell></cell><cell>(89.4)</cell><cell>(87.6)</cell><cell>(93.4)</cell><cell></cell></row><row><cell>Yes</cell><cell>1290</cell><cell>1034</cell><cell>256 (6.3)</cell><cell></cell></row><row><cell></cell><cell>(9.5)</cell><cell>(10.9)</cell><cell></cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>Suspicion of drug use</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>8965</cell><cell>6530</cell><cell>2435</cell><cell></cell></row><row><cell></cell><cell>(65.8)</cell><cell>(68.5)</cell><cell>(59.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>4491</cell><cell>2854</cell><cell>1637</cell><cell></cell></row><row><cell></cell><cell>(33.0)</cell><cell>(30.0)</cell><cell>(40.1)</cell><cell></cell></row><row><cell>NA</cell><cell>159 (1.2)</cell><cell>145 (1.5)</cell><cell>14 (0.3)</cell><cell></cell></row><row><cell>History of drug use</cell><cell></cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>4236</cell><cell>2811</cell><cell>1425</cell><cell></cell></row><row><cell></cell><cell>(31.1)</cell><cell>(29.5)</cell><cell>(34.9)</cell><cell></cell></row><row><cell>Yes</cell><cell>8916</cell><cell>6375</cell><cell>2541</cell><cell></cell></row><row><cell></cell><cell>(65.5)</cell><cell>(66.9)</cell><cell>(62.2)</cell><cell></cell></row><row><cell>NA</cell><cell>463 (3.4)</cell><cell>343 (3.6)</cell><cell>120 (2.9)</cell><cell></cell></row></table><note><p><s>Abbreviations: OHCA, out-of-hospital cardiac arrest; EMT, emergency medical technician; NA, not available.</s><s>Note: * P &lt; 0.05.</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 2</head><label>2</label><figDesc><div><p><s>Characteristics and univariate analyses of features between patients with or without illicit drugs use on the training and testing cohorts.</s></p></div></figDesc><table><row><cell>Features</cell><cell>Training cohort</cell><cell></cell><cell>P value</cell><cell>Testing cohort</cell><cell></cell><cell>P value</cell></row><row><cell></cell><cell>(n = 9529)</cell><cell></cell><cell></cell><cell>(n = 4086)</cell><cell></cell><cell></cell></row><row><cell></cell><cell>Urine test (-)</cell><cell>Urine test (+) (n = 2371)</cell><cell></cell><cell>Urine test (-) (n = 3272)</cell><cell>Urine test (+) (n = 814)</cell><cell></cell></row><row><cell></cell><cell>(n = 7158)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Demographics</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Age</cell><cell>39.6 ± 17.4</cell><cell>36.0 ± 12.2</cell><cell>&lt;0.001*</cell><cell>39.6 ± 17.0</cell><cell>38.0 ± 12.1</cell><cell>0.01*</cell></row><row><cell>Sex</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Male</cell><cell>3882 (54.2)</cell><cell>1683 (71.0)</cell><cell></cell><cell>1873 (57.2)</cell><cell>608 (74.7)</cell><cell></cell></row><row><cell>Female</cell><cell>3219 (45.0)</cell><cell>655 (27.6)</cell><cell></cell><cell>1377 (42.1)</cell><cell>202 (24.8)</cell><cell></cell></row><row><cell>NA</cell><cell>57 (0.8)</cell><cell>33 (1.4)</cell><cell></cell><cell>22 (0.7)</cell><cell>4 (0.5)</cell><cell></cell></row><row><cell>Triage data</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Temperature (℃)</cell><cell>36.7 ± 1.2</cell><cell>36.8 ± 1.2</cell><cell>0.001*</cell><cell>36.7 ± 0.9</cell><cell>36.7 ± 1.1</cell><cell>0.72</cell></row><row><cell>Heart rate</cell><cell>97.2 ± 22.7</cell><cell>104.6 ± 25.6</cell><cell>&lt;0.001*</cell><cell>97.5 ± 22.6</cell><cell>104.6 ± 23.5</cell><cell>&lt;0.001*</cell></row><row><cell>Respiratory rate</cell><cell>19.4 ± 4.8</cell><cell>19.6 ± 4.6</cell><cell>0.1</cell><cell>19.4 ± 4.5</cell><cell>19.4 ± 3.9</cell><cell>0.69</cell></row><row><cell>Systolic blood pressure</cell><cell>129.8 ± 26.6</cell><cell>130.4 ± 26.4</cell><cell>0.36</cell><cell>129.3 ± 25.4</cell><cell>132.4 ± 26.4</cell><cell>0.003*</cell></row><row><cell>Diastolic blood pressure</cell><cell>79.5 ± 18.0</cell><cell>81.4 ± 19.7</cell><cell>&lt;0.001*</cell><cell>79.4 ± 17.1</cell><cell>84.1 ± 19.4</cell><cell>&lt;0.001*</cell></row><row><cell>Oxygen saturation (%)</cell><cell>97.1 ± 6.0</cell><cell>97.1 ± 4.4</cell><cell>0.95</cell><cell>97.4 ± 4.4</cell><cell>96.3 ± 6.7</cell><cell>&lt;0.001*</cell></row><row><cell>Level of consciousness</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Clear</cell><cell>4167 (58.2)</cell><cell>1375 (58.0)</cell><cell></cell><cell>2297 (70.2)</cell><cell>485 (59.6)</cell><cell></cell></row><row><cell>Drowsy or comatose</cell><cell>1816 (25.4)</cell><cell>506 (21.3)</cell><cell></cell><cell>653 (20.0)</cell><cell>189 (23.2)</cell><cell></cell></row><row><cell>Delirium</cell><cell>657 (9.2)</cell><cell>286 (12.1)</cell><cell></cell><cell>206 (6.3)</cell><cell>90 (11.1)</cell><cell></cell></row><row><cell>NA</cell><cell>518 (7.2)</cell><cell>204 (8.6)</cell><cell></cell><cell>116 (3.5)</cell><cell>50 (6.1)</cell><cell></cell></row><row><cell>Injury</cell><cell></cell><cell></cell><cell>0.001*</cell><cell></cell><cell></cell><cell>0.05</cell></row><row><cell>No</cell><cell>5578 (77.9)</cell><cell>1738 (73.3)</cell><cell></cell><cell>2456 (75.1)</cell><cell>632 (77.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>1302 (18.2)</cell><cell>491 (20.7)</cell><cell></cell><cell>750 (22.9)</cell><cell>159 (19.5)</cell><cell></cell></row><row><cell>NA</cell><cell>278 (3.9)</cell><cell>142 (6.0)</cell><cell></cell><cell>66 (2.0)</cell><cell>23 (2.8)</cell><cell></cell></row><row><cell>Transfer</cell><cell></cell><cell></cell><cell>0.02*</cell><cell></cell><cell></cell><cell>0.79</cell></row><row><cell>No</cell><cell>6313 (88.2)</cell><cell>1989 (83.9)</cell><cell></cell><cell>2931 (89.6)</cell><cell>716 (88.0)</cell><cell></cell></row><row><cell>Yes</cell><cell>380 (5.3)</cell><cell>152 (6.4)</cell><cell></cell><cell>176 (5.4)</cell><cell>45 (5.5)</cell><cell></cell></row><row><cell>NA</cell><cell>465 (6.5)</cell><cell>230 (9.7)</cell><cell></cell><cell>165 (5.0)</cell><cell>53 (6.5)</cell><cell></cell></row><row><cell>Alcohol use</cell><cell></cell><cell></cell><cell>0.04*</cell><cell></cell><cell></cell><cell>0.12</cell></row><row><cell>No</cell><cell>5458 (76.3)</cell><cell>1766 (74.5)</cell><cell></cell><cell>2569 (78.5)</cell><cell>636 (78.1)</cell><cell></cell></row><row><cell>Yes</cell><cell>1196 (16.7)</cell><cell>338 (14.3)</cell><cell></cell><cell>498 (15.2)</cell><cell>103 (12.7)</cell><cell></cell></row><row><cell>NA</cell><cell>504 (7.0)</cell><cell>267 (11.3)</cell><cell></cell><cell>205 (6.3)</cell><cell>75 (9.2)</cell><cell></cell></row><row><cell>Source of referral</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Patient</cell><cell></cell><cell></cell><cell>0.5</cell><cell></cell><cell></cell><cell>0.26</cell></row><row><cell>No</cell><cell>3743 (52.3)</cell><cell>1220 (51.5)</cell><cell></cell><cell>1414 (43.2)</cell><cell>369 (45.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>3377 (47.2)</cell><cell>1137 (48.0)</cell><cell></cell><cell>1839 (56.2)</cell><cell>439 (53.9)</cell><cell></cell></row><row><cell>NA</cell><cell>38 (0.5)</cell><cell>14 (0.6)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>Friend</cell><cell></cell><cell></cell><cell>0.09</cell><cell></cell><cell></cell><cell>0.21</cell></row><row><cell>No</cell><cell>6390 (89.3)</cell><cell>2086 (88.0)</cell><cell></cell><cell>2965 (90.6)</cell><cell>725 (89.1)</cell><cell></cell></row><row><cell>Yes</cell><cell>730 (10.2)</cell><cell>271 (11.4)</cell><cell></cell><cell>288 (8.8)</cell><cell>83 (10.2)</cell><cell></cell></row><row><cell>NA</cell><cell>38 (0.5)</cell><cell>14 (0.6)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>Family</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>3897 (54.4)</cell><cell>1476 (62.3)</cell><cell></cell><cell>1913 (58.5)</cell><cell>540 (66.3)</cell><cell></cell></row><row><cell>Yes</cell><cell>3223 (45.0)</cell><cell>881 (37.2)</cell><cell></cell><cell>1340 (41.0)</cell><cell>268 (32.9)</cell><cell></cell></row><row><cell>NA</cell><cell>38 (0.5)</cell><cell>14 (0.6)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>EMT</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell></cell><cell>0.11</cell></row><row><cell>No</cell><cell>5498 (76.8)</cell><cell>1730 (73.0)</cell><cell></cell><cell>2494 (76.2)</cell><cell>598 (73.5)</cell><cell></cell></row><row><cell>Yes</cell><cell>1622 (22.7)</cell><cell>627 (26.4)</cell><cell></cell><cell>759 (23.2)</cell><cell>210 (25.8)</cell><cell></cell></row><row><cell>NA</cell><cell>38 (0.5)</cell><cell>14 (0.6)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>Police</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6586 (92.0)</cell><cell>1993 (84.1)</cell><cell></cell><cell>2861 (87.4)</cell><cell>657 (80.7)</cell><cell></cell></row><row><cell>Yes</cell><cell>534 (7.5)</cell><cell>364 (15.4)</cell><cell></cell><cell>392 (12.0)</cell><cell>151 (18.6)</cell><cell></cell></row><row><cell>NA</cell><cell>38 (0.5)</cell><cell>14 (0.6)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>Others</cell><cell></cell><cell></cell><cell>0.04*</cell><cell></cell><cell></cell><cell>0.004*</cell></row><row><cell>No</cell><cell>6749 (94.3)</cell><cell>2254 (95.1)</cell><cell></cell><cell>3088 (94.4)</cell><cell>786 (96.6)</cell><cell></cell></row><row><cell>Yes</cell><cell>365 (5.1)</cell><cell>96 (4.0)</cell><cell></cell><cell>165 (5.0)</cell><cell>22 (2.7)</cell><cell></cell></row><row><cell>NA</cell><cell>44 (0.6)</cell><cell>21 (0.9)</cell><cell></cell><cell>19 (0.6)</cell><cell>6 (0.7)</cell><cell></cell></row><row><cell>Symptoms</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Seizure</cell><cell></cell><cell></cell><cell>0.02*</cell><cell></cell><cell></cell><cell>0.89</cell></row><row><cell>No</cell><cell>6230 (87.0)</cell><cell>2049 (86.4)</cell><cell></cell><cell>2887 (88.2)</cell><cell>704 (86.5)</cell><cell></cell></row><row><cell>Yes</cell><cell>366 (5.1)</cell><cell>92 (3.9)</cell><cell></cell><cell>114 (3.5)</cell><cell>27 (3.3)</cell><cell></cell></row><row><cell>NA</cell><cell>562 (7.9)</cell><cell>230 (9.7)</cell><cell></cell><cell>271 (8.3)</cell><cell>83 (10.2)</cell><cell></cell></row><row><cell>Urine incontinence</cell><cell></cell><cell></cell><cell>0.51</cell><cell></cell><cell></cell><cell>0.24</cell></row><row><cell>No</cell><cell>6036 (84.3)</cell><cell>1959 (82.6)</cell><cell></cell><cell>2859 (87.4)</cell><cell>688 (84.5)</cell><cell></cell></row><row><cell>Yes</cell><cell>464 (6.5)</cell><cell>141 (5.9)</cell><cell></cell><cell>175 (5.3)</cell><cell>51 (6.3)</cell><cell></cell></row><row><cell>NA</cell><cell>658 (9.2)</cell><cell>271 (11.4)</cell><cell></cell><cell>238 (7.3)</cell><cell>75 (9.2)</cell><cell></cell></row><row><cell>Facial flushing</cell><cell></cell><cell></cell><cell>0.009*</cell><cell></cell><cell></cell><cell>0.58</cell></row><row><cell>No</cell><cell>5824 (81.4)</cell><cell>1830 (77.2)</cell><cell></cell><cell>2508 (76.7)</cell><cell>608 (74.7)</cell><cell></cell></row></table><note><p><s>(continued on next page)</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 2</head><label>2</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Features</cell><cell>Training cohort</cell><cell>P value</cell><cell>Testing cohort</cell><cell>P value</cell></row><row><cell></cell><cell>(n = 9529)</cell><cell></cell><cell>(n = 4086)</cell><cell></cell></row><row><cell></cell><cell>Urine test (-)</cell><cell>Urine test (+) (n = 2371)</cell><cell>Urine test (-) (n = 3272)</cell><cell>Urine test (+) (n = 814)</cell></row><row><cell></cell><cell>(n = 7158)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Yes</cell><cell>863 (12.1)</cell><cell>326 (13.7)</cell><cell>525 (16.0)</cell><cell>135 (16.6)</cell></row><row><cell>NA</cell><cell>471 (6.6)</cell><cell>215 (9.1)</cell><cell>239 (7.3)</cell><cell>71 (8.7)</cell></row><row><cell>Sweating</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6181 (86.4)</cell><cell>1833 (77.3)</cell><cell>2818 (86.1)</cell><cell>640 (78.6)</cell></row><row><cell>Yes</cell><cell>688 (9.6)</cell><cell>411 (17.3)</cell><cell>395 (12.1)</cell><cell>147 (18.1)</cell></row><row><cell>NA</cell><cell>289 (4.0)</cell><cell>127 (5.4)</cell><cell>59 (1.8)</cell><cell>27 (3.3)</cell></row><row><cell>Delusion</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>0.01*</cell></row><row><cell>No</cell><cell>5677 (79.3)</cell><cell>1715 (72.3)</cell><cell>2443 (74.7)</cell><cell>568 (69.8)</cell></row><row><cell>Yes</cell><cell>863 (12.1)</cell><cell>422 (17.8)</cell><cell>560 (17.1)</cell><cell>166 (20.4)</cell></row><row><cell>NA</cell><cell>618 (8.6)</cell><cell>234 (9.9)</cell><cell>269 (8.2)</cell><cell>80 (9.8)</cell></row><row><cell>Physical findings</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Breathing sound</cell><cell></cell><cell>0.01*</cell><cell></cell><cell>0.004*</cell></row><row><cell>Normal</cell><cell>6670 (93.2)</cell><cell>2183 (92.1)</cell><cell>3033 (92.7)</cell><cell>726 (89.2)</cell></row><row><cell>Abnormal</cell><cell>302 (4.2)</cell><cell>117 (4.9)</cell><cell>154 (4.7)</cell><cell>61 (7.5)</cell></row><row><cell>Absent</cell><cell>38 (0.5)</cell><cell>24 (1.0)</cell><cell>38 (1.2)</cell><cell>12 (1.5)</cell></row><row><cell>NA</cell><cell>148 (2.1)</cell><cell>47 (2.0)</cell><cell>47 (1.4)</cell><cell>15 (1.8)</cell></row><row><cell>Bowel sound</cell><cell></cell><cell>0.003*</cell><cell></cell><cell>0.01*</cell></row><row><cell>Normal</cell><cell>6031 (84.3)</cell><cell>1920 (81.0)</cell><cell>2907 (88.8)</cell><cell>698 (85.7)</cell></row><row><cell>Slow</cell><cell>410 (5.7)</cell><cell>130 (5.5)</cell><cell>126 (3.9)</cell><cell>25 (3.1)</cell></row><row><cell>Rapid</cell><cell>195 (2.7)</cell><cell>96 (4.0)</cell><cell>66 (2.0)</cell><cell>30 (3.7)</cell></row><row><cell>NA</cell><cell>522 (7.3)</cell><cell>225 (9.5)</cell><cell>173 (5.3)</cell><cell>61 (7.5)</cell></row><row><cell>Myoclonus</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>0.66</cell></row><row><cell>No</cell><cell>5965 (83.3)</cell><cell>1817 (76.6)</cell><cell>2562 (78.3)</cell><cell>621 (76.3)</cell></row><row><cell>Yes</cell><cell>365 (5.1)</cell><cell>199 (8.4)</cell><cell>395 (12.1)</cell><cell>101 (12.4)</cell></row><row><cell>NA</cell><cell>828 (11.6)</cell><cell>355 (15.0)</cell><cell>315 (9.6)</cell><cell>92 (11.3)</cell></row><row><cell>Pupils</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>Normal</cell><cell>6128 (85.6)</cell><cell>1806 (76.2)</cell><cell>2891 (88.4)</cell><cell>653 (80.2)</cell></row><row><cell>Mydriasis</cell><cell>201 (2.8)</cell><cell>142 (6.0)</cell><cell>118 (3.6)</cell><cell>43 (5.3)</cell></row><row><cell>Miosis</cell><cell>304 (4.2)</cell><cell>229 (9.7)</cell><cell>91 (2.8)</cell><cell>68 (8.4)</cell></row><row><cell>Anisocoric</cell><cell>39 (0.5)</cell><cell>15 (0.6)</cell><cell>24 (0.7)</cell><cell>2 (0.2)</cell></row><row><cell>NA</cell><cell>486 (6.8)</cell><cell>179 (7.5)</cell><cell>148 (4.5)</cell><cell>48 (5.9)</cell></row><row><cell cols="2">Clinical characteristics suspected of illicit drug use</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Bizarre behavior</cell><cell></cell><cell>0.03*</cell><cell></cell><cell>0.88</cell></row><row><cell>No</cell><cell>5241 (73.2)</cell><cell>1675 (70.6)</cell><cell>2392 (73.1)</cell><cell>597 (73.3)</cell></row><row><cell>Yes</cell><cell>1815 (25.4)</cell><cell>653 (27.5)</cell><cell>869 (26.6)</cell><cell>214 (26.3)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>First-time seizure</cell><cell></cell><cell>0.01*</cell><cell></cell><cell>0.75</cell></row><row><cell>No</cell><cell>6773 (94.6)</cell><cell>2261 (95.4)</cell><cell>3179 (97.2)</cell><cell>789 (96.9)</cell></row><row><cell>Yes</cell><cell>283 (4.0)</cell><cell>67 (2.8)</cell><cell>82 (2.5)</cell><cell>22 (2.7)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Abnormal gaze pattern</cell><cell></cell><cell>0.05</cell><cell></cell><cell>0.64</cell></row><row><cell>No</cell><cell>5741 (80.2)</cell><cell>1852 (78.1)</cell><cell>2661 (81.3)</cell><cell>656 (80.6)</cell></row><row><cell>Yes</cell><cell>1315 (18.4)</cell><cell>476 (20.1)</cell><cell>600 (18.3)</cell><cell>155 (19.0)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Sympathomimetic toxidrome</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6850 (95.7)</cell><cell>2179 (91.9)</cell><cell>2997 (91.6)</cell><cell>694 (85.3)</cell></row><row><cell>Yes</cell><cell>206 (2.9)</cell><cell>149 (6.3)</cell><cell>264 (8.1)</cell><cell>117 (14.4)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Altered mental status</cell><cell></cell><cell>0.09</cell><cell></cell><cell>0.02*</cell></row><row><cell>No</cell><cell>5159 (72.1)</cell><cell>1744 (73.6)</cell><cell>2637 (80.6)</cell><cell>627 (77.0)</cell></row><row><cell>Yes</cell><cell>1897 (26.5)</cell><cell>584 (24.6)</cell><cell>624 (19.1)</cell><cell>184 (22.6)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>OHCA without clue</cell><cell></cell><cell>0.21</cell><cell></cell><cell>0.03*</cell></row><row><cell>No</cell><cell>6992 (97.7)</cell><cell>2300 (97.0)</cell><cell>3218 (98.3)</cell><cell>792 (97.3)</cell></row><row><cell>Yes</cell><cell>64 (0.9)</cell><cell>28 (1.2)</cell><cell>43 (1.3)</cell><cell>19 (2.3)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Suicide</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>5828 (81.4)</cell><cell>2044 (86.2)</cell><cell>2746 (83.9)</cell><cell>741 (91.0)</cell></row><row><cell>Yes</cell><cell>1228 (17.2)</cell><cell>284 (12.0)</cell><cell>515 (15.7)</cell><cell>70 (8.6)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Self-harm</cell><cell></cell><cell>0.59</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6472 (90.4)</cell><cell>2127 (89.7)</cell><cell>2929 (89.5)</cell><cell>761 (93.5)</cell></row><row><cell>Yes</cell><cell>584 (8.2)</cell><cell>201 (8.5)</cell><cell>332 (10.1)</cell><cell>50 (6.1)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Violent behavior</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>0.45</cell></row><row><cell>No</cell><cell>5544 (77.5)</cell><cell>1746 (73.6)</cell><cell>2826 (86.4)</cell><cell>711 (87.3)</cell></row><row><cell>Yes</cell><cell>1560 (21.8)</cell><cell>604 (25.5)</cell><cell>435 (13.3)</cell><cell>100 (12.3)</cell></row><row><cell>NA</cell><cell>54 (0.8)</cell><cell>21 (0.9)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Jumping from height</cell><cell></cell><cell>0.01*</cell><cell></cell><cell>0.64</cell></row></table><note><p><s>(continued on next page) and diastolic blood pressure, oxygen saturation, level of consciousness [clear, delirium, drowsy, comatose], transfer status, and alcohol use); source of referral (patient, EMT); physical findings (pupil status [normal, miosis, mydriasis, anisocoria]); and clinical characteristics (bizarre behavior, sympathomimetic toxidrome, suicide, self-reported drug use, suspected drug use, and history of drug use).</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_6"><head>Table 2</head><label>2</label><figDesc><div><p><s>(continued )</s></p></div></figDesc><table><row><cell>Features</cell><cell>Training cohort</cell><cell>P value</cell><cell>Testing cohort</cell><cell>P value</cell></row><row><cell></cell><cell>(n = 9529)</cell><cell></cell><cell>(n = 4086)</cell><cell></cell></row><row><cell></cell><cell>Urine test (-)</cell><cell>Urine test (+) (n = 2371)</cell><cell>Urine test (-) (n = 3272)</cell><cell>Urine test (+) (n = 814)</cell></row><row><cell></cell><cell>(n = 7158)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>No</cell><cell>6993 (97.7)</cell><cell>2293 (96.7)</cell><cell>3218 (98.3)</cell><cell>802 (98.5)</cell></row><row><cell>Yes</cell><cell>63 (0.9)</cell><cell>35 (1.5)</cell><cell>43 (1.3)</cell><cell>9 (1.1)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Motor vehicle accident</cell><cell></cell><cell>0.08</cell><cell></cell><cell>0.006*</cell></row><row><cell>No</cell><cell>6699 (93.6)</cell><cell>2231 (94.1)</cell><cell>3015 (92.1)</cell><cell>772 (94.8)</cell></row><row><cell>Yes</cell><cell>357 (5.0)</cell><cell>97 (4.1)</cell><cell>246 (7.5)</cell><cell>39 (4.8)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Self-reported drug use</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>6450 (90.1)</cell><cell>1900 (80.1)</cell><cell>3153 (96.4)</cell><cell>663 (81.4)</cell></row><row><cell>Yes</cell><cell>606 (8.5)</cell><cell>428 (18.1)</cell><cell>108 (3.3)</cell><cell>148 (18.2)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>Suspicion of drug use</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>0.2</cell></row><row><cell>No</cell><cell>5051 (70.6)</cell><cell>1479 (62.4)</cell><cell>1966 (60.1)</cell><cell>469 (57.6)</cell></row><row><cell>Yes</cell><cell>2005 (28.0)</cell><cell>849 (35.8)</cell><cell>1295 (39.6)</cell><cell>342 (42.0)</cell></row><row><cell>NA</cell><cell>102 (1.4)</cell><cell>43 (1.8)</cell><cell>11 (0.3)</cell><cell>3 (0.4)</cell></row><row><cell>History of drug use</cell><cell></cell><cell>&lt;0.001*</cell><cell></cell><cell>&lt;0.001*</cell></row><row><cell>No</cell><cell>2329 (32.5)</cell><cell>482 (20.3)</cell><cell>1250 (38.2)</cell><cell>175 (21.5)</cell></row><row><cell>Yes</cell><cell>4573 (63.9)</cell><cell>1802 (76.0)</cell><cell>1923 (58.8)</cell><cell>618 (75.9)</cell></row><row><cell>NA</cell><cell>256 (3.6)</cell><cell>87 (3.7)</cell><cell>99 (3.0)</cell><cell>21 (2.6)</cell></row><row><cell cols="4">Abbreviations: OHCA, out-of-hospital cardiac arrest; EMT, emergency medical technician; NA, not available.</cell><cell></cell></row><row><cell>Note: * P &lt; 0.05.</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table><note><p>Compared to the current SOTA methods, our ML models provide rapid, cost-effective predictions of illicit drug use, generating results in seconds by processing routine clinical data via a web-based tool or mobile app, making them ideal for real-time ED diagnostics. In contrast, LC-MS/MS, the gold standard for detecting NPS, requires hours to days for sample preparation and analysis, limiting its practicality due to high costs and specialized equipment needs<ref type="bibr" target="#b6">[8]</ref></p><p><s>. Urine drug screen immunoassays, another SOTA method, offer results in 30-60 min but suffer</s></p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_7"><head>Table 3</head><label>3</label><figDesc><div><p><s>Comparison between model performances on the training/validation and testing cohorts under 7-fold cross validation.</s></p></div></figDesc><table><row><cell>Model</cell><cell>AUC (95 % CI)</cell><cell>AUPRC (95 % CI)</cell><cell>Accuracy</cell><cell>F1</cell><cell>Kappa</cell><cell>Sensitivity</cell><cell>Specificity</cell><cell>PPV</cell><cell>NPV</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>(Recall)</cell><cell></cell><cell>(Precision)</cell><cell></cell></row><row><cell cols="2">Training/Validation cohort</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>CatBoost</cell><cell>0.887 (0.879-0.894)</cell><cell>0.79 (0.776-0.804)</cell><cell>0.855</cell><cell>0.612</cell><cell>0.534</cell><cell>0.460</cell><cell>0.986</cell><cell>0.914</cell><cell>0.846</cell></row><row><cell>LGBT</cell><cell>0.896 (0.889-0.903)</cell><cell>0.803 (0.79-0.816)</cell><cell>0.858</cell><cell>0.626</cell><cell>0.549</cell><cell>0.477</cell><cell>0.985</cell><cell>0.913</cell><cell>0.85</cell></row><row><cell>Random forest</cell><cell>0.908 (0.901-0.914)</cell><cell>0.805 (0.79-0.818)</cell><cell>0.834</cell><cell>0.700</cell><cell>0.587</cell><cell>0.776</cell><cell>0.854</cell><cell>0.637</cell><cell>0.920</cell></row><row><cell>Testing cohort</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>CatBoost</cell><cell>0.846 (0.831-0.859)</cell><cell>0.663 (0.634-0.692)</cell><cell>0.852</cell><cell>0.489</cell><cell>0.417</cell><cell>0.355</cell><cell>0.976</cell><cell>0.785</cell><cell>0.859</cell></row><row><cell>LGBT</cell><cell>0.843 (0.829-0.857)</cell><cell>0.664 (0.635-0.693)</cell><cell>0.856</cell><cell>0.519</cell><cell>0.445</cell><cell>0.391</cell><cell>0.972</cell><cell>0.774</cell><cell>0.865</cell></row><row><cell>Random forest</cell><cell>0.828 (0.813-0.843)</cell><cell>0.622 (0.591-0.652)</cell><cell>0.777</cell><cell>0.535</cell><cell>0.394</cell><cell>0.645</cell><cell>0.810</cell><cell>0.457</cell><cell>0.902</cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p><s>None.</s></p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Funding</head><p><s>This work was supported by a grant from the <rs type="funder">Taiwan Food and Drug Administration</rs> (grant <rs type="grantNumber">108TFDA-N-003</rs>).</s></p></div>
+<div><head>CRediT authorship contribution statement</head><p><s>Tsung-Chien Lu: Writingoriginal draft, Methodology, Investigation, Formal analysis, Data curation, Conceptualization.</s><s>Chih-Chuan Lin: Writingoriginal draft, Methodology, Data curation,</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_hkNTncM">
+					<idno type="grant-number">108TFDA-N-003</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author statement</head><p><s>This study was approved by the Institutional Review Board of Chang Gung Memorial Hospital (No. 202300050B0) with a waiver of informed consent since this is a retrospective study without any identifiable patient information.</s><s>The authors also declare that the work described has not been published previously (except in the form of an abstract), that it is not under consideration for publication elsewhere, that its publication is approved by all authors and tacitly or explicitly by the responsible authorities where the work was carried out, and that, if accepted, it will not be published elsewhere in the same form, in English or in any other language, including electronically without the written consent of the copy right holder.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supplementary material</head><p><s>Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.ijmedinf.2025.106031">https://doi.  org/10.1016/j.ijmedinf.2025.106031</ref>.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">European Monitoring Centre for Drugs and Drug Addiction</title>
+		<ptr target="https://www.emcdda.europa.eu/publications/european-drug-report/2023_en" />
+	</analytic>
+	<monogr>
+		<title level="m">European Drug Report 2023: Trends and Developments</title>
+		<imprint>
+			<date type="published" when="2024-10-16">October 16, 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Prevalence of new psychoactive substances in Northeast Asia from 2007 to 2015</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Y</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.forsciint.2016.10.010</idno>
+		<ptr target="https://doi.org/10.1016/j.forsciint.2016.10.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Forensic Sci. Int</title>
+		<imprint>
+			<biblScope unit="volume">272</biblScope>
+			<biblScope unit="page" from="1" to="9" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<monogr>
+		<title level="m" type="main">Trends of novel psychoactive substances (NPSs) and their fatal cases, Forensic Toxicol</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kim</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11419-015-0286-5</idno>
+		<ptr target="https://doi.org/10.1007/s11419-015-0286-5" />
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Detection of new psychoactive substance use among emergency room patients: results from the Swedish STRIDA project</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Helander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bäckberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hultén</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Al-Saffar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Beck</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.forsciint.2014.02.022</idno>
+		<ptr target="https://doi.org/10.1016/j.forsciint.2014.02.022" />
+	</analytic>
+	<monogr>
+		<title level="j">Forensic Sci. Int</title>
+		<imprint>
+			<biblScope unit="volume">243</biblScope>
+			<biblScope unit="page" from="23" to="29" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Synthetic cathinones related fatalities: an update</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zaami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Giorgetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pichini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pantano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Marinelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Busardò</surname></persName>
+		</author>
+		<idno type="DOI">10.26355/eurrev_201801_14129</idno>
+		<ptr target="https://doi.org/10.26355/eurrev_201801_14129" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur. Rev. Med. Pharmacol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="268" to="274" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Emergency department visits due to new psychoactive substances and other illicit drugs in Taiwan: preliminary results of the Taiwan Emergency Department Drug Abuse Surveillance (TEDAS) project</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">I</forename><surname>Weng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Ng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Shih</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">C</forename><surname>Liao</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/15563650.2022.2038793</idno>
+		<ptr target="https://doi.org/10.1080/15563650.2022.2038793" />
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Toxicol. (Phila.)</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="708" to="715" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Current applications of high-resolution mass spectrometry in drug metabolism studies</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Meyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Maurer</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00216-012-5824-2</idno>
+		<ptr target="https://doi.org/10.1007/s00216-012-5824-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Bioanal. Chem</title>
+		<imprint>
+			<biblScope unit="volume">403</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1221" to="1231" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Broad screening and identification of novel psychoactive substances in plasma by high-performance liquid chromatography-high-resolution mass spectrometry and post-run library matching</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Montesano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vannutelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gregori</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jchromb.2017.04.037</idno>
+		<ptr target="https://doi.org/10.1016/j.jchromb.2017.04.037" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chromatogr. B</title>
+		<imprint>
+			<biblScope unit="volume">1057</biblScope>
+			<biblScope unit="page" from="88" to="95" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Metabolomics of drugs of abuse: a more realistic view of the toxicological complexity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dinis-Oliveira</surname></persName>
+		</author>
+		<idno type="DOI">10.4155/bio.14.260</idno>
+		<ptr target="https://doi.org/10.4155/bio.14.260" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioanalysis</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">22</biblScope>
+			<biblScope unit="page" from="3155" to="3159" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">False-positive interferences of common urine drug screen immunoassays: a review</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Saitman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">D</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/jat/bku075</idno>
+		<ptr target="https://doi.org/10.1093/jat/bku075" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Anal. Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="387" to="396" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Lack of detection of new amphetamine-like drugs using conventional urinary immunoassays</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Begeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J F</forename><surname>Franssen</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/FTD.0000000000000475</idno>
+		<ptr target="https://doi.org/10.1097/FTD.0000000000000475" />
+	</analytic>
+	<monogr>
+		<title level="j">Ther. Drug Monit</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="135" to="139" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Determination of designer drug cross-reactivity on five commercial immunoassay screening kits</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Regester</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Chmiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Holler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Vorce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Levine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">Z</forename><surname>Bosy</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/jat/bku133</idno>
+		<ptr target="https://doi.org/10.1093/jat/bku133" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Anal. Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="144" to="151" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Using cheminformatics to predict cross-reactivity of &quot;designer drugs&quot; to their currently available immunoassays</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Krasowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ekins</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1758-2946-6-22</idno>
+		<ptr target="https://doi.org/10.1186/1758-2946-6-22" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cheminform</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">22</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Machine learning for medical diagnosis: history, state of the art and perspective</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kononenko</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0933-3657(01)00077-x</idno>
+		<ptr target="https://doi.org/10.1016/s0933-3657" />
+	</analytic>
+	<monogr>
+		<title level="j">Artif. Intell. Med</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">77</biblScope>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Applications of machine learning methods in drug toxicity prediction</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ai</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/1568026618666180723141939</idno>
+		<ptr target="https://doi.org/10.2174/1568026618666180723141939" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Top. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="987" to="997" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Machine learning applications for predicting substance use disorders: a systematic review</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Tai</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jsat.2020.108058</idno>
+		<ptr target="https://doi.org/10.1016/j.jsat.2020.108058" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Subst. Abuse Treat</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page">108058</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">New psychoactive substances in Taiwan: challenges and strategies</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Y</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/YCO.0000000000000604</idno>
+		<ptr target="https://doi.org/10.1097/YCO.0000000000000604" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="306" to="311" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Characteristics of analytically confirmed illicit substance-using patients in the Emergency Department</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">I</forename><surname>Weng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Hwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Fang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jfma.2020.01.005</idno>
+		<ptr target="https://doi.org/10.1016/j.jfma.2020.01.005" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Formos. Med. Assoc</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1827" to="1834" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Differences in prevalence, socio-behavioral correlates, and psychosocial distress between club drug and hard drug use in Taiwan: results from the 2014 National Survey of Substance Use</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">I</forename><surname>Tsay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Hsiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Yu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.drugpo.2017.07.003</idno>
+		<ptr target="https://doi.org/10.1016/j.drugpo.2017.07.003" />
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Drug Policy</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="99" to="107" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Heyerdahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Yates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Dines</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Giraudon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Hovda</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/15563650.2014.898771</idno>
+		<ptr target="https://doi.org/10.3109/15563650.2014.898771" />
+	</analytic>
+	<monogr>
+		<title level="m">The European Drug Emergencies Network (Euro-DEN)</title>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="239" to="241" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Minimum information about clinical artificial intelligence modeling: the MI-CLAIM checklist</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Norgeot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Quer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Beaulieu-Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Torkamani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gianfrancesco</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41591-020-1041-y</idno>
+		<ptr target="https://doi.org/10.1038/s41591-020-1041-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1320" to="1324" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<monogr>
+		<author>
+			<persName><forename type="first">M</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Su-In</forename><surname>Lundberg</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Lee</surname></persName>
+		</author>
+		<title level="m">A unified approach to interpreting model predictions. Neural Information Processing Systems (NIPS)</title>
+		<imprint>
+			<publisher>Oral Presentation</publisher>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Ensemble methods in machine learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Džeroski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Panov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ženko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Encyclopedia of Complexity and Systems Science</title>
+		<editor>
+			<persName><forename type="first">T</forename><surname>Meyer</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2009">2009</date>
+			<biblScope unit="page" from="5317" to="5325" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Statistics versus machine learning</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bzdok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Krzywinski</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nmeth.4642</idno>
+		<ptr target="https://doi.org/10.1038/nmeth.4642" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="233" to="234" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">CatBoost: unbiased boosting with categorical features</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Prokhorenkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gusev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vorobev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Dorogush</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gulin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Neural Inf. Process Syst</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="6638" to="6648" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">LightGBM: a highly efficient gradient boosting decision tree</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Finley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Neural Inf. Process Syst</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="3146" to="3154" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<author>
+			<persName><forename type="first">R</forename><surname>Trevethan</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpubh.2017.00307</idno>
+		<ptr target="https://doi.org/10.3389/fpubh.2017.00307" />
+	</analytic>
+	<monogr>
+		<title level="m">Sensitivity, specificity, and predictive values: foundations, pliabilities, and pitfalls in research and practice</title>
+		<meeting><address><addrLine>Front</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">307</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Common pitfalls in statistical analysis: understanding the properties of diagnostic tests -Part 1</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ranganathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Aggarwal</surname></persName>
+		</author>
+		<idno type="DOI">10.4103/picr.PICR_170_17</idno>
+		<ptr target="https://doi.org/10.4103/picr.PICR_170_17" />
+	</analytic>
+	<monogr>
+		<title level="j">Perspect. Clin. Res</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="40" to="43" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Prevalence, correlates and patterns of heroin use among young adults in the United States</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">O</forename><surname>Ihongbe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Masho</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.addbeh.2016.07.003</idno>
+		<ptr target="https://doi.org/10.1016/j.addbeh.2016.07.003" />
+	</analytic>
+	<monogr>
+		<title level="j">Addict. Behav</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="74" to="81" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Drug overdose deaths involving cocaine and psychostimulants with abuse potential -United States</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kariisa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Scholl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Seth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hoots</surname></persName>
+		</author>
+		<idno type="DOI">10.15585/mmwr.mm6817a3</idno>
+		<ptr target="https://doi.org/10.15585/mmwr.mm6817a3" />
+	</analytic>
+	<monogr>
+		<title level="j">MMWR Morb. Mortal. Wkly Rep</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="388" to="395" />
+			<date type="published" when="2003">2003-2017. 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Changes in opioid-involved overdose deaths by opioid type and presence of benzodiazepines, cocaine, and methamphetamine -25 States</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Gladden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'donnell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Mattson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Seth</surname></persName>
+		</author>
+		<idno type="DOI">10.15585/mmwr.mm6834a2</idno>
+		<ptr target="https://doi.org/10.15585/mmwr.mm" />
+	</analytic>
+	<monogr>
+		<title level="j">MMWR Morb. Mortal. Wkly Rep</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">34</biblScope>
+			<biblScope unit="page" from="737" to="744" />
+			<date type="published" when="2017-12">July-December 2017 to January-June 2018. 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Not just heroin: extensive polysubstance use among US high school seniors who currently use heroin</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Palamar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Le</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mateu-Gelabert</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.drugalcdep.2018.05.001</idno>
+		<ptr target="https://doi.org/10.1016/j.drugalcdep.2018.05.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Drug Alcohol Depend</title>
+		<imprint>
+			<biblScope unit="volume">188</biblScope>
+			<biblScope unit="page" from="377" to="384" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Compton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Valentino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Dupont</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41380-020-00949-3</idno>
+		<ptr target="https://doi.org/10.1038/s41380-020-00949-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="41" to="50" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Recreational drug use, polydrug use and sexual behaviors among men who have sex with men in southwestern china: a cross-sectional study</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Musumari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Techasrivichien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Suguimoto</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/08964289.2018.1538099</idno>
+		<ptr target="https://doi.org/10.1080/08964289.2018.1538099" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Med</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="314" to="322" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Patterns of substance use among adolescents: a systematic review</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Halladay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Woock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>El-Khechen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Munn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mackillop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Amlung</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.drugalcdep.2020.108222</idno>
+		<ptr target="https://doi.org/10.1016/j.drugalcdep.2020.108222" />
+	</analytic>
+	<monogr>
+		<title level="j">Drug Alcohol Depend</title>
+		<imprint>
+			<biblScope unit="volume">216</biblScope>
+			<biblScope unit="page">108222</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

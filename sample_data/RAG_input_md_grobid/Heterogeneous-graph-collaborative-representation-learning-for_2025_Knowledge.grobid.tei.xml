@@ -1,0 +1,1926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Heterogeneous graph collaborative representation learning for drug-related microbe prediction with attentive fusion and reciprocal distillation</title>
+				<funder ref="#_hKhHuTd">
+					<orgName type="full">Project of Science and Technology in Henan Province</orgName>
+				</funder>
+				<funder ref="#_GVjwgZh">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+				<funder ref="#_96EW2bK">
+					<orgName type="full">Key Program of Higher Education of Henan Province</orgName>
+				</funder>
+				<funder ref="#_UFnWyrY #_nVpGRvn #_747R6Jk #_stX9h96">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_utctTbA">
+					<orgName type="full">Key Research and Development Program of Shaanxi</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-09-25">25 September 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Yanbu</forename><surname>Guo</surname></persName>
+							<idno type="ORCID">0000-0001-9532-2309</idno>
+							<affiliation key="aff0">
+								<orgName type="department">College of Software Engineering</orgName>
+								<orgName type="institution">Zhengzhou University of Light Industry</orgName>
+								<address>
+									<postCode>450001</postCode>
+									<settlement>Zhengzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Quanming</forename><surname>Guo</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shengli</forename><surname>Song</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Software Engineering</orgName>
+								<orgName type="institution">Zhengzhou University of Light Industry</orgName>
+								<address>
+									<postCode>450001</postCode>
+									<settlement>Zhengzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yihan</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Software Engineering</orgName>
+								<orgName type="institution">Zhengzhou University of Light Industry</orgName>
+								<address>
+									<postCode>450001</postCode>
+									<settlement>Zhengzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Jinde</forename><surname>Cao</surname></persName>
+							<email>jdcao@seu.edu.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department">College of Software Engineering</orgName>
+								<orgName type="institution">Zhengzhou University of Light Industry</orgName>
+								<address>
+									<postCode>450001</postCode>
+									<settlement>Zhengzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">School of Mathematics</orgName>
+								<orgName type="institution">Southeast University</orgName>
+								<address>
+									<postCode>211189</postCode>
+									<settlement>Nanjing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Purple Mountain Laboratories</orgName>
+								<address>
+									<postCode>211111</postCode>
+									<settlement>Nanjing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="department">School of Mathematics</orgName>
+								<orgName type="institution">Southeast University</orgName>
+								<address>
+									<postCode>211189</postCode>
+									<settlement>Nanjing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Heterogeneous graph collaborative representation learning for drug-related microbe prediction with attentive fusion and reciprocal distillation</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Knowledge-Based Systems</title>
+						<title level="j" type="abbrev">Knowledge-Based Systems</title>
+						<idno type="ISSN">0950-7051</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">330</biblScope>
+							<biblScope unit="page">114548</biblScope>
+							<date type="published" when="2025-09-25">25 September 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">CB1BFE9F832DDA5DC9E1799C24D02741</idno>
+					<idno type="DOI">10.1016/j.knosys.2025.114548</idno>
+					<note type="submission">Received 28 July 2025; Received in revised form 22 September 2025; Accepted 23 September 2025 Knowledge-Based Systems 330 (2025) 114548</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Complex networks Graph transformer Representation learning Drug-microbe associations</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Microbes are microorganisms with biological molecules and have significant therapeutic potential for treating diseases, underscoring the need for computational methods to screen microbes targeting disease-associated drugs.</s><s>However, the computational methods often consider node embedding or structure features between microbes and drugs, and have a severe class imbalance problem inherent in sparse association data.</s><s>In this work, we proposed a heterogeneous graph collaborative representation learning model that combines the merits of attentive fusion and reciprocal distillation for drug-related microbe prediction.</s><s>First, we constructed the heterogeneous biological information and meta-path-induced graphs of microbes and drugs.</s><s>Then, a topological structure feature encoder is devised to extract complex topological and semantic interaction patterns from heterogeneous biological graphs with microbes and drugs, while an efficient transformer concurrently extracts discriminative semantic and structural information based on the graph position information of nodes.</s><s>Next, a reciprocal distillation schema is developed to mitigate the adverse effects of the data imbalance problem, and enable the distribution consistency of the model between topological and semantic information extraction.</s><s>Moreover, we devised a dual collaborative feature fusion schema that combines graph topological and dual metapath-based semantic features to obtain the discriminative features of microbes and drugs.</s><s>Through reciprocal distillation, an efficient optimization function focuses on hard-to-classify samples of drug-related microbes via discriminative features.</s><s>Extensive experiments demonstrate that our model could deal with the association sparsity problem and extract more semantics and structure.</s><s>Meanwhile, case studies indicate that our model could discover reliable candidate microbes associated with a special drug.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Microbe communities are composed of bacteria, archaea, and eukaryotes, and often produce essential vitamins, facilitate metabolism, and protect against invasion from pathogens.</s><s>The occurrence of diseases <ref type="bibr" target="#b0">[1]</ref> is closely related to the microbial community of the human body, and microorganisms influence tumorigenesis and metastasis <ref type="bibr" target="#b1">[2]</ref>.</s><s>The increasing studies of abnormal microbial responses to various drugs highlight the potential of the microbes as valuable diagnostic markers and therapeutic targets.</s><s>However, discovering the drug-related microbes <ref type="bibr" target="#b2">[3]</ref> is time-consuming and labour-intensive through biological wet experiments, and currently, computational methods <ref type="bibr" target="#b3">[4]</ref> often consider node embedding or structure features between microbes and drugs.</s><s>Consequently, exploring efficient methods is an urgent need to discover the potential association of microbes and drugs for academia and industry.</s></p><p><s>In recent years, researchers have developed various computational methods to screen drug-microbe association information, which mainly includes microbe and drug-based computational methods <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref> and microbe, disease, and drug-based computational methods <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref>.</s><s>The main differences of the above methods are that microbe, disease, and drug-based methods consider disease data as additional contextual features for accurately mining microbe-drug association information.</s><s>Besides, current drug-associated microbe prediction methods <ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref> fail to sufficiently exploit the topology and position information, and rely solely on association matrices to extract features of drugs and microbes, and known microbe-drug associations are reliant on microbe and drug similarities.</s><s>In practice, a significant amount of drug-related data has heterogeneity and long-distance correlations of multiple types of nodes and connections, and different node features have unequal dimensions and scales, and each node has a distinct structural importance.</s><s>Although these methods have demonstrated remarkable performance for drug-microbe association prediction, there is still room to enhance the association mining performance for the features of microbes and drugs.</s><s>Inspired by the successful applications <ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b16">17]</ref>, we injected some information about the relative or absolute position of the nodes in the graph to make use of the node order of the graph.</s></p><p><s>Graph neural networks have been applied into various fields such as polyadenylation signals <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b18">19]</ref>, translation initiation sites <ref type="bibr" target="#b19">[20]</ref> and miRNA-disease associations <ref type="bibr" target="#b20">[21]</ref>, and graph contrastive learning <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b12">13]</ref> has shown great advantages for extracting important features of drugs, microbe and drug nodes, but it fails to fully capture the complex structural information of heterogeneous biological graphs.</s><s>Moreover, the performance of the contrastive learning-based models is often hampered by the severe data sparsity and class imbalance from known datasets of drug-microbe associations.</s><s>Thus, how to select truly informative negative samples <ref type="bibr" target="#b12">[13]</ref> remains a significant challenge in drug-related microbe prediction.</s><s>The prediction efficacy of drug-related microbes crucially relies on the biological graph construction of positive and negative sample pairs <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b21">22]</ref>, and the unobserved interactions of microbes and drugs are often treated as negative samples for microbe-drug association prediction.</s><s>However, such unobserved drug-microbe pairs often reflect a lack of experimental investigation in sparse biological datasets rather than true non-interactions between microbes and drugs, leading to false negatives that can mislead training <ref type="bibr" target="#b21">[22]</ref>.</s></p><p><s>Besides, recent advances have shown promise in other biological domains such as Transformer-based models <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24]</ref> and knowledge distillation techniques <ref type="bibr" target="#b24">[25,</ref><ref type="bibr" target="#b25">26]</ref>.</s><s>However, the direct application to heterogeneous drug-microbe graphs is challenging.</s><s>Transformer-based models, originally designed for sequential data like text, have difficulty effectively capturing the complex, non-Euclidean topology of biological networks.</s><s>Their standard positional embeddings do not adequately represent the relative structural importance of nodes, and their uniform attention mechanisms do not adapt to the different scales of information (from local neighbor nodes to global structures) captured across graph layers.</s><s>Similarly, while knowledge distillation can improve model robustness, existing methods primarily focus on teacher-student frameworks and have not been tailored to address the unique challenges of drug-microbe prediction, such as high data sparsity, the need for a framework that learns without reliable negative samples, and the fundamental challenge of learning from both topological and semantic information simultaneously.</s></p><p><s>To address the above limitations for drug-related microbe prediction, we devised a heterogeneous graph collaborative representation learning with reciprocal distillation called HGCRL for extracting structural and topological biological patterns.</s><s>The model primarily represents a compositional innovation, drawing upon and adapting established techniques such as graph transformers, meta-path-based convolutions, and distillation strategies from related fields like natural language processing and computer vision.</s><s>At the same time, the proposed model incorporates elements of novel design principles through specialized components, such as the layer-adaptive mechanisms and reciprocal pathways tailored to handle microbial and drug heterogeneity in sparse association scenarios.</s><s>Specifically, HGCRL mainly includes heterogeneous graph construction, topological structure feature learning, metapath-based semantic representation learning, and an association predictor.</s><s>We first constructed the heterogeneous biological graphs of microbes and drugs, as well as meta-path-induced graphs.</s><s>Then, HGCRL takes representations of microbes and drugs extracted from meta-pathinduced graphs as input and extracts the discriminative representations via a dual collaborative feature learning schema.</s><s>Moreover, the features of microbes and drugs are enhanced with the reciprocal distillation strategy to obtain discriminative representations from heterogeneous similarity graphs.</s><s>The reciprocal distillation module provides a dual learning pathway to extract robust representations without reliance on explicit negative sampling.</s><s>Extensive experiments demonstrate the effectiveness of the proposed model to extract discriminative features and suppress irrelevant features of microbe-drug associations.</s><s>The main contributions are summarized as follows:</s></p><p><s>1) We proposed a deep drug-related microbe prediction model that combines a layer-adaptive graph transformer with reciprocal distillation in a graph collaborative representation learning way and subgraph positional encoding.</s><s>The model could deal with the graph heterogeneity of drugs and microbes through node and edge-typedependent representations, and extract topological and semantic features that include position and topological features of microbe and drug nodes.</s></p><p><s>2) The layer-adaptive graph transformer is devised to extract topological and semantic patterns of microbes and drugs based on positionaware representations, which combine scaled dot-product attentive fusion, and node information aggregation.</s><s>The meta-path-based semantic feature encoder is devised to extract the semantic representation of microbes and drugs based on two different meta-paths and graph convolutions 3) The reciprocal distillation module is devised to enhance graph structural and topological information of microbe and drug nodes through attentive fusion.</s><s>Instead of contrasting sample pairs for drug-related microbe prediction, the special distillation module has two special paths to reciprocally distil representations of nodes, and further enforces the representation consistency of drug and microbe features.</s><s>4) The efficient optimization function is designed to mitigate the association sparsity of drug-microbe associations, which enhances robust structural and topological representation learning.</s><s>The special function could effectively mitigate the adverse effects of data imbalance inherent in drug-microbe association prediction.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Related work</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Computational methods-based association prediction</head><p><s>Microbe and drug-based computational methods have used information related only to microbes and drugs.</s><s>The shallow features of microbes and drugs extracted by traditional algorithms struggle to extract biological patterns and intricate relationships of complex biological networks.</s><s>For example, Huang et al. <ref type="bibr" target="#b6">[7]</ref> developed the graph-normalized convolutional model for the potential microbe-drug association prediction.</s><s>Wang et al. <ref type="bibr" target="#b26">[27]</ref> proposed an integrated model with graph convolutions and attention algorithms to capture interaction patterns and discriminative features of nodes.</s><s>The above methods achieved great results, but they ignored positive and negative sample imbalance and the isolated node problem.</s><s>Then, Tian et al. <ref type="bibr" target="#b7">[8]</ref> incorporated structure-enhanced contrastive learning with adaptive negative sampling strategies to predict a drug-related microbe prediction model.</s><s>However, microbe and drug-based computational methods have used information related only to microbes and drugs.</s><s>Then, the researchers have used disease information as additional nodes to explore the microbe-drug association prediction.</s><s>For example, Long et al. <ref type="bibr" target="#b8">[9]</ref> constructed a microbe-drug and microbe-disease-drug graph and proposed a graph attentive model for potential microbe-drug association prediction.</s><s>Based on a heterogeneous graph of drugs, microbes, and diseases, Fan et al. <ref type="bibr" target="#b27">[28]</ref> obtained the known microbe-disease-drug associations, and developed stacked autoencoders with attention and a random walk to learn attributes of nodes.</s><s>Similarly, Wang et al. <ref type="bibr" target="#b28">[29]</ref> extended these ideas to microbe-disease associations, proposing GCDSAEMDA that employs multi-head graph attention and deep sparse autoencoders, with cosine distance-based k-means clustering for negative sample selection, achieving superior performance on HMDAD and Disbiome databases.</s><s>After constructing heterogeneous graphs of drugs, microbes, and diseases, Li et al. <ref type="bibr" target="#b29">[30]</ref> constructed a heterogeneity graph with drugs, microbes, and diseases, and developed a potential drug-microbe association prediction model based on matrix factorization and a three-layer heterogeneous biological graph.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Advanced network metrics and graph reasoning methods</head><p><s>Beyond traditional graph neural networks, recent research has explored efficient network metrics and advanced reasoning mechanisms.</s><s>Ullah et al. <ref type="bibr" target="#b30">[31]</ref> proposed OVED-Rank, which uses effective distance to replace computationally expensive shortest-path algorithms, combining node degree, k-shell index, and triangle count for identifying influential spreaders.</s><s>Similarly, Ullah et al. <ref type="bibr" target="#b31">[32]</ref> introduced electric potential centrality (EPC) that incorporates both local connections and global network structure to identify key influencers, demonstrating superior performance in the susceptible-infected-recovered model.</s><s>Additionally, Li et al. <ref type="bibr" target="#b32">[33]</ref> designed a remarkable heterogeneous graph reasoning model that assigns attention weights to relational subgraphs and employs bidirectional propagation to integrate semantic reasoning with large language models.</s><s>Heterogeneous graph neural networks have emerged as powerful tools for modeling complex graph-structured data, and these advances in network metrics and reasoning mechanisms provide valuable insights for handling computational challenges in heterogeneous biological graphs.</s><s>However, the hybrid models encounter feature space discrepancies during alignment and fusion, and suffer from over-smoothing problems with multi-layer convolutions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Transformer-based and knowledge distillation methods</head><p><s>Recent advances in transformer and knowledge distillation have opened new avenues for biological network analysis.</s><s>Transformer-based models have demonstrated superior capability in capturing long-range dependencies and complex patterns.</s><s>For example, Zhang et al. <ref type="bibr" target="#b22">[23]</ref> introduced metapath-based hierarchical transformers to model multi-scale interactions in drug-target networks.</s><s>Qiu et al. <ref type="bibr" target="#b23">[24]</ref> integrated graph isomorphism network, DenseNet, and BERT to create a multi-modal framework that processes both graph structures and sequence information.</s><s>Li et al. <ref type="bibr" target="#b12">[13]</ref> developed a pre-trained sequence-to-sequence model specifically for biological predictions, achieving state-of-the-art performance on adverse drug reaction tasks.</s><s>Besides, knowledge distillation has emerged as a powerful technique for enhancing model performance without explicit negative sampling.</s><s>For example, Xia et al. <ref type="bibr" target="#b24">[25]</ref> employed a teacher-student framework to handle unseen proteins and compounds effectively.</s><s>While these methods show promising results in their respective domains, they have not been specifically designed for drug-microbe association prediction.</s><s>For example, Wang et al. <ref type="bibr" target="#b25">[26]</ref> combined the federated knowledge distillation technique to accomplish synergistic compound-protein interaction prediction.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Materials and methods</head><p><s>As shown in Fig. <ref type="figure" target="#fig_0">1</ref>, we devised the heterogeneous graph collaborative representation learning model for drug-related microbe prediction with attentive fusion and reciprocal distillation.</s><s>HGCRL includes heterogeneous graph and meta-path construction, topological structure feature encoder, meta-path-based semantic feature encoder, and association prediction.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Datasets and similarity calculation 1) Statistics of datasets and similarity of drugs and microbes</head><p><s>To validate the effectiveness and robustness, the microbe-drug association database(MDAD) <ref type="bibr" target="#b33">[34]</ref>, a resource of anti-biofilm agents (aBiofilm) <ref type="bibr" target="#b34">[35]</ref>, and DrugVirus <ref type="bibr" target="#b35">[36]</ref>datasets were employed for drug-related microbe prediction.</s><s>The MDAD dataset contains 2,470 experimentally verified associations between 173 microbes and 1,373 drugs.</s><s>The aBiofilm dataset comprises 2,884 microbe-drug associations involving 140 microbes and 1,720 drugs.</s><s>The DrugVirus dataset consists of 933 microbe-drug associations between 95 microbes and 175 drugs.</s><s>N m and N d denote the number of microbes and drugs, respectively, and the microbe-drug associations are represented by an adjacency matrix A ∈ R Nm×N d .</s><s>A i,j is the value '1' when a microbe m i and a drug d j have an association relationship, and A i,j is the value '0' otherwise.</s></p><p><s>For the homogenous similarity graph construction, the original features of microbe nodes include the functional similarity and Gaussian interaction-profile-kernel-based similarity to address the potential Y. Guo et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p><p><s>sparsity in feature-based similarities.</s><s>We calculated and integrated the similarities of microbe nodes for all the microbe pairs and then constructed the homogenous microbe similarity graph, as Tian et al. did <ref type="bibr" target="#b7">[8]</ref>.</s></p><p><s>Then, the original features of drug nodes include the structure similarity and Gaussian interaction-profile-kernel-based similarity, and we calculated and integrated the similarities of drugs for all the drug pairs, as Tian et al. did <ref type="bibr" target="#b7">[8]</ref>, and then constructed the homogenous graph of drug interaction networks.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2) Heterogeneous graph and meta-path-based subgraph construction</head><p><s>The association networks between microbes and drugs are a heterogeneous biological information network with a complex structure and rich semantics.</s><s>Meta-paths could comprehensively represent the structure and semantic information of heterogeneous biological information.</s><s>Consequently, we established a heterogeneous graph based on a homogeneous similarity graph of drugs and microbes, and meanwhile meta-path-based subgraph for microbes and drugs according to the diverse meta-paths.</s><s>Specifically, through specific sequences of node and edge types, the meta-paths are defined to capture higher-order relationships with distinct semantic information <ref type="bibr" target="#b36">[37]</ref>.</s><s>First, the weighted heterogeneous graph was constructed to integrate the original features S m of microbes, the original features S d of drugs, and microbe-drug associations A.</s></p><p><s>In this work, two meta-paths are designed to establish a meta-pathbased subgraph for drugs and microbes.</s><s>The first meta-path is defined as M → RMD D → RDM M and abbreviated as MDM, where M is the microbe node and D is the drug node.</s><s>The second meta-path is defined as D → RDM M → RMD Dand abbreviated as DMD.</s><s>R MD , and R DM represent the relationships of microbe-drug and drug-microbe from the association matrix A and its transpose A T , respectively.</s><s>For the association matrix A ∈ R NmxNd of microbes and drugs, the adjacency matrix of MDM is computed as and each entry (A MDM ) ik quantifies the number of shared drugs between microbes m i and m k .</s><s>Similarly, the adjacency matrix of DMD is formulated as</s></p><formula xml:id="formula_0">A MDM = A × A T , resulting in A MDM ∈ Z Nm×Nm</formula><formula xml:id="formula_1">A DMD = A T × A and A DMD ∈ Z N d ×N d ≥0</formula><p><s>, where each entry (A DMD ) jl represents the count of shared microbes between drugs d j and d l .</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Topological structure feature encoder</head><p><s>Let X ∈ R N×din be the initial feature matrix for all N nodes in the graph, where N = N m + N d is the total number of microbes and drugs, and d in is the dimension of their initial features.</s><s>The initial vectors of all the nodes are organized into a matrix H init based on the association matrix A ∈ R NmxN d of microbes and drugs.</s><s>The initial features of microbes and drugs belong to different spaces, and they are transformed into the same vector space.</s><s>Then, the node features H init are transformed based on a nonlinear transformation, and the calculation of node features H (0) is formulated as</s></p><formula xml:id="formula_2">H (0) = υ(H init W 0 + b 0 )</formula><p><s>, where υ is the exponential linear unit, and W 0 ∈ R din×d is a learnable weight matrix, and b 0 ∈ R 1×d is a learnable bias vector.</s><s>The dimension of H (0) may be consistent with the dimension of position information extracted by the positional information extraction module.</s><s>Thus, H (0) is passed into the linear transformation to obtain the same dimension features H (0)  p , and the process is formulated H (0) p = H (0) W p + b p , where W p is a learnable weight matrix and b p is a learnable bias vector.</s><s>The topological structure feature encoder is composed of a layer-adaptive graph transformer (LAGT), and mainly includes positional information extraction, layeradaptive graph transformer mechanisms, and layer-adaptive aggregation of node information.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>1) Positional information extraction</head><p><s>To iteratively refine the discriminative features of drug and microbe nodes, a positional information extraction module is devised based on the static positional encoding and learnable positional encoding.</s><s>As shown in Fig. <ref type="figure" target="#fig_0">1</ref>, we adopted a gated control mechanism to combine different types of node information and obtain the node representation PE f ∈ R N×d with positional embedding, and the calculation process is formulated as:</s></p><formula xml:id="formula_3">PE f = G ⊙ PE s + (1 -G) ⊙ PE l ,<label>(1)</label></formula><p><s>where ⊙ denotes element-wise multiplication.</s><s>PE s is a static positional encoding feature, and PE l is a dynamic positional encoding feature.</s><s>G is a dynamic gate control mechanism that allows the model to extract the specific positional information of microbes and drugs.</s><s>The control ratio function of G is calculated by the formula:</s></p><formula xml:id="formula_4">G = σ ( [PE s ‖ PE l ]W g + b g ) , (<label>2</label></formula><formula xml:id="formula_5">)</formula><p><s>where || denotes the concatenation operation along the last channel of representation vectors.</s><s>W g ∈ R 2d×d and b g ∈ R 1×d are the weight matrix and bias vector for the gate control transformation, respectively.</s><s>σ is the Sigmoid function that controls the ratio of information passing into the next layer, and its output is a value ranging from [0, 1].</s></p><p><s>For a node at a given position, its static positional encoding vector PE s ∈ R d is generated using the standard sinusoidal functions of varying frequencies.</s><s>Since heterogeneous graphs of microbes and drugs lack a canonical node ordering, we leverage a node's index within the feature matrix as its unique "position".</s><s>The value for each dimension of the positional encoding vector is calculated as follows:</s></p><formula xml:id="formula_6">PE s(pos,i) = { sin ( pos / 10000 2i/d ) ifiiseven cos ( pos / 10000 2i/d ) ifiisodd , (<label>3</label></formula><formula xml:id="formula_7">)</formula><p><s>where pos is the position of a microbe or drug node, d is the dimension of the embedding vector, and i is the dimension index (0 ≤ i &lt; d/2).</s><s>This formulation ensures that each dimension of the positional encoding corresponds to a sinusoid, assigning a unique and universal structural signature to each node based on its position.</s><s>Then, the topological information is combined with the initial features of nodes to obtain the position-aware representations H (0) , and the process is formulated as H (0) = H (0)  p + PE f .</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2) Layer-adaptive graph transformer</head><p><s>As shown in the LAGT of Fig. <ref type="figure" target="#fig_0">1</ref>, we implemented the layer-adaptive transformer mechanisms to extract complex topological and semantic patterns of microbes and drugs based on position-aware representations H (0) .</s><s>The LAGT architecture is composed of multiple identical layers stacked iteratively.</s><s>Each layer is designed to refine the node representations by processing them through a sequence of two main modules: a scaled dot-product attention fusion (SDAF) module, followed by a node information aggregation (NIA) module.</s></p><p><s>The SDAF module is responsible for capturing feature dependencies using our enhanced attention mechanism.</s><s>The NIA module then further processes these representations by applying a position-wise feed-forward network and aggregating information from the local graph topology.</s><s>Let H (k) denote the representation matrix output by the k-th LAGT layer.</s><s>The overall transformation within a single layer can be conceptually described as:</s></p><formula xml:id="formula_8">H (k) = f NIA ( f SDAF ( H (k-1) )) , (<label>4</label></formula><formula xml:id="formula_9">)</formula><p><s>where f SDAF and f NIA are the transformation functions of their respective modules.</s><s>In the following sections, we will detail the specific operations within each of these modules.</s></p><p><s>The scaled dot-product attention fusion (SDAF) module combines the advantages of edge-specific and global node attention to capture interaction dependencies of drug and microbe nodes.</s><s>It enhances the standard multi-head attention mechanism by injecting vital topological features through two key components: edge-specific attention and global node attention.</s><s>Specifically, the input feature of the SDAF module, the node representation from the previous layer H (k-1) ∈ R N×d , is first projected into query, key, and value matrices for H parallel attention heads.</s><s>For the h-th head, the projections are:</s></p><formula xml:id="formula_10">Q h = H (k-1) W Q h , K h = H (k-1) W K h , V h = H (k-1) W V h , where W Q h , W K h , W V h ∈ R d×dh are</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>learnable, head-specific weight matrices, and d h = d/H.</head><p><s>Then, edge-specific attention captures the pairwise interaction between microbes and drugs.</s><s>For edge (i, j) and head h, a head-specific scalar weight w (k) ij,h ∈ R is computed by a shared multilayer perceptron, and the process is formulated as w</s></p><formula xml:id="formula_11">(k) ij,h = [ f e ([ h (k-1) i ‖h (k-1) j ])] h ,</formula><p><s>where f e outputs a vector of dimension H, and (⋅) h selects the h-th scalar element.</s><s>This weight then modulates the standard scaled dotproduct attention.</s><s>The attention probability for the head h is formulated as:</s></p><formula xml:id="formula_12">α (k) ij,h = softmax j∈N (i)∪{i} ( ( q (k) i,h ) ⊤ k (k) j,h ̅̅̅̅ ̅ d h √ ⋅w (k) ij,h )<label>(5)</label></formula><p><s>where q</s></p><formula xml:id="formula_13">(k) i,h and k (k)</formula><p><s>j,h are the query and key vectors for nodes i and j in the head h, respectively.</s><s>The output head (k) i,h of a node from the head h is an aggregation of value vectors from neighbor nodes:</s></p><formula xml:id="formula_14">head (k) i,h = ∑ j∈N (i)∪{i} α (k) ij,h v (k) j,h<label>(6)</label></formula><p><s>Next, the global node attention assesses the overall structural importance of the microbe and drug node.</s><s>A gate control scoreg (k)   i is calculated by the formula:</s></p><formula xml:id="formula_15">g (k) i = σ ( f g ( h (k-1) i ))</formula><p><s>. After the outputs for all attention heads are concatenated into a single d-dimensional vector, this scalar gate g</s></p><formula xml:id="formula_16">(k) i</formula><p><s>is broadcast to match its dimensions and applied via element-wise multiplication.</s><s>This step allows the model to scale the entire feature representation of a node based on its perceived importance.</s><s>The final output vector o (k)   i for the node i is computed by the formula:</s></p><formula xml:id="formula_17">o (k) i = f SDAF (Q, K, V) = ( ‖ ( head (k) i,1 , …, head (k) i,H ) ⊙ g (k) i ) W o , (<label>7</label></formula><formula xml:id="formula_18">)</formula><p><s>Where ‖ is the concatenation operation.</s><s>g (k)   i is broadcast and applied element-wise to the concatenated attention head vector, which is a scalar multiplier.</s><s>W o ∈ R d×d is the output projection matrix.</s><s>The final node representations of drugs and microbes are integrated via the residual connection and layer normalization.</s><s>The calculation function is formulated as</s></p><formula xml:id="formula_19">H (k) sdaf = g ln ( H (k-1) + Dropout ( O (k) ))</formula><p><s>, where O (k) stacks all outputs o (k) i of nodes.</s><s>g ln is the layer normalization function, and solves the stability problem caused by the change in data distribution during training.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3) Layer-adaptive aggregation of node information</head><p><s>The position-wise fully connected network (PFN) is applied independently to each representation of nodes to provide further nonlinear transformation, and the PFN function consists of two nonlinear transformations, and the calculation is formulated as:</s></p><formula xml:id="formula_20">O (k) pfn = ϑ ( H (k) sdaf W (k) 1 + b (k) 1 ) W (k) 2 + b (k) 2 , (<label>8</label></formula><formula xml:id="formula_21">)</formula><p><s>where ϑ is a rectified linear unit function.</s></p><formula xml:id="formula_22">W (k) 1 ∈ R d×dffn , b (k) 1 ∈ R 1×dffn , W (k) 2 ∈ R d ffn</formula><formula xml:id="formula_23">pfn = g ln ( H (k) sdaf + Dropout ( O (k) pfn ))</formula><p><s>.</s></p><p><s>Then, a graph convolution explicitly integrates local graph topology.</s><s>First, the refined representations from the FFN are linearly transformed to create features for propagation:</s></p><formula xml:id="formula_24">M (k) = H (k) pfn W (k)</formula><p><s>agc .</s><s>These features are then aggregated across the graph structure.</s><s>The neighborhood aggregation is performed via matrix multiplication with the graph's adjacency matrix A. The aggregated information matrix is thus AM (k) .</s><s>To ensure unimpeded gradient flow and training stability, this aggregated information is fused with the node representations from the previous layer via a residual connection.</s><s>The final topological representations H (k) for the k-th layer are obtained as:</s></p><formula xml:id="formula_25">H (k) = g ln ( H (k-1) + Dropout ( AM (k) ))<label>(9)</label></formula><p><s>where g ln is the layer normalization function.</s></p><p><s>Next, the output of each internal layer propagates as input to the subsequent layer for iterative transformation, and simultaneously generates a repository C = [ H (1) , …, H (K) ] from varying receptive fields.</s><s>By capturing information at multiple scales, the model preserves distinct node representations across layers.</s><s>Shallower layers retain local details, while deeper layers integrate broader contextual information.</s><s>Such multi-scale aggregation mitigates the loss of node-specific characteristics during repeated propagation, ensuring that features remain distinguishable even after multiple iterations <ref type="bibr" target="#b37">[38]</ref>.</s></p><p><s>After all K layers have been executed, the layer-adaptive aggregation mechanism synthesizes the multi-scale features C = [ H (1) ,…,H (K) ] .</s><s>The fusion operation dynamically assigns the importance of each layer by the weights</s></p><formula xml:id="formula_26">β k = softmax ( α f</formula><p><s>) k from a learnable parameter vector</s></p><formula xml:id="formula_27">α f ∈ R K : Z sn = g ln ( ∑ K k=1 β k ⋅H (k) ) , (<label>10</label></formula><formula xml:id="formula_28">)</formula><p><s>where g ln is the layer normalization function.</s><s>Unlike graph attention networks (GAT) or GraphSAGE <ref type="bibr" target="#b38">[39,</ref><ref type="bibr" target="#b39">40]</ref>, which typically rely only on the last-layer output H (K) , this strategy leverages information across multiple depths.</s><s>Discarding earlier representations makes standard models prone to feature convergence, as repeated neighbor averaging blurs node distinctions <ref type="bibr" target="#b40">[41]</ref>.</s><s>In contrast, our aggregation preserves and adaptively fuses multi-scale features, maintaining representational diversity and mitigating the exponential decay of feature variance that commonly arises in deep graph convolutions <ref type="bibr" target="#b41">[42]</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Meta-path-based semantic feature encoder</head><p><s>The semantic feature extraction module adopts two distinct metapaths to learn representations for microbes and drugs from their corresponding homogeneous subgraphs.</s><s>This model allows the model to capture specific high-order structural information for each node type.</s><s>As the feature learning process is analogous for both microbes and drugs, we will use microbes as a detailed example to illustrate the methodology.</s><s>The process begins by taking the initial feature matrix of microbes H m ∈ R Nm×d as input.</s><s>The graph structure for the operation is derived from the MDM meta-path, resulting in a microbe-microbe adjacency matrix A MDM .</s><s>A graph convolutional layer <ref type="bibr" target="#b42">[43]</ref>, enhanced with a residual connection, is then applied to learn the semantic representations of the microbe nodes.</s><s>The entire transformation to generate the final semantic embedding matrix for microbes Z sn m is defined as: Y. Guo et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p><formula xml:id="formula_29">Z sn m = δ ⎛ ⎜ ⎝Dropout ⎛ ⎜ ⎝ ⎛ ⎜ ⎝ D-1 2 MDM ÃMDM D-1 2 MDM H m W m ⎞ ⎟ ⎠ + H m + b m ⎞ ⎟ ⎠ ⎞ ⎟ ⎠,<label>(11)</label></formula><p><s>the learnable weight matrix and bias vector for the microbe-specific transformation, respectively.</s><s>δ represents a parametric rectified linear unit function.</s><s>The operation involves a sequence of steps: graph convolution, addition of a residual connection and the bias term, followed by a Dropout layer for regularization.</s><s>To effectively regularize and prevent the co-adaptation of neurons, during training, the output elements of graph convolutions are randomly zeroed with a probability and the zeroed elements are chosen independently and are sampled from a Bernoulli distribution.</s></p><p><s>Similarly, the semantic embeddings for drug nodes Z mp d are extracted through an analogous process based on their unique DMD meta-path subgraph.</s><s>To form a unified representation, the resulting semantic feature matrices for all drugs and microbes are</s></p><formula xml:id="formula_30">Z mp = ‖ ( Z mp d ,Z mp m )</formula><p><s>, which are extracted by the meta-path-based semantic feature encoder.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Reciprocal distillation-based optimization (1) Reciprocal distillation module of microbes and drugs</head><p><s>In this work, inspired by SimSiam <ref type="bibr" target="#b43">[44]</ref>, we devised an asymmetric reciprocal distillation module (RDM) to enhance heterogeneous graph collaborative representation learning.</s><s>By adapting SimSiam, which relies on positive pairs alone to learn invariant representations, the RDM promotes effective knowledge transfer across modalities and strengthens robustness against data heterogeneity and imbalances <ref type="bibr" target="#b44">[45]</ref>.</s><s>In this work, the RDM module leads to embeddings of microbes and drugs that not only remain stable, but also maintain consistency between modalities by aligning their feature spaces without reliance on negative samples.</s></p><p><s>The RDM module includes a hybrid weight-sharing strategy and an asymmetric distillation pipeline to combine structural features Z sn ∈ R N×d with topological featuresZ mp ∈ R N×d for microbe and drug nodes.</s><s>The RDM module employs a specific topological encoder f sn enc and semantic encoder f mp enc to capture the intrinsic characteristics of microbes and drugs, as shown in Fig. <ref type="figure">2</ref>. Each encoder is a two-layer MLP with input dimension d and output dimension h based on linear layers, layer normalization, and ReLU activation.</s><s>Then, the information transfer-aided matching algorithm leverages both node features of global and local perspectives to enhance the alignment between drug and microbe representations, and the feature outputs of the special encoders are mapped into a common latent space by a shared projectorf proj .</s><s>The projector is a three-layer MLP with input dimension h and output dimension p.</s><s>The feature calculation of a specific topological encoder f sn enc , a semantic encoder f mp enc and a shared projector f proj are formulated as:</s></p><p><s>Besides, after extracting topological and semantic features, the crosslevel alignment is needed for efficient information transfer.</s><s>The RDM module consists of two distinct optimization pathways: 1) The online pathway is actively trained via backpropagation and includes the modality-specific encoders, the shared projector, and a shared predictor f pred , which transforms the online projection of one view to match the target projection of the opposing view.</s><s>2) The target pathway provides stable regression targets, and mirrors the online pathway's encoders and projector but lacks a predictor.</s><s>This dual-pathway architecture, particularly the asymmetry introduced by the predictor and the stop-gradient mechanism, is crucial for stabilizing the training dynamics without contrastive pairs <ref type="bibr" target="#b44">[45]</ref>.</s><s>It fosters a meaningful cross-view alignment where one view can learn from a consistent target provided by the other.</s><s>Besides, the parameters θ ʹ of RDM are not updated by gradients but are instead maintained as an exponential moving average (EMA) of the online parameters θ governed through the rule:θ ʹ ←τθ ʹ + (1 -τ)θ, where τ is the momentum coefficient <ref type="bibr" target="#b45">[46]</ref>.</s><s>This dual-pathway architecture uses asymmetry and momentum-based updates to foster meaningful cross-view alignments, while the stop-gradient mechanism helps maintain distinct yet complementary representations, thereby improving convergence and preserving modality-specific details in heterogeneous contexts <ref type="bibr" target="#b46">[47]</ref>.</s><s>This gradual alignment process enables shared-space learning while retaining modality-specific nuances, which complements the variance-covariance regularization introduced later and results in richer cross-modal representations.</s></p><p><s>Compared to self-distillation with no labels(DINO), the RDM adapts this for graphs by emphasizing reciprocal exchanges across heteroge-Fig.</s><s><ref type="figure">2</ref>. The flowchart of the reciprocal distillation module.</s></p><formula xml:id="formula_31">⎧ ⎪ ⎪ ⎪ ⎪ ⎪ ⎪ ⎨ ⎪ ⎪ ⎪ ⎪ ⎪ ⎪ ⎩ Z sn enc = f sn enc (Z sn ) = ϑ ( g ln ( Z sn W sn enc,1 + b sn enc,1</formula><p><s>))</s></p><formula xml:id="formula_32">W sn enc,2 + b sn enc,2 Z mp enc = f mp enc (Z mp ) = ϑ ( g ln ( Z mp W mp enc,1 + b mp enc,1</formula><p><s>))</s></p><formula xml:id="formula_33">W mp enc,2 + b mp enc,2 Z proj = f proj ( Z mp enc ) = ϑ ( g ln ( ϑ ( g ln ( Z proj W mp proj,1 + b mp proj,1</formula><p><s>))</s></p><formula xml:id="formula_34">W mp proj,2 + b mp proj,2 ) W mp enc,3 + b mp enc,3</formula><p><s>)</s></p><formula xml:id="formula_35">Z pred = f pred ( Z proj ) = ϑ ( g ln ( Z proj W mp pred,1 + b mp pred,1</formula><p><s>))</s></p><formula xml:id="formula_36">W mp pred,2 + b mp pred,2 , (<label>12</label></formula><formula xml:id="formula_37">)</formula><p><s>Y. <ref type="bibr">Guo</ref> et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p><p><s>neous features, enabling finer handling of node interactions without large-scale augmentations <ref type="bibr" target="#b47">[48]</ref>.</s><s>Compared to bootstrap your own latent (BYOL), our module incorporates explicit regularization to further decorrelate features, enhancing performance in sparse or imbalanced networks <ref type="bibr" target="#b48">[49]</ref>.</s><s>Moreover, the RDM module is optimized via a compound loss function L fusion , which linearly combines the special objectives of a cross-level alignment loss and a latent space regularization loss.</s><s>The cross-level alignment loss L align is the primary objective driving the reciprocal distillation process.</s><s>L align is a symmetric negative cosine similarity loss that compels the topological-level pathway prediction:</s></p><formula xml:id="formula_38">L align = 1 2 [ D ( q sn , p ʹ mp ) + D ( q mp , p ʹ sn )] , (<label>13</label></formula><formula xml:id="formula_39">)</formula><p><s>where</s></p><formula xml:id="formula_40">q view ∈ R N×p = f pred ( f proj ( f view enc ( Z view ) ))</formula><p><s>is the topological-level pathway prediction,</s></p><formula xml:id="formula_41">pʹ view = fʹ proj ( fʹ view enc ( Z view ))</formula><p><s>is the semantic-level projection, and D denotes the negative cosine similarity.</s></p><p><s>(2) Loss function Inspired by variance-invariance-covariance regularization (VICReg) <ref type="bibr" target="#b49">[50]</ref>, we introduced a latent space regularization loss L reg that operates directly on the topological structure projections (p sn , p mp ∈ R N×p ).</s><s>This regularization component directly enforces two critical statistical properties on the projected embeddings, such as variance preservation and covariance decorrelation <ref type="bibr" target="#b49">[50]</ref>.</s><s>The former prevents the embeddings from collapsing to a trivial solution, while the latter reduces feature redundancy.</s><s>This is particularly beneficial for maintaining informative and disentangled representations in a shared multi-modal space.</s><s>To ensure the shared latent space and avoid the dimensional collapse, the invariance term of the original VICReg is omitted as this objective is already fulfilled by L align .L reg is composed of a variance term L var and a covariance term L cov .</s><s>The calculation of L reg is formulated as:</s></p><formula xml:id="formula_42">L reg = ∑ view∈{sn,mp} (μ var L var (p view ) + ν cov L cov (p view )),<label>(14)</label></formula><p><s>where L var encourages the variance of embeddings along each feature dimension to be close to a target value, thus preserving information.</s><s>L cov decorrelates different feature dimensions, reducing redundancy.</s><s>Thus, the feature fusion loss of microbe and drugs is L fusion = γ align L align + γ reg L reg , where hyperparameters γ align and γ reg balance the contributions of alignment and regularization.</s><s>The fusion loss integrates cross-modal alignment and latent space regularization objectives, encouraging effective information exchange between topological-level and semantic-level learning pathway.</s><s>The complete training procedure for the RDM is detailed in Algorithm 1.</s></p><p><s>To effectively address the inherent sample imbalance, as they [51] did, we designed an efficient loss function, which is denoted as a focal and distillation (FD) loss function.</s><s>The novel optimization loss combined the focal loss and feature fusion loss of microbes and drugs to capture the structural and semantic information of nodes.</s><s>The focal loss assigns higher attention to hard-to-classify samples while down-weighting the loss contribution from easily classified ones.</s><s>The calculation of the FD loss is defined as:</s></p><formula xml:id="formula_43">L fd = -α t (1 -p t ) γ log(p t ) + λ ctr L fusion , (<label>15</label></formula><formula xml:id="formula_44">)</formula><p><s>where L focal is the primary task loss, and L fusion is the fusion loss from the RDM module.</s><s>λ ctr balances the contribution of the fusion objective.</s><s>p is the estimated probability of models for the positive label.</s><s>The term γ ≥ 0 is a tunable focusing parameter.</s><s>α t is a balancing parameter, which is a hyperparameter to balance the importance of positive/negative samples.</s><s>The joint optimization enables the model to learn discriminative and robust features through reciprocal knowledge distillation, while simultaneously enhancing performance on imbalanced classification tasks.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Association prediction</head><p><s>To derive final embeddings of nodes, the enhanced structural embeddings are integrated by a multi-layer perceptron (MLP), and layer normalization (LN).</s><s>The transformation is formulated as</s></p><formula xml:id="formula_45">Z f = g f ln ( f f mlp (Z sn )</formula><p><s>)</s></p><p><s>, where f f mlp is a calculation process of a multi-layer perceptron, and g f ln is a calculation process of layer normalization in the association predictor.</s><s>Then, the ultimate embeddings for microbes and drugs can be represented as Z f mi andZ f dj based on MLP and LN.</s><s>The representation features of microbes and drugs are combined by the elementwise multiplication to form the complete fusion representation z pair :</s></p><formula xml:id="formula_46">z pair = ( f linear m ( Z f m i )) ⊙ ( f linear d ( Z f dj )) , (<label>16</label></formula><formula xml:id="formula_47">)</formula><p><s>where f linear m and f linear d are one-layer linear transformation to obtain representations in the same dimension space for drug and microbes.</s></p><p><s>Next, z pair is subsequently fed into a prediction layer f mlp .</s><s>The prediction layer consists of a linear transformation layer with layer normalization, a rectified linear unit function, and dropout optimization.</s><s>The low-dimensional informative embedding of drugs and microbes is then passed to an output layer, and the output layer maps the features to a possibility p ij of whether there exists association information between a drug and a microbe as</s></p><formula xml:id="formula_48">p ij = σ ( f linear ( f mlp ( z pair ) ))</formula><p><s>, where f mlp represents linear transformation of two layers with rectified linear unit function and f linear is the linear transformation layer.</s><s>σ is the Sigmoid function that controls the ratio of information passing into the next layer, and its output a value ranging from [0, 1].</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Results and discussions</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Experiment settings and evaluation metrics</head><p><s>This section introduces the experimental settings and evaluation metrics, respectively.</s><s>The implementation of all models was developed by Python 3.10.8,</s><s>PyTorch 2.1.2,</s><s>and PyTorch Geometric 2.5.3.</s><s>All experiments were executed on a server equipped with an Intel Xeon Silver 4214R processor and an NVIDIA RTX 3080Ti GPU.</s><s>The parameters of models were initialized by the Glorot scheme and optimized based on the Adam algorithm.</s><s>Moreover, we used a cosine annealing</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Algorithm 1</head><p><s>The Reciprocal Distillation Module (RDM).</s></p><p><s>Inputs: Embeddings: Z sn , Z mp Online networks: {f sn enc , f mp enc , fproj, f pred } with parameters θ Target networks: { fʹ sn enc , fʹ mp enc , fʹproj } with parameters θ ʹ Hyperparameters: EMA decay τ, loss weights γ align , γ reg , μ var , νcov Train Step: 1: Initialize online parameters θ; copy to target parameters θ ʹ ←θ 2: for each training iteration do 3: // forward pass for both views v ∈ {sn, mp} 4: // Online forward pass 5: p v ←fproj ( f v enc (Z v ) ) 6: q v ←f pred (p v ) 7: // Target pass with no gradients (sg = stop-gradient) 8: Pʹv←sg ( fʹproj ( fʹ v enc (Z v ) ) ) 9: // compute loss 10: L align ←0.5 * [ D ( q sn , p ʹ mp ) + D ( q mp , p ʹ sn )] 11: L reg ← ∑ v (μ var L var (p v ) + νcovL cov (p v )) 12: L fusion ←γ align L align + γ reg L reg 13: // update parameters 14: update θ via backpropagation on L fusion 15: update θ ʹ ←τθ ʹ + (1 -τ)θ 16: end for Y. Guo et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p><p><s>schedule to dynamically adjust the learning rate, which was initially set to 0.0006 and decayed over 200 epochs to a lower bound of 0.00001.</s><s>The LAGT module incorporated a 4-head self-attention mechanism.</s><s>The embedding dimensions for both microbes and drugs, as well as the dimensions of all hidden layers, were uniformly set to 128.</s><s>All models were trained for a total of 1000 epochs.</s><s>For the computational cost of our model, we recorded the total training time and resource consumption for the complete 5-fold cross-validation procedure.</s><s>For the MDAD dataset, the training was completed in 803 s, with a peak GPU memory consumption of approximately 4.17 GB and system memory usage around 1.66 GB.</s><s>For the aBiofilm dataset, the total training time was 1387s, with peak GPU and system memory usages of 8.76 GB and 1.7 GB, respectively.</s><s>Finally, the experiments on the DrugVirus dataset took 424 s, consuming around 0.21 GB of GPU memory and 1.5 GB of system memory.</s><s>Then, we selected the average area under the receiver operating characteristic curve (AUC), and area under the precision-recall curve (AUPRC) metrics to evaluate models, as discussed in a previous study <ref type="bibr" target="#b51">[52,</ref><ref type="bibr" target="#b52">53]</ref>.</s><s>Moreover, the model performance was also assessed by Accuracy (ACC), F1-score, and Matthews Correlation Coefficient (MCC).</s><s>To assess the statistical significance of performance differences, we performed paired t-tests across the 5-fold CV results and reported p-values.</s><s>We calculated and reported 95% confidence intervals (CI) for the key performance metrics, providing a range that likely contains the true population parameter with 95% confidence, thereby offering a measure of precision and uncertainty in our estimates.</s></p><p><s>All the known microbe-drug association pairs are treated as positive samples and form the positive sample set, whereas all the remaining unknown microbe-drug association pairs are regarded as candidate negative samples and form the candidate negative sample set.</s><s>For negative sample selection, we adopt a sample selection strategy similar to that used in <ref type="bibr" target="#b52">[53]</ref>, in which negative samples are drawn from the candidate set at different ratios (1:1, 1:5, 1:10) relative to the positive samples.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Baseline methods and performance comparison</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>1) Baseline methods</head><p><s>The section introduces the baseline models as follows: SCSMDA <ref type="bibr" target="#b7">[8]</ref> employs a structure-enhanced contrastive learning strategy to learn representations from both similarity and meta-path-induced biological graphs.</s><s>MDASAE <ref type="bibr" target="#b27">[28]</ref> is a deep microbe-drug association prediction model that combines stacked autoencoders with a multi-head attention mechanism.</s><s>It integrates disease-related information and employs a random walk with restart algorithm to predict associations.</s></p><p><s>GARFMDA <ref type="bibr" target="#b53">[54]</ref> integrates a graph attention network with a bilayer random forest to infer potential microbe-drug associations, which leverage drug and microbe features from multi-source similarity networks OGNNMDA <ref type="bibr" target="#b54">[55]</ref> introduces an ordered message-passing graph neural network to preserve layer-distinct information of neighbor nodes.</s></p><p><s>GCNATMDA <ref type="bibr" target="#b26">[27]</ref> is a hybrid model that integrates graph convolutions to extract latent entity features and graph attention to learn complex interaction relationships for association prediction.</s></p><p><s>NRGCNMDA <ref type="bibr" target="#b1">[2]</ref> is an integrated association prediction model that combines Node2vec with a residual-enhanced graph convolution for learning high-order features.</s></p><p><s>CLMT <ref type="bibr" target="#b12">[13]</ref> combines a transformer-based graph attention with multi-view graph contrastive learning to capture high-order graph dependency patterns under conditions of data sparsity.</s></p><p><s>KNDM <ref type="bibr" target="#b13">[14]</ref> predicts drug-microbe associations by combining a knowledge graph transformer with node category-sensitive contrastive learning to encode contextual relationships from multiple meta-paths.</s></p><p><s>GTFKAN <ref type="bibr" target="#b14">[15]</ref> is a novel microbe-drug association model by using a graph transformer for node encoding and a feature kernel attention mechanism.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2) Model performance</head><p><s>In this section, we compared the HGCRL model with several remarkable methods on MDAD, aBiofilm, and DrugVirus datasets based on varying class imbalance ratios.</s><s>The results of our model are reported by the mean and standard deviation, and Fig. <ref type="figure" target="#fig_4">3</ref> shows the corresponding ROC and PR curves during training.</s><s>The HGCRL model obtains exceptional and highly stable performance across all the benchmark datasets.</s><s>Specifically, the HGCRL model achieved average AUC values of 0.9943 ± 0.0010 (95% CI: 0.9929-0.9956),</s><s>and AUPRC scores of 0.9946 ± 0.0009 (95% CI: 0.9933-0.9959) on the MDAD dataset, achieved average AUC scores of 0.9956 ± 0.0011 (95% CI: 0.9945-0.9968),</s><s>and AUPRC scores of 0.9959 ± 0.0009 (95% CI: 0.9949-0.9969) on the aBiofilm dataset, and achieved average AUC values of 0.9854 ± 0.0026 (95% CI: 0.9818-0.9890),</s><s>and AUPRC scores of 0.9862 ± 0.0033 (95% CI: 0.9815-0.9909) on the DrugVirus dataset.</s><s>The consistently high performance with minimal standard deviations underscores the capability of HGCRL to accurately and reliably predict microbe-drug associations, and also validates the effectiveness and generalizability of our model across diverse datasets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3) Performance comparison</head><p><s>Real-world microbe-drug association data are characterized by a profound class imbalance.</s><s>The inherent sparsity can significantly bias predictive models and impair the performance of models.</s><s>To evaluate models comprehensively, we conducted extensive experiments of microbe-drug association prediction based on three different ratios between positive and negative samples, and the ratios of positive and negative samples are '1:1' (balanced datasets), '1:5' (imbalanced datasets), and '1:10' (highly imbalanced datasets), respectively.</s><s>The performance of the HGCRL model is achieved based on AUC and AUPRC with the mean and standard deviation values.</s><s>Table <ref type="table" target="#tab_2">1</ref> reports the comprehensive performance of HGCRL and baseline models on the MDAD, aBiofilm, and DrugVirus datasets.</s></p><p><s>In Table <ref type="table" target="#tab_2">1</ref>, the performance of HGCRL is consistently superior to the baseline models on positive and negative samples with three ratios, and the remarkable results indicate the effectiveness of our model.</s><s>For the performance of HGCRL on positive and negative samples with a balanced ratio (1:1), HGCRL achieves the highest AUC score of 0.9943 and an AUPRC score of 0.9946, and obtains an average performance improvement by an AUC score of 2.81% and an AUPRC of 4.97% compared to baseline models on the MDAD dataset.</s><s>HGCRL achieves the highest AUC score of 0.9963 and AUPRC score of 0.9965, and obtains the average performance improvement by an AUC score of 2.79% and an AUPRC score of 5.16% compared to baseline models on the aBiofilm dataset.</s><s>HGCRL achieves the highest AUC score of 0.9854 and an AUPRC score of 0.9862, and obtains the average performance improvement by an AUC score of 10.69% and an AUPRC score of 12.57% compared to baseline models on the DrugVirus dataset.</s><s>With the positive and negative samples of a '1:5' ratio, HGCRL obtains the average performance improvement by an AUC score of 5.67% and an AUPRC score of 25.66% at least compared to baseline models on the MDAD, aBiofilm, and DrugVirus dataset.</s><s>With the positive and negative samples of a '1:10' ratio, HGCRL obtains the average performance improvement by an AUC score of 3.94% and an AUPRC score of 26.27% at least compared to baseline models on the MDAD, aBiofilm, and DrugVirus datasets.</s></p><p><s>Through the above comparison, we have the observation for microbe-drug association prediction: ①Compared with SCSMDA <ref type="bibr" target="#b7">[8]</ref>, NRGCNMDA <ref type="bibr" target="#b1">[2]</ref>, and CLMT <ref type="bibr" target="#b12">[13]</ref>, the HGCRL model obtains a remarkable performance improvement, and structural and semantic features enhance the feature capability of microbe and drug nodes, which are extracted by the similarity graphs and meta-path-induced graphs of microbes and drugs.②</s><s>Compared with MDASAE <ref type="bibr" target="#b27">[28]</ref> and GARFMDA <ref type="bibr" target="#b53">[54]</ref>, the HGCRL model could extract topological representation, semantic representations, and higher-order associations through layer-adaptive graph transformer and pathway-aware graph convolutions.</s><s>The layer-adaptive graph transformer (LAGT) of HGCRL proves more effective for drug-microbe association prediction.</s><s>The integrated edge-specific weights and node-level attention gates allow LAGT to dynamically capture more nuanced topological dependencies.③</s><s>Compared with OGNNMDA <ref type="bibr" target="#b54">[55]</ref>, GCNATMDA <ref type="bibr" target="#b26">[27]</ref>, the improvement of the HGCRL model can be attributed to our multi-objective optimization strategy.</s><s>HGCRL does not solely rely on a prediction loss.</s><s>The addition of the fusion loss acts as a powerful regularization signal, forcing the model to learn better-structured embeddings, while the focal  9943±0.0010</s><s>0.9946±0.0009</s><s>0.9963±0.0011</s><s>0.9965±0.0009</s><s>0.9854±0.0026</s><s>0.9862±0.0033</s><s>1:5 SCSMDA 0.9573±0.0020</s><s>0.7825±0.0060</s><s>0.9621±0.0028</s><s>0.7881±0.0060</s><s>0.8361±0.0075</s><s>0.5463±0.0110</s><s>MDASAE 0.9606±0.0024</s><s>0.7872±0.0068</s><s>0.9635±0.0025</s><s>0.7916±0.0055</s><s>0.8695±0.0070</s><s>0.5724±0.0110</s><s>GARFMDA 0.9697±0.0021</s><s>0.8484±0.0040</s><s>0.9747±0.0027</s><s>0.8557±0.0039</s><s>0.8586±0.0063</s><s>0.6847±0.0080</s><s>OGNNMDA 0.9575±0.0022</s><s>0.7843±0.0061</s><s>0.9642±0.0018</s><s>0.7882±0.0062</s><s>0.8312±0.0082</s><s>0.5528±0.0090</s><s>GCNATMDA 0.9552±0.0049</s><s>0.7851±0.0070</s><s>0.9632±0.0038</s><s>0.7959±0.0056</s><s>0.8421±0.0115</s><s>0.5757±0.0140</s><s>NRGCNMDA 0.9401±0.0038</s><s>0.7562±0.0066</s><s>0.9359±0.0055</s><s>0.7525±0.0081</s><s>0.9152±0.0073</s><s>0.6815±0.0092</s><s>CLMT 0.9706±0.0017</s><s>0.8476±0.0026</s><s>0.9721±0.0029</s><s>0.8413±0.0036</s><s>0.9236±0.0049</s><s>0.7017±0.0081</s><s>KNDM 0.9712±0.0020</s><s>0.8411±0.0042</s><s>0.9734±0.0024</s><s>0.8438±0.0045</s><s>0.8936±0.0074</s><s>0.7035±0.0093</s><s>GTFKAN 0.9785±0.0020</s><s>0.9517±0.0031</s><s>0.9749±0.0021</s><s>0.9522±0.0026</s><s>0.8993±0.0069</s><s>0.8173±0.0082</s><s>HGCRL 0.9916±0.0012</s><s>0.9729±0.0037</s><s>0.9933±0.0008</s><s>0.9768±0.0021</s><s>0.9693±0.0060</s><s>0.8842±0.0124</s><s>1:10 SCSMDA 0.9522±0.0022</s><s>0.6231±0.0078</s><s>0.9575±0.0030</s><s>0.6380±0.0070</s><s>0.8325±0.0084</s><s>0.3974±0.0138</s><s>MDASAE 0.9578±0.0027</s><s>0.6820±0.0071</s><s>0.9590±0.0029</s><s>0.6879±0.0063</s><s>0.8673±0.0077</s><s>0.4081±0.0120</s><s>GARFMDA 0.9650±0.0023</s><s>0.7599±0.0050</s><s>0.9702±0.0032</s><s>0.7683±0.0047</s><s>0.8521±0.0072</s><s>0.4199±0.0095</s><s>OGNNMDA 0.9535±0.0026</s><s>0.6230±0.0073</s><s>0.9616±0.0020</s><s>0.6385±0.0071</s><s>0.8293±0.0088</s><s>0.3991±0.0104</s><s>GCNATMDA 0.9501±0.0059</s><s>0.6430±0.0075</s><s>0.9602±0.0039</s><s>0.6417±0.0067</s><s>0.8383±0.0124</s><s>0.3990±0.0155</s><s>NRGCNMDA 0.9303±0.0040</s><s>0.6226±0.0074</s><s>0.9295±0.0074</s><s>0.6151±0.0091</s><s>0.8544±0.0082</s><s>0.4172±0.0101</s><s>CLMT 0.9658±0.0020</s><s>0.7375±0.0029</s><s>0.9526±0.0036</s><s>0.7686±0.0048</s><s>0.8795±0.0055</s><s>0.4271±0.0097</s><s>KNDM 0.9664±0.0022</s><s>0.7392±0.0041</s><s>0.9541±0.0033</s><s>0.7703±0.0090</s><s>0.8762±0.0098</s><s>0.4289±0.0105</s><s>GTFKAN 0.9727±0.0020</s><s>0.8438±0.0038</s><s>0.9596±0.0029</s><s>0.8509±0.0071</s><s>0.8812±0.0073</s><s>0.4304±0.0100</s><s>HGCRL 0.9904±0.0006</s><s>0.9536±0.0015</s><s>0.9822±0.0029</s><s>0.9091±0.0086</s><s>0.9041±0.0130</s><s>0.4584±0.0161</s><s>Y. Guo et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p><p><s>Loss directly tackles the class imbalance that can impair standard GNN training.</s><s>④ Compared with KNDM <ref type="bibr" target="#b13">[14]</ref> and GTFKAN <ref type="bibr" target="#b14">[15]</ref>, HGCRL demonstrates notable improvements.</s><s>While KNDM leverages knowledge graph transformers with contrastive learning, it shows inconsistent performance across different evaluation metrics.</s><s>This suggests that KNDM may struggle with the precise ranking of positive associations.</s></p><p><s>For GTFKAN, the sophisticated graph transformer and feature kernel attention mechanism achieve strong performance, but still fall short of HGCRL's results.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Ablation analysis 1) Effect of each module</head><p><s>To assess the contribution of each component of HGCRL, we designed the variant models of HGCRL in a comprehensive ablation study as follows:</s></p><p><s>■ HGCRL w/o SemanticP: The variant model removes the semantic pathway (the GCNConv module).</s><s>Consequently, the reciprocal distillation module (RDM) is also omitted, and the microbeassociation predictions are derived solely from the structural representations of the LAGT pathway.</s></p><p><s>■ HGCRL w/o StructP: The variant model removes the primary structural pathway (the LAGT module).</s><s>The RDM is likewise omitted, and the microbe-association predictions rely exclusively on the semantic representations from the GCNConv pathway.</s><s>■ HGCRL w/o RDM: The variant model retains both the structural and semantic pathways but deactivates the reciprocal distillation objective within RDM.</s><s>The microbe-association predictions are conducted based on the unfused representations from the primary LAGT pathway.</s></p><p><s>Fig. <ref type="figure" target="#fig_5">4</ref> shows the performance of variant models and HGCRL.</s><s>The HGCRL model consistently and significantly outperformed all variant models across all datasets and metrics.</s><s>The HGCRL model consistently and significantly outperformed all variant models across all datasets and metrics.</s><s>The results of the models demonstrate that each component of HGCRL is vital to the efficacy of HGCRL for the microbe-drug association prediction.</s><s>Specifically, removing the semantic pathway of HGCRL, the average performance of HGCRL dropped by an AUC score of 2.5% and an AUPRC score of 1.8% across the MDAD, aBiofilm, and DrugVirus datasets.</s><s>Then, the impact of the structural pathway was more pronounced on the performance of HGCRL; removing the structural pathway, the performance of HGCRL dropped by an AUC score of 5.9%  (p &lt; 0.001) and an AUPRC score of 6.2% (p &lt; 0.001) on the MDAD dataset, dropped by an AUC score of 5.3% (p &lt; 0.001) and an AUPRC score of 6.3% (p &lt; 0.001) on the aBiofilm dataset, and dropped by an AUC score of 6.3% (p &lt; 0.001) and an AUPRC score of 7.2% (p &lt; 0.001) on the DrugVirus dataset.</s><s>The outcomes underscore the necessity of integrating feature pathways, while highlighting the comparatively important contribution of deep structural representations captured by the LAGT module.</s><s>The specific contribution of the reciprocal distillation module (RDM) was isolated for drug-microbe association prediction by evaluating the HGCRL w/o RDM variant.</s><s>By retaining the semantic and structural pathways but deactivating the alignment loss, the performance of HGCRL still showed a noticeable decrease, which exhibits an AUC decrease of 1.5% (p &lt; 0.01) and AUPRC decrease of 1.1% (p &lt; 0.01) on the MDAD dataset, an AUC decrease of 1.2% (p &lt; 0.01) and AUPRC decrease of 1.1% (p &lt; 0.01) on the aBiofilm dataset, and an AUC decrease of 2.0% (p &lt; 0.01) and AUPRC decrease of 2.1% (p &lt; 0.01) on the DrugVirus dataset.</s><s>The results further confirm that the RDM is not merely a passive conduit for feature learning, but plays a crucial role in synergistically enhancing and integrating the representations from the two views.</s><s>Moreover, the semantic and structural pathways can align effectively to capture a comprehensive and robust predictive signal across datasets.</s></p><p><s>The integration of LAGT, GCNConv, and RDM addresses key challenges in microbe-drug association prediction, such as sparse and heterogeneous graph structures, imbalanced modalities, and noisy semantic features in datasets.</s><s>LAGT (structural pathway) combines positional information extraction, edge/global attention and layer-adaptive aggregation to capture multi-scale dependencies, enhancing representation distinguishability.</s><s>GCNConv (semantic pathway) uses graph convolutional layers to propagate and aggregate node-specific semantic features, effectively capturing latent similarities while mitigating noise through neighborhood smoothing.</s><s>RDM employs asymmetric distillation with EMA, stop-gradient, and regularization for stable cross-modal transfer.</s></p><p><s>2) Effect of the topological structure feature encoder The section validates the impact of the topological structure feature encoder on HGCRL.</s><s>Fig. <ref type="figure" target="#fig_7">5</ref> shows the performance variations of the HGCRL model with diverse modules on the MDAD, aBiofilm, and DrugVirus datasets.</s><s>We systematically replaced the layer-adaptive graph transformer(LAGT) of the HGCRL model with four widely-used GNN modules, including graph convolutional networks (GCN) <ref type="bibr" target="#b42">[43]</ref>, graph attention networks (GAT) <ref type="bibr" target="#b38">[39]</ref>, gated graph convolution (GGC) <ref type="bibr" target="#b55">[56]</ref>, and GraphSAGE (SAGE) <ref type="bibr" target="#b39">[40]</ref> while keeping all other model components unchanged.</s><s>For ACC, AUC, AUPRC, F1, and MCC, the HGCRL model achieves the best remarkable results with the LAGT-based encoder on the MDAD, aBiofilm, and DrugVirus datasets.</s><s>Consequently, for the drug-related microbe prediction task, the proposed LAGT module is an efficient topological structure feature encoder.</s><s>The remarkable results underscore the effectiveness of LAGT for topological information, and also highlights that the dynamic, multi-scale feature learning capabilities of our model are highly effective for dealing with complex  microbe-drug graph data.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3) Analysis of Key Components within the LAGT Encoder</head><p><s>To evaluate the superiority of the LAGT-based encoder, we performed a finer-grained ablation study to dissect and validate the contributions of its core internal components.</s><s>Specifically, we created three variants of the full HGCRL model by removing the initial Positional Encoding module, removing the final Layer-adaptive aggregation mechanism, and replacing the scaled dot-product attention fusion (SDAF) module with a standard vanilla attention mechanism.</s><s>The comprehensive performance metrics for these variants, alongside the complete LAGT configuration, are summarized in Table <ref type="table" target="#tab_4">2</ref>. Notably, removing the positional encoding module had the most pronounced impact.</s><s>Its removal led to AUC decreases of 4.8% (p &lt; 0.001, 95% CI: 0.9360-0.9564)</s><s>and AUPRC decreases of 6.1% (p &lt; 0.001, 95% CI: 0.9178-0.9487) on the MDAD dataset, 5.3% (p &lt; 0.001, 95% CI: 0.9323-0.9550)</s><s>and 6.6% (p &lt; 0.001, 95% CI: 0.9043-0.9572) on the aBiofilm dataset, and 11.8% (p &lt; 0.001, 95% CI: 0.9808-0.9845)</s><s>and 14.1% (p &lt; 0.01, 95% CI: 0.9791-0.9864) on the DrugVirus dataset.</s><s>Replacing the SDAF with vanilla attention also caused noticeable drops, such as AUC decreases of 3.3% (p &lt; 0.001, 95% CI: 0.9515-0.9714)</s><s>and AUPRC (p &lt; 0.01, 95% CI: 0.9593-0.9773)</s><s>decreases of 2.6% on MDAD, up to 5.9% (p &lt; 0.01, 95% CI: 0.9031-0.9726)</s><s>and 4.2% (p &lt; 0.01, 95% CI: 0.9298-0.9792) on aBiofilm, and minor 0.3% (p not significant, 95% CI: 0.9808-0.9845)</s><s>and 0.4% (p not significant, 95% CI: 0.9791-0.9864) on Drug-Virus.</s><s>Similarly, removing the layer-adaptive aggregation yielded consistent degradations, with average AUC and AUPRC decreases of 2.0%-2.6%</s><s>across datasets.</s></p><p><s>The observations highlight that the robust performance arises from the harmonious integration of architectural innovations.</s><s>The positional encoding imparts essential structural priors to enhance node distinguishability, and the SDAF adeptly models intricate relational dependencies.</s><s>Thus, the layer-adaptive aggregation optimally synthesizes multi-scale representations.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4) Effect of the meta-path-based semantic feature encoder</head><p><s>The section validates the impact of the meta-path-based semantic feature encoder on HGCRL on the MDAD, aBiofilm, and DrugVirus datasets.</s><s>Table <ref type="table" target="#tab_5">3</ref> shows the performance variations of the HGCRL model with diverse modules on the MDAD, aBiofilm, and DrugVirus datasets.</s><s>The GCN module of HGCRL was replaced with GAT, GraphSAGE, GGC, and the LAGT proposed by this paper, respectively.</s><s>As presented in Table <ref type="table" target="#tab_5">3</ref>, we observed that the performance remained remarkably stable, indicating that increasing the complexity of the semantic encoder does not translate to better prediction outcomes.</s><s>This is likely because the semantic feature encoder operates on curated meta-path-induced subgraphs, which are inherently more structured and less complex than the global heterogeneous biological graph.</s><s>In the prediction task, the feature extraction of a standard GCN is sufficiently powerful to capture the relevant relational patterns between microbes and drugs.</s><s>Consequently, we used GCN to design the meta-path-based semantic feature encoder, adhering to the principle of model parsimony.</s><s>This decision not only enhances computational efficiency, but also reinforces that the key innovation of the work lies in the reciprocal distillation between distinct structural and semantic embeddings, rather than the individual complexity of the encoders.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5) Analysis of the special loss function and class imbalance</head><p><s>The section discussed and validated the impact of the positive-tonegative sample ratios based on the performance of HGCRL with focal loss and standard binary cross-entropy loss (BCE) loss.</s><s>All experiments were conducted across three positive-to-negative sample ratios (1:1, 1:5, 1:10).</s><s>Based on the MDAD, aBiofilm, and DrugVirus datasets, Fig. <ref type="figure" target="#fig_9">6</ref> shows a performance comparison of HGCRL with the Focal and BCE loss under various ratios of positive and negative samples.</s><s>From Fig. <ref type="figure" target="#fig_9">6</ref>, when the ratio of positive-to-negative samples is 1:1, the HGCRL model performs excellently in AUC and AUPRC under balanced conditions, indicating the ability of HGCRL to effectively extract informative features between positive and negative samples.</s><s>Through the analysis of the special loss function and class imbalance, selecting an appropriate positive-to-negative sample ratio can enhance the prediction capability and adaptability of HGCRL across various situations.</s><s>When dealing with a scarcity of positive samples, the oversampling or other balancing methods may improve the drug-related microbe prediction performance, and further enhance the effectiveness and reliability in practical applications.</s></p><p><s>Besides, HGCRL with focal loss consistently outperformed HGCRL with BCE loss in AUPRC scores across all scenarios.</s><s>On the MDAD dataset, HGCRL with focal loss achieved AUPRC improvements of 1.1% (1:1), 4.5% (1:5), and 8.0% (1:10) over HGCRL with BCE Loss.</s><s>The aBiofilm dataset demonstrated corresponding gains of 1.0%, 4.2%, and 2.1%, respectively.</s><s>The DrugVirus dataset exhibited the most substantial improvements: 6.2% at the 1:1 ratio, 22.7% at the 1:5 ratio, and 16.4% at the 1:10 ratio.</s><s>Similar performance improvement of HGCRL is observed for AUC metrics on three datasets.</s><s>These results demonstrate that the advantages of focal loss become more pronounced as class imbalance intensifies.</s><s>The dynamic sample weighting mechanism effectively down-weights well-classified samples of drug-microbe associations, enabling the model to focus on challenging samples of drugmicrobe associations.</s><s>This successfully mitigates the adverse effects of skewed data distributions and enhances the model's capacity to identify authentic microbe-drug associations in imbalanced datasets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">Parameter analysis</head><p><s>This section assessed the robustness and adaptability of HGCRL, and all experiments were performed under a 5-fold cross-validation.</s><s>The parameters mainly include the number of attention heads, the weight of the reciprocal distillation module(λ ctr ), the focal loss parameters γ and α, and the key parameters within the RDM module(γ 1 , γ 2 and μ var , ν cov ).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>1) Impact of attention heads</head><p><s>First, we analyzed the number of attention heads in the multi-head attention mechanism within the range <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b15">16]</ref>.</s><s>Fig. <ref type="figure" target="#fig_10">7</ref> shows the results of HGCRL with the number of attention heads, and indicates that the model performance is optimal when attention heads are 4.</s><s>The multi-head attention allows the model to capture diverse feature representations from different subspaces, which is beneficial for modeling complex microbe-drug associations.</s><s>However, too few heads (e.g., 1) limit the representation capacity, while too many heads (e.g., 8 or 16) may introduce redundant information and noise, increase parameter complexity, and thereby degrade performance.</s><s>Thus, an appropriate number of heads, such as 4, achieves a good balance between expressiveness and stability.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2) Impact of the overall distillation weight</head><p><s>In this section, we evaluated the performance of HGCRL with the weight λ ctr of RDM.</s><s>Specifically, we tested the performance of HGCRL with different values in the range [0.1, 0.2, 0.3, 0.4, 0.5].</s><s>Fig. <ref type="figure" target="#fig_12">8</ref> shows that the HGCRL model achieved the best performance at λ ctr = 0.3.</s><s>A lower weight (e.g., 0.1 or 0.2) is insufficient for the model to fully benefit from the self-supervised representations, making it harder to enrich feature embeddings.</s><s>Conversely, a higher weight (e.g., 0.4 or 0.5) overemphasizes the auxiliary distillation objective, which interferes   with the primary prediction task and leads to performance degradation.</s><s>Therefore, setting λ ctr = 0.3 provides a proper balance between leveraging self-supervised signals and preserving task-specific optimization, resulting in more stable and accurate predictions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3) Analysis of focal loss parameters</head><p><s>The experimental analysis was conducted based on parameters γ and α for the focal loss part, which regulates the weight between easy/hard and positive/negative samples, respectively.</s><s>We conducted a grid search and constructed the parameter heatmap shown in Fig. <ref type="figure" target="#fig_13">9</ref> based on AUC score.</s><s>The heatmap reveals that the model achieved optimal performance when γ = 2.0 and α = 1.0.</s><s>This setting allows the model to emphasize hard-to-classify samples without excessively down-weighting easier ones, while maintaining a balanced treatment of positive and negative samples.</s><s>In particular, γ = 2.0 effectively reduces the dominance of easily classified pairs, forcing the model to focus on more informative and challenging cases, and α = 1.0 prevents bias toward either class under imbalanced conditions.</s><s>Therefore, this parameter combination mitigates class imbalance, enhances robustness, and ensures that the learned embeddings of microbe-drug pairs are both discriminative and interpretable.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4) Balancing alignment and regularization in RDM</head><p><s>For the reciprocal distillation module, we investigated the interplay between the weights γ align and γ reg .</s><s>The parameters balance the crossmodal alignment loss L align and the latent space regularization loss L reg , respectively.</s><s>The heatmap analysis in Fig. <ref type="figure" target="#fig_14">10</ref> shows that performance is optimal for microbe-drug association prediction when γ align is approximately 1.5 and γ reg is 0.1, indicating the primary importance of the cross-modal alignment objective.</s><s>This setting highlights that effective prediction relies more on aligning heterogeneous microbe and drug representations into a common latent space, while only a small amount of regularization is sufficient to maintain representation stability.</s><s>If γ align is too low, the embeddings of microbes and drugs cannot be well aligned, limiting predictive capacity.</s><s>On the other hand, an overly large γ reg may constrain the latent space excessively and suppress useful information.</s><s>Therefore, the chosen balance ensures that embeddings remain discriminative, interpretable, and generalizable across different datasets.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5) Analysis of variance and covariance regularization weights</head><p><s>For regularization parameters (μ var and ν cov ) in the internal RDM, a grid search was also performed on the MDAD, aBiofilm, and DrugVirus datasets.</s><s>As illustrated in the heatmap in Fig. <ref type="figure" target="#fig_15">11</ref>, the results show that the best performance is achieved with μ var = 30.0</s><s>and ν cov = 1.0.</s><s>This setting strikes a proper balance in structuring the shared latent space.</s></p><p><s>μ var = 30.0</s><s>ensures sufficient variance across embedding dimensions, which prevents feature collapse and improves the expressiveness of representations, while ν cov = 1.0 effectively decorrelates feature dimensions, reducing redundancy and overfitting.</s><s>If the variance weight is too small, embeddings may become degenerate and lack diversity.</s><s>If too large, they may introduce noise and instability.</s><s>Similarly, excessive covariance penalization could overly constrain the latent space and harm predictive performance.</s><s>Thus, the parameter combination provides the stability and discriminability, and the embeddings of microbe-drug pairs are interpretable and well-suited for association prediction.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.5.">Case studies</head><p><s>While the pathogenic mechanisms of microbes in response to drugs remain incompletely understood, existing studies indicate their partial involvement in disease treatment processes.</s><s>Given the complexity and time-intensive nature of elucidating drug mechanisms, computational methods can accelerate the development of new therapeutic strategies.</s><s>To assess HGCRL's performance in realistic scenarios, we conducted case studies on Curcumin and Epigallocatechin gallate (EGCG).</s></p><p><s>Curcumin, a natural polyphenol from turmeric rhizomes, is renowned for its antioxidant, anti-inflammatory, and antimicrobial properties <ref type="bibr" target="#b56">[57]</ref>.</s><s>It inhibits microbial biofilm formation and quorum sensing, as shown in studies on Pseudomonas aeruginosa <ref type="bibr" target="#b57">[58]</ref> and Candida albicans, where it also enhances sensitivity to antifungal drugs <ref type="bibr" target="#b58">[59]</ref>.</s><s>Despite poor bioavailability, its broad-spectrum activity positions it as a promising candidate for combination therapies.</s><s>Fig. <ref type="figure" target="#fig_17">12</ref>(a) presents the UMAP visualization of drug-microbe associations centred on Curcumin.</s><s>Curcumin clusters with predicted microbial targets: Serratia marcescens, Proteus mirabilis, and Actinomyces oris.</s><s>This proximity in embedding space, driven by shared high-dimensional features learned by the model, suggests common molecular characteristics-such as membrane structures or metabolic pathways-making them susceptible to Curcumin.</s><s>Confirmed interactions exist for Serratia marcescens and Proteus mirabilis (PMID: 31180643 and PMID: 25914690), while Actinomyces oris is a novel prediction with similar features.</s></p><p><s>EGCG, the primary catechin in green tea, exhibits potent antioxidant and antimicrobial effects <ref type="bibr" target="#b59">[60]</ref>.</s><s>It synergizes with β-lactam antibiotics against multidrug-resistant Staphylococcus aureus by inhibiting β-lactamase <ref type="bibr" target="#b60">[61]</ref> and disrupts S. aureus growth, toxin production, and cell membranes via gene transcription changes <ref type="bibr" target="#b61">[62]</ref>.</s><s>In case studies, the model was first trained on all known and previously unseen associations between microbes and drugs, and then, the candidate microbes related to drugs were ranked in descending order based on the predicted scores.</s><s>During the training, drug-microbe</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p><s>Accurate microbe-drug association prediction is essential for drug development and precision medicine, yet existing methods struggle with complex biological graph topologies and data imbalance.</s><s>In this work, we developed an efficient computational model combining layeradaptive graph transformer with reciprocal distillation to extract global and local features, while avoiding explicit negative sampling for   robust learning from sparse data.</s><s>Extensive experiments demonstrated superior performance compared to state-of-the-art methods, and our model accurately predicts potential drug-related microbes and could contribute to early disease detection and precision medicine applications.</s></p><p><s>Future work will focus on two key directions.</s><s>First, incorporating physicochemical properties (molecular descriptors, drug solubility, and microbe metabolic profiles) will capture drug-microbe interaction mechanisms at the molecular level, improving predictions for novel drugs with limited experimental data.</s><s>Second, applying the model to large-scale biological networks will enable discovery of rare microbe-drug associations across diverse microbial ecosystems.</s><s>However, scaling to other biomedical tasks presents challenges including computational scalability for multi-million node networks, domain-specific feature engineering requirements, and maintaining model interpretability across heterogeneous biological data types.</s><s>These developments will advance microbiome-informed precision medicine.</s><s>Quanming Guo: Writingreview &amp; editing, Visualization, Software, Investigation, Data curation.</s><s>Shengli Song: Validation, Supervision, Resources, Methodology, Formal analysis, Conceptualization.</s><s>Yihan Wang: Visualization, Validation, Software, Investigation.</s><s>Jinde Cao: Resources, Methodology, Investigation.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>We declare that we have no conflict of interest.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Illustrative diagram of HGCRL, which includes heterogeneous graph and meta-path construction, topological structure feature encoder, meta-path-based semantic feature encoder, and association prediction.</s><s>The self-paced negative sampling is used to select informative negative samples to train the classifier.</s></p></div></figDesc><graphic coords="3,81.64,491.15,432.00,225.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>≥0</head></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc><div><p><s>×d , and b (k) 2 ∈ R 1×d are the layer-specific learnable parameters for the PFN.</s><s>The transformation function uses different parameters from layer to layer across different positions.</s><s>The output is processed with residual connection and layer normalization H (k)</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc><div><p><s>where ÃMDM = A MDM + I is the adjacency matrix with self-loops added, and DMDM is its corresponding diagonal degree matrix.</s><s>W m and b m are Y.Guo  et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3.</s><s>The AUC and AUPR scores of HGCRL on the MDAD, aBiofilm, and DrugVirus datasets.</s></p></div></figDesc><graphic coords="9,57.66,55.44,479.95,277.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. The impact of different components on the performance of the HGCRL model.</s></p></div></figDesc><graphic coords="10,81.64,299.56,432.00,426.67" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Y</head><figDesc><div><p><s>.Guo  et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Performance of HGCRL with different encoders on the MDAD, aBiofilm, and DrugVirus datasets.</s></p></div></figDesc><graphic coords="11,81.64,342.33,432.00,383.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Y</head><figDesc><div><p><s>.Guo  et al.</s><s>Knowledge-Based Systems 330 (2025) 114548</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Comparison of the focal and BCE loss under various imbalance ratios of positive and negative samples.</s></p></div></figDesc><graphic coords="13,57.66,244.73,479.95,148.61" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 7 .</head><label>7</label><figDesc><div><p><s>Fig. 7. Impact of the number of attention heads of HGCRL on microbe-drug association prediction.</s></p></div></figDesc><graphic coords="13,57.66,576.04,479.95,150.19" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><figDesc><div><p><s>Fig. 12(b) shows the UMAP visualization for EGCG, with tight clustering of Candida albicans, Vibrio vulnificus, Vibrio cholerae, and Serratia marcescens.</s><s>This spatial arrangement indicates shared vulnerabilities, potentially in cell membrane integrity or oxidative stress responses, based on the model's learned embeddings.</s><s>Literature supports interactions with Candida albicans and Vibrio cholerae (PMID: 26263544 and PMID: 2381042), while Vibrio vulnificus is a novel target with comparable characteristics.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Fig. 8 .</head><label>8</label><figDesc><div><p><s>Fig. 8. Impact of the weight λ ctr in RDM on the performance of HGCRL.</s></p></div></figDesc><graphic coords="14,57.66,576.04,479.95,150.19" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><head>Fig. 9 .</head><label>9</label><figDesc><div><p><s>Fig. 9. Parameter analysis of γ and α in the focal loss of HGCRL on the MDAD, aBiofilm, and DrugVirus datasets.</s></p></div></figDesc><graphic coords="15,57.66,55.44,479.95,148.03" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><head>Fig. 10 .</head><label>10</label><figDesc><div><p><s>Fig. 10.</s><s>Parameter analysis of RDM on the MDAD, aBiofilm, and DrugVirus datasets.</s></p></div></figDesc><graphic coords="15,57.66,241.73,479.95,141.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_15"><head>Fig. 11 .</head><label>11</label><figDesc><div><p><s>Fig. 11.</s><s>Parameter analysis of RDM on the MDAD, aBiofilm, and DrugVirus datasets.</s></p></div></figDesc><graphic coords="15,57.66,421.10,479.95,141.70" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_16"><head>Yanbu Guo :</head><label>Guo</label><figDesc><div><p><s>Writingreview &amp; editing, Writingoriginal draft, Methodology, Investigation, Data curation, Conceptualization.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_17"><head>Fig. 12 .</head><label>12</label><figDesc><div><p><s>Fig. 12. Case study validation of predicted drug-microbe associations using UMAP.</s></p></div></figDesc><graphic coords="16,135.67,55.40,324.00,539.42" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 1</head><label>1</label><figDesc><div><p><s>Performance comparison of HGCRL and baselines.</s><s>Note: The best results are marked in bold.</s></p></div></figDesc><table><row><cell>Ratios</cell><cell>Models</cell><cell>MDAD</cell><cell></cell><cell>aBiofilm</cell><cell></cell><cell>DrugVirus</cell><cell></cell></row><row><cell></cell><cell></cell><cell>AUC</cell><cell>AUPRC</cell><cell>AUC</cell><cell>AUPRC</cell><cell>AUC</cell><cell>AUPRC</cell></row><row><cell>1:1</cell><cell>SCSMDA</cell><cell>0.9598±0.0014</cell><cell>0.9469±0.0021</cell><cell>0.9651±0.0025</cell><cell>0.9434±0.0035</cell><cell>0.8821±0.0056</cell><cell>0.8617±0.0094</cell></row><row><cell></cell><cell>MDASAE</cell><cell>0.9633±0.0018</cell><cell>0.9647±0.0025</cell><cell>0.9670±0.0022</cell><cell>0.9681±0.0027</cell><cell>0.8558±0.0061</cell><cell>0.8383±0.0090</cell></row><row><cell></cell><cell>GARFMDA</cell><cell>0.9711±0.0015</cell><cell>0.9706±0.0022</cell><cell>0.9755±0.0025</cell><cell>0.9771±0.0030</cell><cell>0.8655±0.0054</cell><cell>0.8672±0.0060</cell></row><row><cell></cell><cell>OGNNMDA</cell><cell>0.9605±0.0020</cell><cell>0.9624±0.0021</cell><cell>0.9673±0.0012</cell><cell>0.9669±0.0009</cell><cell>0.8571±0.0074</cell><cell>0.8612±0.0075</cell></row><row><cell></cell><cell>GCNATMDA</cell><cell>0.9632±0.0043</cell><cell>0.9390±0.0051</cell><cell>0.9663±0.0035</cell><cell>0.9382±0.0045</cell><cell>0.8556±0.0102</cell><cell>0.8614±0.0116</cell></row><row><cell></cell><cell>NRGCNMDA</cell><cell>0.9494±0.0032</cell><cell>0.9325±0.0041</cell><cell>0.9422±0.0051</cell><cell>0.9259±0.0067</cell><cell>0.9278±0.0025</cell><cell>0.8993±0.0036</cell></row><row><cell></cell><cell>CLMT</cell><cell>0.9717±0.0014</cell><cell>0.9710±0.0023</cell><cell>0.9739±0.0023</cell><cell>0.9712±0.0011</cell><cell>0.9706±0.0013</cell><cell>0.9691±0.0013</cell></row><row><cell></cell><cell>KNDM</cell><cell>0.9723±0.0023</cell><cell>0.8693±0.0052</cell><cell>0.9731±0.0020</cell><cell>0.8672±0.0049</cell><cell>0.9037±0.0081</cell><cell>0.8553±0.0136</cell></row><row><cell></cell><cell>GTFKAN</cell><cell>0.9936±0.0034</cell><cell>0.9807±0.0028</cell><cell>0.9960±0.0034</cell><cell>0.9816±0.0028</cell><cell>0.9069±0.0078</cell><cell>0.8833±0.0072</cell></row><row><cell></cell><cell>HGCRL</cell><cell>0.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 2</head><label>2</label><figDesc><div><p><s>Performance of HGCRL variants with key LAGT components.</s></p></div></figDesc><table><row><cell>Y. Guo et al.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="2">Knowledge-Based Systems 330 (2025) 114548</cell></row><row><cell>Datasets</cell><cell>Variant</cell><cell>ACC</cell><cell>AUC</cell><cell>AUPRC</cell><cell>F1</cell><cell>MCC</cell></row><row><cell>MDAD</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>w/o Layer-Adaptive</cell><cell></cell><cell>0.8816±0.0084</cell><cell>0.9764±0.0050</cell><cell>0.9781±0.0045</cell><cell>0.9131±0.0083</cell><cell>0.8417±0.0110</cell></row><row><cell>w/o Pos. Encoding</cell><cell></cell><cell>0.8704±0.1130</cell><cell>0.9462±0.0856</cell><cell>0.9332±0.1055</cell><cell>0.8104±0.1453</cell><cell>0.6620±0.1762</cell></row><row><cell>Vanilla Attention</cell><cell></cell><cell>0.8828±0.1085</cell><cell>0.9615±0.0847</cell><cell>0.9683±0.0805</cell><cell>0.8812±0.1089</cell><cell>0.7817±0.1436</cell></row><row><cell>Full LAGT</cell><cell></cell><cell>0.9363±0.0026</cell><cell>0.9943±0.0010</cell><cell>0.9946±0.0009</cell><cell>0.9358±0.0024</cell><cell>0.8782±0.0043</cell></row><row><cell>aBiofilm</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>w/o Layer-Adaptive</cell><cell></cell><cell>0.9136±0.0981</cell><cell>0.9704±0.0720</cell><cell>0.9783±0.0551</cell><cell>0.9125±0.0989</cell><cell>0.8371±0.1307</cell></row><row><cell>w/o Pos. Encoding</cell><cell></cell><cell>0.8882±0.0803</cell><cell>0.9437±0.0904</cell><cell>0.9307±0.1380</cell><cell>0.8369±0.1223</cell><cell>0.7015±0.1559</cell></row><row><cell>Vanilla Attention</cell><cell></cell><cell>0.8625±0.2135</cell><cell>0.9378±0.1580</cell><cell>0.9545±0.1333</cell><cell>0.8616±0.2115</cell><cell>0.7366±0.3145</cell></row><row><cell>Full LAGT</cell><cell></cell><cell>0.9402±0.0021</cell><cell>0.9963±0.0011</cell><cell>0.9965±0.0009</cell><cell>0.9399±0.0021</cell><cell>0.8857±0.0041</cell></row><row><cell>DrugVirus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>w/o Layer-Adaptive</cell><cell></cell><cell>0.8897±0.0041</cell><cell>0.9593±0.0035</cell><cell>0.9623±0.0040</cell><cell>0.8864±0.0044</cell><cell>0.7863±0.0088</cell></row><row><cell>w/o Pos. Encoding</cell><cell></cell><cell>0.7752±0.0031</cell><cell>0.8689±0.0164</cell><cell>0.8468±0.0260</cell><cell>0.7553±0.0234</cell><cell>0.5567±0.0360</cell></row><row><cell>Vanilla Attention</cell><cell></cell><cell>0.9466±0.0054</cell><cell>0.9826±0.0013</cell><cell>0.9827±0.0026</cell><cell>0.9467±0.0055</cell><cell>0.8933±0.0109</cell></row><row><cell>Full LAGT</cell><cell></cell><cell>0.9512±0.0050</cell><cell>0.9854±0.0026</cell><cell>0.9862±0.0033</cell><cell>0.9512±0.0050</cell><cell>0.9025±0.0100</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 3</head><label>3</label><figDesc><div><p><s>Performance of different GNN encoders for meta-path-based semantic feature encoder.</s></p></div></figDesc><table><row><cell>Datasets</cell><cell>GNN</cell><cell>ACC</cell><cell>AUC</cell><cell>AUPRC</cell><cell>F1</cell><cell>MCC</cell></row><row><cell>MDAD</cell><cell>GCN</cell><cell>0.9363±0.0026</cell><cell>0.9943±0.0010</cell><cell>0.9946±0.0009</cell><cell>0.9358±0.0024</cell><cell>0.8782±0.0043</cell></row><row><cell></cell><cell>GAT</cell><cell>0.9347±0.0039</cell><cell>0.9924±0.0021</cell><cell>0.9931±0.0016</cell><cell>0.9346±0.0024</cell><cell>0.8758±0.0028</cell></row><row><cell></cell><cell>SAGE</cell><cell>0.9348±0.0044</cell><cell>0.9930±0.0006</cell><cell>0.9936±0.0003</cell><cell>0.9351±0.0044</cell><cell>0.8769±0.0078</cell></row><row><cell></cell><cell>GGC</cell><cell>0.9378±0.0032</cell><cell>0.9929±0.0017</cell><cell>0.9936±0.0016</cell><cell>0.9373±0.0018</cell><cell>0.8808±0.0010</cell></row><row><cell></cell><cell>LAGT</cell><cell>0.9319±0.0038</cell><cell>0.9931±0.0008</cell><cell>0.9936±0.0008</cell><cell>0.9312±0.0037</cell><cell>0.8697±0.0066</cell></row><row><cell>aBiofilm</cell><cell>GCN</cell><cell>0.9402±0.0021</cell><cell>0.9963±0.0011</cell><cell>0.9965±0.0009</cell><cell>0.9399±0.0021</cell><cell>0.8857±0.0041</cell></row><row><cell></cell><cell>GAT</cell><cell>0.9370±0.0029</cell><cell>0.9954±0.0011</cell><cell>0.9957±0.0013</cell><cell>0.9364±0.0029</cell><cell>0.8794±0.0039</cell></row><row><cell></cell><cell>SAGE</cell><cell>0.9379±0.0044</cell><cell>0.9952±0.0007</cell><cell>0.9955±0.0006</cell><cell>0.9374±0.0049</cell><cell>0.8811±0.0089</cell></row><row><cell></cell><cell>GGC</cell><cell>0.9379±0.0047</cell><cell>0.9947±0.0020</cell><cell>0.9950±0.0016</cell><cell>0.9375±0.0024</cell><cell>0.8811±0.0022</cell></row><row><cell></cell><cell>LAGT</cell><cell>0.9412±0.0052</cell><cell>0.9954±0.0009</cell><cell>0.9957±0.0008</cell><cell>0.9410±0.0054</cell><cell>0.8876±0.0099</cell></row><row><cell>DrugVirus</cell><cell>GCN</cell><cell>0.9512±0.0050</cell><cell>0.9854±0.0026</cell><cell>0.9862±0.0033</cell><cell>0.9512±0.0050</cell><cell>0.9025±0.0100</cell></row><row><cell></cell><cell>GAT</cell><cell>0.9431±0.0063</cell><cell>0.9835±0.0027</cell><cell>0.9839±0.0038</cell><cell>0.9429±0.0061</cell><cell>0.8859±0.0120</cell></row><row><cell></cell><cell>SAGE</cell><cell>0.9226±0.0146</cell><cell>0.9745±0.0036</cell><cell>0.9755±0.0051</cell><cell>0.9237±0.0139</cell><cell>0.8473±0.0185</cell></row><row><cell></cell><cell>GGC</cell><cell>0.9325±0.0081</cell><cell>0.9783±0.0042</cell><cell>0.9787±0.0049</cell><cell>0.9330±0.0051</cell><cell>0.8671±0.0064</cell></row><row><cell></cell><cell>LAGT</cell><cell>0.9208±0.0146</cell><cell>0.9744±0.0057</cell><cell>0.9754±0.0061</cell><cell>0.9194±0.0158</cell><cell>0.8397±0.0156</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p><s>The authors thank the editors and anonymous reviewers for constructive comments.</s><s>This work was supported by the <rs type="funder">National Natural Science Foundation of China</rs> (<rs type="grantNumber">62403437</rs>, <rs type="grantNumber">62573122，62576098</rs> and <rs type="grantNumber">62573176</rs>), the <rs type="funder">Project of Science and Technology in Henan Province</rs> (<rs type="grantNumber">252102211070</rs>, <rs type="grantNumber">252102211066</rs> and <rs type="grantNumber">252102211069</rs>), the <rs type="funder">Key Program of Higher Education of Henan Province</rs> (<rs type="grantNumber">25A120003</rs>) and the <rs type="funder">Key Research and Development Program of Shaanxi</rs> (<rs type="grantNumber">2024GX-YBXM545</rs>).</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_GVjwgZh">
+					<idno type="grant-number">62403437</idno>
+				</org>
+				<org type="funding" xml:id="_UFnWyrY">
+					<idno type="grant-number">62573122，62576098</idno>
+				</org>
+				<org type="funding" xml:id="_hKhHuTd">
+					<idno type="grant-number">62573176</idno>
+				</org>
+				<org type="funding" xml:id="_nVpGRvn">
+					<idno type="grant-number">252102211070</idno>
+				</org>
+				<org type="funding" xml:id="_747R6Jk">
+					<idno type="grant-number">252102211066</idno>
+				</org>
+				<org type="funding" xml:id="_96EW2bK">
+					<idno type="grant-number">252102211069</idno>
+				</org>
+				<org type="funding" xml:id="_utctTbA">
+					<idno type="grant-number">25A120003</idno>
+				</org>
+				<org type="funding" xml:id="_stX9h96">
+					<idno type="grant-number">2024GX-YBXM545</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p><s>Data will be made available on request.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0" />			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Neural networks-based framework for recognizing streaming patterns in magnetized Maxwell-Oldroyd-B blood blended with tetrahybrid nanoparticles and microbes over stenosis in an elastic artery</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Adhikari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eng. Appl. Artif. Intell</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page">109048</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">NRGCNMDA: microbe-drug association prediction based on residual graph convolutional networks and conditional random fields</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Interdiscip. Sci. Comput. Life Sci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="344" to="358" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Gut microbiota-based pharmacokinetic-pharmacodynamic study and molecular mechanism of specnuezhenide in the treatment of colorectal cancer targeting carboxylesterase</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Anal</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1024" to="1040" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Computational approaches for predicting drug-disease associations: a comprehensive review</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Guan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Yu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Comput. Sci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page">195909</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Association mining to identify microbe drug interactions based on heterogeneous network embedding representation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE J. Biomed. Health Inform</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="266" to="275" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Graph2MDA: a multi-modal variational graph embedding model for predicting microbe-drug associations</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1118" to="1125" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">GNAEMDA: microbe-drug associations prediction on graph normalized convolutional network</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Xie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE J. Biomed. Health Inform</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1635" to="1643" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Predicting microbe-drug associations with structure-enhanced contrastive learning and self-paced negative sampling strategy</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Guo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">634</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Ensembling graph attention networks for human microbe-drug association prediction</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Kwoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="779" to="786" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">GSAMDA: a computational model for predicting potential microbe-drug associations based on graph attention network and sparse autoencoder</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page">492</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Generalized matrix factorization based on weighted hypergraph learning for microbe-drug association prediction</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Biol. Med</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page">105503</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<monogr>
+		<title level="m" type="main">GACNNMDA: a computational model for predicting potential human microbe-drug associations based on graph attention network and CNN-based classifier</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<publisher>BMC Bioinform</publisher>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">35</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">AMCF-RDP: a self-attention-based multi-source and cascade framework for the identification of drug-protein relationships</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Divers</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="19" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">KNDM: a knowledge graph transformer and node category sensitive contrastive learning model for drug and microbe association prediction</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Xuan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="4714" to="4728" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">GTFKAN: a novel microbe-drug association prediction model based on Graph Transformer and Fourier Kolmogorov-Arnold Networks</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="page">169201</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Predicting gene expression from DNA sequence using deep learning models</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Barbadilla-Martínez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Klaassen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Van Steensel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>De Ridder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Genet</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="666" to="680" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Transformers and genome language models</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Consens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dufault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wainberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Forster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Karimzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Goodarzi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="346" to="362" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Deep effective k-mer representation learning for polyadenylation signal prediction via co-occurrence embedding</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Knowl. Based Syst</title>
+		<imprint>
+			<biblScope unit="volume">256</biblScope>
+			<biblScope unit="page">109887</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Deep dual dynamic gated convolutional model with interpretable pooling for genomic signal prediction</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cao</surname></persName>
+		</author>
+		<idno type="DOI">10.3724/2096-7004.di.2025.0051</idno>
+		<ptr target="https://doi.org/10.3724/2096-7004.di.2025.0051" />
+	</analytic>
+	<monogr>
+		<title level="j">Data Intell</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="21" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Learning spatiotemporal embedding with gated convolutional recurrent networks for translation initiation site prediction</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pattern Recognit</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page">109234</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Deep gate information bottleneck-based prediction model for complex disease-related micro-ribonucleic acids via heterogeneous biological networks</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eng. Appl. Artif. Intell</title>
+		<imprint>
+			<biblScope unit="volume">156</biblScope>
+			<biblScope unit="page">111222</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">ProGCL: rethinking hard negative mining in graph contrastive learning</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Z</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 39th International Conference on Machine Learning. Proceedings of Machine Learning Research</title>
+		<editor>
+			<persName><forename type="first">C</forename><surname>Kamalika</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Stefanie</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><surname>Le</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><surname>Csaba</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">N</forename><surname>Gang</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><surname>Sivan</surname></persName>
+		</editor>
+		<meeting>the 39th International Conference on Machine Learning. Machine Learning Research</meeting>
+		<imprint>
+			<publisher>PMLR</publisher>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="page" from="24332" to="24346" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Mhtan-dti: metapath-based hierarchical transformer and attention network for drug-target interaction prediction</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Cui</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">79</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Fang, GK BertDTA: a graph representation learning and semantic embedding-based framework for drug-target affinity prediction</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Biol. Med</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page">108376</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Heterogeneous sampled subgraph neural networks with knowledge distillation to enhance double-blind compound-protein interaction prediction</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Structure</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page">4</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">FedKD-CPI: combining the federated knowledge distillation technique to accomplish synergistic compound-protein interaction prediction</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Methods</title>
+		<imprint>
+			<biblScope unit="volume">234</biblScope>
+			<biblScope unit="page" from="275" to="283" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Microbe-drug association prediction model based on graph convolution and attention networks</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">22327</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">A novel microbe-drug association prediction model based on stacked autoencoder with multi-head attention mechanism</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">7396</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Predicting potential microbe-disease associations based on heterogeneous graph attention network and deep sparse autoencoder</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eng. Appl. Artif. Intell</title>
+		<imprint>
+			<biblScope unit="volume">147</biblScope>
+			<biblScope unit="page">110301</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Prediction of potential drug-microbe associations based on matrix factorization and a three-layer heterogeneous network</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhen-Jie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wen-Guang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Qu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hai-Bin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page">107857</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">OVED-rank: a ranking scheme to evaluate complex network spreaders&apos; influence through the concept of effective distance and orbital velocity</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ullah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F F</forename><surname>Mendes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Inf. Process. Manag</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page">104201</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Towards investigating influencers in complex social networks using electric potential concept from a centrality perspective</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ullah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">U</forename><surname>Din</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Mawuli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Inform. Fusion</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page">102439</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Adaptive heterogeneous graph reasoning for relational understanding in interconnected systems</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Qiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Supercomput</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page">112</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">MDAD: a special resource for microbe-drug associations</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Z</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ming</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Cell. Infect. Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">424</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">aBiofilm: a resource of anti-biofilm agents and their potential implications in targeting antibiotic drug resistance</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rajput</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Thakur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sharma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kumar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="894" to="D900" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Discovery and development of safe-in-man broad-spectrum antiviral agents</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">I</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ianevski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lysvand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vitkauskiene</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Oksenych</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bjørås</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Infect. Dis</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="268" to="276" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Metapath aggregated graph neural network for heterogeneous graph embedding</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Magnn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Web Conference</title>
+		<meeting>the Web Conference</meeting>
+		<imprint>
+			<date type="published" when="2020">2020. 2020</date>
+			<biblScope unit="page" from="2331" to="2341" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Demystifying oversmoothing in attentionbased graph neural networks</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ajorlou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jadbabaie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Neural Inf. Process. Syst</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="35084" to="35106" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<monogr>
+		<title level="m" type="main">Graph attention networks</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Veličković</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Cucurull</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Casanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Romero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bengio</surname></persName>
+		</author>
+		<idno>arXiv:171010903. 2017</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Inductive representation learning on large graphs</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hamilton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ying</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Leskovec</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Neural Inf. Process. Syst</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Measuring and relieving the oversmoothing problem for graph neural networks from the topological view</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Sun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the AAAI Conference on Artificial Intelligence</title>
+		<meeting>the AAAI Conference on Artificial Intelligence</meeting>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="page" from="3438" to="3445" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<monogr>
+		<title level="m" type="main">Graph neural networks exponentially lose expressive power for node classification</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Oono</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Suzuki</surname></persName>
+		</author>
+		<idno>arXiv:190510947</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<monogr>
+		<title level="m" type="main">Semi-supervised classification with graph convolutional networks</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">N</forename><surname>Kipf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Welling</surname></persName>
+		</author>
+		<idno>arXiv:160902907. 2016</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Exploring simple siamese representation learning</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>He</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition</title>
+		<meeting>the IEEE/CVF Conference on Computer Vision and Pattern Recognition</meeting>
+		<imprint>
+			<date type="published" when="2021">2021, 2021</date>
+			<biblScope unit="page" from="15750" to="15758" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<monogr>
+		<title level="m" type="main">How does simsiam avoid collapse without negative samples? a unified understanding with self-supervised contrastive learning</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Yoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">S</forename><surname>Kweon</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:2203.16262</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Mean teachers are better role models: weight-averaged consistency targets improve semi-supervised deep learning results</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tarvainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Valpola</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv. Neural Inf. Process. Syst</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Self-supervised generative-contrastive learning of multi-modal euclidean input for 3d shape latent representations: a dynamic switching approach</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Pfrommer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Beyerer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Multimed</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="8432" to="8441" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<monogr>
+		<title level="m" type="main">Self-supervised graph representation learning for neuronal morphologies</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Weis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hansel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lüddecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Ecker</surname></persName>
+		</author>
+		<idno>arXiv:211212482. 2021</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Large-scale representation learning on graphs via bootstrapping</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Thakoor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tallec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Azar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Azabou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Dyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Munos</surname></persName>
+		</author>
+		<idno>arXiv: 210206514. 2021</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<monogr>
+		<title level="m" type="main">VICReg: variance-invariance-covariance regularization for self-supervised learning</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bardes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ponce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lecun</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Focal loss for dense object detection</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">Y</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dollár</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition</title>
+		<meeting>the IEEE Conference on Computer Vision and Pattern Recognition</meeting>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="2980" to="2988" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Neighborhood topologyaware knowledge graph learning and microbial preference inferring for drugmicrobe association prediction</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cui</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="435" to="445" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Drug-target interaction prediction with collaborative contrastive learning and adaptive self-paced sampling strategy</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Biol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">216</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">A novel microbe-drug association prediction model based on graph attention networks and bilayer random forest</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page">78</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">OGNNMDA: a computational model for microbe-drug association prediction based on ordered message-passing graph neural networks</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Genet</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">1370013</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<monogr>
+		<title level="m" type="main">Gated graph sequence neural networks</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tarlow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brockschmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zemel</surname></persName>
+		</author>
+		<idno>arXiv:151105493. 2015</idno>
+		<imprint/>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Curcumin: biological, pharmaceutical, nutraceutical, and analytical aspects</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Kotha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Luthria</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Molecules</title>
+		<imprint>
+			<biblScope unit="page">24</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Inhibitory effect of natural compounds on quorum sensing system in Pseudomonas aeruginosa: a helpful promise for managing biofilm community</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shariati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Noei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Askarinia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Khoshbayan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Farahani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Chegini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">1350391</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Investigation of the antifungal effects of curcumin against nystatin-resistant Candida albicans</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hajifathali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lesan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lotfali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Salimi-Sabour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khatibi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dent. Res. J</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page">50</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Epigallocatechin Gallate: a review of its beneficial properties to prevent metabolic syndrome</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Legeay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rodier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Fillon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Faure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Clere</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="5443" to="5468" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Restoration of antibacterial activity of beta-lactams by epigallocatechin gallate against beta-lactamase-producing species depending on location of beta-lactamase</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">H</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Asano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">Q</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shimamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharm. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="735" to="740" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Effect of epigallocatechin gallate on gene expression of Staphylococcus aureus</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kitichalermkiat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Katsuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sonoda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Masuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Honjoh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Glob. Antimicrob. Resist</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="854" to="859" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

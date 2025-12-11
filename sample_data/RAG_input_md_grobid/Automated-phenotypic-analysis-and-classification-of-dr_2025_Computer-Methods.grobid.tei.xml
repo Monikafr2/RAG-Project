@@ -1,0 +1,1485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Automated phenotypic analysis and classification of drug-treated cardiomyocytes via synergized time-lapse holographic imaging and deep learning</title>
+				<funder ref="#_wZJj5FF">
+					<orgName type="full">Korea government (MSIT)</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Research Foundation of Korea</orgName>
+					<orgName type="abbreviated">NRF</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-04">4 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Ezat</forename><surname>Ahmadzadeh</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Robotics &amp; Mechatronics Engineering</orgName>
+								<orgName type="department" key="dep2">Daegu Gyeongbuk Institute of Science &amp; Technology (DGIST)</orgName>
+								<address>
+									<addrLine>333 Techno Jungang-daero Hyeonpung-myeon, Dalseong-gun</addrLine>
+									<postCode>42988</postCode>
+									<settlement>Daegu</settlement>
+									<country key="KR">South Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Seonghwan</forename><surname>Park</surname></persName>
+							<idno type="ORCID">0000-0002-6622-8484</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Robotics &amp; Mechatronics Engineering</orgName>
+								<orgName type="department" key="dep2">Daegu Gyeongbuk Institute of Science &amp; Technology (DGIST)</orgName>
+								<address>
+									<addrLine>333 Techno Jungang-daero Hyeonpung-myeon, Dalseong-gun</addrLine>
+									<postCode>42988</postCode>
+									<settlement>Daegu</settlement>
+									<country key="KR">South Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Youhyun</forename><surname>Kim</surname></persName>
+							<idno type="ORCID">0000-0003-2834-0499</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Robotics &amp; Mechatronics Engineering</orgName>
+								<orgName type="department" key="dep2">Daegu Gyeongbuk Institute of Science &amp; Technology (DGIST)</orgName>
+								<address>
+									<addrLine>333 Techno Jungang-daero Hyeonpung-myeon, Dalseong-gun</addrLine>
+									<postCode>42988</postCode>
+									<settlement>Daegu</settlement>
+									<country key="KR">South Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Inkyu</forename><surname>Moon</surname></persName>
+							<email>inkyu.moon@dgist.ac.kr</email>
+							<idno type="ORCID">0000-0003-0882-8585</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Robotics &amp; Mechatronics Engineering</orgName>
+								<orgName type="department" key="dep2">Daegu Gyeongbuk Institute of Science &amp; Technology (DGIST)</orgName>
+								<address>
+									<addrLine>333 Techno Jungang-daero Hyeonpung-myeon, Dalseong-gun</addrLine>
+									<postCode>42988</postCode>
+									<settlement>Daegu</settlement>
+									<country key="KR">South Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Automated phenotypic analysis and classification of drug-treated cardiomyocytes via synergized time-lapse holographic imaging and deep learning</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Computer Methods and Programs in Biomedicine</title>
+						<title level="j" type="abbrev">Computer Methods and Programs in Biomedicine</title>
+						<idno type="ISSN">0169-2607</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">269</biblScope>
+							<biblScope unit="page">108890</biblScope>
+							<date type="published" when="2025-06-04">4 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">76AF120683B1940EBEF02DC558EB1442</idno>
+					<idno type="DOI">10.1016/j.cmpb.2025.108890</idno>
+					<note type="submission">Received 6 May 2023; Received in revised form 23 January 2025; Accepted 1 June 2025 Computer Methods and Programs in Biomedicine 269 (2025) 108890</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Time-lapse holographic biosensors Deep learning-based cardiomyocytes analysis Cardiac cell classification Cardiotoxicity screening Precision medicine systems</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Background and Objective: Predicting cardiovascular risk is critical for the therapy and control of cardiovascular illnesses.</s><s>This work studies screening the toxicity of three drugs, (E-4031, isoprenaline, and sertindole) with various concentrations using tracking of the single cardiac cell's contractile motion to explore the drug concentration impact on single cell contractile dynamics and automated classification based on cells motion behavior using deep transfer learning and different machine learning based methods.</s><s>Methods: We developed an integrated platform for automated dynamic analysis and classification of humaninduced pluripotent stem cell-derived cardiomyocytes (CM) at the single-cell level that uses a combination of holographic image-based tracking and deep learning.</s><s>For in-depth investigation and automated classification of CMs, first, we accurately extracted a single CM's dry mass using time-lapse holographic imaging and a deep fully convolutional network.</s><s>Afterward, we applied the Farneback optical flow method to track the cell's contractile motion frame by frame through the extracted single CMs with single-pixel displacement detection.</s><s>Following this, a computational algorithm was developed to further characterize the single CM's functional behaviors, and several beating activities-related parameters were calculated.</s><s>The average result of the population for every measured parameter was compared to the control condition using an unpaired student t-test.</s><s>Finally, we proposed a fine-tuned deep transfer learning-based model for automated cell classification based on the compound's mode of action from the single-cell motion waveform and compared the result to feature-based single-cell classification using different machine learning approaches.</s><s>We also provided reliable synchronization analysis of drug-treated CMs owing to cellular analysis at the single-cell level.</s><s>Results: Cardiomyocytes responded to isoprenaline by speeding up their action potentials, increasing the frequency of their beats.</s><s>The action potential speed was reduced and the resting time was lengthened in the presence of E-4031 and sertindole lowering the beat frequency.</s><s>Performance analysis of the deep transfer learning-based model was carried out using several well-known evaluation metrics.</s><s>A performance analysis shows the proposed model achieved 98.8 % classification accuracy.</s><s>Conclusions: Our implementation allowed precise single drug-treated CM motion tracking and in-depth investigation and automated classification of CMs via synergized time-lapse holographic imaging and deep learning.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Digital holographic microscopy (DHM) can provide accurate quantitative visualization of human cardiomyocytes derived from humaninduced pluripotent stem cell (hiPSC) dynamics, which are transparent or semi-transparent microscopic objects <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref>.</s><s>As a result, significantly valuable information regarding cell dynamics of dry mass redistribution can be obtained in a label-free manner <ref type="bibr" target="#b8">[9]</ref>.</s><s>Human cardiomyocyte cells pump blood to the entire body with synchronized beating activity <ref type="bibr" target="#b9">[10]</ref>.</s><s>HiPSC technology was shown to be an alternative model for in vitro cardiotoxicity screening in new-compound human disease modeling, cardiotoxicity testing, and therapy in vitro <ref type="bibr" target="#b10">[11,</ref><ref type="bibr" target="#b11">12]</ref>.</s><s>Drugs that cause cardiac arrhythmia cause alterations in CM physiological behaviors (dry mass redistribution), such as changes in contraction-relaxation motion-speed, beating frequency, contraction period, relaxation period, and motion patterns.</s><s>Therefore, high-throughput preclinical cardio-safety assessment methods for CM characterization in cardiotoxic screening are in crucial demand.</s><s>Many authors have reported methods for CM characterization, including patch clamping <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b13">14]</ref>, calcium imaging <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16]</ref>, and image processing-based contraction-relaxation studies <ref type="bibr" target="#b16">[17,</ref><ref type="bibr" target="#b17">18]</ref>.</s><s>All the above-mentioned methods require expensive equipment or specific expertise, which demonstrates the shortcomings in simplified methods for CM motion characterization at the single-cell level analysis.</s></p><p><s>Optical flow-based real-time motion characterization offers low-cost and high-throughput methods capable of monitoring CM contractile activity without physical contact, which maintains the sample's paradigm <ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref>.</s><s>The Farneback dense optical flow method performs tracking by measuring the displacement of each pixel in an image suitable for CM contractile kinetic analysis at the single-cell level.</s><s>However, accurate CM's dry mass extraction from the quantitative phase images (QPIs) is a challenging task due to the variations in shape, size, orientation, and lack of special geometry.</s><s>A fully convolutional network (FCN) is a promising tool for single-CM dry mass extraction from QPIs using the pixel classification technique <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref>.</s><s>In a recent study, we reported an FCN-based method to extract the nucleus parts from QPIs for single-CM functional behavior characterization based on simple image processing <ref type="bibr" target="#b28">[29]</ref>.</s></p><p><s>In the current study, we present a highly accurate and fully automated method for characterizing single-CM kinetics by combining optical flow and deep learning-based phase image segmentation.</s><s>The dry mass of seven single CMs was automatically extracted under control and drug-treated conditions using the FCN model.</s><s>Afterward, the Farneback optical flow method with single-pixel displacement detection was applied to monitor the dynamic, rhythmic beating patterns, and a contractile motion waveform was generated.</s><s>Following this, a computational algorithm was implemented to characterize the contractile motion of single cardiomyocytes from the motion waveform signal, and multiple parameters related to the periodicity of the CM beating activity profile were measured such as contraction motion-speed, relaxation motion-speed, contraction period, relaxation period, and resting period, and their standard deviations.</s><s>We demonstrated the robustness of the proposed algorithms by comparison with other optical flow methods for CM motion tracking and analysis.</s><s>In addition, the extracted features were used for feature-based single-cell classification using machine learning approaches.</s><s>Furthermore, we screened the toxicity of three drugs, (E-4031, isoprenaline, and sertindole) with various concentrations at the single-cell level.</s><s>Our results demonstrated that the E-4031 compound reduces the contraction-relaxation motion-speed, compared to the control, while isoprenaline increases the contraction-relaxation motion-speed.</s><s>Sertindole causes an increase in contraction motion-speed while the relaxation motion-speed is reduced, compared to the control.</s><s>We also provided reliable synchronization analysis of drugtreated CMs owing to cellular analysis at the single-cell level.</s><s>Finally, we propose a fine-tuned deep transfer learning-based model for automated drug type classification from the single-cell motion waveform.</s><s>A performance analysis shows the proposed model achieved 98.8 % classification accuracy based on the drug mode of action from single cells motion waveform.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Material and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Digital holographic imaging</head><p><s>Off-axis digital holographic microscopy (DHM) was employed to produce CMs' phase images.</s><s>Steps of cardiac cell imaging using an offaxis DHM are shown in the Supplementary Figure S1 <ref type="bibr" target="#b29">[30,</ref><ref type="bibr" target="#b30">31]</ref>.</s><s>In Supplementary Section 1, we go through how holographic image is created in further depth.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Cardiomyocyte cell preparation</head><p><s>Human-induced pluripotent stem cell-derived CMs (iCell cardiomyocytes, CMC-100-010-001) obtained from Cellular Dynamics Int. (Madison, WI) were cultured and grown according to the manufacturer's instructions for 14 days before recording a hologram of CMs.</s><s>Measurements were acquired in a Chamlide WP incubator system with a 96-well plate (LCI, South Korea) set at 37 • /5 % CO 2 with high humidity.</s><s>Cardiomyocyte images were obtained using a Leica 20 × /0.4 NA objective.</s><s>The QPIs of cardiomyocytes were acquired at a 50 Hz sampling frequency for 30 s.</s><s>For the control condition, a sequence of QPIs was recorded before treatment.</s><s>Following this, the drugs were added at different concentrations in individual wells.</s><s>Experiments were conducted in triplicate (three separate wells with one 330 × 330 µm field acquired per well containing about 50 cells).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Cardiac cell fixation</head><p><s>Cardiomyocytes were fixed in a 4 % formalin solution (Sigma-Aldrich) and incubated at room temperature for 15 min (RT).</s><s>Following that, cells were washed three times with phosphate-buffered saline (PBS) for 10 min at room temperature.</s><s>Before and after cell fixation, 1500 pictures were taken at a sampling frequency of 50 Hz.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Preprocessing</head><p><s>The median filter is a widely used method to remove noise from an image or signal.</s><s>In this experiment, we applied a 3D median filter with a window size of 2 × 2 × 2 for noise reduction.</s><s>This specific window size was chosen based on the previous works <ref type="bibr" target="#b23">[24,</ref><ref type="bibr" target="#b31">32]</ref>, which proposed it as a practical approach for the automated quantification of drug-treated cardiomyocytes.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Cardiac cell-motion tracking with farneback optical flow</head><p><s>The Farneback method uses polynomial expansion in multiresolution levels for displacement estimation.</s><s>In the first step, the algorithm generates multi-resolution levels from the original image using Gaussian pyramids, where each level has a lower resolution than the previous level.</s><s>The tracking process starts with the lowest resolution and continues to the highest resolution.</s><s>Consequently, the displacement of two local patches in consecutive image frames is calculated using the following equation <ref type="bibr" target="#b32">[33]</ref>:</s></p><formula xml:id="formula_0">I(x) ≈ x T Ax + b T x + c,<label>(1)</label></formula><p><s>where A stands for symmetric matrix, b is a vector, and c is a scalar.</s><s>The vector x is a 2 × 1 vector.</s><s>The first neighborhood is approximated with the following equation:</s></p><formula xml:id="formula_1">I 1 (x) = x T A 1 x + b 1 T x + c. (<label>2</label></formula><formula xml:id="formula_2">)</formula><p><s>The displacement of the neighborhood is considered via vector d.</s><s>The new neighborhood, affected by displacement d, is calculated as follows:</s></p><formula xml:id="formula_3">I 2 (x) = I 1 (x -d) = (x -d) T A 1 (x -d) + b T 1 (x -d) + c 1 = x T A 1 x + (b 1 -2A 1 d) T x + d T A 1 d -b T 1 d + c 1 = x T A 2 x + b T 2 x + c 2 . (<label>3</label></formula><formula xml:id="formula_4">)</formula><p><s>Using different coefficients from two polynomials, I 2 (x) and</s></p><formula xml:id="formula_5">I 1 (x-d), gives A 2 =A 1 , b 2 =b 1 -2A 1 d, and c 2 =d T A 1 d-b 1 T d+c 1 . The displacement,</formula><p><s>d, which is used to approximate the optical flow, is obtained with the following equation:</s></p><formula xml:id="formula_6">d = - 1 2 A -1 1 (b 2 -b 1 ).<label>(4)</label></formula><p><s>Tracking initializes from the lowest resolution level and finishes at the highest.</s><s>The detected tracking points at each level are considered the starting point for the next level.</s><s>By using multi-resolution-level tracking, a large displacement can be detected (see Supplementary Fig. <ref type="figure" target="#fig_1">S2</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Single-CM dry mass extraction using a fully convolutional network</head><p><s>The extraction of dry mass is critical for accurate, label-free quantification of cardiomyocyte physiological behaviors.</s><s>Dry mass serves as a surrogate marker for understanding cellular health and activity, as it reflects the redistribution of intracellular components during contraction and relaxation.</s><s>This parameter provides unique insights into CM motion dynamics and mass redistribution, which are not accessible through conventional imaging or electrophysiological methods.</s><s>By isolating the dry mass, we ensure precise single-cell level analysis, enabling reliable measurements of contractile behavior under drugtreated and control conditions.</s><s>To achieve this, we utilized a fully convolutional network for dry mass extraction from quantitative phase images.</s><s>The extracted dry mass was then integrated into the workflow to assess motion characteristics of single CMs.</s></p><p><s>Convolutional neural network (CNN) mainly consists of the following elements: 1) a set of learnable filters to extract local features; 2) a nonlinear function as an activation function; 3) a max-pooling layer that aggregates the local feature specification to reduce data dimensions.</s><s>Details of the proposed FCN structure's elements were explained in our previous study <ref type="bibr" target="#b28">[29]</ref>.</s><s>For better network performance in cardiac image feature extraction, we used parallel multi-pathway feature concatenation (see Fig. <ref type="figure" target="#fig_0">1(b)</ref>).</s><s>In this technique, different feature maps extracted by various kernel sizes are concatenated.</s><s>We propose using different kernel sizes in different pathways in parallel (1 × 1, 3 × 3, and 5 × 5) to concatenate different feature types, followed by batch normalization (BN) and a rectified linear unit (ReLU).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Workflow and cardiomyocyte contractile response parameter assessment</head><p><s>We extracted seven single CMs from different parts of a whole-slide QPI from multiple CMs.</s><s>See Fig. <ref type="figure" target="#fig_0">1(a)</ref>.</s><s>The QPIs with multiple CMs had a resolution of 800 × 800 pixels (224 µm).</s><s>The motion waveform was generated from a CM's motion-speed calculation during spontaneous contraction-relaxation beating activity by using the following equation:</s></p><formula xml:id="formula_7">Speed μm/s = ⃒ ⃒ ⃒ ⃒ Displacement Time ⃒ ⃒ ⃒ ⃒ = ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ̅ (dx) 2 + (dy) 2 √ Time ,<label>(5)</label></formula><p><s>where dx and dy are displacements in x and y directions estimated by the Farneback algorithm, representing CM motion in the x and y directions, and time was considered to be the time between two consecutive image frames <ref type="bibr" target="#b23">[24]</ref>.</s><s>Afterward, we extracted several parameters related to the contractile motion profile including maximum contraction speed, beating period, contraction period, relaxation period, maximum relaxation speed, and resting period.</s><s>The overall structure of the FCN model is shown in Fig. <ref type="figure" target="#fig_0">1</ref>(b).</s><s>Afterward, the optical flow method was applied to a single CM image sequence, and contractile motion-speed was calculated as shown in Fig. <ref type="figure" target="#fig_0">1(c</ref>).</s><s>While a cell is in spontaneous contraction-relaxation, the motion vectors overlaid on the image of a single cell indicate the opposite direction (see Figs. <ref type="bibr">1(d)</ref> and (e)).</s><s>After one beating cycle (contraction-relaxation) the cell enters the resting state in which the motion vectors show no direction.</s><s>See Fig. <ref type="figure" target="#fig_0">1(f</ref>).</s><s>The overall beating activity profile obtained using motion-speed calculation is shown in Fig. <ref type="figure" target="#fig_0">1</ref>(g).</s><s>Finally, to demonstrate the robustness and accuracy of the single-CM motion tracking approach, we propose a fine-tuned GoogLe-Net for automated drug type identification from the single-cell motion waveform shown in Fig. <ref type="figure" target="#fig_0">1(h</ref>).</s><s>The inset shows details of the multiple parameters calculated from the beating activity Fig. <ref type="figure" target="#fig_0">1(i)</ref>.</s></p><p><s>It is crucial to use multiple parameters to evaluate the effects of compounds for precise capturing of the irregularity and dynamics of the beating profile.</s><s>Fig. <ref type="figure" target="#fig_0">1</ref>(i) shows a motion waveform of a single CM (generated from the motion-speed calculation), which consists of a sequence of positive peaks for contraction-relaxation, and the contractile motion waveform is quantified through contraction-relaxation peak identification <ref type="bibr" target="#b33">[34]</ref>.</s><s>Different methods have been proposed to find the QRS complex <ref type="bibr" target="#b19">[20,</ref><ref type="bibr" target="#b34">35,</ref><ref type="bibr" target="#b35">36]</ref>.</s><s>Details on accurate peak detection, along with the auxiliary points, were described in our previous study <ref type="bibr" target="#b28">(Ahmadzadeh et al., 2020)</ref>.</s><s>For data analysis, the mean and standard deviation (SD) of the related parameters are calculated.</s><s>The extracted beating activity-related parameters and the corresponding descriptions are explained as follows.</s><s>1) Maximum contraction speed (see #1 in Fig. <ref type="figure" target="#fig_0">1</ref> (i)): The average amplitude of contraction peaks; 2) Beating period (see #2 in Fig. <ref type="figure" target="#fig_0">1</ref>(i)): The time between two adjacent contraction peaks; 3) Contraction period (see #3 in Fig. <ref type="figure" target="#fig_0">1</ref>(i)): The average time between the start-of-contraction and end-of-contraction points; 4) Relaxation period (see #4 in Fig. <ref type="figure" target="#fig_0">1</ref>(i)): The average time between start-of-relaxation and the end-of-relaxation; 5) Maximum relaxation speed (see #5 in Fig. <ref type="figure" target="#fig_0">1</ref></s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>(i)):</head><p><s>The average amplitude of relaxation peaks; 6) Resting period (see #6 in Fig. <ref type="figure" target="#fig_0">1</ref> (Inset)) The average time between end-of-relaxation and the next start-of-contraction</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.8.">Statistical analysis</head><p><s>An unpaired Student's t-test was used to compare the average results of the population for each measured parameter between control and drug-treated conditions.</s><s>This test was chosen to determine the statistical significance of differences in means between these independent groups.</s><s>Data are presented as mean ± standard deviation (SD), and significance levels were reported as follows: (*P &lt; 0.05), (**P &lt; 0.01), (***P &lt; 0.001), (****P &lt; 0.0001).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Whole-slide quantitative phase image (QPI) analysis</head><p><s>We first tested a compound's effect on beat rate frequency changes in the waveforms, comparing control conditions and treated conditions.</s><s>The beat rate frequency changes were observed in the contractile motion patterns of the whole-slide QPIs of multiple hiPSCs compared to the control condition depending on the compound's mechanism of action.</s><s>The drug effect on the motion waveform manifests itself by changing the beat rate as a direct consequence (see Supplementary Figs.</s><s>S3, S4, S5, S6, and S7).</s><s>The cardiomyocytes responded to isoprenaline with action potential shortening after increases in the drug concentration, thus increasing the beating frequency.</s><s>A high concentration (500 nM) of isoprenaline markedly increased the beat rate.</s><s>High concentrations of E-4031 and sertindole similarly demonstrated a reduction in beating frequency where 500 µM of E-4031 and 200 nM of sertindole significantly reduced beating frequency.</s><s>We quantified three whole-slide QPIs from multiple cardiomyocyte samples under control conditions as a representative of all control conditions, and the corresponding quantification parameters are in Supplementary Table <ref type="table">1</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Drug effects on contractile motion-speed</head><p><s>We carried out a comparison of contraction motion-speed before and after treatment with a drug.</s><s>However, the additional parameters were also evaluated to precisely determine the effects of the drugs.</s><s>We evaluated sertindole, E-4031(HERG channel blocker), and isoprenaline effects on CM motion-speed along with other critical parameters.</s><s>Sertindole is the second generation of antipsychotic phenylindolederived medication compounds that function as an antagonist in a portion of receptor systems <ref type="bibr" target="#b36">[37]</ref>.</s><s>The sertindole effect was manifested in prolonged repolarization as a direct consequence.</s><s>Afterward, we investigated the effect of E-4031 on a CM's motion waveform.</s><s>Treatment of cardiac cells with E-4031 significantly slowed the heart rate and attenuated the loss of intracellular K + in cardiac cells <ref type="bibr" target="#b37">[38]</ref>.</s><s>A comparison of the critical parameters under control and drug-treated conditions in the presence of 500 µM of E-4031 showed the contraction period slightly decreased along with prolongation in the relaxation period.</s><s>The corresponding beating period and resting period were significantly increased, and thus, the beat rate declined.</s><s>Finally, we carried out a similar experiment to evaluate the effects of isoprenaline.</s><s>The isoprenaline compound is a beta-1 and beta-2 adrenergic receptor agonist that exerts its effects through a G-alpha stimulatory second messenger system <ref type="bibr" target="#b38">[39]</ref>.</s><s>The isoprenaline compound increased the beat rate frequency while decreasing the overall duration of each beat.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Quantification at the single-cell level</head><p><s>First, we extracted single CMs using the FCN model, and motion waveforms were generated using the optical flow method.</s><s>Secondly, the computational algorithm was applied to extract several quantification parameters for every single cell, and a population average was computed for control and drug-treated conditions to represent the motion characteristics in response to each drug concentration.</s><s>For dry-mass extraction, a total of seven cells were analyzed to ensure a balanced comparison across different drug treatment conditions.</s><s>In this analysis, a comparable number of samples were selected for each drug concentration, which resulted in the use of a smaller number of control cells.</s><s>This approach allowed for meaningful cross-condition comparisons while minimizing variability introduced by differences in sample sizes.</s><s>Since our current analysis captures the drug effects on a discrete population of individual cells, it is plausible that differences in contractile motion-speed were observed after averaging the population.</s><s>Since our analyses are at the single-cell level, they can provide reliable synchronization analysis (see Supplementary Fig. <ref type="figure">S8</ref>, <ref type="figure">S9</ref>).</s><s>GraphPad Prism 8 (GraphPad Software, Inc) was used to conduct statistical analysis to detect significant differences between groups for other critical parameters.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.1.">Effects of sertindole treatment</head><p><s>The sertindole effect manifested itself in CMs, showing prolonged repolarization as a direct consequence.</s><s>Fig. <ref type="figure" target="#fig_2">3</ref> illustrates the quantification of different parameters per cell.</s><s>Fig. <ref type="figure" target="#fig_1">2</ref>(a) shows the contractile motion-speed of the whole-slide QPI in response to 200 nM of sertindole (the single beat is shown) and corresponding quantification results.</s><s>Fig. <ref type="figure" target="#fig_1">2</ref>(a) of the bar chart shows quantification results for whole-slide QPI in response to 200 nM of sertindole compared to the control condition.</s><s>The whole-slide QPI in response to 200 nM of sertindole demonstrated contraction upstroke motion-speed increased, whereas relaxation motion-speed decreased, compared to the control.</s><s>Also, alteration of critical parameters was observed, including prolongation in the relaxation period, beating period, and resting period.</s><s>Fig. <ref type="figure" target="#fig_1">2(c</ref>) shows singlecell population analysis in drug-treated versus control conditions.</s><s>As one can see from Fig. <ref type="figure" target="#fig_1">2(c</ref>), sertindole treatment exhibited a significant prolongation in resting time.</s><s>Fig. <ref type="figure" target="#fig_1">2(d</ref>) demonstrates a population average of extracted single cells.</s><s>In Fig. <ref type="figure" target="#fig_1">2(d)</ref>, sertindole did not significantly change the contraction period, whereas the resting period and beating intervals were significantly prolonged.</s><s>There was variation in contractile motion-speed between individual single cells, while a decreasing trend was observed when averaging the population for relaxation motion-speed.</s><s>The differences in the other critical parameters were evaluated with an unpaired t-test.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.2.">Effects of isoprenaline treatment</head><p><s>Isoprenaline, increased the beat rate frequency while decreasing the overall duration of each beat.</s><s>Fig. <ref type="figure" target="#fig_2">3(a)</ref> shows the contractile motion waveform of the whole-slide QPI of the hiPSC in control versus drugtreated conditions in response to 500 nM isoprenaline (the single beat is shown) and the corresponding quantification results are shown in Fig. <ref type="figure" target="#fig_2">3(b</ref>).</s><s>As seen in Fig. <ref type="figure" target="#fig_2">3</ref>(a), contraction-relaxation motion-speed increased, compared to the control condition, in response to 500 nM of isoprenaline.</s><s>Fig. <ref type="figure" target="#fig_2">3(c</ref>) shows single-cell population analysis in drugtreated versus control conditions.</s><s>Fig. <ref type="figure" target="#fig_2">3(d</ref>) demonstrates a population average of extracted single cells.</s><s>Fig. <ref type="figure" target="#fig_2">3</ref> shows the contractile motion of individual single cells and the average population under control and drug-treated conditions and in the presence of different concentrations of isoprenaline along with corresponding quantification results.</s><s>The differences in the other critical parameters were evaluated with an unpaired t-test.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.3.">Effects of E-4031 treatment</head><p><s>E-4031 decreased contraction and relaxation motion-speed and prolonged the resting period in hiPSCs (depending on the concentration level), which is in line with our previous study (see Fig. <ref type="figure" target="#fig_3">4</ref>).</s><s>Fig. <ref type="figure" target="#fig_3">4(a)</ref> shows the contractile motion waveform of the whole-slide QPI of the hiPSC in control versus drug-treated conditions in response to 500 nM E-4031 (the single beat is shown) and the corresponding quantification results, which are shown in Fig. <ref type="figure" target="#fig_3">4(b)</ref>.</s><s>Fig. <ref type="figure" target="#fig_3">4</ref>(a) shows the contractile motion in a whole-slide QPI of an hiPSC under control and drug-treated conditions in response to 500 µM of E-4031 contraction-relaxation motion-speed declined.</s><s>However, the degree of change in beating frequency varied significantly between different levels of drug concentration.</s><s>Fig. <ref type="figure" target="#fig_3">4</ref>(c) shows single-cell population analysis in drug-treated versus control conditions where single cells are individually investigated.</s><s>Fig. <ref type="figure" target="#fig_3">4(d)</ref> shows the contractile motion of individual single cells and the average population under control and drug-treated conditions and in the presence of different concentrations of E-4031.</s><s>The differences in the other critical parameters were evaluated with an unpaired ttest.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.4.">Verification of the proposed cardiac cells motion tracking method</head><p><s>The procedure was validated by comparing the speed of fixed cardiomyocytes to living cardiomyocytes (See Fig. <ref type="figure" target="#fig_4">5(a)</ref>).</s><s>The amplitude of fixed cell speed swings about zero.</s><s>The amplitude is substantially less than the contraction-relaxation peaks and similar to the resting state amplitude (see Supplementary Video 5).</s><s>In addition, the proposed Farneback optical flow was compared against commonly used Lucas-Kanade <ref type="bibr" target="#b39">[40]</ref> and Horn-Schunck <ref type="bibr" target="#b40">[41]</ref>.</s><s>optical flow methods for CM motion tracking.</s><s>The experimental results demonstrated the proposed dense optical flow method can efficiently track the tiny motion of cardiac cells and extract the beating profile of cardiac cells while other optical flow-based models failed to show this result (see Fig. <ref type="figure" target="#fig_4">5(b)</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.5.">Feature-based cardiac cell classification using machine learning approaches</head><p><s>We utilized different machine-learning approaches for feature-based drug type categorization using characteristics collected from the motion wave of single cardiac cells.</s><s>There were 161 single cells utilized in total for machine learning-based categorization.</s><s>In the control condition, there are 11 single cells, 48 single cells for E-4031, 52 single cells for isoprenaline, and 50 single cells for the Sertindole medication.</s><s>The smaller number of control single cells reflects the primary focus of this study on analyzing drug-induced changes.</s><s>The control condition served as a baseline to compare the effects of the drugs, and the available control dataset was sufficient to establish reliable baseline parameters for statistical comparisons.</s><s>Resource constraints, including the time and cost of generating control datasets, also contributed to this imbalance.</s><s>To ensure a comprehensive evaluation of the model's performance and avoid potential bias due to small test set sizes, we adopted a 5-fold crossvalidation approach for both machine learning and deep learning techniques.</s><s>In this approach, the dataset was systematically divided into five equal parts, with each subset used as a test set once while the remaining subsets were used for training.</s><s>This procedure ensures that the entire dataset is used effectively for both training and testing at different stages, with an effective split of 80 % for training and 20 % for   testing in each iteration.</s><s>To maintain proportional representation of all classes, stratified sampling was used, ensuring that each class's distribution was preserved in both training and test sets.</s><s>The same training/ test set division was consistently applied across all methods for a fair comparison of their performance.</s><s>The data obtained from each single cell was assigned exclusively to either the training or test set to ensure that the two sets remained independent.</s></p><p><s>First, we used t-SNE to decrease the feature dimension to three features (3 components).</s><s>Fig. <ref type="figure" target="#fig_4">5(c</ref>) graphically depicts the original data distribution in 3D feature space, demonstrating that using the 3 components would result in complex and overlapped data distribution, which is challenging for feature-based classification using machine learning approaches.</s><s>In this experiment, we used the seven primary characteristics collected from each cell, including (contraction-period, relaxation-period, contraction speed, relaxation speed, beating rate, beating intervals, and resting period).</s><s>We utilized different machinelearning approaches, including the artificial neural network (ANN) <ref type="bibr" target="#b41">[42]</ref>, the support vector machine (SVM) <ref type="bibr" target="#b42">[43]</ref>, and the K-nearest neighbor (KNN) <ref type="bibr" target="#b43">[44]</ref>.</s><s>The suggested ANN model had three layers: an input layer, a hidden layer, and an output layer.</s><s>The input layer consisted of seven neurons corresponding to the extracted seven features.</s><s>The hidden layer also contained seven neurons, with a Rectified Linear Unit (ReLU) activation function applied to introduce non-linearity and improve model learning capability.</s><s>The output layer comprised four neurons representing the number of classes.</s><s>This architecture was chosen based on the complexity of the dataset and the need to achieve a balance between computational efficiency and classification performance.</s><s>For the SVM model, we employed a kernel-based template using a one-vs-one coding design for multi-class classification.</s><s>Kernel-based learning was applied with the kernel scale set to auto, allowing the model to optimize feature scaling.</s><s>Regularization parameter was set to auto, enabling the model to automatically balance margin maximization and error minimization.</s><s>The number of expansion dimensions was set to auto, optimizing the feature space dimensionality.</s><s>The training process was capped at 1000 iterations to ensure convergence.</s><s>This configuration enabled effective multi-class classification while minimizing manual hyper-parameter tuning.</s><s>For the KNN model, we implemented a subspace ensemble method with KNN learners, which were configured as follows.</s><s>The number of neighbors was set to 3 for each learner, providing a balance between classification accuracy and computational efficiency.</s><s>Euclidean distance was used as the metric to measure similarity between data points, ensuring a straightforward and effective comparison.</s><s>Uniform weighting was applied, meaning that all neighbors contributed equally to the classification decision.</s><s>The confusion matrix of classification accuracy using the suggested ANN is shown in Fig. <ref type="figure" target="#fig_4">5(d)</ref>.</s><s>Fig. <ref type="figure" target="#fig_4">5</ref>(e) depicts the confusion matrix of classification accuracy of the SVM model.</s><s>Fig. <ref type="figure" target="#fig_4">5</ref>(f) depicts the confusion matrix of classification accuracy for KNN.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Drug identification using fine-tuned googlenet</head><p><s>The deep learning approach can perform automated feature extraction directly from the data without the need for manually engineered features.</s><s>In the classification using deep learning, a total of 161 single cells were used, the same as in machine learning.</s><s>There were 11 single cells in the control condition, 48 single cells for E-4031, 52 single cells for isoprenaline, and 50 single cells for the drug sertindole.</s><s>We also performed 5-fold cross validation in the same way as machine learning.</s><s>However, our dataset was quite small and computationally beneficial.</s><s>Transfer learning is a promising approach that overcomes the abovementioned limitations that uses a pre-trained, deep neural network.</s><s>GoogLeNet is a deep CNN developed to classify the ImageNet database into 1000 classes after training with one million images.</s><s>However, one can modify network layers to gain better results.</s><s>We proposed a deep transfer learning-based approach using a modified GoogLeNet for automated drug identification from contractile motion waveforms.</s><s>To train the modified GoogLeNet, we converted 1D single-cell motion waveforms into 2D images (scalograms) using continuous wavelet transform (CWT).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.1.">Continuous wavelet transform</head><p><s>CWT is used to construct a time-frequency representation of a signal that offers time and frequency localization.</s><s>To make a one-dimensional signal into a 2D image (or scalogram) for CNN training, the CWT method was utilized.</s><s>CWT plots the 1D signal as a function of time and frequency from estimations of similarity between the signal and an analysis function using an inner product, as seen in Eq. <ref type="bibr" target="#b5">(6)</ref>.</s><s>For scale parameter a &gt; 0 and position b, the CWT is:</s></p><formula xml:id="formula_8">c(a, b; f(t), ψ(t)) = ∫ ∞ -∞ f(t) 1 a ψ * ( t -b a ) dt,<label>(6)</label></formula><p><s>where ψ denotes the wavelet function, t stands for time and * indicates the complex conjugate.</s><s>Continuously varying scale parameter value a and position b obtains CWT coefficients c(a, b).</s><s>The CWT coefficients are affected by the choice of wavelet, values of the scale, and position.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.2.">Image-based cardiac cell classification using deep learning approaches</head><p><s>GoogLeNet is a deep CNN model based on the inception architecture.</s><s>The inception architecture piles these modules on each other, with an occasional max-pooling operation of stride 2 × 2 to reduce the input resolution (see Fig. <ref type="figure" target="#fig_5">6(a)</ref>).</s><s>However, depending on the special characteristics of our data, we added a drop-out layer (0.6) after the last fully connected layer to prevent network overfitting (see Fig. <ref type="figure" target="#fig_5">6(a)</ref>).</s><s>A dropout value of 0.6 was applied to prevent overfitting during training, as it is commonly used in similar studies and has been shown to be effective in balancing generalization and performance.</s><s>To ensure the robustness of this choice, we conducted additional experiments with dropout values of 0.3, 0.5, and 0.7, which demonstrated no significant difference in model performance.</s><s>Based on these results, we confirmed that the dropout value of 0.6 was suitable for our dataset and model architecture.</s><s>The performance of the model was evaluated using a confusion matrix, which is a widely used method for measuring the accuracy of machine learning methods.</s><s>The confusion matrix details are explained is in Supplementary Table <ref type="table">2</ref>.</s><s>The results were compared against feature-based single cells classification using machine learning approaches (see Supplementary Table <ref type="table">3</ref>).</s></p><p><s>The confusion matrix from the fine-tuned GoogLeNet's performance identifies the different drugs from motion-beating activity (see Fig. <ref type="figure" target="#fig_5">6</ref> (b)).</s><s>As shown, the confusion matrix's overall accuracy was 98.8 %.</s><s>The classification performance metrics, including accuracy, precision, recall, and F1-measure (see Fig. <ref type="figure" target="#fig_5">6(c</ref>)), were evaluated using a one-vs-all approach.</s><s>In this method, each class was treated as the positive class while all other classes were treated as the negative class.</s><s>The metrics were calculated for each class individually and averaged to provide a balanced evaluation of the classifier's performance across all classes.</s><s>The equations for each metric are presented in equations ( <ref type="formula">10</ref>), ( <ref type="formula">11</ref>), <ref type="bibr" target="#b11">(12)</ref>, and <ref type="bibr" target="#b12">(13)</ref> in Supplementary Section 4, respectively.</s></p><p><s>To validate our choice, we conducted a comparative analysis with other deep learning architectures, including ResNet and DenseNet.</s><s>The evaluation results indicated that GoogLeNet achieved the highest classification accuracy, whereas ResNet and DenseNet achieved 93.3 % and 96.3 % (see Fig. <ref type="figure" target="#fig_5">6(d</ref>) and (e)), respectively.</s><s>While ResNet and DenseNet exhibited strong feature extraction capabilities, GoogLeNet outperformed them in terms of accuracy and computational efficiency, making it the most suitable choice for this study.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p><s>The present study evaluated the contractile characteristics of single drug-treated cardiomyocytes by measuring changes in beating frequency, along with other comparable baseline parameters, from quantitative phase images that allow measuring hiPSC kinetic responses to drugs at the single-cell level that cannot be identified with ordinary methods.</s><s>The effects of three drugs (sertindole, isoprenaline, and E-4031) at different concentrations were analyzed.</s><s>Our experimental results with E-4031 and isoprenaline showed good agreement with previous studies.</s><s>Isoprenaline caused an increase in contraction-relaxation motion-speed, whereas sertindole caused increases in only contraction motion-speed.</s><s>By contrast, sertindole reduced the relaxation motion-speed and significantly prolonged the relaxation period.</s><s>E-4031 showed a decrease in contraction-relaxation motion-speed.</s></p><p><s>All drugs caused alterations in the resting period, thus changing the beating frequency.</s><s>The goals of these experiments were not only to monitor the kinetics of single CMs but also to measure other critical parameters regarding the beating activity profile generated using contractile motion-speed measurement.</s><s>Measured features from the contractile motion profile at the single-cell level included maximum contraction-relaxation motion-speed, contraction-relaxation period, beating period, and resting period.</s><s>Among these, the beating frequency and contraction-relaxation motion speeds are the most critical.</s><s>The beating frequency serves as a primary indicator of cardiomyocyte rhythm and its response to drug treatment, highlighting potential arrhythmic effects or cardiotoxicity.</s><s>The contraction-relaxation motion speeds provide detailed insights into the mechanical and functional alterations of cardiomyocytes under various drug conditions, reflecting changes in cellular energy dynamics and overall contractile health.</s><s>Together, these parameters allow a comprehensive assessment of the cardiomyocyte's physiological state and the drug's impact at the singlecell level.</s></p><p><s>Furthermore, we proposed a fine-tuned, deep transfer learning-based model for automated drug identification from a single-cell motion waveform.</s><s>Performance analysis showed the proposed model achieved 98.8 % accuracy for automated drug type identification from a single cardiac cell motion waveform.</s><s>The classification results using transfer learning were compared against feature-based classification results using different machine learning-based approaches.</s><s>We showed that the current platform can be used to quantitatively predict potential cardiotoxicity from single-CM kinetics monitoring; it can be used to promote the maturation of in vitro hiPSCs and can reduce animal testing for cardiac safety screening.</s></p><p><s>The proposed method provides a promising tool for analyzing druginduced effects on cardiomyocytes.</s><s>To transition from academic research setting to an industrial application, several key steps are necessary, including scalability improvements, regulatory compliance, and extensive validation with larger datasets.</s><s>Automation of data processing, collaboration with industry stakeholders, and optimization for production-ready hardware will be crucial for successful deployment.</s><s>These steps will ensure that the proposed method meets the requirements of real-world applications in pharmaceutical and biomedical industries.</s><s>Key stakeholders include pharmaceutical companies that can use this method for preclinical cardiotoxicity screening and drug development, biotechnology companies that can apply it for regenerative medicine and cell-based therapies, and academic and clinical research institutions that can utilize it to study cardiomyocyte behavior under various experimental conditions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p><s>In this paper, we proposed an integrated platform for the motion characterization of single cardiomyocytes from holographic images by using a combination of deep learning and dense Farneback optical flow.</s><s>First, we extracted multiple single cardiac cell dry masses using an FCNbased deep learning model from a whole-slide QPI, and we calculated the contractile motion-speed of beating cells to track the cell's contractile motion frame by frame through the extracted single CMs with single-pixel displacement detection using the dense Farneback optical flow method.</s><s>We demonstrated the robustness of our proposed algorithm by comparison with other optical flow methods for CM motion tracking.</s><s>Second, we developed a computational algorithm to quantify critical parameters regarding a CM's beating activity profile.</s><s>Our experimental results with sertindole-treated CMs exhibited an increase in contraction motion-speed but a decline in relaxation motion-speed.</s><s>The E-4031-treated cardiomyocytes showed a decrease in contraction-relaxation motion-speed while increasing the resting duration.</s><s>Isoprenaline showed its effects by increasing contraction-relaxation motion-speed and resulted in a decrease in the resting period.</s><s>We also provided reliable synchronization analysis of drug-treated CMs owing to cellular analysis at the single-cell level.</s><s>Third, we proposed a fine-tuned, deep transfer learning-based model for automated drug type identification from single-cell motion waveforms, achieving 98.8 % accuracy, and compared the results with feature-based classification using different machine learning-based methods.</s></p><p><s>The currently proposed method is a supervised classification method meaning that we need labeled data to train the model while it might not be always possible to have enough labeled data in medical image cases.</s><s>In the future, we are planning to utilize unsupervised learning or a fewshot learning method that needs a few labeled data for training.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>An overview of the workflow for motion tracking of single cardiac cells and beating profile visualization.</s><s>(a) A cardiomyocyte phase image after numerical reconstruction with multiple cardiac cells.</s><s>(b) The proposed FCN model structure for single-CM dry mass extraction.</s><s>(c) The optical flow procedure for a cardiac cell's contractile motion-speed measurement.</s><s>In (d), (e), and (f), motion vectors are superimposed on the cell's phase image for contraction-relaxation and resting activities, respectively, and the corresponding heat map generated from absolute motion is shown in the second row (A contractile center, shown in a warmer color on the heat map, indicates a region in which contractions are maximized).</s><s>(g) The motion-speed beating activity profile of a single CM is generated from the cell's motion-speed measurement (see Supplementary Video 1).</s><s>(h) The fine-tuned GoogLeNet with an additional layer, optimal parameters, and transferred weights.</s><s>(i) Inset shows details of the multiple parameters calculated from the beating activity.</s></p></div></figDesc><graphic coords="4,45.64,55.39,504.00,588.53" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Multiple parameter measurements for individually extracted cells in response to sertindole at different concentrations.</s><s>(a) The representation of the action potential motion-speed evaluation of whole-slide QPIs in the presence of sertindole drug versus control conditions in response to 200 nM of sertindole (a single beat is shown).</s><s>(b) The variations of the critical parameter of whole-slide QPIs expressed in terms of mean and SD for control and drug-treated conditions.</s><s>(c) The effect of the drug corresponded to increases in concentrations, where each cell's behavior was separately investigated (see Supplementary Video 2).</s><s>(d) the bar graph of the average population of single cells.</s><s>The graph shows a summary of the changes in the mean and standard deviation.</s><s>An unpaired t-test was performed to detect significant differences between averaged groups.</s></p></div></figDesc><graphic coords="6,77.78,55.43,439.68,604.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3. Multiple parameter measurements per individually extracted cells treated with different concentrations of isoprenaline.</s><s>(a) The representation of the action potential motion-speed evaluation of whole-slide QPIs in the presence of isoprenaline drug versus control conditions in response to 500 nM of isoprenaline (a single beat is shown).</s><s>(b) The variations of the critical parameter of whole-slide QPIs are expressed in terms of mean and SD for control and drug-treated conditions.</s><s>(c) The effect of the drug on each cell's behavior from increasing the concentration was investigated individually for the population of a single cell (see Supplementary Video 3).</s><s>(d) The bar graph of the average population of single cells.</s><s>The graph shows the changes in the mean and standard deviation of each quantification parameter calculated from the average of the single-cell population.</s><s>An unpaired t-test was conducted to detect significant differences between averaged groups.</s></p></div></figDesc><graphic coords="7,86.29,55.43,422.71,604.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Multiple parameter measurements per individually extracted cells treated with different concentrations of E-4031.</s><s>(a) The representation of the action potential motion-speed evaluation of whole-slide QPIs in the presence of different drugs versus control conditions in response to 500 µM of E-4031 (a single beat is shown).</s><s>(b) The variations of the critical parameter expressed in terms of mean and SD for control and drug-treated conditions of whole-slide QPIs.</s><s>(c) The effect of different concentrations of E-4031 on each cardiomyocyte was individually investigated for every single cell (see Supplementary Video 4).</s><s>(d) A bar graph for the average population of single cells shows a summary of the changes in mean and standard deviation as calculated from the average of the single-cell population.</s><s>An unpaired t-test was conducted to detect significant differences between averaged groups.</s></p></div></figDesc><graphic coords="8,69.68,55.41,455.95,602.74" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Verification of proposed method and cardiac cells feature-based classification using machine learning-based approaches.</s><s>(a) Beating profiles of whole-slide QPIs of multiple live cardiac cells under control conditions compared against fixed cardiac cells.</s><s>(b) Comparison of different optical flow-based models for motion tracking of whole-slide QPIs of multiple cardiac cells under control conditions.</s><s>(c) Original data distribution in 3D feature space using t-SNE, (d) confusion matrix of classification result using ANN, (e) confusion matrix of classification result using SVM model, (f) confusion matrix of classification result using KNN model.</s></p></div></figDesc><graphic coords="9,87.59,55.41,420.05,479.09" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>Network performance from motion-based single cardiac-cell identification: (a) The overall structure of the modified GoogLeNet for single cardiac-cell motion waveform classification, (b) confusion matrix of the classification results with modified GoogLeNet, (c) experimental results from model performance using different evaluation metrics, (d) confusion matrix of the classification results with ResNet, and (e) confusion matrix of the classification results with DenseNet.</s></p></div></figDesc><graphic coords="10,87.59,133.44,420.05,573.70" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>This work was supported by the <rs type="funder">National Research Foundation of Korea (NRF)</rs> grant funded by the <rs type="funder">Korea government (MSIT)</rs> (<rs type="grantNumber">RS-2023-00253613</rs>).</s><s>The authors thank <rs type="person">Dr. Benjamin Rappaz</rs> and <rs type="person">Prof. Gerardo Turcatti</rs> (<rs type="affiliation">BSF in EPFL, Lausanne, Switzerland</rs>) for helpful discussion and providing the datasets.</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_wZJj5FF">
+					<idno type="grant-number">RS-2023-00253613</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics statement</head><p><s>This study complies with ethical standards.</s><s>All data were sourced ethically or generated by the authors.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supporting information</head><p><s>Supporting document is provided for this work.</s><s>and the optical flow method for pixel motion detection.</s><s>(a) Multiresolution leveling of the image with three levels.</s><s>The image resolution at each level is downsized.</s><s>The tracking begins at the lowest level and finishes at the highest.</s><s>(b) A representation of the optical flow method for pixel displacement estimation.</s><s>Black pixels correspond to the pixel position at time t, and yellow pixels correspond to the pixel position at time t + dt. Figure <ref type="figure">S3</ref>: Beat rate profiles of whole-slide QPIs for multiple cardiac cells under control conditions and treated with E-4031, isoprenaline, and sertindole.</s><s>Figure <ref type="figure">S4:</ref> The beat rates before and after applying the drugs at different concentrations.</s><s>An image sequence for the control condition was recorded before drug treatment.</s><s>Afterward, the sample was treated with a specific drug concentration.</s><s>After incubation (15 min), beats per minute (BPM) was measured again.</s><s><ref type="table">1</ref>: Quantitative parameters and descriptions were measured from whole-slide QPI of cardiomyocytes from control samples.</s><s>Table <ref type="table">2</ref>: Confusion matrix of evaluation measures from the classification results.</s><s>Table <ref type="table">3</ref> Classification accuracy result of the proposed transfer learning-based model based on motion waveform comparison against feature-based classification using machine learning approaches.</s><s>Video 1: The motion-speed beating activity profile of a single CM using the cell's motion-speed measurement.</s><s>Video 2: The effect of the Sertindole drug where each cell's behavior was separately investigated.</s><s>Video 3: The effect of the Isoprenaline drug where each cell's behavior was separately investigated.</s><s>Video 4: The effect of the E-4031 drug where each cell's behavior was separately investigated.</s><s>Video 5: Verification of the proposed method by beating activity profile measurement of the fixed cardiac cell using the proposed method.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary materials</head><p><s>Supplementary material associated with this article can be found, in the online version, at doi:10.1016/j.cmpb.2025.108890.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Parameter-optimized digital holographic microscope for high-resolution living-cell analysis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Carl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kemper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wernicke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Von</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Bally</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appl. Opt</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="6536" to="6544" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Label-free cytotoxicity screening assay by digital holographic microscopy</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kühn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Shaffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Breton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Parent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rappaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chambon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Emery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Magistretti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Depeursinge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Turcatti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Assay. Drug Dev. Technol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="101" to="107" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Human stem cells for modeling heart disease and for drug discovery</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Matsa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Burridge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="239" to="245" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A cardiomyocyte-based biosensor for antiarrhythmic drug evaluation by simultaneously monitoring cell growth and beating</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biosens. Bioelectron</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="9" to="13" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Automated three-dimensional identification and tracking of micro/nanobiological organisms by computational holographic microscopy</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Daneshpanah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Javidi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Stern</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. IEEE 97</title>
+		<meeting>IEEE 97</meeting>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+			<biblScope unit="page" from="990" to="1010" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Automated multiparameter measurement of cardiomyocytes dynamics with digital holographic microscopy</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rappaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Javidi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Turcatti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Opt. Express</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="13333" to="13347" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Whole-cell-analysis of live cardiomyocytes using wide-field interferometric phase microscopy</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">T</forename><surname>Shaked</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Satterwhite</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bursac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wax</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biomed. Opt. Express</title>
+		<imprint>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="706" to="719" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Recent advances in nonlinear optics for bio-aging applications</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">I</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">G</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Qu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Opto-Electron. Adv</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<date type="published" when="2020">2020. 200003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Noninvasive characterization of the fission yeast cell cycle by monitoring dry mass with digital holographic microscopy</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rappaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Cano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Colomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kühn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Depeursinge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Simanis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Magistretti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Opt</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">34049</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Automated quantification study of human cardiomyocyte synchronization using holographic imaging</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ahmadzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jaferzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biomed. Opt. Express</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="610" to="621" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Endpoint prediction of heart failure using electronic health records</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Inf</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page">103518</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Automated quantitative analysis of multiple cardiomyocytes at the single-cell level with three-dimensional holographic imaging informatics</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jaferzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ahmadzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Javidi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biophotonics</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<date type="published" when="2018">2018. 201800116</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Characterization of iPS derived cardiomyocytes in voltage clamp and current clamp by automated patch clamp</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Brüggemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Haarmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rapedius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Goetze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Rinke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>George</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fertig</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biophys. J</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page">236</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Forcecontrolled patch clamp of beating cardiac cells</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ossola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-Y</forename><surname>Amarouch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Behr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vörös</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Abriel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zambelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nano Lett</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1743" to="1750" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Cardiotoxicity screening with simultaneous optogenetic pacing, voltage imaging and calcium imaging</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Dempsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Chaudhary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Atwater</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Mcneish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Kralj</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharmacol. Toxicol. Methods</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="240" to="250" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Analysis of calcium transients and uniaxial contraction force in single human embryonic stem cell-derived cardiomyocytes on microstructured elastic substrate with spatially controlled surface chemistries</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Grespan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Martewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Serena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Le</forename><surname>Houerou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rühe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Elvassore</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Langmuir</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="12190" to="12201" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Image processing techniques for assessing contractility in isolated neonatal cardiac myocytes</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bazan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Torres</forename><surname>Barba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Blomgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Paolini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Biomed. ImAging</title>
+		<imprint>
+			<biblScope unit="page">729732</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Image-based evaluation of contraction-relaxation kinetics of human-induced pluripotent stem cell-derived cardiomyocytes: correlation and complementarity with extracellular electrophysiology</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hayakawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kunihiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ando</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Matsui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kanda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kurokawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Furukawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Cell Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="178" to="191" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Construction of a statistical model for cardiac motion analysis using nonrigid image registration</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Chandrashekara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">I</forename><surname>Sanchez-Ortiz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Mohiaddin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rueckert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Information Processing in Medical Imaging. IPMI 2003. Lecture Notes in Computer Science, Information Processing in Medical Imaging. IPMI 2003</title>
+		<title level="s">Lecture Notes in Computer Science</title>
+		<editor>
+			<persName><forename type="first">C</forename><surname>Taylor</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Noble</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Berlin, Heidelberg</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="volume">2732</biblScope>
+			<biblScope unit="page" from="599" to="610" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Fast and robust parameter estimation with uncertainty quantification for the cardiac function</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Salvador</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Regazzoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Quarteroni</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comp. Meth. Progr. Biomed</title>
+		<imprint>
+			<biblScope unit="volume">231</biblScope>
+			<biblScope unit="page">107402</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Human embryonic stem cells develop into multiple types of cardiac myocytes: action potential characterization</title>
+		<author>
+			<persName><forename type="first">J.-Q</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Thomson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Kamp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Circ. Res</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="32" to="39" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Quantitatively characterizing drug-induced arrhythmic contractile motions of human stem cell-derived cardiomyocytes</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hoang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Huebsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Bang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Siemons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Conklin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Healy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jacquir</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biotechnol. Bioeng</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="1958" to="1970" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">A non-invasive platform for functional characterization of stem-cellderived cardiomyocytes with applications in cardiotoxicity testing</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maddah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Heidmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Mandegar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bolouki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Conklin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Loewke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stem. Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="621" to="631" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Automated analysis of human cardiomyocytes dynamics with holographic image-based tracking for cardiotoxicity screening</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ahamadzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jaferzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Son</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biosens. Bioelectron</title>
+		<imprint>
+			<biblScope unit="volume">195</biblScope>
+			<biblScope unit="page">113570</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">DRINet for medical image segmentation</title>
+		<author>
+			<persName><forename type="first">L.-C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bentley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Misawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fujiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rueckert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEe Trans. Med. ImAging</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="2453" to="2462" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">DeepLab: semantic image segmentation with deep convolutional nets, atrous convolution, and fully connected CRFs</title>
+		<author>
+			<persName><forename type="first">L.-C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Papandreou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kokkinos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Yuille</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEe Trans. Pattern. Anal. Mach. Intell</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="834" to="848" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Separationfree bacterial identification in arbitrary media via deep neural network-based SERS analysis</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biosens. Bioelectron</title>
+		<imprint>
+			<biblScope unit="page">113991</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">SegNet-based left ventricular MRI segmentation for the diagnosis of cardiac hypertrophy and myocardial infarction</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Chang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comp. Meth. Progr. Biomed</title>
+		<imprint>
+			<biblScope unit="volume">227</biblScope>
+			<biblScope unit="page">107197</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Automated single cardiomyocyte characterization by nucleus extraction from dynamic holographic images using a fully convolutional neural network</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ahmadzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jaferzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biomed. Opt. Express</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1501" to="1516" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Simultaneous amplitude-contrast and quantitative phase-contrast microscopy by numerical reconstruction of Fresnel offaxis holograms</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Cuche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Depeursinge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appl. Opt</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="6994" to="7001" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Digital holographic microscopy: a noninvasive contrast imaging technique allowing quantitative visualization of living cells with subwavelength axial accuracy</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rappaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Magistretti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Cuche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Emery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Colomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Depeursinge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Opt. Lett</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="468" to="470" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Marker-free automatic quantification of drug-treated cardiomyocytes with digital holographic imaging</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jaferzadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rappaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kuttler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marquet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Turcatti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ACS. Photonics</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="105" to="113" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Two-frame motion estimation based on polynomial expansion</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Farnebäck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Image Analysis</title>
+		<title level="s">Lecture Notes in Computer Science, Image Analysis. SCIA 2003. Lecture Notes in Computer Science</title>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Bigun</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">T</forename><surname>Gustavsson</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Berlin, Heidelberg</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="volume">2749</biblScope>
+			<biblScope unit="page" from="363" to="370" />
+		</imprint>
+	</monogr>
+	<note>SCIA 2003</note>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Interpretability of time-series deep learning models: a study in cardiovascular patients admitted to Intensive care unit</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Gandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Scagnetto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Romani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Barbati</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Inf</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="page">103876</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Analysis of first-derivative based QRS detection algorithms</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Arzeno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-D</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-S</forename><surname>Poon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Biomed. Eng</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="478" to="484" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A real-time microprocessor QRS detector system with a 1-ms timing accuracy for the measurement of ambulatory HRV</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ruha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sallinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nissilä</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Biomed. Eng</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="159" to="167" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Effects of olanzapine, sertindole and clozapine on learning and memory in the Morris water maze test in naive and MK-801-treated mice</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Mutlu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ulak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">K</forename><surname>Celikyurt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">Y</forename><surname>Akar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Erden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol. Biochem. Behav</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="398" to="404" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Modelling the effects of quinidine, disopyramide, and E-4031 on short QT syndrome variant 3 in the human ventricles</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Meas</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1859" to="1873" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Protective effects of sinapic acid on cardiac hypertrophy, dyslipidaemia and altered electrocardiogram in isoproterenolinduced myocardial infarcted rats</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Mainzen Prince</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">699</biblScope>
+			<biblScope unit="page" from="213" to="218" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Dynamic displacement measurement of large-scale structures based on the Lucas-Kanade template tracking algorithm</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mech. Syst. Signal. Process</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="issue">67</biblScope>
+			<biblScope unit="page" from="425" to="436" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Horn-Schunck optical flow applied to deformation measurement of a birdlike airfoil</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bansmer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chin. J. Aeronaut</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1305" to="1315" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">State-of-the-art in artificial neural network applications</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">I</forename><surname>Abiodun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jantan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Omolara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">V</forename><surname>Dada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A E</forename><surname>Mohamed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Arshad</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Heliyon</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">938</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">A study on reduced support vector machines</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEe Trans. Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="1449" to="1459" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">A novel ensemble method for k-nearest neighbor</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="13" to="25" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

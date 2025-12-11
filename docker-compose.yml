@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  streamlit:
+    image: registry.gitlab.com/data_science_in_medicine/drugs:latest
+    container_name: streamlit_app
+    ports:
+      - "40126:8504"
+    volumes:
+      - ./data:/app/data
+      - ./chromadb:/app/chromadb
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=${PYTHONUNBUFFERED}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+    restart: always
+

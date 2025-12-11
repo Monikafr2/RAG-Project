@@ -1,0 +1,2108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">HCLGT-DRP: Hypergraph contrastive learning and graph transformer for drug response prediction</title>
+				<funder ref="#_cNsEqJz">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+				<funder ref="#_z5mThwE">
+					<orgName type="full">Key Research and Development Program of Sichuan Province</orgName>
+				</funder>
+				<funder ref="#_22DAaX8">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_qApnEaS">
+					<orgName type="full">National Science and Technology Major Project of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-08-09">9 August 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Wen</forename><surname>Zhang</surname></persName>
+							<email>wenz@std.uestc.edu.cn</email>
+							<idno type="ORCID">0009-0009-3647-4973</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Computer Science and Engineering</orgName>
+								<orgName type="institution">University of Electronic Science and Technology of China</orgName>
+								<address>
+									<postCode>611731</postCode>
+									<settlement>Chengdu</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hang</forename><surname>Qiu</surname></persName>
+							<email>qiuhang@uestc.edu.cn</email>
+							<idno type="ORCID">0000-0002-5380-2870</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Computer Science and Engineering</orgName>
+								<orgName type="institution">University of Electronic Science and Technology of China</orgName>
+								<address>
+									<postCode>611731</postCode>
+									<settlement>Chengdu</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Big Data Research Center</orgName>
+								<orgName type="institution">University of Electronic Science and Technology of China</orgName>
+								<address>
+									<postCode>611731</postCode>
+									<settlement>Chengdu</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department">School of Computer Science and Engineering</orgName>
+								<orgName type="institution">University of Electronic Science and Technology of China</orgName>
+								<address>
+									<addrLine>No. 2006 Xiyuan Ave, West Hi- Tech Zone</addrLine>
+									<postCode>611731</postCode>
+									<settlement>Chengdu</settlement>
+									<region>Sichuan</region>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">HCLGT-DRP: Hypergraph contrastive learning and graph transformer for drug response prediction</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Expert Systems with Applications</title>
+						<title level="j" type="abbrev">Expert Systems with Applications</title>
+						<idno type="ISSN">0957-4174</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">297</biblScope>
+							<biblScope unit="page">129320</biblScope>
+							<date type="published" when="2025-08-09">9 August 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9AFCAD2BBB27EC1F2AD7D14A52E98917</idno>
+					<idno type="DOI">10.1016/j.eswa.2025.129320</idno>
+					<note type="submission">Received 21 January 2025; Received in revised form 3 July 2025; Accepted 8 August 2025 Expert Systems With Applications 297 (2026) 129320</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Drug response prediction Hypergraph learning Graph transformer Multi-omics Contrastive learning</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>Accurate drug response prediction (DRP) is crucial for personalized therapy.</s><s>Recently, graph representation learning has demonstrated promising potential in DRP due to its robust expressive capability.</s><s>However, existing graph-based methods still face three major issues: 1) failing to capture the high-order complex relations among cell lines, 2) not fully utilizing drug structure information, and 3) insufficiently leveraging cell line-drug association.</s><s>To address these issues, a novel computational framework, termed HCLGT-DRP, is proposed based on hypergraph contrastive learning and graph transformer for predicting drug response.</s><s>Specifically, we construct a hypergraph for each type of omics and introduce a hypergraph aggregation mechanism to optimize the hypergraph structure, enabling the capture of high-order relations within omics-specific hypergraphs.</s><s>To explore interactions across multiple omics data, a hypergraph fusion approach based on a graph-level attention mechanism is proposed to integrate omics-specific hypergraphs into a unified one, enhancing the representation of complex multi-relational data.</s><s>Moreover, a contrastive learning approach is employed to enhance the ability of representation learning across hypergraphs for multi-omics and heterogeneous graphs for cell line-drug association, obtaining the effective representations of cell lines.</s><s>Furthermore, a graph transformer with molecular-specific attention is designed to learn drug representations, using the structural information within drug molecules.</s><s>Extensive experiments conducted on two publicly available datasets show that HCLGT-DRP surpasses state-ofthe-art methods across various DRP tasks.</s><s>External validation on in vivo dataset further confirms its effectiveness.</s><s>This study reveals the value of hypergraph structures in capturing high-order relations among cell lines while emphasizing the potential of sufficiently utilizing drug structure information and cell line-drug association to enhance the predictive performance.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Cancer persists as a foremost contributor of death worldwide <ref type="bibr">(Cancer, n.d.)</ref> representing a serious threat to human health.</s><s>Due to differences in genome profiles among cancer patients, individuals with the same type of cancer often exhibit varied responses to identical drug treatments <ref type="bibr" target="#b9">(Garnett et al., 2012)</ref>, presenting significant challenges for therapy.</s><s>Therefore, accurately predicting individual patient response to specific drug is essential for achieving personalized medicine, potentially improving therapeutic outcomes and reducing expenses <ref type="bibr" target="#b0">(Baptista et al., 2021)</ref>.</s></p><p><s>Breakthroughs in high-throughput sequencing technologies, coupled with the establishment of preclinical anti-cancer drug datasets, such as the Genomics of Drug Sensitivity in Cancer (GDSC) <ref type="bibr" target="#b50">(Yang et al., 2012)</ref> and the Cancer Cell Line Encyclopedia (CCLE) <ref type="bibr" target="#b1">(Barretina et al., 2012)</ref>, have generated drug response data and comprehensive multi-omics profiles for cell lines, such as genomic, transcriptomic, epigenetic.</s><s>The large public repository, PubChem <ref type="bibr" target="#b15">(Kim et al., 2019)</ref>, provides various chemical and structure information of drug molecules, such as molecular graphs, SMILES strings, and fingerprints.</s><s>These data have substantially facilitated the adoption of deep learning (DL) methods in DRP <ref type="bibr" target="#b20">(Lin et al., 2024)</ref>.</s><s>For example, Hossein et al. <ref type="bibr" target="#b37">(Sharifi-Noghabi et al., 2019)</ref> introduced a deep neural network approach termed MOLI, which employs distinct encoding sub-networks for single-omics data and leverages a classification sub-network to predict drug response.</s><s><ref type="bibr">Min et al. (M. Li et al., 2021)</ref> integrated genomic features of cancer cell lines using a stacked deep autoencoder and combined them with chemical information of compounds to model drug sensitivity.</s><s>However, traditional DL methods rely on handcrafted features or predefined descriptors, making them poorly suited for structured data, such as molecular data <ref type="bibr" target="#b42">(Sun et al., 2020)</ref>.</s></p><p><s>Over recent years, graph-based DL has garnered considerable attention in computational drug development owing to its robust capability to capture complex and interrelated relationships between various biological entities in a structured format <ref type="bibr" target="#b30">(Partin et al., 2023</ref>).</s><s>An increasing number of studies have adopted graph-based methods for DRP.</s><s>For instance, <ref type="bibr">Nguyen et al. (G. T. T. Nguyen et al., 2022)</ref> extracted drug features from their graph representation using graph convolutional networks (GCN) and incorporated multi-omics data with convolutional neural networks (CNN) for predicting response values.</s><s>Peng et al. <ref type="bibr" target="#b31">(Peng, Chen, et al., 2022)</ref> designed a heterogeneous network that integrates cell line-drug similarities and associations, performed graph convolution to learn latent embeddings.</s><s><ref type="bibr" target="#b23">Liu et al. (X. Liu et al., 2022)</ref> predicted cancer drug response by constructing a graph neural network (GNN) using multi-omics data, drug chemical structures and known responses while incorporating contrastive learning for enhancing generalization.</s></p><p><s>Despite the significant progress made by graph-based approaches in DRP, there are still three major issues that need to be addressed.</s><s>(1) Existing graph-based methods primarily focus on pairwise correlations among nodes, leading to the aggregation of information only from neighboring nodes, while failing to capture high-order relations that necessitate considering intricate interactions among cell lines <ref type="bibr" target="#b14">(Jin et al., 2023b)</ref>.</s><s>( <ref type="formula">2</ref>) Most current approaches for extracting drug features involve converting drugs' SMILES strings into graph structures and simply utilizing GNN to learn drug representation.</s><s>However, the structure of a drug molecule contains diverse types of structural information, such as functional groups and chemical bonds.</s><s>The significance and interactions of these different types of information have not been sufficiently considered during the modeling process <ref type="bibr" target="#b4">(Chu et al., 2023;</ref><ref type="bibr" target="#b11">Hu et al., 2024)</ref>.</s><s>(3) Previous research has not fully utilized cell line-drug association, which can potentially provide valuable auxiliary support for DRP.</s><s>Although several recent studies have attempted to address this limitation, they typically focus on modeling the interrelations between drugs and cell lines based on sensitive or resistant responses, neglecting the complementary information offered by both types of responses (X.</s><s><ref type="bibr" target="#b23">Liu et al., 2022;</ref><ref type="bibr" target="#b49">Xu et al., 2024)</ref>.</s></p><p><s>To tackle the above issues, we propose HCLGT-DRP, a novel computational framework based on hypergraph contrastive learning and graph transformer for DRP.</s><s>Specifically, we first construct a hypergraph for each type of omics data and introduce a hypergraph aggregation mechanism to optimize structural information.</s><s>To integrate multi-omics data, a hypergraph fusion method is proposed for capturing high-order relations across multiple omics.</s><s>Then, we incorporate a cell line-drug association graph to provide supplementary information, while applying contrastive learning to obtain representations of cell lines.</s><s>In addition, a graph transformer with molecular-specific attention is designed, which simultaneously considers both drug structure and feature information to learn drugs representations.</s><s>Lastly, the cell linedrug response matrix is reconstructed by integrating cell lines and drugs representations using the linear correlation coefficient.</s></p><p><s>The main contributions can be summarized as follows:</s></p><p><s>• We introduce a hypergraph aggregation mechanism to more accurately represent the high-order relations within the hypergraph structure of various types of omics data.</s><s>• We propose a hypergraph fusion method to integrate omics-specific hypergraphs into a unified one, enhancing the representation of complex multi-relational data across multiple omics.</s><s>• We design a graph transformer with molecular-specific attention to facilitate the extraction of more effective drug representations, improving graph representation learning ability.</s></p><p><s>• Extensive experiments on two public datasets show that HCLGT-DRP outperforms ten representative baselines across various DRP tasks.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Related work</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Graph-based drug response prediction</head><p><s>Existing graph-based methods for DRP are broadly divided into two primary categories based on differing graph construction strategies.</s></p><p><s>The first category involves abstracting cell lines or drugs into graph representations (G.</s><s>T. T. <ref type="bibr">Nguyen et al., 2022;</ref><ref type="bibr" target="#b49">Xu et al., 2024)</ref>.</s><s><ref type="bibr">Nguyen et al. (T. Nguyen et al., 2022)</ref> represented drugs as molecular graphs, where atoms are treated as nodes and chemical bonds as edges, with their features representing the physicochemical properties of the atoms and the molecular structure.</s><s>Additionally, cell lines were encoded as binary vectors representing genomic aberrations, learning their representations through convolutional layers and combining them for DRP.</s><s><ref type="bibr" target="#b22">Liu et al. (Q. Liu et al., 2020)</ref> proposed a hybrid GCN that combines a uniform GCN with multiple subnetworks to automatically learn the latent representation of drug structures and assess their responses.</s><s>However, these methods primarily focus on the representations of individual drugs or cell lines while neglecting their crucial interactions.</s></p><p><s>The second category concentrates on modeling the interactions between cell lines and drugs, with nodes representing drugs and cell lines, and edges denoting known responses <ref type="bibr" target="#b31">(Peng, Chen, et al., 2022;</ref><ref type="bibr" target="#b43">Tao et al., 2023)</ref>.</s><s><ref type="bibr" target="#b34">Peng et al. (Peng, Liu, et al., 2022)</ref> used two GCNs to simultaneously learn features of cell lines and drugs, incorporating interactions between nodes and their neighbors to enhance feature learning and improve DRP.</s><s>A recently proposed model, named TSGCNN <ref type="bibr" target="#b32">(Peng et al., 2023)</ref>, introduced drug and cell line similarities in homogeneous nodes and employed a dual-space GCN to learn features from both homogeneous and heterogeneous neighbors, eventually predicting drug responses through the reconstruction of drug-cell line association.</s></p><p><s>Graph transformer provides a novel neural network for graphstructured data <ref type="bibr" target="#b38">(Shehzad et al., 2024)</ref>.</s><s>Unlike GCNs and graph attention networks (GAT) <ref type="bibr" target="#b44">(Veličković et al., 2018)</ref>, which employ fixed convolution and attention heads, graph transformer adapts attention to prioritize relevant node connections (J.</s><s><ref type="bibr" target="#b21">Liu et al., 2024)</ref>, and has increasingly been applied in the biomedical field.</s><s>Chu et al. <ref type="bibr" target="#b4">(Chu et al., 2023)</ref> combined graph transformer and GAT-GCN to enhance drug representation, integrated multi-omics data using CNN, and reduced noise in transcriptomics data with KernelPCA before predicting IC50 values.</s><s>Despite these advancements, existing graph-based models face challenges in entirely using the structural information of drug data and adequately addressing higher-order relationships between drugs and cell lines.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Hypergraph learning</head><p><s>Hypergraphs facilitate modeling relationships encompassing more than two entities simultaneously, unlike traditional graph structures that primarily focus on pairwise relations <ref type="bibr" target="#b12">(Jiang et al., 2019)</ref>.</s><s>In a hypergraph, an edge (a hyperedge) can connect multiple nodes, making it an ideal framework for representing multi-way interactions <ref type="bibr" target="#b53">(Zhou et al., 2023)</ref>.</s><s>Hypergraph learning has demonstrated tremendous potential across various biomedical applications <ref type="bibr" target="#b35">(Saifuddin et al., 2023;</ref><ref type="bibr" target="#b48">Xie et al., 2024)</ref>.</s><s>For instance, <ref type="bibr" target="#b45">Wang et al. (H. Wang et al., 2024)</ref> introduced HyperTMO, a multi-omics integration approach using hypergraph convolutional networks (HGCN), which employs hypergraph structures and evidence theory for patient classification.</s><s>Peng et al. <ref type="bibr" target="#b33">(Peng et al., 2024)</ref> proposed HRLCDR, a computational method leveraging hypergraph representation learning to predict cancer drug response, which captures higher-order interactions through heterogeneous graph convolutions and hypergraph convolutions.</s><s>However, the application of hypergraphs in DRP remains limited and their potential has yet to be fully explored and validated.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Methodology</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Problem definition</head><p><s>In this study, drug response prediction is formulated as a supervised classification task.</s><s>Given m cell lines and n drugs, the prediction task is to forecast the binary drug response outcome R ∈ {0, 1} m×n .</s><s>Cell lines are characterized by multi-omics profiles, including gene expression (gne), somatic mutation (mu), and copy number variation (cnv).</s><s>Drugs are represented as canonical SMILES format.</s><s>In the 2D response matrix R ∈ {0, 1} m×n , every entry r ij ∈ R m×n represents the response of the i-th cell line to the j-th drug, where r ij = 1 denotes the i-th cell line is sensitive to the j-th drug and r ij = 0 denotes the i-th cell line is resistant or unknown to the j-th drug.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Overview of HCLGT-DRP</head><p><s>The overall framework of HCLGT-DRP is depicted in Fig. <ref type="figure" target="#fig_0">1</ref>, addressing DRP in three steps.</s></p><p><s>(1) Cell line representation learning incorporates hypergraph representation learning for multi-omics profiles of cell lines along with graph representation learning for cell line-drug association to capture high-order relationships among various omics data, obtaining highquality representations of cell lines.</s></p><p><s>(2) Drug representation learning employs a graph transformer with molecular-specific attention that explores both the drug molecular graph structures and atomic distances to learn more effective drug representations.</s></p><p><s>(3) Drug response prediction calculates the linear correlation coefficients between the ultimate representations of cell lines and drugs to reconstruct the cell line-drug response matrix, predicting whether cell lines exhibit sensitivity or resistance to drugs.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Cell line representation learning</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.1.">Hypergraph construction for omics data</head><p><s>Based on the idea that similar cell lines tend to exhibit similar drug sensitivity (N.</s><s><ref type="bibr" target="#b51">Zhang et al., 2015)</ref>, we construct a hypergraph for singleomics data by utilizing cell line similarity and known drug response to explore high-order relationships of cell lines.</s><s>The following formula calculates the single-omics similarity firstly:</s></p><formula xml:id="formula_0">S ij = ⎧ ⎪ ⎨ ⎪ ⎩ e - ‖Xi-X j ‖ 2 2ε 2 j ∈ T i 0 j ∕ ∈ T i (1)</formula><p><s>where X i is the Gaussian-regularized omics expression values of i-th cell line.</s><s>T i is the set of top T cell lines that are most similar to i-th cell line,</s></p><p><s>with T fixed at 10 determined through grid search.</s><s>The scale parameter ε is set to 3 followed by <ref type="bibr" target="#b31">(Peng, Chen, et al., 2022;</ref><ref type="bibr" target="#b33">Peng et al., 2024)</ref>.</s></p><p><s>Inspired by <ref type="bibr">(Jin et al., 2023a)</ref>, we obtain high-order similarity matrix A within single omics:</s></p><formula xml:id="formula_1">A 1 = (S⋅S) ⊙ S (2) A 2 = ( R⋅R T ) ⊙ S (3) A 3 = ( S⋅R T ) ⋅ ( S⋅R T ) T (4) A = A 1 + A 2 + A 3 (<label>5</label></formula><formula xml:id="formula_2">)</formula><p><s>where R is the drug response matrix.</s><s>⊙ is the element-wise product.</s><s>A 1 captures the similarity between cell lines, A 2 reflects the similarity in drug responses among similar cell lines, and A 3 represents an indirect correlation of similar cell lines.</s><s>Thus, A captures the higher-order similarities between cell lines.</s><s>Then, we construct a k-uniform hypergraph using the K-Nearest Neighbors (KNN) algorithm.</s><s>Specifically, each cell line is represented as a vertex.</s><s>For each vertex, its top-K nearest neighbors are grouped into a hyperedge based on high-order similarity.</s><s>K is set to 10.</s><s>The structure of a hypergraph can be defined by its incidence matrix H, which can be denoted as follows:</s></p><formula xml:id="formula_3">H(v, e) = { 1 if v ∈ e 0 otherwise (<label>6</label></formula><formula xml:id="formula_4">)</formula><p><s>The vertex degree matrix D v is a diagonal matrix, which defined as follows:</s></p><formula xml:id="formula_5">D v (i, i) = ∑ e∈E H(i, e)<label>(7)</label></formula><p><s>Similarly, the hyperedge degree matrix D e is defined as follow:</s></p><formula xml:id="formula_6">D e (i, i) = ∑ v∈V H(v, i) (8)</formula><p><s>The raw omics data is processed through 1D convolution to serve as the initial node features X.</s></p><p><s>As the contribution of different nodes and hyperedges to the final representations varies, we introduce the Hypergraph Aggregation (HGA) mechanism to optimize the hypergraph structure within each omics.</s><s>As shown in Fig. <ref type="figure" target="#fig_1">2</ref>, given H = (E = {e 1 ,e 2 ,...},V = {v 1 ,v 2 ,...}), the representation of the hyperedge e i can be formulated as follows:</s></p><formula xml:id="formula_7">e i = avg ⎛ ⎝ ∑ v j ∈N(e i ) v j ⎞ ⎠ (<label>9</label></formula><formula xml:id="formula_8">)</formula><p><s>where avg is the averaging operator avg(x) = 1 M ∑ M i=1 x i and M refers to the number of neighboring hyperedges of node v i .</s><s>N(e i ) is the neighboring nodes connected by e i .</s><s>We employ a hyperedge attention for hyperedge representations E = {e 1 , e 2 , e 3 , ....}.</s><s>Three separate linear projections are performed to the hyperedge representations to get queries(Q), key(K), Value(V) by the hyperedge representations:</s></p><formula xml:id="formula_9">Y = softmax ( QK T ̅̅̅̅̅̅ D K √ ) V (<label>10</label></formula><formula xml:id="formula_10">)</formula><p><s>where D k is the dimension of Q and K vectors.</s><s>Y is the updated hyperedge representations.</s></p><p><s>The interaction between each node v i ∈ V and the relevant hyperedges is captured, which can be expressed as follows:</s></p><formula xml:id="formula_11">H ʹ ij = exp ( LeakyReLU ( MLP ( Concat [ v i , e j ]))) ∑ es∈N(vi) exp(LeakyReLU(MLP(Concat[v i , e s ]))<label>(11)</label></formula><p><s>where</s></p><formula xml:id="formula_12">Concat [ v i , e j ]</formula><p><s>is the concatenation of the representation vector of v i and its associated hyperedges e j .</s><s>N(v i ) is the neighboring hyperedges connected to v i .</s><s>MLP(⋅) refers to the multi-layer perceptron.</s><s>LeakyReLU (⋅) is the activation function.</s><s>H ʹ ij denotes the attention weight between node v i and hyperedge e j .</s><s>Leveraging the normalized Laplacian operator, we apply hypergraph convolution operation as follows:</s></p><formula xml:id="formula_13">X (k) = LeakyReLU ( D -1/2 v ( H ʹ ) D -1 e (H ʹ ) T D -1/2 v X (k-1) θ )<label>(12)</label></formula><p><s>where X (k) is the updated node representations at the k-th layer and X (0) = X.</s><s>k controls propagation steps.</s><s>D e and D v are diagonal matrices representing the degrees of hyperedges and nodes, respectively.</s><s>H ʹ is the weighted incidence matrix and θ is the learnable weight matrix.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.2.">Multi-omics hypergraph fusion</head><p><s>To explore the relationships across different omics data, we fuse multiple omics-specific hypergraphs into a unified one.</s><s>Inspired by multi-view learning (Y.</s><s><ref type="bibr" target="#b24">Liu et al., 2023)</ref>, we recognize that the quality of cell line representations varies across omics.</s><s>A graph-level attention mechanism is introduced to integrate the significance of single-omics hypergraphs.</s></p><p><s>Our method incorporates three omics types: gene expressions, somatic mutations and copy number variations.</s><s>First, let</s></p><formula xml:id="formula_14">X ʹ = Concat [ H ʹ gne , H ʹ mu , H ʹ cnv ]</formula><p><s>be the concatenation of nodes' representations after applying the HGA within three omics.</s><s>Then, we use a set of parameter vectors z = { z gne , z mu , z cnv } to generate the omics weights.</s></p><formula xml:id="formula_15">α ʹ i = avg(X ʹ z i + b) (<label>13</label></formula><formula xml:id="formula_16">)</formula><p><s>where i ∈ {gne, mu, cnv} and b is the bias.</s><s>The graph-level attention coefficient is normalized as follows:</s></p><formula xml:id="formula_17">α i = exp ( α ʹ i ) exp ( α ʹ gne ) + exp ( α ʹ mu ) + exp ( α ʹ cnv )<label>(14)</label></formula><p><s>The graph-level attention weight can be denoted as α</s></p><formula xml:id="formula_18">= [ α gne , α mu ,α cnv ]</formula><p><s>. Hence, the fused node representation across three omics is calculated through a weighted combination as follows:</s></p><formula xml:id="formula_19">X * = READOUT ( MLP ( α gne ⋅H ʹ gne + α mu ⋅H ʹ mu + α cnv ⋅H ʹ cnv )) (<label>15</label></formula><formula xml:id="formula_20">)</formula><p><s>where READOUT is specified as concatenation by row vectors.</s></p><p><s>During the hyperedges fusion, we focus on the potential similarities between hyperedges from different omics.</s><s>Specifically, some sub- relations can appear in multiple omics and result in the same hyperedge connections, referring to shared hyperedges.</s></p><formula xml:id="formula_21">E shared = E gne ∩ E mu ∩ E cnv (<label>16</label></formula><formula xml:id="formula_22">)</formula><p><s>where E shared denotes the set of hyperedges that are commonly shared across the three single-omics hypergraphs.</s><s>We apply the graph-level attention mechanism for these shared hyperedges to fuse cross-omics hyperedges representations.</s></p><formula xml:id="formula_23">Y * shared = READOUT ( MLP ( α gne ⋅E ʹ gne + α mu ⋅E ʹ mu + α cnv ⋅E ʹ cnv ))<label>(17)</label></formula><p><s>where READOUT is specified as concatenation by row vectors.</s></p><p><s>Beyond the shared hyperedges, non-shared hyperedges represent unique connection patterns specific to individual hypergraphs.</s><s>These unique hyperedges can reveal distinct interactions within particular omics.</s></p><formula xml:id="formula_24">E unique = ( E gne ∪ E mu ∪ E cnv ) \E shared (<label>18</label></formula><formula xml:id="formula_25">)</formula><p><s>where E unique denotes the set of hyperedges that are exclusive to a single omics-specific hypergraph and are not shared across the three omics.</s></p><p><s>The representations of the unique hyperedges Y * unique are preserved as computed in their respective original omics-specific hypergraphs.</s><s>Thereby, we obtain all hyperedges E fused = E shared ∪ E unique and their</s></p><formula xml:id="formula_26">representations Y fused = Concat [ Y * shared , Y * unique ]</formula><p><s>in the fused hypergraph.</s></p><p><s>The fused hypergraph is first processed through HGA to obtain the final hypergraph weighted incidence matrix H*.</s><s>Then a hypergraph convolutional layer is employed to learn the final representations of cell lines as follows:</s></p><formula xml:id="formula_27">X final = softmax(D -1/2 ν ( H * ) D -1 e (H * ) T D -1/2 ν X * Θ * ) (19)</formula><p><s>where Θ * is the parameter matrix.</s><s>X final represents the final cell lines representations through hypergraph learning.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.3.">Cell line-drug association graph learning</head><p><s>Previous studies have overlooked the valuable information embedded in known drug responses, which can be utilized to construct a response matrix based on their sensitivity and resistance as follows:</s></p><formula xml:id="formula_28">R ij = { 1, c i is sensitive to d i 0, c i is resistant to d i (<label>20</label></formula><formula xml:id="formula_29">)</formula><p><s>where R ij ∈ R m×n , with m denoting the number of cell lines and n denoting the number of drugs.</s><s>Specifically, the known cell line-drug association is represented as a heterogeneous graph, where nodes represent drugs and cell lines, and edges indicate known associations.</s></p><p><s>The node representations, symbolized as X =</s></p><formula xml:id="formula_30">[ X C X D ]</formula><p><s>, are trainable vectors initialized randomly, where X c corresponds to the representations of cell lines and X D represents the representations of drugs.</s><s>We integrate both sensitive and resistant response information to a graph structure, adjusting edge weights to consider both types of responses.</s><s>Sensitive edges connect drugs and cell lines with high sensitivity, having a higher initial weight, while resistant edges have a lower initial weight.</s><s>The weight matrix A can be described as follows:</s></p><formula xml:id="formula_31">A ij = ⎧ ⎨ ⎩ αR ij if R ij = 1 β ( 1 -R ij ) if R ij = 0 0 otherwise (21)</formula><p><s>where α and β are the weight for sensitive and resistant edges, respectively, and satisfy α &gt; β.</s><s>The representation of each cell line node is updated iteratively through graph convolution layers.</s><s>The (l + 1)-th layer output of the association graph can be represented as follows:</s></p><formula xml:id="formula_32">H (l+1) = LeakyReLU ( D -1/2 AD -1/2 H (l) W (l) ) (<label>22</label></formula><formula xml:id="formula_33">)</formula><p><s>where D is a diagonal degree matrix of the graph, and H (0) = X.</s><s>The representations of all cell line learned from the association graph can be defined as</s></p><formula xml:id="formula_34">H = Concat[h 0 , ..., h m ], where h i = Concat [ h (0) i , h (1) i , ⋯, h (L) i</formula><p><s>] is the concatenation of the outputs from all layers, and L is the number of layers of GCN.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.4.">Contrastive learning</head><p><s>To preserve both the cell line features derived from hypergraph learning and association graph learning, we adopt a hypergraph contrastive learning approach.</s><s>It effectively integrates intrinsic cellspecific feature with extrinsic drug response behavior.</s><s>This method is designed to capture intra-node consistency as well as inter-node dissimilarities across the different learning frameworks.</s><s>Specifically, for the i-th cell line, two representations are generated: one from hypergraph learning process denoted as u i and another from association graph learning process denoted as v i .</s><s>These two representations form a positive pair and representations corresponding to different cell lines are treated as negative pairs.</s><s>Negative samples are constructed in two ways: (i) intra-negative pairs (u k with k ∕ = i) are formed when the representation of other nodes learned by the same learning process as the anchor u i and (ii) inter-negative pairs (v k with k ∕ = i) are formed when inter-negative pairs is not learned by the same learning process as the anchor u i .</s><s>We apply <ref type="bibr">InfoNCE (Oord et al., 2019)</ref> to enhance positive pair similarities while suppressing negative pair similarities.</s><s>For m cell lines, the contrastive loss of the hypergraph learning is expressed as follows:</s></p><formula xml:id="formula_35">L HGF (u i , v i ) = - ∑ m i=1 log exp(sim(u i , v i )/τ) exp(sim(u i , v i )/τ) + ∑ k∕ =i exp(sim(u i , u k )/τ) + ∑ k∕ =i exp(sim(u i , v k )/τ)<label>(23)</label></formula><p><s>where sim(⋅) is the similarity function, with cosine similarity used in this study.</s><s>τ is temperature parameter, and it is set to 0.5.</s></p><p><s>Since the two views learned by hypergraph learning and association graph learning for m cell lines are symmetric, the loss of the association graph learning can be defined as follows:</s></p><formula xml:id="formula_36">L AGF (v i , u i ) = - ∑ m i=1 log exp(sim(v i , u i )/τ) exp(sim(v i , u i )/τ) + ∑ k∕ =i exp(sim(v i , v k )/τ) + ∑ k∕ =i exp(sim(v i , u k )/τ)<label>(24)</label></formula><p><s>The overall contrastive loss function is as follows:</s></p><formula xml:id="formula_37">L cl = λL HGF + (1 -λ)L AGF (<label>25</label></formula><formula xml:id="formula_38">)</formula><p><s>where λ is a hyper-parameter that balances the contributions of different loss functions.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Drug molecular representation learning</head><p><s>The original drug SMILES string is converted into a molecular graph.</s><s>Rather than employing a transformer to represent chemical molecules as sentences, an enhanced graph transformer is proposed, which incorporates the structural information of the molecules.</s><s>This approach eliminates the requirement for linear representations of molecules as inputs.</s><s>The self-attention mechanism is improved by integrating the molecular graph structure and atomic distance, as depicted in Fig. <ref type="figure" target="#fig_2">3</ref>.</s></p><p><s>Let A denote the adjacency matrix of the drug molecular graph, where A ij indicates the presence or absence of an edge (bond) between nodes i and j.</s><s>Let Dist represent the inter-atomic distance matrix, where Dist ij is the relative distance between atoms i and i, and Dist is obtained using the RDKit package <ref type="bibr" target="#b2">(Bento et al., 2020)</ref>.</s><s>The detailed process for updating representations in the l-th layer is as follows:</s></p><formula xml:id="formula_39">Q k,l ij = Q k,l Norm ( h l i ) , K k,l ij = K k,l Norm ( h l j ) , V k,l ij = V k,l Norm ( h l j ) (26) E k,l ij = E k,l Norm ( e l ij ) (27) w k,l ij = softmax j (( Q k,l ij h l i ⋅K k,l ij h l j ̅̅̅̅̅ ̅ D k √ + Dist ij + A ij ) ⋅E k,l ij e l ij )<label>(28)</label></formula><formula xml:id="formula_40">hl+1 i = h l i + O l h ( Concat H k=1 ( ∑ j∈N i w k,l ij V k,l ij h l j ) )<label>(29)</label></formula><formula xml:id="formula_41">ẽl+1 ij = e l ij + O l e ( Concat H k=1 ( w k,l ij ) )<label>(30)</label></formula><p><s>where</s></p><formula xml:id="formula_42">Q k,l , K k,l , V k,l , E k,l , O l h ,</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Drug response prediction</head><p><s>The linear correlation coefficient is utilized as a decoder to reconstruct the drug response matrix after obtaining the representations of cell lines and drugs.</s></p><p><s>Corr</s></p><formula xml:id="formula_43">( h c i , h d j ) = ( h c i -μ c i ) ( h d j -μ d j ) T ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ̅ ( h c i -μ c i )( h c i -μ c i ) T √ ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ ̅ ( h d j -μ d j )( h d j -μ d j ) T √ (<label>31</label></formula><formula xml:id="formula_44">)</formula><p><s>where h c i and h d j are the final representations of the i-th cell line and the jth drug, respectively.</s><s>μ c i is the means of h c i and μ d j is the means of h d j .</s><s>The correlation coefficient ranges from [-1,1].</s><s>Then, the following function is employed to activate the output:</s></p><formula xml:id="formula_45">φ(h) = e -αh 1 + e -αh (<label>32</label></formula><formula xml:id="formula_46">)</formula><p><s>The reconstruction of the association matrix R * is performed by</s></p><formula xml:id="formula_47">R * = φ ( Corr ( h c , h d ))<label>(33)</label></formula><p><s>The loss function for the classification task is formulated as follows:</s></p><formula xml:id="formula_48">L (R, R * ) = - 1 m × n ∑ i,j M ij [ R ij log ( R * ij ) + ( 1 -R ij ) log ( 1 -R * ij )]<label>(34)</label></formula><p><s>where R and R * are the response matrix before and after reconstruction, respectively.</s><s>M is a binary indicator matrix, where M ij = 1 if the response between the i-th cell line and the j-th drug exists, otherwise M ij = 0.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Experimental settings</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Datasets</head><p><s>To assess the performance of HCLGT-DRP, comprehensive experiments are conducted on two public datasets, namely GDSC and CCLE.</s><s>We use the preprocessed data provided by MOFGCN <ref type="bibr" target="#b31">(Peng, Chen, et al., 2022)</ref>, which follows the preprocessing strategy described in MOLI <ref type="bibr" target="#b37">(Sharifi-Noghabi et al., 2019)</ref>.</s><s>The cell line-drug response matrix is converted into a binary matrix using the thresholds provided by the GDSC dataset.</s><s>For the CCLE dataset, responses are classified based on activity area values, with sensitivity for Z-score normalized values above 0.8, and resistance otherwise <ref type="bibr" target="#b6">(Dong et al., 2015)</ref>.</s><s>To further assess the model's ability to generalize from in vitro to in vivo data, an additional external validation is conducted using the Cancer Genome Atlas (TCGA) dataset.</s><s>As in previous studies <ref type="bibr" target="#b5">(Ding et al., 2016)</ref>, clinical annotations of patient drug treatments were obtained.</s><s>Annotations with "Complete Response" and "Partial Response" are categorized as sensitive samples <ref type="bibr" target="#b34">(Peng, Liu, et al., 2022)</ref>.</s><s>Omics data were processed as <ref type="bibr" target="#b37">(Sharifi-Noghabi et al., 2019)</ref>.</s><s>Table <ref type="table" target="#tab_0">1</ref> summarizes the statistical information for these datasets.</s></p><p><s>In addition, we download SMILES strings for drugs from the Pub-Chem <ref type="bibr" target="#b15">(Kim et al., 2019)</ref>.</s><s>Using the complexation methods in the DeepChem library <ref type="bibr" target="#b7">(Duvenaud et al., 2015)</ref>, each SMILES string is converted into a molecular graph.</s><s>The attributes of each atomic node are encoded as a 75-dimensional vector.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Baseline methods</head><p><s>We compare HCLGT-DRP with ten state-of-the-art baselines to verify its effectiveness.</s></p><p><s>• SRMF (L.</s><s><ref type="bibr" target="#b46">Wang et al., 2017)</ref>: A similarity-regularized matrix factorization approach for predicting drug responses by drug chemical structures and gene expressions.</s><s>• MOLI (Sharifi-Noghabi et al., 2019): A deep learning network-based multi-omics late integration approach for DRP.</s><s>• DeepForest (Su et al., 2019): A deep cascaded forest method for classifying drug responses.</s><s>• DeepCDR (Q.</s><s>Liu et al., 2020): A hybrid GCN model that predicts cancer drug response by integrating multi-omics data and drug chemical structures.</s><s>• GraOmicDRP (G.</s><s>T. T. Nguyen et al., 2022): A DL-based method to integrate molecular graphs of drugs and multi-omics data for DRP.</s><s>• MOFGCN <ref type="bibr" target="#b31">(Peng, Chen, et al., 2022)</ref>: A multi-omics fusion method for DRP that utilizes GCN to learn a heterogeneous network.</s></p><p><s>• GraphDRP (T.</s><s><ref type="bibr">Nguyen et al., 2022)</ref>: A GCN-based method that predicts drug-cell line response by learning representative features from molecular graphs of drugs and binary genomic aberration vectors of cell lines.</s><s>• GraphCDR (X.</s><s><ref type="bibr" target="#b23">Liu et al., 2022)</ref>: A GNN-based method that integrates multi-omics with contrastive learning to predict cancer drug responses.</s></p><p><s>• DGCL <ref type="bibr" target="#b43">(Tao et al., 2023)</ref>: A dynamic hypergraph contrastive learning method that leverages local and global interrelations between genes and drugs to predict drug-gene interaction.</s><s>• RedCDR <ref type="bibr" target="#b49">(Xu et al., 2024)</ref>: A dual relation distillation model that enables independent learning and interactive fusion of cell line-drug attributes and cell line-drug association.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Experimental design</head><p><s>To comprehensively assess the proposed HCLGT-DRP from various aspects, we design the following experiments:</s></p><formula xml:id="formula_49">•</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">Evaluation metrics</head><p><s>The area under the receiver operating characteristic curve (AUC), accuracy (ACC), precision, and F1 Score (F1) are applied to assess the compared methods.</s><s>The results are reported as the mean and standard deviation (mean ± std) of these metrics across experiments using different random seeds.</s><s>To ensure a fair comparison, all compared models employ identical multi-omics and drug data as inputs while adhering to hyperparameter configurations defined in their original literature.</s><s>All experiments are conducted on a machine equipped with a GeForce RTX 4070 GPU (16 GB memory) and an Intel(R) Core(TM) i7-13700 K CPU @ 5.40 GHz.</s><s>All algorithms are implemented in PyTorch and executed using Python 3.8.16.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Results and discussions</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">Randomly zeroing cross-validation (Test 1)</head><p><s>To investigate the effectiveness of HCLGT-DRP to predict missing drug responses, we randomly remove a specified proportion of known responses and compare its performance with all baselines.</s><s>We apply a five-fold cross-validation, repeated five times.</s><s>Specifically, the known cell line-drug responses are randomly divided into five equal subsets.</s><s>In each iteration, one subset is designated as the testing set, while the other four are used as training set.</s><s>8703 ± 1 £ 10 -5 0.8046 ± 3 £ 10 -5 0.7854 ± 3 £ 10 -5 0.8103 ± 2 £ 10 -5</s></p><p><s>Table <ref type="table" target="#tab_2">2</ref> indicates that HCLGT-DRP consistently outperforms all ten baseline methods across both datasets, achieving superior results on all metrics and demonstrating its strong potential in predicting missing drug responses.</s><s>Specifically, on the GDSC dataset, HCLGT-DRP surpasses the best-performing baseline, RedCDR, with improvements of 1.04 %, 2.30 %, 3.01 %, and 3.23 % in AUC, ACC, precision, and F1, respectively.</s><s>Similarly, on the CCLE dataset, HCLGT-DRP achieves higher performance compared to the suboptimal methods, with a 1.00 % increase in AUC, a 2.85 % elevation in ACC, a 1.07 % boost in precision, and a 1.45 % improvement in F1.</s></p><p><s>Notably, the graph-based approaches (DeepCDR, GraOmicDRP, MOFGCN, GraphDRP, GraphCDR, DGCL, RedCDR and HCLGT-DRP) tend to outperform DL methods without graph structures (SRMF, MOLI and DeepForest).</s><s>This performance is mainly driven by the highquality representations of cell lines and drugs learned through graph learning, which can be ascribed to three key aspects: (1) the construction of hypergraphs with a hypergraph aggregation mechanism introduces high-order relationships, while the hypergraph fusion method enhances representations of complex multi-relational data across multiple omics;</s></p><p><s>(2) the incorporation of drug-cell association provides supplementary information; and (3) the graph transformer with molecular-specific attention learns more effective representations for drugs.</s></p><p><s>To demonstrate the potential of integrating multi omics data types for improving drug response prediction, we conduct experiments on different combinations of the three available omics, including single omics (gne, cnv, and mu) and different combinations (gne + cnv, gne + mu, cnv + mu, and gne + cnv + mu).</s><s>Fig. <ref type="figure" target="#fig_5">4</ref> shows that all multi omics combinations outperform any single omics.</s><s>Notably, integrating all three omics (gne + cnv + mu) consistently enables HCLGT-DRP to achieve the best performance across two datasets, confirming that multi omics integration enhances prediction performance.</s></p><p><s>To evaluate the training stability and convergence behavior, we conduct a convergence analysis of HCLGT-DRP.</s><s>Fig. <ref type="figure" target="#fig_6">5</ref> illustrates the training loss and AUC over epochs on two datasets.</s><s>The training loss curve exhibits a rapid decline, while the AUC curve shows a swift increase, both converging within a limited number of epochs.</s><s>Moreover, the absence of significant oscillations or divergence in these curves suggests that the training process is stable.</s></p><p><s>In addition, Table <ref type="table" target="#tab_4">3</ref> presents a comparison of model complexity between our model and the second-best performing model, RedCDR.</s><s>The analysis shows that the increased complexity for HCLGT-DRP is primarily due to its more complex model architecture, which incorporates attention interaction mechanisms and graph transformer.</s><s>These components enhance the model's representation capacity and generalization performance.</s><s>Considering the improvements in predictive performance, the computational overhead of our model remains within an acceptable and practical range.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2.">Predicting response for a new drug or a new cell line (Test 2)</head><p><s>To showcase the efficacy of HCLGT-DRP in predicting the responses of an unseen cell line or drug, a row or a column in the response matrix is randomly removed as the testing set, while the remaining serve as the training set.</s><s>Each row in the response matrix denotes a cell line, and each column denotes a drug.</s><s>The analysis is restricted to cell lines and   drugs with at least 10 sensitive samples to avoid selecting overly general or particular drugs <ref type="bibr" target="#b40">(Staunton et al., 2001)</ref>.</s><s>After processing, the GDSC dataset comprises 658 cell lines and 227 drugs, and the CCLE dataset includes 26 cell lines and 20 drugs.</s><s>Five-fold cross-validation is conducted and repeated five times.</s></p><p><s>The results illustrated in Table <ref type="table" target="#tab_5">4</ref> show that HCLGT-DRP outperforms baselines in most cases across all evaluation metrics on both datasets, except for ranking second in terms of AUC value when predicting</s></p><formula xml:id="formula_50">0.5814 ± 1 × 10 -3 0.5637 ± 6 × 10 -3 0.6893 ± 1 × 10 -3 MOLI 0.7751 ± 2 × 10 -3 0.7246 ± 2 × 10 -3 0.7013 ± 4 × 10 -3 0.7703 ± 5 × 10 -3 DeepForest 0.7842 ± 3 × 10 -3 0.7408 ± 3 × 10 -3 0.7219 ± 6 × 10 -3 0.7967 ± 8 × 10 -3 DeepCDR 0.7867 ± 6 × 10 -3 0.7532 ± 4 × 10 -3 0.7382 ± 8 × 10 -3 0.7935 ± 2 × 10 -3 GraOmicDRP 0.7319 ± 6 × 10 -3 0.7015 ± 2 × 10 -3 0.6813 ± 4 × 10 -3 0.7519 ± 5 × 10 -3 MOFGCN 0.7209 ± 6 × 10 -3 0.6927 ± 1 × 10 -3 0.6590 ± 1 × 10 -3 0.7572 ± 2 × 10 -3 GraphDRP 0.7019 ± 5 × 10 -3 0.6623 ± 2 × 10 -3 0.6420 ± 4 × 10 -3 0.6915 ± 6 × 10 -3 GraphCDR 0.7210 ± 7 × 10 -3 0.6819 ± 5 × 10 -3 0.6517 ± 6 × 10 -3 0.7430 ± 4 × 10 -3 DGCL 0.7893 ± 4 × 10 -3 0.7543 ± 5 × 10 -3 0.7339 ± 1 × 10 -3 0.7998 ± 4 × 10 -3 RedCDR 0.7963 ± 2 × 10 -3 0.7647 ± 6 × 10 -3 0.7516 ± 5 × 10 -3 0.7906 ± 2 × 10 -3 HCLGT-DRP 0.8017 ± 4 £ 10 ¡3 0.7883 ± 1 £ 10 ¡3 0.7693 ± 3 £ 10 ¡3 0.8167 ± 5 £ 10 ¡3 New drug SRMF 0.6542 ± 2 × 10 -3 0.6019 ± 3 × 10 -3 0.5864 ± 5 × 10 -3 0.6942 ± 1 × 10 -3 MOLI 0.7216 ± 5 × 10 -3 0.6619 ± 3 × 10 -3 0.6315 ± 3 × 10 -3 0.7140 ± 6 × 10 -3 DeepForest 0.7354 ± 6 × 10 -3 0.6840 ± 5 × 10 -3 0.6519 ± 5 × 10 -3 0.7016 ± 2 × 10 -3 DeepCDR 0.7543 ± 1 × 10 -3 0.7028 ± 6 × 10 -3 0.6895 ± 6 × 10 -3 0.7391 ± 3 × 10 -3 GraOmicDRP 0.6746 ± 2 × 10 -3 0.6513 ± 6 × 10 -3 0.6017 ± 1 × 10 -2 0.6578 ± 6 × 10 -3 MOFGCN 0.7501 ± 3 × 10 -3 0.6877 ± 7 × 10 -3 0.6637 ± 2 × 10 -3 0.7413 ± 5 × 10 -3 GraphDRP 0.6423 ± 3 × 10 -3 0.6082 ± 2 × 10 -3 0.5517 ± 2 × 10 -3 0.6374 ± 6 × 10 -3 GraphCDR 0.7703 ± 2 × 10 -3 0.7315 ± 1 × 10 -3 0.7006 ± 2 × 10 -3 0.7654 ± 5 × 10 -3 DGCL 0.7609 ± 4 × 10 -3 0.7317 ± 3 × 10 -3 0.7119 ± 4 × 10 -3 0.7519 ± 5 × 10 -3 RedCDR 0.7892 ± 3 × 10 -3 0.7416 ± 3 × 10 -3 0.7164 ± 2 × 10 -3 0.7593 ± 1 × 10 -3 HCLGT-DRP 0.7996 ± 8 £ 10 ¡3 0.7503 ± 5 £ 10 ¡3 0.7313 ± 6 £ 10 ¡3 0.7840 ± 2 £ 10 ¡3 CCLE New cell line SRMF 0.6073 ± 1 × 10 -3 0.7094 ± 3 × 10 -3 0.6473 ± 2 × 10 -3 0.7750 ± 6 × 10 -3 Table 4 (continued ) Dataset Model AUC ACC Precision F1 Score MOLI 0.8540 ± 2 × 10 -3 0.8372 ± 4 × 10 -3 0.7348 ± 2 × 10 -3 0.8327 ± 5 × 10 -3 DeepForest 0.8607 ± 2 × 10 -3 0.8340 ± 6 × 10 -3 0.8074 ± 2 £ 10 ¡2 0.8706 ± 2 × 10 -3 DeepCDR 0.8790 ± 6 × 10 -3 0.8605 ± 3 × 10 -3 0.8040 ± 2 × 10 -3 0.8602 ± 2 × 10 -3 GraOmicDRP 0.7794 ± 8 × 10 -3 0.7565 ± 5 × 10 -3 0.7169 ± 6 × 10 -3 0.7864 ± 5 × 10 -3 MOFGCN 0.8190 ± 3 × 10 -3 0.8017 ± 6 × 10 -3 0.7673 ± 3 × 10 -3 0.8376 ± 2 × 10 -3 GraphDRP 0.7204 ± 3 × 10 -3 0.6813 ± 5 × 10 -2 0.6073 ± 4 × 10 -2 0.7004 ± 3 × 10 -3 GraphCDR 0.7660 ± 2 × 10 -2 0.7403 ± 2 × 10 -3 0.7052 ± 1 × 10 -2 0.7900 ± 2 × 10 -2 DGCL 0.8432 ± 3 × 10 -3 0.8149 ± 2 × 10 -3 0.7512 ± 3 × 10 -3 0.8306 ± 6 × 10 -3 RedCDR 0.8519 ± 2 × 10 -3 0.8319 ± 3 × 10 -3 0.7583 ± 2 × 10 -3 0.8371 ± 4 × 10 -2 HCLGT-DRP 0.8850 ± 3 £ 10 ¡3 0.8709 ± 5 £ 10 ¡3 0.8067 ± 1 × 10 -3 0.8796 ± 5 £ 10 ¡3 New drug SRMF 0.4861 ± 6 × 10 -3 0.5178 ± 3 × 10 -3 0.5107 ± 2 × 10 -3 0.6759 ± 6 × 10 -3 MOLI 0.7086 ± 4 × 10 -3 0.6419 ± 4 × 10 -3 0.5910 ± 6 × 10 -3 0.7016 ± 3 × 10 -3 DeepForest 0.6375 ± 3 × 10 -3 0.6017 ± 3 × 10 -3 0.5702 ± 6 × 10 -3 0.6233 ± 7 × 10 -3 DeepCDR 0.7317 ± 2 × 10 -3 0.6658 ± 5 × 10 -3 0.6512 ± 4 × 10 -3 0.7298 ± 4 × 10 -3 GraOmicDRP 0.6517 ± 6 × 10 -3 0.6017 ± 3 × 10 -3 0.5413 ± 2 × 10 -3 0.6340 ± 4 × 10 -3 MOFGCN 0.7119 ± 1 × 10 -3 0.6577 ± 2 × 10 -3 0.6124 ± 2 × 10 -3 0.7274 ± 5 × 10 -3 GraphDRP 0.6762 ± 1 × 10 -3 0.6513 ± 2 × 10 -4 0.6372 ± 2 × 10 -3 0.6905 ± 5 × 10 -3 GraphCDR 0.7514 ± 2 £ 10 ¡3 0.6801 ± 4 × 10 -2 0.6517 ± 3 × 10 -2 0.7310 ± 5 × 10 -3 DGCL 0.7319 ± 3 × 10 -3 0.6518 ± 4 × 10 -2 0.6007 ± 2 × 10 -2 0.7011 ± 2 × 10 -3 RedCDR 0.7008 ± 4 × 10 -3 0.6919 ± 7 × 10 -2 0.6513 ± 4 × 10 -2 0.6987 ± 5 × 10 -3 HCLGT-DRP 0.7363 ± 2 × 10 -3 0.7029 ± 6 £ 10 ¡3 0.6712 ± 3 £ 10 ¡2 0.7312 ± 5 £ 10 ¡3</formula><p><s>W. <ref type="bibr">Zhang and H. Qiu Expert Systems With Applications 297 (2026)</ref></s></p><formula xml:id="formula_51">129320</formula><p><s>responses for new drugs and in precision value when predicting responses for new cell lines, both on the CCLE dataset.</s><s>However, HCLGT-DRP consistently performs best on the overall performance, demonstrating that our model remains competitive.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.">Predicting a single drug response (Test 3)</head><p><s>To evaluate the ability of HCLGT-DRP to predict the response of a single drug across multiple cell lines, a five-fold cross-validation is performed and repeated five times for each drug.</s><s>Similar to Test 2, the focus is on drugs that have over 10 sensitive samples.</s></p><p><s>As depicted in Table <ref type="table" target="#tab_6">5</ref>, HCLGT-DRP still controls the best performance among all methods, demonstrating a remarkable ability to predict single drug sensitivity.</s><s>Specifically, on the GDSC dataset, HCLGT-DRP achieves an AUC of 0.8677, ACC of 0.8263, precision of 0.7942, and F1 of 0.8483, surpassing the second-best method by 3.34 %, 2.21 %, 1.18 %, and 1.32 %, respectively.</s><s>On the CCLE dataset, HCLGT-DRP shows improvements of 3.00 %, 0.73 %, 0.20 %, and 2.86 % in AUC, ACC, precision and F1, respectively, achieving values of 0.8603, 0.8147, 0.7833, and 0.8560, compared to the second-best method.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.4.">Ablation studies (Test 4)</head><p><s>To assess the contribution of different components to the model's performance, ablation studies are conducted using randomly zeroing cross-validation on two datasets by comparing the following six variants of HCLGT-DRP: To further validate the effectiveness of the proposed contrastive learning strategy, we replaced it with other basic fusion methods:</s></p><p><s>• -concat: directly concatenates the representation from the hypergraph learning and association graph learning.</s><s>• -add: directly sums representations from hypergraph learning and association graph learning.</s><s>• -atten: uses a learnable mapping layer to obtain the attention scores of the representations from hypergraph learning and association graph learning, followed by a weighted fusion.</s><s>8603 ± 3 £ 10 ¡3 0.8147 ± 5 £ 10 ¡3 0.7833 ± 3 £ 10 ¡3 0.8560 ± 6 £ 10 ¡3  Table <ref type="table" target="#tab_8">6</ref> shows that HCLGT-DRP significantly (p-value &lt; 0.05, paired t-test) surpasses the variants across the most metrics, demonstrating that each component positively enhances the final performance.</s><s>The results of the variant (w/o HRL) emphasize the importance of introducing the hypergraph structure for omics-specific representation learning.</s><s>The variant (w/o HGA) indicates that the hypergraph aggregation mechanism optimizes the overall structure of the hypergraph while retaining key information, enhancing predictive performance.</s><s>The variant (w/o HF) indicates that the hypergraph fusion mechanism effectively integrates node and hyperedge information from various omics hypergraphs, capturing complex multi-relational data structures.</s><s>The variant's performance (w/o ARL) highlights the critical contribution of the cell line-drug association graph in extracting cell line features.</s><s>The results of the variant (w/o MSA) emphasize the critical role of molecular-specific attention in extracting drug features, which considers not only the drug attributes but also their structural information, enhancing drug representation.</s><s>By comparing several fusion methods, the proposed contrastive learning approach outperforms other fusion methods in most cases across all evaluation metrics on both datasets, demonstrating its superior ability in feature fusion.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.5.">Visualization of feature representation (Test 5)</head><p><s>To intuitively evaluate the overall classification performance of  HCLGT-DRP, we employ t-SNE (Maaten &amp; Hinton, 2008) to perform dimensionality reduction visualization analysis for comparing the learned representations used for the final classification task.</s><s>We select three representative baselines, MOFGCN, GraphCDR, and RedCDR, for comparison with the HCLGT-DRP.</s><s>The data is generated by concatenating the learned cell lines representations with the learned drug representations.</s><s>As shown in Fig. 6, HCLGT-DRP achieves better intra-class compactness and inter-class separability across two datasets, indicating that the hypergraph contrastive learning and graph transformer architectures can be effectively utilized for DRP.</s></p><p><s>To further investigate the capability of HCLGT-DRP to extract and integrate features from multi omics data, we compare the raw cell line data with the representations learned by HCLGT-DRP, and visualize the results using t-SNE.</s><s>Fig. <ref type="figure" target="#fig_10">7 (a)-(b</ref>) illustrate the distributions of the raw cell line representations and the learned representations.</s><s>In addition, to analyze the ability of HCLGT-DRP to identify cell line features associated with susceptibility to targeted therapies, PD-0332991 <ref type="bibr" target="#b34">(Peng, Liu, et al., 2022)</ref>, a CDK4-targeted drug <ref type="bibr" target="#b40">(Staunton et al., 2001)</ref>, is selected from two datasets and the changes in cell line embeddings before and after training are visualized in Fig. <ref type="figure" target="#fig_10">7 (c)-(d)</ref>.</s></p><p><s>Fig. <ref type="figure" target="#fig_10">7</ref> shows that the raw cell line data are tightly grouped, presenting difficulties for accurately predicting drug responses.</s><s>In contrast, the fused representations obtained after applying HCLGT-DRP demonstrate enhanced discriminatory ability.</s><s>This observation suggests that the representations learned by HCLGT-DRP may implicitly encode resistance or sensitivity labels, which could be leveraged for drug response prediction task.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.6.">Influence of key hyper-parameters (Test 6)</head><p><s>This section conducts experiments to investigate the impacts of four key hyper-parameters on the performance of HCLGT-DRP, using   randomly zeroing cross-validation on two datasets.</s></p><p><s>The first hyper-parameter is learning rate (lr).</s><s>The optimal value of lr is searched from the set {1e-4, 1e-3, 5e-3, 1e-2, 5e-2, 1e-1}.</s><s>Fig. <ref type="figure" target="#fig_11">8</ref> indicates that the optimal lr for both datasets is 1e-3.</s><s>When lr is excessively high, it causes unstable training and prevents the model from converging properly, resulting in suboptimal performance.</s><s>A moderate learning rate strikes a balance between stable optimization and fast convergence.</s></p><p><s>The second hyper-parameter is K, determines the number of top-K nearest neighbors used to construct each hyperedge in the hypergraph.</s><s>It plays a critical role in shaping the structure of the hypergraph.</s><s>We empirically evaluate the optimal value from the set {5, 10, 15, 20}.</s><s>As shown in Fig. <ref type="figure" target="#fig_12">9</ref>, the best performance on both datasets is achieved when K = 10.</s><s>A smaller K leads to a sparser hypergraph that overly emphasizes local neighborhood information, resulting in insufficient information propagation.</s><s>In contrast, a larger K may introduce additional noise from less relevant neighbors, making the model prone to overfitting.</s></p><p><s>The third hyper-parameter is k, indicating the walk step size under hypergraph aggregation in Equation ( <ref type="formula" target="#formula_13">12</ref>), which affects the complex interactions between nodes and hyperedges across the hypergraph.</s><s>Fig. <ref type="figure" target="#fig_13">10</ref> shows that the model performs optimally when the step size k is set to 5. As k decreases, the model shifts its attention toward individual similar cell lines, where each step of information propagation is limited to nearby neighbors.</s><s>Conversely, when k is too large, irrelevant noise is introduced, and over-smoothing of the information can occur, which degrades the model's performance.</s></p><p><s>The fourth hyper-parameter is λ , which refers to the trade-off parameter between L HGF and L AGF in Equation ( <ref type="formula" target="#formula_37">25</ref>).</s><s>Adjusting λ facilitates a balance of the importance between the hypergraph representation learning and the association graph representation learning, ensuring that both learned representations contribute appropriately to the overall model training.</s><s>Fig. <ref type="figure" target="#fig_14">11</ref> shows that the model performs best at λ = 0.8 across both datasets.</s><s>The model performance can degrade when λ is too small or too large.</s><s>Both datasets exhibit a comparable sensitivity to variations in this parameter.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.7.">External validation on in vivo dataset (Test 7)</head><p><s>External validation serves as a critical step to evaluate the generalization ability and real-world applicability of a DRP model.</s><s>To evaluate the transferability of the model from in vitro to in vivo dataset, HCLGT-DRP and several baseline models were trained on in vitro dataset GDSC in randomly zeroing cross-validation and subsequently applied to predict drug responses on in vivo dataset TCGA.</s></p><formula xml:id="formula_52">0.4041 ± 3 × 10 -4 0.3874 ± 3 × 10 -3 0.4802 ± 2 × 10 -3 DeepCDR 0.6421 ± 2 × 10 -3 0.5863 ± 5 × 10 -3 0.5730 ± 4 × 10 -3 0.6617 ± 3 × 10 -3 GraOmicDRP 0.6347 ± 3 × 10 -3 0.5321 ± 3 × 10 -3 0.5514 ± 5 × 10 -3 0.6015 ± 4 × 10 -3 MOFGCN 0.5391 ± 4 × 10 -3 0.4211 ± 2 × 10 -3 0.4071 ± 3 × 10 -3 0.5514 ±<label>5</label></formula><p><s>× 10 -3 GraphDRP 0.5609 ± 3 × 10 -3 0.5316 ± 5 × 10 -4 0.5195 ± 1 × 10 -3 0.6204 ± 2 × 10 -4 GraphCDR 0.6635 ± 1 × 10 -3 0.6431 ± 5 £ 10 ¡2 0.6139 ± 4 × 10 -3 0.7079 ± 5 × 10 -3 DGCL 0.6517 ± 4 × 10 -3 0.6014 ± 1 × 10 -3 0.5634 ± 3 × 10 -3 0.6750 ± 2 × 10 -3 RedCDR 0.6638 ± 5 × 10 -3 0.6236 ± 2 × 10 -3 0.5871 ± 2 × 10 -3 0.6940 ± 4 × 10 -3 HCLGT-DRP 0.7029 ± 3 £ 10 ¡3 0.6342 ± 1 × 10 -3 0.6266 ± 2 £ 10 ¡3 0.7283 ± 7 £ 10 ¡3 Table <ref type="table" target="#tab_9">7</ref> shows that HCLGT-DRP consistently achieved the best overall performance, obtaining the highest of 0.7029.</s><s>Although its ACC was slightly lower than the second-best baseline, HCLGT-DRP demonstrates superior performance across most evaluation metrics.</s><s>These results confirm the generalization ability of HCLGT-DRP from in vitro cell line data to in vivo clinical data.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.8.">Case study of predicting unknown responses (Test 8)</head><p><s>Similar to previous studies (X.</s><s><ref type="bibr" target="#b23">Liu et al., 2022;</ref><ref type="bibr" target="#b31">Peng, Chen, et al., 2022;</ref><ref type="bibr" target="#b34">Peng, Liu, et al., 2022;</ref><ref type="bibr" target="#b39">Song et al., 2025)</ref>, we conduct a case study to further validate the predictive capability of HCLGT-DRP for novel cell line-drug responses.</s><s>HCLGT-DRP is trained using all known drug responses from the GDSC dataset and applied to predict unknown responses.</s><s>For the analysis, the focus is placed on two clinically approved drugs: Dasatinib and GSK690693.</s></p><p><s>Table <ref type="table" target="#tab_10">8</ref> lists the top 10 cell lines predicted by HCLGT-DRP to exhibit sensitivity to Dasatinib and GSK690693.</s><s>Since the true values for these unknown responses are unavailable, we validate the predictions by referencing relevant literature.</s><s>For both Dasatinib and GSK690693, three cell lines are confirmed to exhibit sensitivity.</s><s>Park et al. <ref type="bibr" target="#b29">(Park et al., 2012)</ref> reported that the MCF-7 cell line, derived from invasive breast ductal carcinoma, is moderately sensitive to Dasatinib.</s><s><ref type="bibr">Le et al. (Le et al., n.d.)</ref> demonstrated that Dasatinib inhibited tumor growth and induced both autophagy and apoptosis in HEY ovarian cancer cells.</s><s>Sen et al. <ref type="bibr" target="#b36">(Sen et al., 2012)</ref> identified two NSCLC cell lines, H1666 and Cal12T, as sensitive to Dasatinib.</s><s><ref type="bibr" target="#b17">Levy et al. (Levy et al., 2009)</ref> explored the effectiveness of GSK690693 in inhibiting cell proliferation in T-cell and B-/pre-B-cell origin cells within the ALL cell panel, finding that RCH-ACV, REH, and Molt-16 exhibited sensitivity to GSK690693.</s><s>This case study demonstrates the capability of HCLGT-DRP to identify novel drug-cell line responses, emphasizing its potential for predicting unknown drug sensitivities.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.9.">Limitations and future work</head><p><s>Despite the promising results achieved by HCLGT-DRP, several limitations persist.</s><s>First, only three types of omics data are considered in our work.</s><s>The potential impact of integrating additional omics profiles of cell lines or data from other modalities on performance remains uncertain.</s><s>Future researches can investigate the feasibility of incorporating other omics data or modalities to evaluate the generalization capabilities of HCLGT-DRP (Y.</s><s><ref type="bibr" target="#b19">Li et al., 2023)</ref>.</s><s>Second, this study utilizes only cell line-drug association to provide auxiliary information for cell line representation learning.</s><s>Exploring diverse biological association information, such as drug-gene interactions <ref type="bibr" target="#b43">(Tao et al., 2023)</ref> and target protein identification <ref type="bibr" target="#b10">(Ha et al., 2021)</ref>, as supplementary support to enhance representations of drugs and cell lines represents a promising direction for future researches.</s><s>Third, the current approach for drug feature extraction solely relies on the molecular graph.</s><s>Future efforts can explore combining other drug representations, such as 3D structure information of drugs (Y.</s><s><ref type="bibr" target="#b52">Zhang et al., 2024)</ref>, and consider employing molecular pre-training strategies to achieve more accurate drug representations <ref type="bibr" target="#b54">(Zhu et al., 2021)</ref>.</s><s>Lastly, its biological interpretability remains limited.</s><s>Future studies can focus on enhancing interpretability by incorporating biologically meaningful priors into the model architecture, such as known signaling pathways (Y.</s><s><ref type="bibr">Wang et al., 2024)</ref> and gene ontologies <ref type="bibr" target="#b8">(Gao et al., 2025)</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">Conclusions</head><p><s>In this study, we propose a novel model named HCLGT-DRP for predicting drug response.</s><s>By leveraging hypergraph structures to model high-order relationships within single-omics data of cell lines, incorporating cell line-drug association and utilizing an enhanced graph transformer, HCLGT-DRP effectively addresses the limitations of existing approaches.</s><s>Extensive experiments on two publicly available datasets and external validation on in vivo dataset showcase that HCLGT-DRP outperforms ten outstanding baselines across various DRP tasks, highlighting its great potential for drug response prediction.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>The workflow of HCLGT-DRP for drug response prediction.</s></p></div></figDesc><graphic coords="3,42.29,55.41,510.70,317.41" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. Illustration of the HGA mechanism with k = 2.</s></p></div></figDesc><graphic coords="4,69.68,55.41,455.87,178.85" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3.</s><s>The network structure of a graph transformer with molecular-specific attention.</s></p></div></figDesc><graphic coords="5,57.43,55.41,480.38,185.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc><div><p><s>O l e are the parameters of the linear layers.</s><s>The quantity of attention heads is indicated by H. D k is the dimension of the query and key vectors.</s><s>The operations of batch normalization and concatenation are represented by Norm and Concat, respectively.</s><s>hl+1 i and ẽl+1 ij are passed to feed forward networks that incorporate residue connections and normalization layers to learn the final output nodes representations of the (l + 1)-th layer.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc><div><p><s>Test 1: Random zeroing test.</s><s>Randomly removing several known cell line-drug associations for predicting the missing drug responses.</s><s>• Test 2: A new cell line or drug prediction.</s><s>Blinding a row or column in the response matrix randomly to predict responses for an unseen cell line or drug.</s><s>• Test 3: A single drug prediction.</s><s>Randomly selecting a drug to predict responses across various cell lines.</s><s>• Test 4: Ablation studies.</s><s>Ablating different components of HCLGT-DRP to evaluate their performance contributions.</s><s>• Test 5: Visualization analysis.</s><s>Performing visualization of representations to assess the learning ability of HCLGT-DRP.</s><s>• Test 6: Hyper-parameters sensitivity analysis.</s><s>Investigating the impact of important hyper-parameters of HCLGT-DRP on its performance.</s><s>• Test 7: External validation on in vivo data.</s><s>Training our model on in vitro data and evaluating its performance on in vivo drug response data.</s><s>• Test 8: Case study on unknown responses.</s><s>Conducting a case study to validate the predictive capability of HCLGT-DRP for novel cell linedrug responses.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. Performance comparisons under different combinations of omics data types on the GDSC and CCLE datasets.</s></p></div></figDesc><graphic coords="8,127.16,55.43,340.99,134.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. Convergence analysis of HCLGT-DRP on the GDSC and CCLE datasets.</s></p></div></figDesc><graphic coords="8,127.16,227.74,340.99,125.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>•</head><figDesc><div><p><s>w/o HRL: removes the hypergraph representation learning for cell lines and instead employs GNN for learning on a basic graph structure of cell lines.</s><s>• w/o HGA: removes the hypergraph aggregation mechanism used in hypergraph construction.</s><s>• w/o HF: removes the hypergraph fusion mechanism and utilizes an averaging operation to fuse representations.</s><s>• w/o ARL: removes the cell line-drug association graph representation learning in cell line feature extraction.</s><s>• w/o MSA: removes the molecular-specific attention layer within the graph transformer.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>*</head><figDesc><div><p><s>denotes p-value &lt; 0.05.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>T-SNE visualization of representations for four methods on the two datasets.</s><s>(a) Visualization results of GDSC dataset.</s><s>(b) Visualization results of CCLE dataset.</s></p></div></figDesc><graphic coords="11,41.84,55.43,511.57,240.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Fig. 7 .</head><label>7</label><figDesc><div><p><s>Fig. 7. T-SNE visualization of the classification space learned by HCLGT-DRP on the GDSC and CCLE datasets.</s><s>(a)-(b) Visualization results of raw cell line representations and learned representations.</s><s>(c)-(d) Visualization results of the distribution of cell line representations affected by the targeted drug PD-0332991.</s></p></div></figDesc><graphic coords="11,41.61,343.39,512.00,226.38" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Fig. 8 .</head><label>8</label><figDesc><div><p><s>Fig. 8. Performance comparisons under different values of lr on the GDSC and CCLE datasets.</s></p></div></figDesc><graphic coords="12,127.16,55.43,340.99,134.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Fig. 9 .</head><label>9</label><figDesc><div><p><s>Fig. 9. Performance comparisons under different values of K on the GDSC and CCLE datasets.</s><s>Red stars indicate the optimal hyper-parameter values determined by the AUC, ACC, Precision and F1.</s></p></div></figDesc><graphic coords="12,127.16,227.75,340.99,134.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><head>Fig. 10 .</head><label>10</label><figDesc><div><p><s>Fig. 10.</s><s>Performance comparisons under different values of k on the GDSC and CCLE datasets.</s><s>Red stars indicate the optimal hyper-parameter values determined by the AUC, ACC, Precision and F1.</s></p></div></figDesc><graphic coords="12,127.16,583.17,340.99,133.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><head>Fig. 11 .</head><label>11</label><figDesc><div><p><s>Fig. 11.</s><s>Performance comparisons under different values of on the GDSC and CCLE datasets.</s><s>Red stars indicate the optimal hyper-parameter values according to AUC, ACC, Precision and F1.</s></p></div></figDesc><graphic coords="13,127.16,55.44,340.99,133.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>A summary of the statistics for three datasets.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Drug</cell><cell>Cell Line</cell><cell>Sensitive Sample</cell><cell>Resistant Sample</cell></row><row><cell>GDSC</cell><cell>228</cell><cell>962</cell><cell>20,851</cell><cell>156,512</cell></row><row><cell>CCLE</cell><cell>24</cell><cell>436</cell><cell>1,696</cell><cell>8,768</cell></row><row><cell>TCGA</cell><cell>22</cell><cell>403</cell><cell>201</cell><cell>229</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 2</head><label>2</label><figDesc><div><p><s>Performance of different methods under randomly zeroing cross-validation on two datasets.</s><s>The best and second-best results are highlighted in bold and underlined, respectively.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Model</cell><cell>AUC</cell><cell>ACC</cell><cell>Precision</cell><cell>F1 Score</cell></row><row><cell>GDSC</cell><cell>SRMF</cell><cell>0.6572 ± 4 × 10 -4</cell><cell>0.5691 ± 2 × 10 -4</cell><cell>0.5309 ± 4 × 10 -4</cell><cell>0.6718 ± 2 × 10 -4</cell></row><row><cell></cell><cell>MOLI</cell><cell>0.7244 ± 1 × 10 -4</cell><cell>0.6547 ± 4 × 10 -4</cell><cell>0.6219 ± 3 × 10 -4</cell><cell>0.6981 ± 7 × 10 -5</cell></row><row><cell></cell><cell>DeepForest</cell><cell>0.7292 ± 3 × 10 -4</cell><cell>0.6503 ± 1 × 10 -4</cell><cell>0.6217 ± 2 × 10 -4</cell><cell>0.6894 ± 4 × 10 -5</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.7649 ± 4 × 10 -5</cell><cell>0.7061 ± 5 × 10 -4</cell><cell>0.6896 ± 6 × 10 -4</cell><cell>0.7307 ± 2 × 10 -5</cell></row><row><cell></cell><cell>GraOmicDRP</cell><cell>0.7531 ± 1 × 10 -5</cell><cell>0.6609 ± 2 × 10 -5</cell><cell>0.6394 ± 4 × 10 -5</cell><cell>0.7104 ± 4 × 10 -5</cell></row><row><cell></cell><cell>MOFGCN</cell><cell>0.8665 ± 3 × 10 -6</cell><cell>0.7768 ± 1 × 10 -5</cell><cell>0.7473 ± 4 × 10 -5</cell><cell>0.7902 ± 2 × 10 -5</cell></row><row><cell></cell><cell>GraphDRP</cell><cell>0.7764 ± 2 × 10 -5</cell><cell>0.6829 ± 4 × 10 -5</cell><cell>0.6513 ± 2 × 10 -5</cell><cell>0.7609 ± 3 × 10 -5</cell></row><row><cell></cell><cell>GraphCDR</cell><cell>0.8143 ± 6 × 10 -4</cell><cell>0.7088 ± 2 × 10 -3</cell><cell>0.6813 ± 1 × 10 -3</cell><cell>0.7686 ± 5 × 10 -3</cell></row><row><cell></cell><cell>DGCL</cell><cell>0.7935 ± 3 × 10 -6</cell><cell>0.7413 ± 4 × 10 -6</cell><cell>0.7393 ± 1 × 10 -5</cell><cell>0.7716 ± 3 × 10 -6</cell></row><row><cell></cell><cell>RedCDR</cell><cell>0.8692 ± 1 × 10 -5</cell><cell>0.7804 ± 6 × 10 -5</cell><cell>0.7660 ± 4 × 10 -5</cell><cell>0.7994 ± 6 × 10 -5</cell></row><row><cell></cell><cell>HCLGT-DRP</cell><cell>0.8796 ± 4 £ 10 -5</cell><cell>0.8034 ± 2 £ 10 -5</cell><cell>0.7961 ± 3 £ 10 -5</cell><cell>0.8317 ± 4 £ 10 -5</cell></row><row><cell>CCLE</cell><cell>SRMF</cell><cell>0.7661 ± 5 × 10 -5</cell><cell>0.6797 ± 3 × 10 -5</cell><cell>0.6213 ± 5 × 10 -5</cell><cell>0.7432 ± 1 × 10 -5</cell></row><row><cell></cell><cell>MOLI</cell><cell>0.7863 ± 1 × 10 -4</cell><cell>0.7059 ± 5 × 10 -4</cell><cell>0.6953 ± 3 × 10 -4</cell><cell>0.7459 ± 3 × 10 -4</cell></row><row><cell></cell><cell>DeepForest</cell><cell>0.7106 ± 2 × 10 -4</cell><cell>0.6581 ± 3 × 10 -4</cell><cell>0.6414 ± 1 × 10 -4</cell><cell>0.6900 ± 2 × 10 -4</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.8029 ± 2 × 10 -4</cell><cell>0.7667 ± 1 × 10 -4</cell><cell>0.7590 ± 3 × 10 -4</cell><cell>0.7712 ± 3 × 10 -4</cell></row><row><cell></cell><cell>GraOmicDRP</cell><cell>0.7280 ± 5 × 10 -5</cell><cell>0.6741 ± 5 × 10 -5</cell><cell>0.6248 ± 4 × 10 -5</cell><cell>0.6740 ± 3 × 10 -5</cell></row><row><cell></cell><cell>MOFGCN</cell><cell>0.8603 ± 2 × 10 -4</cell><cell>0.7614 ± 2 × 10 -4</cell><cell>0.7695 ± 5 × 10 -4</cell><cell>0.7936 ± 1 × 10 -4</cell></row><row><cell></cell><cell>GraphDRP</cell><cell>0.7821 ± 6 × 10 -4</cell><cell>0.7048 ± 1 × 10 -5</cell><cell>0.6817 ± 2 × 10 -5</cell><cell>0.7506 ± 2 × 10 -5</cell></row><row><cell></cell><cell>GraphCDR</cell><cell>0.8442 ± 3 × 10 -5</cell><cell>0.7762 ± 2 × 10 -5</cell><cell>0.7705 ± 2 × 10 -5</cell><cell>0.7894 ± 1 × 10 -5</cell></row><row><cell></cell><cell>DGCL</cell><cell>0.7897 ± 2 × 10 -6</cell><cell>0.7517 ± 4 × 10 -6</cell><cell>0.7501 ± 5 × 10 -5</cell><cell>0.7769 ± 1 × 10 -6</cell></row><row><cell></cell><cell>RedCDR</cell><cell>0.8453 ± 2 × 10 -5</cell><cell>0.7761 ± 4 × 10 -5</cell><cell>0.7747 ± 3 × 10 -5</cell><cell>0.7958 ± 3 × 10 -5</cell></row><row><cell></cell><cell>HCLGT-DRP</cell><cell>0.</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 3</head><label>3</label><figDesc><div><p><s>Comparison of model complexity between HCLGT-DRP and RedCDR on two datasets.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Model</cell><cell>Average training</cell><cell>Average inference</cell><cell>Memory</cell></row><row><cell></cell><cell></cell><cell>time</cell><cell>time</cell><cell>usage</cell></row><row><cell></cell><cell></cell><cell>per epoch (ms)</cell><cell>(ms)</cell><cell>(GB)</cell></row><row><cell>GDSC</cell><cell>RedCDR</cell><cell>364.57</cell><cell>2.70</cell><cell>2.01</cell></row><row><cell></cell><cell>HCLGT-</cell><cell>558.17</cell><cell>3.83</cell><cell>2.89</cell></row><row><cell></cell><cell>DRP</cell><cell></cell><cell></cell><cell></cell></row><row><cell>CCLE</cell><cell>RedCDR</cell><cell>197.32</cell><cell>2.01</cell><cell>1.70</cell></row><row><cell></cell><cell>HCLGT-</cell><cell>278.15</cell><cell>2.79</cell><cell>1.97</cell></row><row><cell></cell><cell>DRP</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 4</head><label>4</label><figDesc><div><p><s>Performance of different methods in predicting response for a new cell line or a new drug on two datasets.</s><s>The best and second-best results are highlighted in bold and underlined, respectively.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell></cell><cell>Model</cell><cell>AUC</cell><cell>ACC</cell><cell>Precision</cell><cell>F1</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Score</cell></row><row><cell>GDSC</cell><cell>New</cell><cell>SRMF</cell><cell>0.5893</cell><cell></cell><cell></cell></row><row><cell></cell><cell>cell line</cell><cell></cell><cell>± 4 × 10 -2</cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_6"><head>Table 5</head><label>5</label><figDesc><div><p><s>Performance of different methods for predicting a single drug response on two datasets.</s><s>The best and second-best results are highlighted in bold and underlined, respectively.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Model</cell><cell>AUC</cell><cell>ACC</cell><cell>Precision</cell><cell>F1 Score</cell></row><row><cell>GDSC</cell><cell>SRMF</cell><cell>0.6554 ± 2 × 10 -3</cell><cell>0.5890 ± 3 × 10 -3</cell><cell>0.5748 ± 1 × 10 -3</cell><cell>0.6308 ± 2 × 10 -3</cell></row><row><cell></cell><cell>MOLI</cell><cell>0.6842 ± 5 × 10 -3</cell><cell>0.6833 ± 5 × 10 -3</cell><cell>0.6521 ± 3 × 10 -3</cell><cell>0.7410 ± 4 × 10 -2</cell></row><row><cell></cell><cell>DeepForest</cell><cell>0.6149 ± 2 × 10 -3</cell><cell>0.6517 ± 5 × 10 -3</cell><cell>0.6190 ± 5 × 10 -3</cell><cell>0.6993 ± 4 × 10 -3</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.7340 ± 4 × 10 -2</cell><cell>0.7258 ± 3 × 10 -3</cell><cell>0.6829 ± 2 × 10 -3</cell><cell>0.7580 ± 3 × 10 -3</cell></row><row><cell></cell><cell>GraOmicDRP</cell><cell>0.7043 ± 2 × 10 -2</cell><cell>0.7269 ± 4 × 10 -2</cell><cell>0.6879 ± 2 × 10 -2</cell><cell>0.7790 ± 2 × 10 -3</cell></row><row><cell></cell><cell>MOFGCN</cell><cell>0.8331 ± 2 × 10 -2</cell><cell>0.8042 ± 2 × 10 -3</cell><cell>0.7793 ± 3 × 10 -2</cell><cell>0.8351 ± 2 × 10 -3</cell></row><row><cell></cell><cell>GraphDRP</cell><cell>0.7043 ± 2 × 10 -2</cell><cell>0.7269 ± 4 × 10 -2</cell><cell>0.6879 ± 2 × 10 -2</cell><cell>0.7790 ± 2 × 10 -3</cell></row><row><cell></cell><cell>GraphCDR</cell><cell>0.7235 ± 1 × 10 -2</cell><cell>0.6987 ± 5 × 10 -2</cell><cell>0.6842 ± 4 × 10 -3</cell><cell>0.7208 ± 5 × 10 -3</cell></row><row><cell></cell><cell>DGCL</cell><cell>0.7458 ± 3 × 10 -3</cell><cell>0.7032 ± 2 × 10 -3</cell><cell>0.7143 ± 3 × 10 -3</cell><cell>0.7422 ± 5 × 10 -3</cell></row><row><cell></cell><cell>RedCDR</cell><cell>0.8343 ± 6 × 10 -3</cell><cell>0.8007 ± 3 × 10 -3</cell><cell>0.7824 ± 8 × 10 -3</cell><cell>0.8349 ± 5 × 10 -3</cell></row><row><cell></cell><cell>HCLGT-DRP</cell><cell>0.8677 ± 5 £ 10 ¡3</cell><cell>0.8263 ± 5 £ 10 ¡3</cell><cell>0.7942 ± 2 £ 10 ¡3</cell><cell>0.8483 ± 7 £ 10 ¡3</cell></row><row><cell>CCLE</cell><cell>SRMF</cell><cell>0.7404 ± 1 × 10 -3</cell><cell>0.6697 ± 3 × 10 -3</cell><cell>0.5933 ± 5 × 10 -3</cell><cell>0.6543 ± 4 × 10 -3</cell></row><row><cell></cell><cell>MOLI</cell><cell>0.6690 ± 2 × 10 -3</cell><cell>0.6689 ± 2 × 10 -3</cell><cell>0.6570 ± 1 × 10 -3</cell><cell>0.7247 ± 3 × 10 -3</cell></row><row><cell></cell><cell>DeepForest</cell><cell>0.6044 ± 3 × 10 -3</cell><cell>0.6017 ± 1 × 10 -3</cell><cell>0.6190 ± 5 × 10 -3</cell><cell>0.7244 ± 3 × 10 -3</cell></row><row><cell></cell><cell>DeepCDR</cell><cell>0.6953 ± 1 × 10 -2</cell><cell>0.6710 ± 1 × 10 -3</cell><cell>0.6533 ± 4 × 10 -3</cell><cell>0.7459 ± 3 × 10 -3</cell></row><row><cell></cell><cell>GraOmicDRP</cell><cell>0.6623 ± 4 × 10 -2</cell><cell>0.6858 ± 3 × 10 -2</cell><cell>0.6544 ± 1 × 10 -3</cell><cell>0.7074 ± 3 × 10 -2</cell></row><row><cell></cell><cell>MOFGCN</cell><cell>0.8423 ± 3 × 10 -2</cell><cell>0.8042 ± 4 × 10 -2</cell><cell>0.7813 ± 3 × 10 -3</cell><cell>0.8252 ± 2 × 10 -3</cell></row><row><cell></cell><cell>GraphDRP</cell><cell>0.7267 ± 2 × 10 -2</cell><cell>0.7013 ± 2 × 10 -2</cell><cell>0.6528 ± 3 × 10 -2</cell><cell>0.7763 ± 3 × 10 -2</cell></row><row><cell></cell><cell>GraphCDR</cell><cell>0.7756 ± 2 × 10 -2</cell><cell>0.7089 ± 2 × 10 -3</cell><cell>0.6957 ± 1 × 10 -2</cell><cell>0.7860 ± 2 × 10 -2</cell></row><row><cell></cell><cell>DGCL</cell><cell>0.7541 ± 2 × 10 -3</cell><cell>0.7059 ± 3 × 10 -3</cell><cell>0.6547 ± 5 × 10 -3</cell><cell>0.7133 ± 2 × 10 -3</cell></row><row><cell></cell><cell>RedCDR</cell><cell>0.8573 ± 5 × 10 -3</cell><cell>0.8074 ± 7 × 10 -3</cell><cell>0.7533 ± 2 × 10 -3</cell><cell>0.8274 ± 5 × 10 -3</cell></row><row><cell></cell><cell>HCLGT-DRP</cell><cell>0.</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_8"><head>Table 6</head><label>6</label><figDesc><div><p><s>Results of ablation studies on two datasets.</s><s>The best results are highlighted in bold.</s></p></div></figDesc><table><row><cell>1 × 10 -5</cell><cell>0.8096 ± 1 × 10 -5</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_9"><head>Table 7</head><label>7</label><figDesc><div><p><s>Performance of different methods for predicting drug response on TCGA datasets.</s><s>The best and second-best results are highlighted in bold and underlined, respectively.</s></p></div></figDesc><table><row><cell>Dataset</cell><cell>Model</cell><cell>AUC</cell><cell>ACC</cell><cell>Precision</cell><cell>F1 Score</cell></row><row><cell>TCGA</cell><cell>SRMF</cell><cell>0.4146 ± 4 × 10 -5</cell><cell>0.3610 ± 3 × 10 -5</cell><cell>0.3571 ± 5 × 10 -5</cell><cell>0.4313 ± 2 × 10 -4</cell></row><row><cell></cell><cell>MOLI</cell><cell>0.5018 ± 2 × 10 -3</cell><cell>0.4791 ± 4 × 10 -3</cell><cell>0.4503 ± 5 × 10 -3</cell><cell>0.5080 ± 4 × 10 -3</cell></row><row><cell></cell><cell>DeepForest</cell><cell>0.4602 ± 4 × 10 -3</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_10"><head>Table 8</head><label>8</label><figDesc><div><p><s>Top 10 predicted sensitive cell lines for Dasatinib and GSK690693.</s></p></div></figDesc><table><row><cell>Drug</cell><cell>Rank</cell><cell>Cell line</cell><cell>PMID</cell><cell>Drug</cell><cell>Rank</cell><cell>Cell line</cell><cell>PMID</cell></row><row><cell>Dasatinib</cell><cell>1</cell><cell>SW982</cell><cell>N/A</cell><cell>GSK690693</cell><cell>1</cell><cell>GA-10</cell><cell>N/A</cell></row><row><cell></cell><cell>2</cell><cell>SW-1710</cell><cell>N/A</cell><cell></cell><cell>2</cell><cell>RCH-ACV</cell><cell>19064730</cell></row><row><cell></cell><cell>3</cell><cell>MCF-7</cell><cell>22306341</cell><cell></cell><cell>3</cell><cell>KYAE-1</cell><cell>N/A</cell></row><row><cell></cell><cell>4</cell><cell>OS-RC-2</cell><cell>N/A</cell><cell></cell><cell>4</cell><cell>GESS</cell><cell>N/A</cell></row><row><cell></cell><cell>5</cell><cell>SNG-M</cell><cell>N/A</cell><cell></cell><cell>5</cell><cell>REH</cell><cell>19064730</cell></row><row><cell></cell><cell>6</cell><cell>HEY</cell><cell>20629079</cell><cell></cell><cell>6</cell><cell>IGROV1</cell><cell>N/A</cell></row><row><cell></cell><cell>7</cell><cell>NCI-H196</cell><cell>N/A</cell><cell></cell><cell>7</cell><cell>HC-1</cell><cell>N/A</cell></row><row><cell></cell><cell>8</cell><cell>Cal12T</cell><cell>22649091</cell><cell></cell><cell>8</cell><cell>Molt-16</cell><cell>19064730</cell></row><row><cell></cell><cell>9</cell><cell>NCI-H1105</cell><cell>N/A</cell><cell></cell><cell>9</cell><cell>MM1-S</cell><cell>N/A</cell></row><row><cell></cell><cell>10</cell><cell>ACHN</cell><cell>N/A</cell><cell></cell><cell>10</cell><cell>RH-18</cell><cell>N/A</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>We would like to thank the anonymous reviewers for their constructive comments.</s><s>This work was supported in part by the <rs type="funder">National Science and Technology Major Project of China</rs> (<rs type="grantNumber">2024ZD0523903</rs>), the <rs type="funder">National Natural Science Foundation of China</rs> ( <ref type="formula">72342014</ref>), the <rs type="funder">Key Research and Development Program of Sichuan Province</rs> (<rs type="grantNumber">2024YFHZ0060</rs>), and the <rs type="projectName">Key Research Project of Health Information Association of Sichuan Province</rs> (<rs type="grantNumber">2024028</rs>).</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_qApnEaS">
+					<idno type="grant-number">2024ZD0523903</idno>
+				</org>
+				<org type="funding" xml:id="_cNsEqJz">
+					<idno type="grant-number">72342014</idno>
+				</org>
+				<org type="funded-project" xml:id="_z5mThwE">
+					<idno type="grant-number">2024YFHZ0060</idno>
+					<orgName type="project" subtype="full">Key Research Project of Health Information Association of Sichuan Province</orgName>
+				</org>
+				<org type="funding" xml:id="_22DAaX8">
+					<idno type="grant-number">2024028</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p><s>Datasets used in this study are available at <ref type="url" target="https://github.com/weiba/MOFGCN">https://github.  com/weiba/MOFGCN</ref>.</s><s>The source code of HCLGT-DRP will be released at <ref type="url" target="https://github.com/wenz-uestc/HCLGT-DRP">https://github.com/wenz-uestc/HCLGT-DRP</ref></s><s>upon publication.</s></p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</s></p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Deep learning for drug response prediction in cancer</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baptista</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Ferreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rocha</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbz171</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbz171" />
+	</analytic>
+	<monogr>
+		<title level="j">Briefings in Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="360" to="379" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">CCLE:The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Barretina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Caponigro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Stransky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Venkatesan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Margolin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lehár</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V</forename><surname>Kryukov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sonkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Monahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Morais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Meltzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Korejwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jané-Valbuena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Garraway</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11003</idno>
+		<ptr target="https://doi.org/10.1038/nature11003" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="issue">7391</biblScope>
+			<biblScope unit="page" from="603" to="607" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">RDKit: An open source chemical structure curation pipeline using RDKit</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Bento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hersey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Félix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Landrum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gaulton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Atkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Veij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Leach</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13321-020-00456-1</idno>
+		<idno>13321-020-00456-1</idno>
+		<ptr target="https://doi.org/10.1186/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Cheminformatics</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">51</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title/>
+		<ptr target="https://www.who.int/news-room/fact-sheets/detail/cancer" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer</title>
+		<imprint>
+			<date type="published" when="2025-01-20">January 20, 2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">GraTransDRP: Graph Transformer for Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Hai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">H</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2022.3206888</idno>
+		<ptr target="https://doi.org/10.1109/TCBB.2022.3206888" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="1065" to="1072" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Evaluating the molecule-based prediction of clinical drug responses in cancer</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btw344</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btw344" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="2891" to="2895" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Anticancer drug sensitivity prediction in cell lines from baseline gene expression through recursive feature selection</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Dong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12885-015-1492-6</idno>
+		<ptr target="https://doi.org/10.1186/s" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="12885" to="12900" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Convolutional Networks on Graphs for Learning Molecular Fingerprints</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Duvenaud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maclaurin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Iparraguirre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bombarell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hirzel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aspuru-Guzik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Adams</surname></persName>
+		</author>
+		<ptr target="https://proceedings.neurips.cc/paper_files/paper/2015/hash/f" />
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="page">28</biblScope>
+		</imprint>
+	</monogr>
+	<note>9be311e65d81a9ad8150a60844bb94c-Abstract.html</note>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Interpretable Dynamic Directed Graph Convolutional Network for Multi-Relational Prediction of Missense Mutation and Drug Response</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yue</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JBHI.2024.3483316</idno>
+		<ptr target="https://doi.org/10.1109/JBHI.2024.3483316" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Journal of Biomedical and Health Informatics</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="1514" to="1524" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Systematic identification of genomic markers of drug sensitivity in cancer cells</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Heidorn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Greenman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dastur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Iorio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Surdez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Milano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Bignell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Tam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Davies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Benes</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11005</idno>
+		<ptr target="https://doi.org/10.1038/nature11005" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="issue">7391</biblScope>
+			<biblScope unit="page" from="570" to="575" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Recent advances in identifying protein targets in drug discovery</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Park</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.chembiol.2020.12.001</idno>
+		<ptr target="https://doi.org/10.1016/j.chembiol.2020.12.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell Chemical Biology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="394" to="423" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">DeepFusionCDR: Employing Multi-Omics Integration and Molecule-Specific Transformers for Enhanced Prediction of Cancer Drug Responses</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deng</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JBHI.2024.3417014</idno>
+		<ptr target="https://doi.org/10.1109/JBHI.2024.3417014" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Journal of Biomedical and Health Informatics</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="6248" to="6258" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<monogr>
+		<title level="m" type="main">Dynamic Hypergraph Neural Networks</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Gao</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="page" from="2635" to="2641" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A general hypergraph learning algorithm for drug multi-task predictions in micro-tomacro biomedical networks</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1011597</idno>
+		<ptr target="https://doi.org/10.1371/journal.pcbi.1011597" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS Computational Biology</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">e1011597</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">HGDrug: A general hypergraph learning algorithm for drug multi-task predictions in micro-to-macro biomedical networks</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1011597</idno>
+		<ptr target="https://doi.org/10.1371/journal.pcbi.1011597" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS Computational Biology</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">e1011597</biblScope>
+			<date type="published" when="2023">2023b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">PubChem 2019 update: Improved access to chemical data</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gindulyte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Shoemaker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Thiessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zaslavsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Bolton</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gky1033</idno>
+		<ptr target="https://doi.org/10.1093/nar/gky1033" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Research</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">D1</biblScope>
+			<biblScope unit="page" from="1102" to="D1109" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<monogr>
+		<author>
+			<persName><forename type="first">X.-F</forename><surname>Le</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">Z</forename><surname>Carter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Bast</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cncr.25426</idno>
+		<title level="m">Dasatinib induces autophagic cell death in human ovarian cancer</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">AKT inhibitor, GSK690693, induces growth inhibition and apoptosis in acute lymphoblastic leukemia cell lines</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Levy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Kahana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kumar</surname></persName>
+		</author>
+		<idno type="DOI">10.1182/blood-2008-02-137737</idno>
+		<ptr target="https://doi.org/10.1182/blood-2008-02-137737" />
+	</analytic>
+	<monogr>
+		<title level="j">Blood</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1723" to="1729" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">DeepDSC: A Deep Learning Method to Predict Drug Sensitivity of Cancer Cell Lines</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F.-X</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2019.2919581</idno>
+		<ptr target="https://doi.org/10.1109/TCBB.2019.2919581" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="575" to="582" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">MMCL-CDR: Enhancing cancer drug response prediction with multi-omics and morphology images contrastive representation learning</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btad734</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btad734" />
+	</analytic>
+	<monogr>
+		<title level="m">Article btad734</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<biblScope unit="volume">39</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Artificial intelligence approaches for molecular representation in drug response prediction</title>
+		<author>
+			<persName><forename type="first">C.-X</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Guan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-D</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.sbi.2023.102747</idno>
+		<ptr target="https://doi.org/10.1016/j.sbi.2023.102747" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Opinion in Structural Biology</title>
+		<imprint>
+			<biblScope unit="page" from="84" to="102747" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<monogr>
+		<title level="m" type="main">AMDGT: Attention aware multi-modal fusion using a dual graph transformer for drug-disease associations prediction. Knowledge-Based Systems</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Guan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tiwari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ding</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.knosys.2023.111329</idno>
+		<ptr target="https://doi.org/10.1016/j.knosys.2023.111329" />
+		<imprint>
+			<date type="published" when="2024">2024</date>
+			<biblScope unit="page" from="284" to="111329" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">DeepCDR: A hybrid graph convolutional network for predicting cancer drug response</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btaa822</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">Supplement_2</biblScope>
+			<biblScope unit="page" from="911" to="918" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">GraphCDR: A graph neural network method with contrastive learning for cancer drug response prediction</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbab457</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbab457" />
+	</analytic>
+	<monogr>
+		<title level="j">Briefings in Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">457</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">HMM-GDAN: Hybrid multi-view and multi-scale graph duplex-attention networks for drug response prediction in cancer</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neunet.2023.08.036</idno>
+		<ptr target="https://doi.org/10.1016/j.neunet.2023.08.036" />
+	</analytic>
+	<monogr>
+		<title level="j">Neural Networks</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<biblScope unit="page" from="213" to="222" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Visualizing Data using t-SNE</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Van Der Maaten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hinton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Machine Learning Research</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">86</biblScope>
+			<biblScope unit="page" from="2579" to="2605" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">GraOmicDRP: Integrating Molecular Graph Data of Drugs and Multiple -Omic Data of Cell Lines for Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">D</forename><surname>Vu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D.-H</forename><surname>Le</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2021.3096960</idno>
+		<ptr target="https://doi.org/10.1109/TCBB.2021.3096960" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="710" to="717" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">GraphDRP:Graph Convolutional Networks for Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D.-H</forename><surname>Le</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2021.3060430</idno>
+		<ptr target="https://doi.org/10.1109/TCBB.2021.3060430" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="146" to="154" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Van Den Oord</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Vinyals</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1807.03748</idno>
+		<idno type="arXiv">arXiv:1807.03748</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.1807.03748" />
+		<title level="m">Representation Learning with Contrastive Predictive Coding</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Dasatinib synergizes with both cytotoxic and signal transduction inhibitors in heterogeneous breast cancer cell lines-Lessons for design of combination targeted therapy</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">L</forename><surname>Whichard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Corey</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.canlet.2012.01.039</idno>
+		<ptr target="https://doi.org/10.1016/j.canlet.2012.01.039" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Letters</title>
+		<imprint>
+			<biblScope unit="volume">320</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="104" to="110" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Deep learning methods for drug response prediction in cancer: Predominant and emerging trends</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Partin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Brettin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Narykov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Clyde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Overbeek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Stevens</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fmed.2023.1086097</idno>
+		<ptr target="https://doi.org/10.3389/fmed.2023.1086097" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Medicine</title>
+		<imprint>
+			<biblScope unit="page" from="10" to="1086097" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">MOFGCN: Predicting Drug Response Based on Multi-Omics Fusion and Graph Convolution</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JBHI.2021.3102186</idno>
+		<ptr target="https://doi.org/10.1109/JBHI.2021.3102186" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Journal of Biomedical and Health Informatics</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1384" to="1393" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">TSGCNN :Improving drug response prediction based on two-space graph convolution</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Lan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.compbiomed.2023.106859</idno>
+		<ptr target="https://doi.org/10.1016/j.compbiomed.2023.106859" />
+	</analytic>
+	<monogr>
+		<title level="j">Computers in Biology and Medicine</title>
+		<imprint>
+			<biblScope unit="page" from="158" to="106859" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">HRLCDR: Hypergraph Representation Learning for Cancer Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-981-97-5131-0_29</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics Research and Applications</title>
+		<editor>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Z</forename><surname>Cai</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">P</forename><surname>Skums</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">14955</biblScope>
+			<biblScope unit="page" from="339" to="349" />
+			<date type="published" when="2024">2024</date>
+			<publisher>Springer Nature</publisher>
+			<pubPlace>Singapore</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">NIHGCN:Predicting cancer drug response using parallel heterogeneous graph convolutional networks with neighborhood interactions</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btac574</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btac574" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="4546" to="4553" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">HyGNN: Drug-Drug Interaction Prediction via Hypergraph Neural</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Saifuddin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bumgardner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Tanvir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Akbas</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.2206.12747</idno>
+		<idno type="arXiv">arXiv:2206.12747</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.2206.12747" />
+	</analytic>
+	<monogr>
+		<title level="j">Network</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Kinase-Impaired BRAF Mutations in Lung Cancer Confer Sensitivity to Dasatinib</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Erickson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Galindo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mazumdar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Wistuba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Johnson</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/scitranslmed.3003513</idno>
+		<ptr target="https://doi.org/10.1126/scitranslmed.3003513" />
+	</analytic>
+	<monogr>
+		<title level="m">Article 136ra70-136ra70</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+			<biblScope unit="volume">4</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">MOLI: Multi-omics late integration with deep neural networks for drug response prediction</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sharifi-Noghabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Zolotareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Collins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ester</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btz318</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="501" to="509" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shehzad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Verspoor</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.2407.09777</idno>
+		<idno type="arXiv">arXiv:2407.09777</idno>
+		<ptr target="https://doi.org/10.48550/arXiv.2407.09777" />
+		<title level="m">Graph Transformers: A Survey</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">GNNDRP: Graph Neural Network With Multi-Task Learning for Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xiong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBBIO.2025.3548692</idno>
+		<ptr target="https://doi.org/10.1109/TCBBIO.2025.3548692" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="9" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Chemosensitivity prediction by transcriptional profiling</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Staunton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Slonim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Coller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tamayo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Angelo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Scherf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">O</forename><surname>Reinhold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Weinstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Mesirov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Lander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Golub</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.191368598</idno>
+		<ptr target="https://doi.org/10.1073/pnas.191368598" />
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="10787" to="10792" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">DeepForest: A deep forest model to predict anticancer drug response</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zou</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ymeth.2019.02.009</idno>
+		<idno>02.009</idno>
+		<ptr target="https://doi.org/10.1016/j.ymeth" />
+	</analytic>
+	<monogr>
+		<title level="j">Methods</title>
+		<imprint>
+			<biblScope unit="volume">166</biblScope>
+			<biblScope unit="page" from="91" to="102" />
+			<date type="published" when="2019">2019. 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Graph convolutional networks for computational drug development and discovery</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gilvary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Elemento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbz042</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbz042" />
+	</analytic>
+	<monogr>
+		<title level="j">Briefings in Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="919" to="935" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">DGCL: Prediction of multi-relational drug-gene interaction via Dynamic hyperGraph Contrastive Learning</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zeng</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bib/bbad371</idno>
+		<ptr target="https://doi.org/10.1093/bib/bbad371" />
+	</analytic>
+	<monogr>
+		<title level="m">Article bbad371</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<biblScope unit="volume">24</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><surname>Veličković</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Cucurull</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Casanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Romero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Liò</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bengio</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.1710.10903</idno>
+		<idno type="arXiv">arXiv:1710.10903</idno>
+		<title level="m">Graph Attention Networks</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">HyperTMO: A trusted multi-omics integration framework based on hypergraph convolutional network for patient classification</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>He</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btae159</idno>
+		<ptr target="https://doi.org/10.1093/bioinformatics/btae159" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">159</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">SRMF: Improved anticancer drug response prediction in cell lines using matrix factorization with similarity regularization</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Gao</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12885-017-3500-5</idno>
+		<ptr target="https://doi.org/10.1186/s12885-017-3500-5" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">513</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">XGraphCDS: An explainable deep learning model for predicting drug sensitivity from gene pathways and chemical structures</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.compbiomed.2023.107746</idno>
+		<ptr target="https://doi.org/10.1016/j.compbiomed.2023.107746" />
+	</analytic>
+	<monogr>
+		<title level="j">Computers in Biology and Medicine</title>
+		<imprint>
+			<biblScope unit="page" from="168" to="107746" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">SHGAE: Prediction of miRNA-disease associations based on strengthened hypergraph convolutional autoencoder</title>
+		<author>
+			<persName><forename type="first">G.-B</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-R</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G.-S</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R.-B</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-G</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.compbiolchem.2023.107992</idno>
+		<ptr target="https://doi.org/10.1016/j.compbiolchem.2023.107992" />
+	</analytic>
+	<monogr>
+		<title level="j">Computational Biology and Chemistry</title>
+		<imprint>
+			<biblScope unit="page" from="108" to="107992" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">RedCDR: Dual Relation Distillation for Cancer Drug Response Prediction</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2024.3404262</idno>
+		<ptr target="https://doi.org/10.1109/TCBB.2024.3404262" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Transactions on Computational Biology and Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1468" to="1479" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">GDSC: a resource for therapeutic biomarker discovery in cancer cells</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lightfoot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bindal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Beare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramaswamy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Futreal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Haber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Stratton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Benes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Mcdermott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gks1111</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Research</title>
+		<imprint>
+			<biblScope unit="issue">D1</biblScope>
+			<biblScope unit="page" from="955" to="D961" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Predicting Anticancer Drug Responses Using a Dual-Layer Integrated Cell Line-Drug Network Model</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">S</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1004498</idno>
+		<ptr target="https://doi.org/10.1371/journal.pcbi.1004498" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS Computational Biology</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">1004498</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<monogr>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huang</surname></persName>
+		</author>
+		<title level="m">EquiPocket: An E(3)-Equivariant Geometric Graph Neural Network for Ligand Binding Site Prediction. Forty-first International Conference on Machine Learning</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhu</surname></persName>
+		</author>
+		<idno type="DOI">10.24963/ijcai.2023/275</idno>
+		<ptr target="https://doi.org/10.24963/ijcai.2023/275" />
+	</analytic>
+	<monogr>
+		<title level="m">Totally Dynamic Hypergraph</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="2476" to="2483" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T.-Y</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.48550/arXiv.2106.10234</idno>
+		<idno type="arXiv">arXiv:2106.10234</idno>
+		<title level="m">Dual-view Molecule Pretraining</title>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

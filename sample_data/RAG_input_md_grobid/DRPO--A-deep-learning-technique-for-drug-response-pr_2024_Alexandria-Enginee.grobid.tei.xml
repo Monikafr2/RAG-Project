@@ -1,0 +1,1855 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">DRPO: A deep learning technique for drug response prediction in oncology cell lines</title>
+				<funder ref="#_WDG6XGX">
+					<orgName type="full">Engineering and Physical Sciences Research Council</orgName>
+					<orgName type="abbreviated">EPSRC</orgName>
+				</funder>
+				<funder ref="#_txvwWuZ">
+					<orgName type="full">Leverhulme Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2024-07-03">3 July 2024</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Muhammad</forename><surname>Shahzad</surname></persName>
+							<idno type="ORCID">0000-0002-1031-552X</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Computing and Communication</orgName>
+								<orgName type="institution">Lancaster University</orgName>
+								<address>
+									<settlement>Lancaster Lancashire</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">School of Computing</orgName>
+								<orgName type="institution">National University of Computer and Emerging Sciences (NUCES-FAST)</orgName>
+								<address>
+									<settlement>Karachi Sindh</settlement>
+									<country key="PK">Pakistan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Adila</forename><forename type="middle">Zain Ul Abedin</forename><surname>Kadani</surname></persName>
+							<idno type="ORCID">0000-0002-7804-2580</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Muhammad</forename><forename type="middle">Atif</forename><surname>Tahir</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">School of Computing</orgName>
+								<orgName type="institution">National University of Computer and Emerging Sciences (NUCES-FAST)</orgName>
+								<address>
+									<settlement>Karachi Sindh</settlement>
+									<country key="PK">Pakistan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rauf</forename><forename type="middle">Ahmed Shams</forename><surname>Malick</surname></persName>
+							<idno type="ORCID">0000-0002-0844-4883</idno>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Richard</forename><surname>Jiang</surname></persName>
+							<email>r.jiang2@lancaster.ac.uk</email>
+							<idno type="ORCID">0000-0003-1721-9474</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Computing and Communication</orgName>
+								<orgName type="institution">Lancaster University</orgName>
+								<address>
+									<settlement>Lancaster Lancashire</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">DRPO: A deep learning technique for drug response prediction in oncology cell lines</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Alexandria Engineering Journal</title>
+						<title level="j" type="abbrev">Alexandria Engineering Journal</title>
+						<idno type="ISSN">1110-0168</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">105</biblScope>
+							<biblScope unit="page" from="88" to="97"/>
+							<date type="published" when="2024-07-03">3 July 2024</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">F59AC7EB3F6C2C8143973E71D202D82C</idno>
+					<idno type="DOI">10.1016/j.aej.2024.06.052</idno>
+					<note type="submission">Received 26 September 2023; Received in revised form 17 May 2024; Accepted 20 June 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-25T21:58+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=true, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Deep learning Cancer cell lines Personalized medicine Matrix factorization Sensitivity score Molecular features Predictive modeling Drug response mechanism</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p><s>With the invention of high-throughput screening technologies, innumerable drug sensitivity data for thousands of cancer cell lines and hundreds of compounds have been produced.</s><s>Computational analysis of these data has opened a new horizon in the development of novel anti-cancer drugs.</s><s>Previous deep-learning approaches to predict drug sensitivity showed drawbacks due to the casual integration of genomic features of cell lines and compound chemical features.</s><s>The challenges addressed include the intricate interplay of diverse molecular features, interpretability of complex deep learning models, and the optimization of drug combinations for synergistic effects.</s><s>Through the utilization of normalized discounted cumulative gain (NDCG) and root mean squared error (RMSE) as evaluation metrics, the models aim to concurrently assess the ranking quality of recommended drugs and the accuracy of predicted drug responses.</s><s>The integration of the DRPO model into cancer drug response prediction not only tackles these challenges but also holds promise in facilitating more effective, personalized, and targeted cancer therapies.</s><s>This paper proposes a new deep learning model, DRPO, for efficient integration of genomic and compound features in predicting the half maximal inhibitory concentrations (IC50).</s><s>First, matrix factorization is used to map the drug and cell line into latent 'pharmacogenomic' space with cell line-specific predicted drug responses.</s><s>Using these drug responses, we next obtained the essential drugs using a Normalized Discounted Cumulative Gain (NDCG) score.</s><s>Finally, the essential drugs and genomic features are integrated to predict drug sensitivity using a deep model.</s><s>Experimental results with RMSE 0.39 and NDCG 0.98 scores on Genomics of drug sensitivity in cancer (GDSC1) datasets show that our proposed approach has outperformed the previous approaches, including DeepDSC, CaDRRes, and KMBF.</s><s>These good results show great potential to use our new model to discover novel anti-cancer drugs for precision medicine.</s></p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p><s>Cancer is one of the leading causes of death, as it is a genetic disease that impacts gene expression and causes uncontrolled cell proliferation and metastasis.</s><s>Compared to commonly used cancer treatment methods like chemotherapy or radiotherapy, targeted drugs would be a better way to destroy the cancerous cells with a minimized toxicity effect on non-cancerous tissues <ref type="bibr" target="#b0">[1]</ref>.</s><s>However, based on individual molecular and genomic variants, the patient responds to the drug in a different way, i.e., drugs do not have a uniform response for everyone <ref type="bibr" target="#b1">[2]</ref>.</s><s>These varieties of drug responses in cancer treatment draw attention, to the use of genomics features to predict the drug response (sensitivity), which is one of the aims of precision medicine <ref type="bibr" target="#b2">[3,</ref><ref type="bibr" target="#b3">4]</ref>.</s></p><p><s>gene expression data to represent cell lines, as it is considered more informative than other omics data <ref type="bibr" target="#b7">[8]</ref>.</s><s>Additionally, the drug response was measured using the IC50 metric.</s></p><p><s>The drug sensitivity prediction challenge organized by the DREAM Project (<ref type="url" target="http://www.the-dream-project.org/">http://www.the-dream-project.org/</ref>)</s><s>has motivated data scientists and researchers around the world to solve this problem.</s><s>Numerous predictive models, like the random forest, support vector machine (SVM), and neural network, have been used to solve drug sensitivity prediction <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref>.</s><s>These kinds of challenges on public datasets, particularly CCLE and GDSC1, enable researchers and scholars to use computational and analytical approaches for drug response prediction, such as <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref>, and <ref type="bibr" target="#b14">[15]</ref>.</s><s>All these studies help drug discovery societies to come up with more effective drugs.</s><s><ref type="bibr" target="#b15">[16,</ref><ref type="bibr" target="#b16">17]</ref> also presented a comprehensive review on drug-target interaction prediction that contributed to the novel drug discovery challenge.</s><s>But none of these models incorporated drug information that limits our study includes drug information.</s></p><p><s>To cope with these limitations, more advanced machine learning techniques like a dual-layer cell line drug network (DLN) model <ref type="bibr" target="#b17">[18]</ref> and similarity-regularized matrix factorization (SRMF) <ref type="bibr" target="#b18">[19]</ref> model were proposed that used drug and cell line similarity information together to predict the drug response.</s><s>CaDRReS <ref type="bibr" target="#b19">[20]</ref> the matrix factorization-based recommender system used essential genes and produced better results than DLN and SMRF models in terms of RMSE.</s><s>The authors in <ref type="bibr" target="#b20">[21]</ref> has also been widely used to integrate multi-omics data along with the chemical features of compounds to boost performance.</s><s>Some of the variations in matrix factorization approaches also produced better drug response predictions like <ref type="bibr" target="#b21">[22,</ref><ref type="bibr" target="#b22">23]</ref> used weighted graph regularized matrix factorization technique and kernelized similaritybased matrix factorization (KSRMF) respectively.</s><s>Another work <ref type="bibr" target="#b23">[24]</ref> is a hybrid recommender system that uses neighbor-based collaborative filtering with global effect removal (NCFGER) method to compute the drug response.</s><s>A dataset is preprocessed by applying a global effect removal technique on drug similarity in addition to a cell line similarity network to reduce biases of the unknown responses.</s><s>The result of NCFGER on the CCLE and GDSC datasets in terms of averaged rootmean-square error (RMSE) and Pearson correlation coefficient (PCC) are better than DLN, SMRF, CaDRReS, KSRM overall drugs.</s><s>However, all these works suffered from the curse of dimensionality problems.</s><s>As there are limited numbers of cell lines i.e. rows and thousands of compounds' chemical and structural features and cell lines genomics features i.e. columns, therefore the chance of underfitting increases and prediction quality decreases.</s></p><p><s>The recent achievement of the Deep learning (DL) model has been revealing the outstanding capability to contribute to many challenging applications with high-dimensional data <ref type="bibr" target="#b24">[25]</ref>.</s><s>The problems related to drug-target interaction, drug repositioning, and visual screening, DL models have outperformed the traditional machine learning models <ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref>.</s><s>Deep learning is also serving in drug response problems like <ref type="bibr" target="#b28">[29]</ref> proposed a deep neural network model based on the expression and mutation profiles of cancer cell lines.</s><s>The model comprised three networks (expression and mutation encoders and a feed-forward network), where both the expression and mutation encoders were used to reduce the dimension of the cancer genome atlas (TCGA) dataset and then fed into the feed-forward network to make predictions based on the IC50 values.</s><s><ref type="bibr" target="#b29">[30]</ref> proposed a multi-model attentionbased neural network that integrated compounds' molecular structure, cells' genetic profile, prior knowledge of protein interaction.</s><s>which increased the overall model's performance), and SMILES encoding of compounds.</s><s><ref type="bibr" target="#b30">[31]</ref> used the DL model to quantify survival and drug responses using multi-omics datasets of breast cancer cell lines with a 1.154 mean squared error (MSE).</s><s>DeepDSC <ref type="bibr" target="#b31">[32]</ref>, CDRScan <ref type="bibr" target="#b32">[33]</ref> and tCNN <ref type="bibr" target="#b33">[34]</ref> were some recent models that predict IC50 values, but amongst them, DeepDSC produced the best coefficient of determination (R2) and RMSE on both the CCLE and GDSC datasets.</s></p><p><s>With the invention of ensemble-based deep learning models, the aggregated result of the different predictions would give deterministic estimates <ref type="bibr" target="#b34">[35]</ref>.</s><s>Considering these characteristics, <ref type="bibr" target="#b35">[36]</ref> used an ensemble of transfer learning to predict drug responses in applications like drug repurposing, precision oncology, and new drug development.</s><s>The approach discussed in this paper was limited to that particular application but did not contribute specifically to drug sensitivity prediction.</s><s>In <ref type="bibr" target="#b36">[37]</ref>, authors proposed new machine learning techniques based on a transfer learning approach to predict drug sensitivity.</s><s>They worked on breast cancer, triple-negative breast cancer, and multiple myeloma datasets.</s><s>The authors claimed that their work was the first attempt at comparing different transfer learning approaches in the clinical informatics domain.</s><s>The results of this work were remarkable in terms of classification problems.</s><s>The drug sensitivity problem refers to the regression problem with respect to predicting the halfmaximal inhibitory concentration, i.e., the IC50 value.</s><s>Recently, article 37 proposed a k-means ensemble support vector regression model (kESVR) for predicting drug responses of patients using gene expression data sets.</s><s>The proposed model was a combination of supervised and unsupervised algorithms and used principal component analysis and regression methods for predicting drug responses.</s><s>All of these simple to complex models, integrated genomics, and drug features have exhaustive combinations.</s></p><p><s>Recently <ref type="bibr" target="#b37">[38]</ref> gathered gene expression data of 49 different breast cancer cell lines, as well as data on how these cells responded to 220 different drugs, from the GDSC dataset.</s><s>With this data, they created a complex network, called a multiple-layer cell line-drug response network (ML-CDN2), with two different networks: one learns the similarities between the cell lines, and another network learns similarities between the drugs.</s><s>Using this network, the authors were able to make predictions about how new breast cancer cell lines or samples from patients would respond to different drugs.</s><s>DrugCell <ref type="bibr" target="#b38">[39]</ref> is another deep-learning model that was trained on how 1,235 tumor cell lines reacted to 684 drugs and mapped how human cancer cells respond to therapy.</s><s>They also attempted drug combinations, that also enhanced results.</s><s>However, the downside of this approach is that it is limited to using mutation data only as drug features, where other molecular information such as gene expression, epigenetic states, and so on, may be more useful features than mutations.</s><s>Therefore, there is a need to come up with a solution using targeted drugs and genomic features, which should have biological significance rather than causal integration.</s></p><p><s>In conclusion, we have identified two potential challenges: firstly, offering a substitute for informal integration between genes and drugs, and secondly, attaining results meeting the threshold deemed acceptable by the medical community.</s><s>This is crucial for adopting our approach in hospital practices for cancer prognosis and treatment planning.</s><s>To make these challenges our objectives, in this work, we propose DRPO: a deep learning technique for drug response prediction in oncology cell lines and a novel neural network framework for drug response prediction on cell lines.</s><s>DRPO represents a computational model designed to provide personalized drug recommendation based on genetic profile and molecular information of the patients.</s><s>The aim is to determine which drug would be most effective on cancer cell lines using oncogenes expression data and the molecular structure of essential drugs.</s><s>DRPO model relies mainly on the genetic and molecular data, extracting meaningful patterns to obtain insights into patient specific drug responses.</s><s>The computational requirements associated with intricate and extensive dataset requires a HPC (High Performance Computing), large memory, GPU (General Processing Unit) and storage capacity which is crucial for the DRPO model training.</s><s>Utilizing a GPU accelerated the training time due to it's parallel processing capability.</s><s>Without a GPU, reliance on a CPU alone may result in limited model complexity, slow training time and increased computational cost.</s><s>Hence causing it not being feasible enough in a typical laboratory setting.</s><s>The work is carried out in multiple stages, where initially the cell lines and drugs are mapped into latent space using a matrix factorization approach, and then a list of essential drugs is determined using the NDCG algorithm.</s><s>Later, a deep learning model is applied to the resultant list of essential drugs for both CCLE and GDSC to determine the final predicted sensitivity score.</s><s>In comparison to all the existing models, the performance of our proposed framework on the GDSC1 dataset shows that it has achieved better results concerning RMSE and NDCG.</s></p><p><s>In summary, the novelty of our work mainly resides in the following aspects:</s></p><p><s>• We move towards identifying the optimal drug-gene pairing by employing a unique methodology.</s><s>Our novel approach involves extracting essential drugs through the utilization of the NDCG score and matrix factorization.</s><s>Subsequently, we merge these identified drugs with oncogenes, drawing from the CRISPR experiment <ref type="bibr" target="#b39">[40]</ref>, to construct the final input matrix.</s><s>To the best of our knowledge, no previous studies have suggested mapping targeted drugs with essential genes using this particular approach.</s><s>• We apply and test our DRPO approach on the CCLE and GDSC1 datasets based on RMSE and NDCG scores.</s><s>In comparison with prominent models in existing literature, the lowest RMSE and highest NDCG score of DRPO on the GDSC1 dataset and the cumulative RMSE score on both the CCLE and GDSC1 datasets show the feasibility of the proposed technique.</s></p><p><s>As discussed in Sections 5.1 and 5.2, we have compared our proposed DRPO model with some of the similar previous studies like <ref type="bibr">[41-44] [9,20,45,46] [32]</ref>.</s><s>Tables <ref type="table" target="#tab_4">5</ref> and <ref type="table" target="#tab_5">6</ref> show that with the above novel proposed approach, we have achieved better results in terms of NDCG and RMSE scores in our experiments.</s><s>This would hopefully be another potential step toward drug discovery and precision medicine.</s></p><p><s>The rest of the paper is organized as follows: in Section 2 material and methods are presented.</s><s>While Section 3 presents the performance measure, Section 4 presents the result and discussion and finally conclusion and future work are presented in Section 5.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and method</head><p><s>This work presents the deep learning regression model, (DRPO) that predicts the drug sensitivity score in terms of IC50 value on cancer cell lines.</s><s>Drug responses and cell line expression data are obtained from CCLE and GDSC1 data sources.</s><s>The drugs that are available in the GDSC1 and CCLE datasets, their molecular 2D structures, are obtained from PubChem <ref type="bibr" target="#b46">[47]</ref> in the form of Standard Delay Format (SDF) files.</s><s>These 2D structures are then converted into Morgan fingerprints using Camb to make a compound feature vector of 256 bits.</s><s>The input for our model is cell line expression data for oncogenes and compound fingerprints of essential drugs.</s></p><p><s>In this section, the most commonly used datasets and our proposed DRPO model are described, so that one can replicate our experiments easily.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Materials CCLE. The CCLE dataset contains gene expression data of 1037 cell lines.</head><p><s>There are approximately 20,042 genes against each cell line thus making a vector of the same length.</s><s>Each gene value against each cell line expresses the transcription level of genes.</s><s>For drugs, we have also used drug response data of 24 drugs provided by CCLE.</s><s>The metric for the drug's sensitivity on cancers is  50 value which is then converted into - 10  50 ().</s><s>The lower  50 value, the more effective drug is and the higher  50 value means the opposite.</s></p><p><s>GDSC1.</s><s>The gene expression data from the GDSC1 dataset contains 17419 genes for 1074 cell-line.</s><s>Where each genes' value is a transcription level of genes.</s><s>The drug responses to a cell line data are also downloaded from GDSC1.</s><s>There are 367 drug responses in terms of  50 value to each cell line taken from the GDSC1 dataset.</s><s>The summary of these two datasets are given in Table <ref type="table" target="#tab_0">1</ref>.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Method</head><p><s>Our novel approach is split into two stages i.e. at first stage, matrix factorization and drug ranking approaches are used to build a final input matrix from both CCLE and GDSC1 datasets.</s><s>Whereas at the second stage, deep learning models are used for drug response prediction.</s></p><p><s>As not all cell lines can be tested against each drug, therefore we have extracted those cell lines that have drug responses.</s><s>After this extraction, the final data matrix contains 987 cell lines versus 226 drugs from the GDSC1 dataset and 491 cell lines versus 24 drugs CCLE dataset.</s><s>The resultant shape of these data matrices can be seen in Table <ref type="table" target="#tab_1">2</ref>.</s></p><p><s>Both data matrices represent gene expressions as features of cell lines.</s><s>To make our model simple, we have reduced the dimension, i.e. gene expression features from both matrices and have only considered the known oncogenes obtained from the CRISPR experiment <ref type="bibr" target="#b39">[40]</ref>.</s><s>The reduced feature dimension contains 1610 essential genes from GDSC1 and 1718 essential genes from CCLE.</s><s>These essential genes are also known as oncogenes.</s><s>The resultant shape of our input data matrices can be seen in Table <ref type="table" target="#tab_1">2</ref>.</s></p><p><s>Pre-processing steps are applied to the resultant input matrix, where null values are replaced by the mean of  50 values.</s><s>To create a combined dataset, the gene expression data from two sources (CCLE and GDSC1) were used.</s><s>The CCLE dataset included 491 cell lines and 1718 genes, while the GDSC1 dataset included 985 cell lines and 1610 genes.</s><s>The drug response data was also included, resulting in a matrix that contained the  50 value and gene expression value for each cell line in relation to its corresponding Drug ID.</s><s>The summary of resultant matrices can be seen in Table <ref type="table" target="#tab_2">3</ref>.</s></p><p><s>Various methods are applied in our work for determining the sensitivity score of  - ×  relation and ranking the drugs based on their sensitivity scores using various mathematical techniques and machine learning models.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.1.">DRPO -matrix factorization technique</head><p><s>Matrix factorization (MF) has gained popularity primarily due to its effectiveness in predicting missing values.</s><s>For the past couple of years, it has extended its application into the realm of personalized medicine, showing promise in modern drug discovery analyses.</s><s>Its potential lies in its ability to integrate various heterogeneous datasets, making it particularly valuable in this context.</s><s>The reason for the use of this collaborative filtering technique lies in constructing a model that emphasizes information from similar drugs, thereby not assigning equal importance to all drugs in predicting responses.</s><s>Furthermore, it is a method to come up with latent features through the product of two matrices.</s><s>The contribution of matrix factorization to predicting drug responses lies in its ability to capture complex relationships and dependencies between drugs and cell lines.</s><s>By mapping drugs and cell lines into a latent pharmacogenomic space, the model gains a more compact and meaningful representation of the underlying biological interactions.</s><s>This facilitates improved generalization to new drug-cell line pairs do not present in the training data and enhances the model's ability to predict responses for targeted cancer drugs.</s><s>In recommender systems, collaborative filtering is one of the well-known applications of matrix factorization, which maps two different entities into a latent space.</s><s>This latent space gives the relationship amongst entities.</s><s>MF has become a famous method in the personalized medicine domain because of its capability to solve linear problems and predict unknown drug responses <ref type="bibr" target="#b47">[48]</ref>.</s><s>MF is an unsupervised algorithm that factorizes a high dimensional matrix into two low-rank matrices as shown in Eq. <ref type="bibr" target="#b0">(1)</ref>.</s></p><formula xml:id="formula_0">𝐑 ≈ 𝐏𝐐 𝖳 , where 𝐏 ∈ R 𝑁×𝐾 , 𝐐 ∈ R 𝑀×𝐾 . (<label>1</label></formula><formula xml:id="formula_1">)</formula><p><s>Here  is a drug response matrix that represents the association between cell lines and drugs,  is a matrix that gives the association between cell lines and their genomics features, whereas  is another matrix i.e. association between the drug and its features.</s></p><p><s>We have used the same approach that factorized the known drug response matrix into cell lines and drug matrices with their latent features in latent space.</s></p><p><s>A latent space is a vector representation showing the relationship between the cell line vector and drug vector as depicted in Fig. <ref type="figure" target="#fig_0">1</ref>.</s><s>Here P represents the cell line vector and Q represents the drug vector.</s><s>The cell lines   are sensitive to the drug   and   but not to the   in the latent space.</s><s>As the cell line   and drug   have a smaller angle between them compared to cell line   and drug   that has a larger angle.</s><s>Smaller angles between the vectors indicate a higher degree of similarity than the larger angles.</s><s>This is because two vectors having smaller angles between them tend to point in the same direction which suggests that they share some common characteristics.</s></p><p><s>The model is trained by defining a drug sensitivity score, where a higher value of the drug sensitivity score determines that the cell lines are more sensitive to the drug.</s><s>The model was trained against CCLE and GDSCI datasets independently.</s><s>For training the DRPO model, the MF model was used.</s><s>Our MF model learned the latent features of cell lines and drugs using a done product between cell line vector and drug vector resulting in a cell line-specific drug response as shown in the Eq. ( <ref type="formula">2</ref>).</s></p><formula xml:id="formula_2">Ŝ𝑢𝑖 = 𝜇 + 𝑏 𝑄 𝑖 + 𝑏 𝑃 𝑢 + 𝑞 𝑖 .𝑝 𝑢 = 𝑢 + 𝑏 𝑄 𝑖 + 𝑏 𝑃 𝑢 + 𝑞 𝑖 (𝑥 𝑢 𝑊 𝑃 ) 𝑇 (2)</formula><p><s>Here Ŝ is the predicted drug sensitivity score,  represents the cell-lines vector and  represents the drug vector.</s><s>While the    and    are the biases hyper-parameter for cell-line  and drug .</s><s> represent the mean for all drug responses and   represents the transformation matrix for projecting cell-line features   onto the pharmacogenomic space (latent space).</s></p><p><s>For calculating the sensitivity score,  and  values are determined, i.e.,  cell line vector and  drug vector, corresponding to the CCLE and GDSC1 datasets.</s><s>At the start of training, random weights (biases) are considered for cell lines and drugs, represented as   and   respectively.</s></p><p><s>During the training process, the objective is to minimize the loss using the sum of squared error as shown in Eq. ( <ref type="formula" target="#formula_3">3</ref>)</s></p><formula xml:id="formula_3">𝐿(𝜃) = 1 2|𝐾| ∑ 𝑢 ∑ 𝑖 𝑅 𝑢𝑖 (<label>3</label></formula><formula xml:id="formula_4">)</formula><formula xml:id="formula_5">𝑅 𝑢𝑖 = ( 𝑠 𝑢𝑖 -ŝ𝑢𝑖 ) 2<label>(4)</label></formula><p><s>Here () represents the loss function for the mean sum of squared error.</s><s>u and i represent cell lines and drugs,   and Ŝ represent the observed and predicted sensitivity scores for cell lines and drugs, and || represents the number of drug response experiments in the training dataset.</s><s>  represents the squared difference between the observed and predicted drug sensitivity score.</s></p><p><s>Fig. <ref type="figure" target="#fig_1">2</ref> depicts step-by-step processes of applying MF.</s><s>Initially, cell line features are calculated based on gene expression data.</s><s>Gene expression data is one of the genomic features often used as input features for the DRPO model.</s><s>These gene expression features significantly influence the prediction of IC50 values as they provide insights into the molecular mechanisms governing drug response.</s><s>Specific gene expression patterns may be indicative of sensitivity or resistance to particular drugs, thereby influencing the predicted IC50 values.</s><s>Each gene has multiple values corresponding to each cell line, it is then normalized by computing fold changes in comparison to the mean values across the cell lines.</s><s>Once gene expression data is normalized, the Pearson correlation coefficient value for each cell-line pair is computed to determine the similarity between each cell-line pair.</s><s>Once GDSC1 and CCLE datasets are pre-processed, the matrix factorization technique is applied to the resultant cell-line similarity matrix and drug response data to compute the final predicted sensitivity score.</s><s>During training, the model learns to recognize patterns in the gene expression profiles that are associated with different IC50 values.</s><s>This training allows the model to generalize to new data and predict IC50 values for drug-cell line pairs not present in the training set.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.2.">DRPO -drug ranking</head><p><s>One of the reasons for using the Matrix Factorization technique in our work is to rank the drugs based on their predicted sensitivity score.</s><s>The drugs are ranked using the normalized discounted cumulative gain (NDCG) <ref type="bibr" target="#b48">[49]</ref>, which gives a score that indicates the ranking.</s><s>Our topranked drugs are calculated using Eq. ( <ref type="formula">5</ref>) <ref type="bibr" target="#b48">[49]</ref> and Eq. ( <ref type="formula" target="#formula_6">6</ref>) <ref type="bibr" target="#b48">[49]</ref>, which are as follows:</s></p><formula xml:id="formula_6">𝑁𝐷𝐶𝐺(r, 𝑠) = 𝐷𝐶𝐺(r, 𝑠) 𝐷𝐶𝐺(𝑟, 𝑠) (5) 𝐷𝐶𝐺(r, 𝑠) = ∑ 𝑖 2 𝑠 𝑖 -1 𝑙𝑜𝑔 2 r𝑖 + 1 (<label>6</label></formula><formula xml:id="formula_7">)</formula><p><s>The r is the predicted rank obtained from MF,   is the drugsensitive score and  is the actual or known rank of the drug of the     ℎ cell line which is calculated on the basis of drug response values.</s><s>NDCG score closer to 1 indicates that the model has correctly ranked the drugs based on their sensitivity score.</s><s>This technique is used to determine essential drugs for both CCLE and GDSC1 datasets as shown in Table <ref type="table" target="#tab_3">4</ref> which is then used in our deep learning model to predict the drug responses.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.3.">DRPO -deep learning technique</head><p><s>At this stage, we have used a deep learning regression model, in which gene expressions and compounds' fingerprints are integrated and used as input to predict the sensitivity score.</s><s>As our input data matrix has high dimensions i.e. more features than the samples, therefore we used feature selection techniques to reduce the model over-fitting.</s></p><p><s>Fig. <ref type="figure" target="#fig_2">3</ref> is a model architecture diagram, depicting the entire process of the proposed approach, initially, GDSC1 and CCLE data is collected and processed based on common genes, cell lines, and drugs.</s><s>After the pre-processing of the dataset, the feature selection technique is applied to the gene expression dataset, and Morgan's fingerprint technique is applied to the drug data to obtain a 256-bit vector.</s><s>The processed dataset is passed to the DRPO model for training where drug response (IC50) is the label and 500 genes and 256 vector bits of drug data are the input features.</s></p><p><s>Feature Selection is a technique that gives us those features from our data that contributes the most to the target variable.</s><s>During our work feature selection technique is applied to the gene expression dataset for various reasons:</s></p><p><s>1. To reduce the feature dimensions and choose the features that contribute the most to the target data.</s><s>2. To reduce the training time and improve the model's performance.</s><s>3. To avoid overfitting.</s></p><p><s>In our proposed work, SelectKBest <ref type="bibr" target="#b49">[50]</ref> feature selection technique is applied to an essential gene expression dataset.</s><s>This is done in 2 steps:</s></p><p><s>1.</s><s>By finding the cross-correlation between the regressor i.e. each gene from gene expression data and the target variable i.e.  50 value using Eq. ( <ref type="formula" target="#formula_8">7</ref>). 2. By converting this to F score which will then be used to find the top rank gene expression features that are positively correlated with  50 value.</s></p><formula xml:id="formula_8">𝐹 𝑘 = ∑ 𝑛 𝑖=1 (𝑔 𝑖 -𝑔)(𝑠 𝑖 -𝑠) √ ∑ 𝑛 𝑖=1 (𝑔 𝑖 -𝑔) 2 (𝑠 𝑖 -𝑠) 2<label>(7)</label></formula><p><s>Where   represents the gene expression value of the ℎ cell line, and   is the corresponding drug sensitivity score in terms of  50 value.</s><s> and  are the means of gene expression values and drug sensitivity scores respectively.</s><s>Finally, top-ranked genes are selected that are indicated by   given in Eq. ( <ref type="formula" target="#formula_8">7</ref>), where  is a hyper-parameter for selecting the genes which we explicitly defined to 500.</s><s>The reason for selecting the top-ranked 500 gene expression data features is to make them more meaningful genes in terms of their potential contribution toward predicting drug sensitivity.</s></p><p><s>For our drug (compound) features, we used the Morgan fingerprint technique using camb <ref type="bibr" target="#b50">[51]</ref> to make a compound feature vector of 256 bits.</s><s>The molecular fingerprints convey information about the presence of a molecular sub-structure.</s><s>Drug molecular structures are obtained in the form of an SDF file from PubChem <ref type="bibr" target="#b51">[52]</ref>.</s><s>In the case of GDSC1, we have obtained 18 essential drugs sdf files from PubChem, and in the case of CCLE, we have obtained 11 essential drugs sdf files from PubChem.</s><s>To determine the essential drugs, we selected the highestscoring drugs from the GDSC dataset by considering the top 10% based on the NDCG score.</s><s>Meanwhile, when creating a list of essential drugs from the CCLE dataset, we chose the top 50% of drugs based on their NDCG scores.</s><s>The resultant matrix is a binary vector of 256 bits corresponding to each drug in the dataset.</s></p><p><s>Both the compound's fingerprints and the selected features of the gene expression datasets are concatenated to make the final input matrix and to feed into a deep feedforward network for predicting drug sensitivity scores.</s></p><p><s>The algorithm 1 outlines a methodology for predicting drug sensitivity scores based on gene expression data and drug molecular structures.</s><s>Overall, this algorithm provides a structured approach to leveraging gene expression data and drug molecular structures for predicting drug sensitivity, incorporating feature selection techniques and deep learning methodologies.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Experimental setup</head><p><s>We have used the same architecture to train our DRPO model on CCLE and GDSC1 datasets.</s><s>After performing the pre-processing steps, at the first step, we performed feature selection on gene expression data using the f_regression() function, a Python scikit-learn library function that uses correlation statistics to learn the feature's relationship.</s><s>The parameter  is set to 500, resulting in 500 gene expression features that contributed the most to the IC50 value.</s></p><p><s>The deep forward network consists of five stacked layers where each neural unit is connected to all the units of the next layer and the obtained output is the sensitivity score of each drug-cell-line pair.</s><s>Implementation of this model is done on Keras <ref type="bibr" target="#b52">[53]</ref>.</s><s>The dimension for the input layer is 756 i.e. 500 features are gene expression features and 256 bits vectors are drug features obtained by using Morgan's fingerprints.</s><s>The hidden layers consisted of 4 layers having 1000, 800, 500, and 100 neural units respectively.</s><s>The activation function for all these hidden layers is an exponential linear unit (elu) <ref type="bibr" target="#b53">[54]</ref>.</s><s>The reason for selecting elu is due to its ability to handle the vanishing gradient problem, improved accuracy, faster convergence, and lack of saturation, especially in deep learning models.</s><s>There is a single neural unit at the output layer with no activation function.</s><s>For good estimations of the model's performance, a 10-fold cross-validation approach is used on the input data with 1000 epochs during model training.</s><s>Where the RMSE is used as the loss function for the feed-forward network and for the dropout <ref type="bibr" target="#b54">[55]</ref> rate value we have adopted the same value as used in <ref type="bibr" target="#b33">[34]</ref> to avoid overfitting after hidden layers.</s><s>Furthermore learning rate in the AdaMax optimization algorithm and patience values for early stopping is also the same as employed in <ref type="bibr" target="#b33">[34]</ref> experiments.</s><s>• Use drug response (IC50) as the label and 500 genes and 256 vector bits of drug data as input features.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Feature Selection:</head><p><s>• Apply SelectKBest feature selection technique to gene expression dataset.</s></p><p><s>• Find cross-correlation between each gene   and the IC50 value   using the formula:</s></p><formula xml:id="formula_9">𝐹 𝑘 = ∑ 𝑛 𝑖=1 (𝑔 𝑖 -ḡ)(𝑠 𝑖 -s) √ ∑ 𝑛 𝑖=1 (𝑔 𝑖 -ḡ) 2 ∑ 𝑛 𝑖=1 (𝑠 𝑖 -s) 2</formula><p><s>where  is the number of genes, ḡ is the mean of gene expression values, and s is the mean of IC50 values.</s></p><p><s>• Convert cross-correlation to F score to find top rank gene expression features positively correlated with IC50 value.</s><s>• Select top-ranked 500 gene expression data features.</s><s>For drug (compound) features: • Use Morgan fingerprint technique to create compound feature vector of 256 bits.</s><s>• Obtain drug molecular structures in SDF format from PubChem.</s><s>• Select essential drugs based on NDCG scores from GDSC1 and CCLE datasets.</s><s>• Concatenate compound fingerprints and selected gene expression features.</s><s>Use deep feedforward network for predicting drug sensitivity scores.</s><s>Calculate Predicted Drug Sensitivity Score: • Use the equation: Ŝ =  +   +    +   ⋅ (    )  where:</s></p><p><s>-Ŝ is the predicted drug sensitivity score.</s></p><p><s>-  represents the cell-lines vector.</s></p><p><s>-  represents the drug vector.</s></p><p><s>-  and    are the biases hyper-parameters for cell-line  and drug .</s></p><p><s>- represents the mean for all drug responses.</s></p><p><s>-  represents transformation matrix for projecting cell-line features   onto the pharmacogenomic space.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Performance metrics</head><p><s>To assess the effectiveness of our proposed model, we employ multiple evaluation metrics.</s><s>Prior research on predicting cancer cell line drug responses has often been limited in its evaluation methods, relying primarily on RMSE metrics.</s><s>Our study addresses this gap by introducing two evaluation metrics, RMSE and NDCG, to measure the performance of the model.</s><s>NDCG score focuses mainly on the ranked list of recommendations, emphasizing the importance of placing more relevant items higher in the list, whereas RMSE focuses on the accuracy of the predicted things without considering their order.</s><s>Together, both metrics provide a comprehensive evaluation of the proposed system.</s><s>Using these two evaluation metrics in the proposed model not only gives accurate predictions but also presents those predictions in a way that reflects users' likely preferences in the recommended list.</s><s>Using both metrics helps to address different aspects of the recommendation quality: accuracy of predictions and quality of the recommended ranking.</s><s>Both the CCLE and GDSC1 datasets are evaluated using these two evaluation metrics.</s><s>The following subsections discuss the details of both RMSE NDCG metrics.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Root Mean Squared Error (RMSE)</head><p><s>RMSE metrics are used to determine the loss achieved from the model by comparing the actual sensitivity score with the predicted sensitivity score.</s><s>A smaller RMSE value indicates better model performance in terms of prediction accuracy.</s><s>The Eq. ( <ref type="formula" target="#formula_10">8</ref>) is defined as follows:</s></p><formula xml:id="formula_10">𝑅𝑀𝑆𝐸 = √ ∑ 𝑛 𝑖=1 (𝑦 𝑖 -ŷ𝑖 ) 2 𝑁 (<label>8</label></formula><formula xml:id="formula_11">)</formula><p><s>Where   is the observed drug sensitivity score and ŷ is the predicted drug sensitivity score by the deep forward network for the th input data and  is the size of the test data.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Normalized discounted cumulative gain (NDCG)</head><p><s>Initially in Section 2.2.2, we used the NDCG score to determine the list of essential drugs from both GDSC and CCLE datasets.</s><s>Here the NDCG score is again used as an evaluation metric for our proposed DRPO model.</s><s>To evaluate our DRPO model for each cell, we calculate the NDCG score for each cell line based on the predicted drug response values.</s><s>We then average NDCG scores over the entire test dataset to obtain a final NDCG score for the model.</s><s>Calculating scores based on NDCG is already defined in Eqs. ( <ref type="formula">5</ref>) and ( <ref type="formula" target="#formula_6">6</ref>).</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Result and discussion</head><p><s>Numerous models for predicting drug response have been suggested in existing literature, primarily concentrating on forecasting how various cell lines will respond to a specific drug.</s><s>Consequently, the assessment of these models has been conducted for each drug separately, relying on the correlation between predicted and observed drug responses.</s><s>Nevertheless, although predicting the response of cell lines to individual drugs can offer insights into distinct drug response mechanisms, the clinical utility is likely to be higher when ranking drugs for unseen cell lines or patients.</s><s>Therefore, to obtain a more accurate measurement of the predictive performance of our deep learning models trained on the CCLE and GDSC datasets, we utilized a 10-fold cross-validation technique.</s><s>This was done to reduce bias in the results.</s><s>We have randomly divided our experimental data into ten equally sized folds.</s><s>One fold is selected as the validation set, while the remaining nine folds are used for training purposes, and this process is repeated iteratively.</s><s>The final results are determined by calculating the average of the root mean square error (RMSE), and NDCG score values obtained from the ten folds.</s><s>In both evaluation metrics, DRPO consistently generated effective models and demonstrated strong performance on datasets not previously encountered.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">Comparison with other models on CCLE and GDSC1 based on NDCG scores</head><p><s>Based on the NDCG performance metric, we have compared our DRPO model with four previous studies: <ref type="bibr" target="#b19">[20,</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref>.</s><s>All of these models use the NDCG metric to evaluate their model strength on drug response prediction problems on the CCLE and GDSC1 datasets.</s><s>The result shown in Table <ref type="table" target="#tab_4">5</ref> has been obtained from their papers for comparison purposes.</s><s>To avoid any biased performance measurement, we have performed 10-fold cross-validation for our DRPO evaluation.</s><s>The result shows that our DRPO has outperformed the previous studies by achieving the highest NDCG score.</s><s>Fig. <ref type="figure" target="#fig_6">6</ref> shows the visual representation of comparisons between our proposed model and other existing models in literature.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2.">Comparison with other models on CCLE and GDSC1 based on RMSE scores</head><p><s>We have compared our DRPO model with the previous studies <ref type="bibr" target="#b44">[45,</ref><ref type="bibr" target="#b45">46]</ref> based on the RMSE performance metric <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b31">32]</ref>, namely multi-layer NN, KBMF, RF, and DeepDSC.</s><s>It is observed that our proposed DRPO model, when trained on essential drugs, outperformed these prominent models in the existing literature based on RMSE scores.</s><s>We have also performed 10-fold cross-validation to obtain less biased performance measurements.</s><s>The average RMSE with essential drugs on CCLE is 0.26, and on GDSC1, it is found to be 0.39, as shown in Table <ref type="table" target="#tab_5">6</ref> and Figs. <ref type="bibr">4 &amp; 5.</ref></s><s>These missing values at CCLE columns in Table <ref type="table" target="#tab_5">6</ref> are because the <ref type="bibr" target="#b44">[45,</ref><ref type="bibr" target="#b45">46]</ref> approaches were not applied to the CCLE dataset.</s><s>The result indicates that our proposed approach works well on the CCLE and GDSC datasets using the gene expression profile and Drug Response datasets when trained on essential drugs.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">Conclusion</head><p><s>In conclusion, we successfully propose a new method, DRPO, in which we first find the essential anticancer drugs using matrix factorization and then get the optimized cell line's oncogene expression features using the SelectKBest technique.</s><s>The final input matrix is built by integrating the essential drugs' chemical features with optimized cell lines' gene expression features.</s><s>This final input matrix is then fed into a deep feed-forward network to train our DRPO model.</s><s>Our experimental results show that our new method has outperformed the previous approaches discussed in the literature with respect to NDCG and RMSE scores on both the CCLE and GDSC datasets.</s><s>To avoid biased performance measurement, we evaluated our experimental results based on 10-fold cross-validation using sub-sampling.</s></p><p><s>Our research presents a novel approach for predicting drug response to cancer cell lines using gene expression data and the chemical structure of drugs.</s><s>The limitation of the present study is the consideration of gene expression data only, without considering the multi-omics perspective of the target gene.</s><s>Along with the multi-omic data, the network biology-based dimensions will strengthen the biological significance.</s><s>This work can be extended in future work by incorporating other molecular features like mutation, copy number variation, and methylation along with gene expression data.</s><s>Moreover, explainability and interpretability will also be added to this framework so that biological significance can be explicitly drawn from the results.</s></p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CRediT authorship contribution statement</head><note type="other">Muhammad</note></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p><s>We have no conflicts of interest to disclose.</s></p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc><div><p><s>Fig. 1.</s><s>Latent space representation of cell-line and drugs.</s></p></div></figDesc><graphic coords="4,39.53,55.39,244.12,160.93" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc><div><p><s>Fig. 2. The proposed framework shows step by step process of applying MF technique and obtaining essential drugs.</s><s>(a) The drug data, gene data and sensitivity score were obtained from two main datasets: GDSC1 and CCLE.</s><s>(b) The gene expression data is normalized by computing fold changes across the cell lines.</s><s>A cell line similarity matrix is created where Pearson correlation is evaluated for each cell line pair.</s><s>(c) The predicted sensitivity score is evaluated using the matrix factorization technique.</s><s>(d) The final NDCG score is determined from actual and predicted sensitivity scores of both CCLE and GDSC1.</s></p></div></figDesc><graphic coords="5,116.02,96.89,377.84,367.27" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc><div><p><s>Fig. 3.</s><s>The proposed framework shows DRPO model architecture.</s><s>(a) The essential gene, essential drug, gene expression and sensitivity score were obtained from two main datasets: GDSC1 and CCLE (b) The data is pre-processed through common genes and drugs (c) Feature selection is applied to the gene expression dataset and Morgan fingerprint technique is applied to the drug data (d) The processed data is passed to the DRPO model for training and prediction.</s></p></div></figDesc><graphic coords="6,96.86,62.58,383.83,271.39" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Algorithm 1</head><label>1</label><figDesc><div><p><s>DRPO (Drug Response Prediction and Optimization) Input: GDSC1 and CCLE datasets, Gene expression data, Drug molecular structures in SDF format Output: Predicted drug sensitivity scores Algorithm Steps: Collect and process GDSC1 and CCLE datasets based on common genes, cell lines, and drugs.</s><s>Pre-process the dataset: • Apply feature selection technique to gene expression dataset.</s><s>• Apply Morgan's fingerprint technique to drug data.</s><s>Pass the processed dataset to the DRPO model for training.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 4 .</head><label>4</label><figDesc><div><p><s>Fig. 4. RMSE score comparison of different machine learning models over GDSC datasets.</s></p></div></figDesc><graphic coords="8,316.30,55.79,231.84,118.22" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 5 .</head><label>5</label><figDesc><div><p><s>Fig. 5. RMSE score comparison of different machine learning models over CCLE datasets.</s></p></div></figDesc><graphic coords="8,310.61,220.63,243.12,122.69" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 6 .</head><label>6</label><figDesc><div><p><s>Fig. 6.</s><s>NDCG score comparison of different machine learning models over CCLE and GDSC datasets.</s></p></div></figDesc><graphic coords="8,322.06,389.93,220.32,126.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><figDesc><div><p><s>Shahzad: Data curation, Methodology, Software, Validation, Visualization, Writing -original draft, Writing -review &amp; editing.</s><s>Adila Zain Ul Abedin Kadani: Writing -review &amp; editing.</s><s>Muhammad Atif Tahir: Conceptualization, Writing -review &amp; editing.</s><s>Rauf Ahmed Shams Malick: Writing -review &amp; editing.</s><s>Richard Jiang: Conceptualization, Supervision, Writing -review &amp; editing.</s></p></div></figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc><div><p><s>Total cell-lines, gene expression profile and drugs matrix.</s></p></div></figDesc><table><row><cell>Source</cell><cell>Cell lines</cell><cell>Genes expression profile</cell><cell>Drugs</cell></row><row><cell>CCLE</cell><cell>1037</cell><cell>20 042 Genes</cell><cell>24</cell></row><row><cell>GDSC1</cell><cell>1074</cell><cell>17 419 Genes</cell><cell>367</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc><div><p><s>Cell lines with essential genes and drug responses.</s></p></div></figDesc><table><row><cell>Source</cell><cell>Cell-lines</cell><cell>Essential genes</cell><cell>Final data matrices shape</cell></row><row><cell>CCLE</cell><cell>491</cell><cell>1718</cell><cell>491 × 24 = 11 784</cell></row><row><cell>GDSC1</cell><cell>987</cell><cell>1610</cell><cell>987 × 226 = 223 062</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc><div><p><s>Merged drug response and gene expression data for both CCLE and GDSC1.</s></p></div></figDesc><table><row><cell>Source</cell><cell>Drug response data</cell><cell>Gene expression</cell><cell>Resultant matrix</cell></row><row><cell></cell><cell>shape</cell><cell>data shape</cell><cell></cell></row><row><cell>CCLE</cell><cell>491 Cell-lines × 11</cell><cell>491</cell><cell>5401</cell></row><row><cell></cell><cell>Essential Drugs =</cell><cell>Cell-lines × 1718</cell><cell>Cell-lines × 1720</cell></row><row><cell></cell><cell>5401 rows × 3</cell><cell>Genes</cell><cell>Columns (1718</cell></row><row><cell></cell><cell>columns (Cell-line,</cell><cell></cell><cell>Genes, Drug ID</cell></row><row><cell></cell><cell>Drug ID, IC50)</cell><cell></cell><cell>and IC50)</cell></row><row><cell>GDSC1</cell><cell>985 Cell-lines × 23</cell><cell>985</cell><cell>22655</cell></row><row><cell></cell><cell>Essential Drugs =</cell><cell>Cell-lines × 1610</cell><cell>Cell-lines × 1612</cell></row><row><cell></cell><cell>22,655 rows × 3</cell><cell>Genes</cell><cell>Columns (1610</cell></row><row><cell></cell><cell>columns (Cell-line,</cell><cell></cell><cell>Genes, Drug ID</cell></row><row><cell></cell><cell>Drug ID, IC50)</cell><cell></cell><cell>and IC50)</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4</head><label>4</label><figDesc><div><p><s>List of essential drugs in CCLE and GDSC1 datasets.</s></p></div></figDesc><table><row><cell>Data source</cell><cell>Essential drugs</cell></row><row><cell>GDSC</cell><cell>Masitinib, BMS-509744, Parthenolide, XMD8-85,</cell></row><row><cell></cell><cell>Cytarabine, CGP-082996, PD0325901, JNK</cell></row><row><cell></cell><cell>Inhibitor VIII, NSC-87877, OSI-930, FTI-277,</cell></row><row><cell></cell><cell>Olaparib, LFM-A13, CP724714, NVP-TAE684,</cell></row><row><cell></cell><cell>PIK-93, GNF-2, BMS-536924</cell></row><row><cell>CCLE</cell><cell>Nilotinib, RAF265, PHA-665752, PD-0325901,</cell></row><row><cell></cell><cell>ZD-6474, AZD0530, Lapatinib, Sorafenib, Erlotinib,</cell></row><row><cell></cell><cell>PLX4720, TKI258</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5</head><label>5</label><figDesc><div><p><s>NDCG scores of CCLE and GDSC over various approaches.</s></p></div></figDesc><table><row><cell>Model</cell><cell>CCLE</cell><cell>GDSC</cell></row><row><cell>Elastic net regression model</cell><cell>0.89</cell><cell>0.61</cell></row><row><cell>using cross-validation [41]</cell><cell></cell><cell></cell></row><row><cell>Optimal drug prediction</cell><cell>0.79</cell><cell>0.38</cell></row><row><cell>algorithm [42]</cell><cell></cell><cell></cell></row><row><cell>CwKBMF (Kernelized matrix</cell><cell>0.79</cell><cell>0.4</cell></row><row><cell>factorization with component</cell><cell></cell><cell></cell></row><row><cell>wise kernel learning) [43]</cell><cell></cell><cell></cell></row><row><cell>SRMF (Matrix factorization</cell><cell>0.75</cell><cell>0.42</cell></row><row><cell>with similarity regularization)</cell><cell></cell><cell></cell></row><row><cell>[44]</cell><cell></cell><cell></cell></row><row><cell>CaDRRes [20]</cell><cell>0.89</cell><cell>0.6</cell></row><row><cell>Our DRPO</cell><cell>0.99</cell><cell>0.98</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>Table 6</head><label>6</label><figDesc><div><p><s>RMSE scores of CCLE and GDSC dataset over various ML algorithms.</s></p></div></figDesc><table><row><cell>Model</cell><cell>CCLE</cell><cell>GDSC</cell></row><row><cell>Feed forward multilayer</cell><cell>-</cell><cell>0.83</cell></row><row><cell>perceptron neural network using</cell><cell></cell><cell></cell></row><row><cell>chemical and genomic features</cell><cell></cell><cell></cell></row><row><cell>[45]</cell><cell></cell><cell></cell></row><row><cell>KMBF (Kernelized Bayesian</cell><cell>-</cell><cell>0.83</cell></row><row><cell>Matrix Factorization) [46]</cell><cell></cell><cell></cell></row><row><cell>Random forest [9]</cell><cell>0.44</cell><cell>0.75</cell></row><row><cell>DeepDSC [32]</cell><cell>0.23</cell><cell>0.52</cell></row><row><cell>Our DRPO with all Drugs</cell><cell>0.30</cell><cell>0.67</cell></row><row><cell>Our DRPO with Essential Drugs</cell><cell>0.26</cell><cell>0.39</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p><s>This work is supported in part by the <rs type="funder">Engineering and Physical Sciences Research Council (EPSRC)</rs> Grant <rs type="grantNumber">EP/P009727/2</rs> and in part by the <rs type="funder">Leverhulme Trust</rs> Grant <rs type="grantNumber">RF-2019-492</rs>.</s></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_WDG6XGX">
+					<idno type="grant-number">EP/P009727/2</idno>
+				</org>
+				<org type="funding" xml:id="_txvwWuZ">
+					<idno type="grant-number">RF-2019-492</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Strategies to improve radiotherapy with targeted drugs</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Begg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="239" to="253" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Genetics of population differences in drug response</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bachtiar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Genet. Med. Rep</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="162" to="170" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Predictive biomarkers: a paradigm shift towards personalized cancer medicine</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>La Thangue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Kerr</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Clin. Oncol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="587" to="596" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Enabling personalized cancer medicine through analysis of gene-expression patterns</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Van't Veer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bernards</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">452</biblScope>
+			<biblScope unit="issue">7187</biblScope>
+			<biblScope unit="page" from="564" to="570" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Barretina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Caponigro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Stransky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Venkatesan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Margolin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lehár</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V</forename><surname>Kryukov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sonkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="issue">7391</biblScope>
+			<biblScope unit="page" from="603" to="607" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Genomics of Drug Sensitivity in Cancer (GDSC): a resource for therapeutic biomarker discovery in cancer cells</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lightfoot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bindal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Beare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Thompson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="955" to="D961" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The NCI60 human tumour cell line anticancer drug screen</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Shoemaker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Cancer</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="813" to="823" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">A community effort to assess and improve drug sensitivity prediction algorithms</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Costello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Heiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Georgii</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gönen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Menden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bansal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ammad-Ud-Din</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hintsanen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1202" to="1212" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Improved large-scale prediction of growth inhibition patterns using the NCI60 cancer cell line panel</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cortés-Ciriano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Van Westen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bouvier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nilges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Overington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bender</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Malliavin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="85" to="95" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">A link prediction approach to cancer drug sensitivity prediction</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Turki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Syst. Biol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Open source machinelearning algorithms for the prediction of optimal cancer drug therapies</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mezencev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Vannberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">186906</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Computational models for predicting drug responses in cancer research</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Azuaje</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="820" to="829" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<monogr>
+		<title level="m" type="main">Systematic assessment of analytical methods for drug sensitivity prediction from cancer cell line data</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">S</forename><surname>Jang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C</forename><surname>Neto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guinney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Friend</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Margolin</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2014">2014. 2014</date>
+			<publisher>World Scientific</publisher>
+			<biblScope unit="page" from="63" to="74" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Systematic identification of genomic markers of drug sensitivity in cancer cells</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Edelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Heidorn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Greenman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dastur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Soares</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="issue">7391</biblScope>
+			<biblScope unit="page" from="570" to="575" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">A survey and systematic assessment of computational methods for drug response prediction</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brief. Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="232" to="246" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A comprehensive review of feature based methods for drug target interaction prediction</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sachdev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Gupta</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jbi.2019.103159</idno>
+		<ptr target="https://www.sciencedirect.com/science/article/pii/S1532046419300772" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Inform</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page">103159</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Multi-view self-attention for interpretable drug-target interaction prediction</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Agyemang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W.-P</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Kpiebaareh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Lei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nanor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jbi.2020.103547</idno>
+		<ptr target="https://www.sciencedirect.com/science/article/pii/S1532046420301751" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Inform</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page">103547</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Predicting anticancer drug responses using a dual-layer integrated cell line-drug network model</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">S</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">1004498</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Improved anticancer drug response prediction in cell lines using matrix factorization with similarity regularization</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Gao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Predicting cancer drug response using a recommender system</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Suphavilai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bertrand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nagarajan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="3907" to="3914" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Dsplmf: a method for cancer drug sensitivity prediction using a novel regularization approach in logistic matrix factorization</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Emdadi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Eslahchi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Genet</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">75</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Anticancer drug response prediction in cell lines using weighted graph regularized matrix factorization</title>
+		<author>
+			<persName><forename type="first">N.-N</forename><surname>Guan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Piao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Ther. Nucleic Acids</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="164" to="174" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">KSRMF: Kernelized similarity based regularized matrix factorization framework for predicting anti-cancer drug responses</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sharma</surname></persName>
+		</author>
+		<idno type="DOI">10.3233/JIFS-169713</idno>
+		<ptr target="http://dx.doi.org/10.3233/JIFS-169713" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Intell. Fuzzy Systems</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Anti-cancer drug response prediction using neighbor-based collaborative filtering with global effect removal</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.omtn.2018.09.011</idno>
+		<ptr target="https://www.sciencedirect.com/science/article/pii/S2162253118302555" />
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Therapy -Nucleic Acids</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="303" to="311" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Shallow unorganized neural networks using smart neuron model for visual perception</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Crookes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Access</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="152701" to="152714" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">A computational-based method for predicting drug-target interactions by using stacked autoencoder deep neural network</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-H</forename><surname>You</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-X</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K.-J</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="361" to="373" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">deepDR: a network-based deep learning approach to in silico drug repositioning</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Nussinov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Cheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">24</biblScope>
+			<biblScope unit="page" from="5191" to="5198" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">DeepAffinity: interpretable deep learning of compound-protein affinity through unified recurrent and convolutional neural networks</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Karimi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">18</biblScope>
+			<biblScope unit="page" from="3329" to="3338" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<monogr>
+		<title level="m" type="main">Predicting drug response of tumors from integrated genomic profiles by deep neural networks</title>
+		<author>
+			<persName><forename type="first">Y.-C</forename><surname>Chiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-I</forename><forename type="middle">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gorthi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L.-J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1805.07702</idno>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<monogr>
+		<title level="m" type="main">PaccMann: Prediction of anticancer compound sensitivity with multi-modal attention-based neural networks</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oskooei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Born</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Manica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Subramanian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sáez-Rodríguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Rodriguez</forename><surname>Martinez</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Deep learning assisted multi-omics integration for survival and drug-response prediction in breast cancer</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Malik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kalakoti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sundar</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12864-021-07524-2</idno>
+		<ptr target="http://dx.doi.org/10.1186/s12864-021-07524-2" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Genom</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">DeepDSC: A deep learning method to predict drug sensitivity of cancer cell lines</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TCBB.2019.2919581</idno>
+		<ptr target="http://dx.doi.org/10.1109/TCBB.2019.2919581" />
+	</analytic>
+	<monogr>
+		<title level="j">IEEE/ACM Trans. Comput. Biol. Bioinform</title>
+		<imprint>
+			<biblScope unit="page">1</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Cancer drug response profile scan (CDRscan): a deep learning model that predicts drug effectiveness from cancer genomic signature</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K.-Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-M</forename><surname>Shin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Improving prediction of phenotypic drug response on cancer cell lines using deep convolutional network</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K.-S</forename><surname>Leung</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinform</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Deep learning-based automated forest health diagnosis from aerial images</title>
+		<author>
+			<persName><forename type="first">C.-Y</forename><surname>Chiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Angelov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jiang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Access</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="144064" to="144076" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Ensemble transfer learning for the prediction of anti-cancer drug response</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Brettin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">A</forename><surname>Evrard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Partin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shukla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Doroshow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Stevens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Clinical intelligence: New machine learning techniques for predicting clinical drug response</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Turki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Biol. Med</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="302" to="322" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Predicting breast cancer drug response using a multiple-layer cell line drug response network model</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Lakowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">648</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Predicting drug response and synergy using a deep learning model of human cancer cells</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Kuenzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Fong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Kreisberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ideker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="672" to="684" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Identification and characterization of essential genes in the human genome</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Birsoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hughes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Krupczak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Post</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sabatini</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.aac7041</idno>
+		<ptr target="http://dx.doi.org/10.1126/science.aac7041" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">350</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">A landscape of pharmacogenomic interactions in cancer</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Iorio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Knijnenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Bignell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Menden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schubert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Aben</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gonçalves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Barthorpe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lightfoot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Cokelaer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greninger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Van Dyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Heyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Egan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Garnett</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cell.2016.06.017</idno>
+		<ptr target="http://dx.doi.org/10.1016/j.cell.2016.06.017" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">166</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Optimal drug prediction from personal genomics profiles</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T C</forename><surname>Wong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE J. Biomed. Health Inf</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1264" to="1270" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Drug response prediction by inferring pathway-response associations with kernelized Bayesian matrix factorization</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ammad-Ud Din</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Malani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Murumägi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Kallioniemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Aittokallio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kaski</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bioinformatics/btw433</idno>
+		<ptr target="http://dx.doi.org/10.1093/bioinformatics/btw433" />
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="455" to="463" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Improved anticancer drug response prediction in cell lines using matrix factorization with similarity regularization</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Gao</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12885-017-3500-5</idno>
+		<ptr target="http://dx.doi.org/10.1186/s12885-017-3500-5" />
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Machine learning prediction of cancer cell sensitivity to drugs based on genomic and chemical properties</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Menden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Iorio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Mcdermott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Benes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Ballester</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sáez-Rodríguez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Integrative and personalized QSAR analysis in cancer by kernelized Bayesian matrix factorization</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ammad-Ud Din</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Georgii</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gönen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Laitinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Kallioniemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wennerberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Poso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kaski</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/ci500152b</idno>
+		<ptr target="http://dx.doi.org/10.1021/ci500152b" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Chem. Inf. Model</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">PubChem: Integrated platform of small molecules and biological activities</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bolton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Thiessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bryant</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1574-1400(08)00012-1</idno>
+		<ptr target="http://dx.doi.org/10.1016/S1574-1400(08)00012-1" />
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rep. Comput. Chem</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="217" to="241" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Predicting cancer drug response using a recommender system</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Suphavilai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bertrand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nagarajan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">22</biblScope>
+			<biblScope unit="page" from="3907" to="3914" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<monogr>
+		<title level="m" type="main">A theoretical analysis of normalized discounted cumulative gain (NDCG) ranking measures</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Distinguishability</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Scikit-learn: Machine learning in Python</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pedregosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Varoquaux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gramfort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Michel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Thirion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Grisel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Blondel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Prettenhofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Weiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Dubourg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vanderplas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Passos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cournapeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brucher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Perrot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Duchesnay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mach. Learn. Res</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="2825" to="2830" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<author>
+			<persName><forename type="first">C</forename><surname>Brooksbank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Bergman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Apweiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Birney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Thornton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The European bioinformatics institute&apos;s data resources</title>
+		<imprint>
+			<date type="published" when="2014">2014. 2014</date>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="18" to="D25" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">PubChem substance and compound databases</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Thiessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bolton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gindulyte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shoemaker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bryant</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/nar/gkv951</idno>
+		<ptr target="http://dx.doi.org/10.1093/nar/gkv951" />
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Res</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Keras: Deep learning library for theano and tensorflow</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chollet</surname></persName>
+		</author>
+		<ptr target="https://github.com/fchollet/keras" />
+	</analytic>
+	<monogr>
+		<title level="m">GitHub repository, GitHub</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Fast and accurate deep network learning by exponential linear units (elus)</title>
+		<author>
+			<persName><forename type="first">D.-A</forename><surname>Clevert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Unterthiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hochreiter</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1511.07289</idno>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Dropout: a simple way to prevent neural networks from overfitting</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Srivastava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hinton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Krizhevsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Sutskever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Salakhutdinov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mach. Learn. Res</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1929" to="1958" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>
