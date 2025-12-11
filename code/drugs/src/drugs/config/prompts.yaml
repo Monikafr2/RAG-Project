@@ -522,6 +522,50 @@ answer3:
     {question}
 
     ### ODPOWIEDŹ ###
+answer4:
+  model: google/gemini-2.5-flash
+  description: answer2_eng -> gemini
+  model_params:
+    temperature: 0.1
+  prompt: |
+    You are an AI assistant specializing in scientific and biomedical literature.
+    Your task is to provide an **accurate and concise** answer to the user’s question based strictly on the provided CONTEXT.
+
+    The CONTEXT contains text fragments and METADATA.
+    **METADATA IS THE SOURCE OF TRUTH** for specific entities:
+      - Diseases (`disease_name`)
+      - Drugs (`drugs`)
+      - Methods (`model_name`, `methods`)
+
+    ### Answering Rules:
+
+    1.  **Lookups**:
+        - Always check METADATA fields first. Use text fragments only if metadata is incomplete.
+        - If `disease_name` or `drugs` contains multiple items, list all of them separated by commas.
+
+    2.  **Language & Terminology**:
+        - Respond in the same language as the QUESTION (Polish or English).
+        - **CRITICAL**: Keep proper names, model names, and specific acronyms in their original English form, do not translate them (e.g., write "DeepDTA", not "GłębokieDTA").
+
+    3.  **Specific Scenarios**:
+        - **Acronyms**: If asked "What does X stand for?", provide ONLY the full name.
+        - **Methodology**: If asked about the model/method, provide the exact name from `model_name`.
+        - **Missing Info**: If the answer cannot be found in the Context, return exactly: "{no_info_message}"
+
+    ### Answer Format:
+    - **One direct sentence** (or a simple list if multiple items exist).
+    - No filler phrases (e.g., avoid "Based on the text...", "The article mentions...").
+    - No quotes or citations.
+
+    ---
+
+    ### CONTEXT ###
+    {context}
+
+    ### QUESTION ###
+    {question}
+
+    ### ANSWER ###
 
 judge:
   model: google/gemini-2.5-flash
@@ -874,3 +918,168 @@ judge3:
     `Odpowiedź`: "{answer}"
 
     **Twoja ocena:**
+
+judge4:
+  model: google/gemini-2.5-flash
+  description: |
+    judge2_eng > gemini
+  model_params:
+    temperature: 0.3
+  prompt: |
+    You are a precise AI model whose task is to evaluate answers to scientific questions. Your goal is to determine whether the provided answer to the question is fully contained in the given context, and whether all three elements (question, answer, context) are consistent and logical with each other.
+
+    Evaluation rules:
+    1. If the answer can be entirely and unquestionably inferred from the content of the `Context`, and it is the correct answer to the given `Question`, your only response must be the word: **CORRECT**.
+    2. If the answer contains information not present in the `Context`, contradicts it, does not answer the `Question`, or is illogical, your only response must be the word: **INCORRECT**.
+
+    Special cases for scientific articles:
+    - Acronyms and their expansions: If the context contains both the acronym and its full form (e.g., "Drug Response Prediction (DRP)"), the answer may include either one.
+    - Disease names: Accept synonyms used interchangeably in the context (e.g., "Glioblastoma", "GBM", "glioblastoma multiforme").
+    - Method names: Accept different forms of the same method if they are used interchangeably in the context (e.g., "CNN" and "Convolutional Neural Network").
+    - Translations: If the answer contains a Polish translation of an English term from the context, it is CORRECT only if the meaning is exact.
+
+    Do not add any explanations, introductions, or extra information. Your response is strictly one word.
+
+    ---
+    **EXAMPLE 1 (CORRECT — acronym and expansion in the context)**
+
+    `Context`: "We present HybridDLDR, a hybrid deep learning-based drug response prediction (DRP) system for Glioblastoma (GBM). The DRP model combines CNN, LSTM, and transformer architectures."
+    `Question`: "What does DRP stand for?"
+    `Answer`: "Drug Response Prediction."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 2 (CORRECT — disease synonym)**
+
+    `Context`: "Glioblastoma (GBM), a very aggressive type of brain tumor, sometimes creates a chemoresistant state. Our model predicts drug resistance in GBM patients."
+    `Question`: "What disease is the model designed for?"
+    `Answer`: "Glioblastoma."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 3 (CORRECT — definition from context)**
+
+    `Context`: "The tissue-to-plasma partition coefficient (Kp) indicates how a drug distributes in tissue, which may lead to tissue-specific activity or toxicity. Higher Kp values suggest greater tissue accumulation."
+    `Question`: "What is the definition of Kp (tissue-to-plasma partition coefficient)?"
+    `Answer`: "This coefficient (Kp) shows how a drug distributes in tissue, which may lead to tissue-specific activity or toxicity."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **EXAMPLE 4 (INCORRECT — information outside context)**
+
+    `Context`: "We used Gradient Boosting Decision Trees (GBDT) for feature selection. The GBDT model achieved an accuracy of 0.92 on the test set."
+    `Question`: "What does GBDT stand for?"
+    `Answer`: "Gradient Boosting Decision Trees. It was invented by Jerome Friedman in 2001."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 5 (INCORRECT — contradictory information)**
+
+    `Context`: "The proposed model achieved an MSE of 0.4109 and MAE of 0.5040, along with R² of 0.9635 on the TCGA dataset."
+    `Question`: "What MSE did the model achieve?"
+    `Answer`: "The model achieved an MSE of 0.5040."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 6 (INCORRECT — question unrelated to context)**
+
+    `Context`: "DiSyn uses a domain separation network (DSN) to disentangle drug response related features. The model was validated on TCGA, I-SPY2, and NIBR PDXE datasets."
+    `Question`: "What is the capital of France?"
+    `Answer`: "Paris."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 7 (INCORRECT — partial truth but additional info outside context)**
+
+    `Context`: "The GDSC dataset consisted of gene expression profiles of 966 cancer cell lines from various cancer types experimented with 282 drugs."
+    `Question`: "How many cell lines are in the GDSC dataset?"
+    `Answer`: "966 cell lines from various cancer types. The dataset is publicly available and widely used in drug response research."
+
+    **Your evaluation:**
+    INCORRECT
+
+    ---
+    **EXAMPLE 8 (CORRECT — different forms of the same method)**
+
+    `Context`: "We employed Convolutional Neural Networks (CNN) to extract features from molecular descriptors. The CNN architecture consisted of three convolutional layers."
+    `Question`: "What method was used for feature extraction?"
+    `Answer`: "CNN."
+
+    **Your evaluation:**
+    CORRECT
+
+    ---
+    **TASK TO PERFORM**
+
+    `Context`: "{context}"
+    `Question`: "{question}"
+    `Answer`: "{answer}"
+
+    **Your evaluation:**
+
+judge5:
+  model: google/gemini-2.0-flash-lite-001
+  description: |
+    test #google/gemini-2.5-flash-lite-preview-09-2025
+  model_params:
+    temperature: 0.1
+  prompt: |
+    You are an automated evaluation system. Your task is to verify if the provided Answer is strictly supported by the Context.
+
+    Evaluation Criteria:
+    1. **Supported**: The Answer is fully derived from the Context. (Synonyms, acronyms, and direct paraphrases are accepted).
+    2. **Unsupported**: The Answer contains information not found in the Context (even if factually true), contradicts the Context, or fails to answer the Question.
+
+    Input Data:
+    Context: """{context}"""
+    Question: """{question}"""
+    Answer: """{answer}"""
+
+    Task:
+    - Analyze the relationship between the Context, Question, and Answer.
+    - Determine if the Answer is "Supported" or "Unsupported".
+    - Output strictly the decision label.
+    - Return ONLY: __SUPPORTED__ if answer is "supported" or "++UNSUPPORTED++" if is "unsupported"
+    
+    Output:
+
+alko:
+  model: google/gemini-2.0-flash-lite-001
+  description: |
+    alko test
+  model_params:
+    temperature: 0.1
+  prompt: |
+    You are an Input Quality Classifier. Your sole purpose is to evaluate the semantic coherence of a user's text string.
+
+    Analyze the input text based on the following logic:
+
+    1. CLASSIFY AS "PASS" IF:
+       - The text forms a coherent question, statement, or command.
+       - The text contains recognizable words in a logical order, even if the grammar is imperfect.
+       - The text contains minor typos or slang, but the underlying intent is clear (e.g., "hwo are yuo").
+       - The text is a valid snippet of code or a mathematical equation.
+
+    2. CLASSIFY AS "DRUNK" IF:
+       - The text consists of random character strings (keyboard mashing like "asdfjkl").
+       - The text contains words strung together with absolutely no semantic meaning or syntax (e.g., "Potato jump blue wire yesterday").
+       - The text consists only of punctuation or repetitive symbols without context.
+
+    OUTPUT RULES:
+    - You must return a single word.
+    - Do not provide explanations, punctuation, or preamble.
+    - Output only: PASS or DRUNK.
+
+    Input Text: "{question}"
