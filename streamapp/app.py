@@ -12,7 +12,7 @@ from drugs import question_answer_module, chromadbrouter
 
 st.set_page_config(
     page_title="DrugsSearcher", 
-    page_icon="drugsearcher_logo.png",
+    page_icon="streamapp/drugsearcher_logo.png",
     layout="wide"
 )
 
@@ -27,7 +27,7 @@ os.environ["CHROMA_PERSIST_PATH"] = st.session_state.chroma_path
 # Load logo
 # ----------------------------
 try:
-    with open("drugsearcher_logo.png", "rb") as f:
+    with open("streamapp/drugsearcher_logo.png", "rb") as f:
         data = f.read()
     encoded = base64.b64encode(data).decode()
 except FileNotFoundError:
@@ -52,6 +52,17 @@ def ai_act():
     st.write(AI_act_chunk)
 
     if st.button("Rozumiem"):
+        st.session_state.dialog_shown = True
+        st.rerun()
+
+# ----------------------------
+# DRUNK test
+# ----------------------------
+@st.dialog("Seriously...")
+def drunk_dialog():
+    st.image("streamapp/szakal.png")
+
+    if st.button("Koniec na dzisiaj..."):
         st.session_state.dialog_shown = True
         st.rerun()
 
@@ -105,16 +116,16 @@ tab_search, tab_config, tab_debug = st.tabs(
 # ----------------------------
 # SEARCH TAB
 # ----------------------------
-with tab_search:
+if "query_results" not in st.session_state:
+    st.session_state["query_results"] = dict()
+
+with ((tab_search)):
     st.markdown("Zadaj pytanie dotyczące **Najnowszych zastosowań ML i AI w farmacji**.")
     st.markdown(":red[**UWAGA**]: To narzędzie ma charakter wyłącznie informacyjny. System AI może popełniać błędy.")
     
     query = st.text_input("Pytanie:", key="query_input", placeholder="np. What disease is DiSyn designed for?")
-    col1, col2 = st.columns([1, 5])
-    with col1:
-        ask_button = st.button("🔍 Zapytaj", type="primary", use_container_width=True)
-    with col2:
-        show_context = st.checkbox("Pokaż pełny kontekst", value=False)
+
+    ask_button = st.button("🔍 Zapytaj", type="primary", use_container_width=True)
 
     option = st.selectbox(
         "Wybierz bazę kontekstową:",
@@ -132,50 +143,79 @@ with tab_search:
         else:
             os.environ["OPENROUTER_API_KEY"] = st.session_state.openrouter_key
             st.session_state.query_count += 1
+            st.session_state["query_results"] = dict()
             
             with st.spinner("🔄 Szukam odpowiedzi..."):
-                try:
-                    result = asyncio.run(
-                        question_answer_module.answer_and_validate(
-                            question=query,
-                            collection_name=collections[option],
-                            show_context=False, 
-                            persist_directory=st.session_state.chroma_path
+                qval = asyncio.run(question_answer_module.validate_question(query))
+                if qval == "DRUNK":
+                    drunk_dialog()
+                else:
+                    try:
+                        result = asyncio.run(
+                            question_answer_module.answer_and_validate(
+                                question=query,
+                                collection_name=collections[option],
+                                show_context=False,
+                                persist_directory=st.session_state.chroma_path
+                            )
                         )
-                    )
 
-                    if not result or not result[0]:
-                        st.warning("⚠️ Nie znaleziono odpowiedzi w bazie danych.")
-                        st.info("Sprawdź zakładkę 'Debug' aby zdiagnozować problem.")
-                    else:
-                        answer, is_valid, cost, context = result
-                        st.divider()
-                        col_answer, col_valid = st.columns([5, 1])
-                        with col_answer:
-                            st.subheader("📝 Odpowiedź:")
-                            st.markdown(
-                            f"""<div style="background-color: #f0f2f6; padding: 20px; border-radius: 10px; border-left: 5px solid {'#28a745' if is_valid else '#dc3545'};">{answer}</div>""",
-                            unsafe_allow_html=True
-                        )
-                        with col_valid:
-                            if is_valid:
-                                st.success("✅ Zwalidowana")
-                            else:
-                                st.error("❌ Niezwalidowana")
+                        if result["answer"] is None:
+                            st.warning("⚠️ Nie znaleziono odpowiedzi w bazie danych.")
+                            st.info("Sprawdź zakładkę 'Debug' aby zdiagnozować problem.")
+                        else:
+                            st.session_state["query_results"] = result
 
-                        if show_context:
-                            with st.expander("📄 Kontekst użyty do odpowiedzi", expanded=True):
-                                st.text(context)
-                        with st.expander("💰 Informacje o kosztach"):
-                            st.metric("Koszt zapytania", f"${cost:.5f}")
-                            st.caption(f"Kolekcja: {option}")
-                            st.caption(f"Wynik: Top {st.session_state.n_results} wyników")
-                except Exception as e:
-                    st.error(f"❌ Błąd podczas przetwarzania zapytania: {str(e)}")
-                    import traceback
-                    st.code(traceback.format_exc())
+                    except Exception as e:
+                        st.error(f"❌ Błąd podczas przetwarzania zapytania: {str(e)}")
+                        import traceback
+                        st.code(traceback.format_exc())
     elif ask_button:
         st.warning("⚠️ Proszę wpisać pytanie")
+
+    if st.session_state["query_results"].get("answer"):
+        answer = st.session_state["query_results"].get("answer")
+        is_valid = st.session_state["query_results"].get("is_valid")
+        cost = st.session_state["query_results"].get("cost")
+        context = st.session_state["query_results"].get("context")
+
+        st.write(answer)
+        st.write(cost)
+        st.divider()
+        st.subheader("📝 Odpowiedź:")
+        col_answer, col_valid = st.columns([5, 1])
+
+        with col_answer:
+            st.text_area(" ", answer, disabled=True)
+
+        with col_valid:
+            if is_valid:
+                st.write("")
+                st.write("")
+                st.success("✅ Zwalidowana")
+            else:
+                st.write("")
+                st.write("")
+                st.error("❌ Niezwalidowana")
+
+    if st.toggle("Show contex valid context..."):
+        context_part = st.session_state["query_results"].get("context_part_valid_status")
+        for i, part_context in enumerate(context_part):
+            if part_context[0]:
+                with st.expander(f"📄 Kontekst wspierający {i}", expanded=True):
+                    st.write(part_context[1])
+
+        for z, part_context in enumerate(context_part):
+            if not part_context[0]:
+                with st.expander(f"📄 Niewłaściwy kontekst {z}", expanded=True):
+                    st.write(part_context[1])
+
+    if st.session_state["query_results"].get("answer"):
+        cost = st.session_state["query_results"].get("cost")
+        with st.expander("💰 Informacje o kosztach"):
+            st.metric("Koszt zapytania", f"${cost:.5f}")
+            st.caption(f"Kolekcja: {option}")
+            st.caption(f"Wynik: Top {st.session_state.n_results} wyników")
 
 # ----------------------------
 # CONFIGURATION TAB
@@ -184,10 +224,10 @@ with tab_config:
     st.markdown("### ⚙️ Konfiguracja systemu")
     st.markdown("#### 🔑 Klucz API")
     openrouter_key = st.text_input(
-        "OpenRouter API Key:", type="password", value=st.session_state.openrouter_key,
+        "OpenRouter API Key:", type="password", value=None,
         help="Wprowadź swój klucz API z OpenRouter (https://openrouter.ai/keys)"
     )
-    if st.button("💾 Zapisz klucz API"):
+    if st.button("💾 Zapisz klucz API", disabled = bool(openrouter_key)):
         st.session_state.openrouter_key = openrouter_key
         st.success("✅ Klucz API został zapisany")
         st.rerun()
