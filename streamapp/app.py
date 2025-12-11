@@ -179,8 +179,6 @@ with ((tab_search)):
         cost = st.session_state["query_results"].get("cost")
         context = st.session_state["query_results"].get("context")
 
-        st.write(answer)
-        st.write(cost)
         st.divider()
         st.subheader("📝 Odpowiedź:")
         col_answer, col_valid = st.columns([5, 1])
@@ -198,7 +196,7 @@ with ((tab_search)):
                 st.write("")
                 st.error("❌ Niezwalidowana")
 
-    if st.toggle("Show contex valid context..."):
+    if st.toggle("Show contex valid context...", disabled = not bool(st.session_state["query_results"].get("answer"))):
         context_part = st.session_state["query_results"].get("context_part_valid_status")
         for i, part_context in enumerate(context_part):
             if part_context[0]:
